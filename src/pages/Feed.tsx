@@ -12,7 +12,7 @@ const KIND: Record<FeedKind, { label: string; tone: Tone; plural: string }> = {
     priceUp: { label: 'Price up', tone: 'red', plural: 'price ups' },
     outOfStock: { label: 'Out of stock', tone: 'red', plural: 'out of stock' },
     listingGone: { label: 'Listing gone', tone: 'neutral', plural: 'listings gone' },
-    traderGone: { label: 'Trader gone', tone: 'neutral', plural: 'traders gone' },
+    traderGone: { label: 'Trader gone', tone: 'red', plural: 'traders gone' },
 };
 
 /** The filter chips: each shows a group of kinds. Query key k. */
