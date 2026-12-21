@@ -31,7 +31,7 @@ jobs:
     steps:
       # The whole history: the Feed is built from it. The newest commit, not the one that triggered
       # the run, so a deploy never publishes older data than what's already pushed.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
           ref: main

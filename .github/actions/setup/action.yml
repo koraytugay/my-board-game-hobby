@@ -3,14 +3,19 @@ description: Node 24 and the dependencies of the site and the pipeline.
 runs:
   using: composite
   steps:
-    - uses: actions/setup-node@v4
+    - uses: actions/setup-node@v5
       with:
         node-version: '24'
         cache: npm
         cache-dependency-path: |
           package-lock.json
           pipeline/package-lock.json
+    # The lockfiles may name a private mirror (whatever registry the last local install used):
+    # fetch everything from the public registry instead.
     - shell: bash
+      env:
+        npm_config_registry: https://registry.npmjs.org/
+        npm_config_replace_registry_host: always
       run: |
         npm ci --no-audit --no-fund
         npm ci --no-audit --no-fund --prefix pipeline

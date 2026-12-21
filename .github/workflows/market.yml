@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 30
     concurrency: { group: market-sellers, cancel-in-progress: false }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: ./.github/actions/setup
       - name: Fetch the listings
         run: node pipeline/fetch-sellers.js
@@ -54,7 +54,7 @@ jobs:
     timeout-minutes: 60
     concurrency: { group: market-traders, cancel-in-progress: false }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: ./.github/actions/setup
       - name: Find the traders
         env:
@@ -79,7 +79,7 @@ jobs:
     timeout-minutes: 60
     concurrency: { group: market-meepletracker, cancel-in-progress: false }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: ./.github/actions/setup
       - name: Fetch the prices
         run: node pipeline/fetch-meepletracker.js
