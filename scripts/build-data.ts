@@ -1,0 +1,443 @@
+// Reads everything in raw/ (BGG collection and plays, store checks, MeepleTracker, sellers, traders)
+// and writes public/data/site.json: the one file the site reads.
+//
+// All the rules about what to show live here, not in the browser:
+//   - prices are converted to CAD here, and nowhere else
+//   - offers at $5 or less are wrong matches and are dropped
+//   - skipped sellers and ignored stores are dropped
+//   - a game only on Want in Trade gets no store or MeepleTracker offers (it is bought second hand)
+//   - a MeepleTracker offer from a store we check ourselves is dropped: our own check wins
+//   - a store offer last checked more than 3 days ago is dropped (that store's checks keep failing)
+//
+// state/offer-history.json remembers when each offer was first seen and its last price, so the
+// site can show what is new and what got cheaper.
+import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, statSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import type { Game, ListKey, Offer, Play, SiteData, SourceHealth, Recommendation } from '../src/types.ts';
+import { STORES, IGNORED_STORES, CAD_RATES, findStore, normalizeStoreName } from '../src/stores.ts';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const RAW = join(ROOT, 'raw');
+const OUT = join(ROOT, 'public', 'data', 'site.json');
+const HISTORY = join(ROOT, 'state', 'offer-history.json');
+const COVERS = join(ROOT, 'public', 'covers');
+const MIN_PRICE = 5;
+/** A store offer whose last check is older than this is stale (the store's checks keep failing). */
+const STALE_DAYS = 3;
+const NOW = new Date().toISOString();
+
+/** Reads a raw file. build-feed.ts swaps this for a reader of an older snapshot from git. */
+let rawReader: (file: string) => unknown = file => {
+    const path = join(RAW, file);
+    if (!existsSync(path)) {
+        console.warn(`missing raw/${file}`);
+        return undefined;
+    }
+    return JSON.parse(readFileSync(path, 'utf8'));
+};
+
+export function setRawReader(reader: (file: string) => unknown) {
+    rawReader = reader;
+}
+
+function readJson<T>(file: string, fallback: T): T {
+    return (rawReader(file) as T | undefined) ?? fallback;
+}
+
+// ---------- tiny XML helpers (BGG's XML is regular enough for this) ----------
+
+function decode(text: string): string {
+    return text
+        .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+        .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+        .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
+        .trim();
+}
+
+function attr(xml: string, tag: string, name: string): string {
+    const m = xml.match(new RegExp(`<${tag}\\b[^>]*?\\s${name}="([^"]*)"`));
+    return m ? decode(m[1]) : '';
+}
+
+function text(xml: string, tag: string): string {
+    const m = xml.match(new RegExp(`<${tag}\\b[^>]*>([\\s\\S]*?)</${tag}>`));
+    return m ? decode(m[1]) : '';
+}
+
+function num(value: string | undefined | null): number | null {
+    if (value === undefined || value === null || value === '') return null;
+    const n = parseFloat(value);
+    return Number.isFinite(n) ? n : null;
+}
+
+// ---------- prices ----------
+
+/** "£40.09", "C$42.00 CAD", "$59.95" with the store's currency → CAD. */
+function toCad(price: string | number | null | undefined, currency = 'CAD'): number | null {
+    if (price === null || price === undefined || price === '') return null;
+    if (typeof price === 'number') return round(price * (CAD_RATES[currency] ?? 1));
+    const str = String(price);
+    const m = str.replace(/,/g, '').match(/[0-9]+(?:\.[0-9]+)?/);
+    if (!m) return null;
+    let cur = currency;
+    if (str.includes('€') || /\bEUR\b/i.test(str)) cur = 'EUR';
+    else if (str.includes('£') || /\bGBP\b/i.test(str)) cur = 'GBP';
+    else if (/\bUSD\b|\$US\b|US\$/i.test(str)) cur = 'USD';
+    else if (/C\$|\bCAD\b/i.test(str)) cur = 'CAD';
+    return round(parseFloat(m[0]) * (CAD_RATES[cur] ?? 1));
+}
+
+function round(n: number): number {
+    return Math.round(n * 100) / 100;
+}
+
+// ---------- games ----------
+
+function playerLabelToNumber(label: string): number {
+    return label === 'Solo' ? 1 : Number(label);
+}
+
+export function buildGames(): Record<string, Game> {
+    const xml = readFileSync(join(RAW, 'collection.xml'), 'utf8');
+    const bestAt = readJson<Record<string, { bestAt?: string[]; recommendedAt?: string[] }>>('best-at.json', {});
+    const designers = readJson<Record<string, { designers?: string[] }>>('designers.json', {});
+    const overrides = readJson<Record<string, { minPlayers?: number; maxPlayers?: number; addBestAt?: string[] }>>('game-overrides.json', {});
+    const covers = new Set(existsSync(COVERS) ? readdirSync(COVERS) : []);
+
+    // The collection lists a game once per endpoint; an expansion entry wins over a base game one.
+    const items = new Map<string, string>();
+    for (const item of xml.match(/<item\b[\s\S]*?<\/item>/g) ?? []) {
+        const id = item.match(/objectid="(\d+)"/)![1];
+        if (!items.has(id) || item.includes('subtype="boardgameexpansion"')) items.set(id, item);
+    }
+
+    const games: Record<string, Game> = {};
+    for (const [id, item] of items) {
+        const status = (name: string) => attr(item, 'status', name);
+        const lists: ListKey[] = [];
+        if (status('own') === '1') lists.push('owned');
+        if (status('wanttoplay') === '1') lists.push('wantToPlay');
+        if (status('fortrade') === '1') lists.push('forSale');
+        if (status('wanttobuy') === '1') lists.push('wantToBuy');
+        if (status('want') === '1') lists.push('wantInTrade');
+        if (status('prevowned') === '1') lists.push('prevOwned');
+        if (status('wishlist') === '1') {
+            const priority = status('wishlistpriority');
+            if (priority === '5') lists.push('dontBuy');
+            else if (priority === '4' || priority === '') lists.push('thinkingAbout');
+            else lists.push('likeToHave');
+        }
+
+        const override = overrides[id] ?? {};
+        const best = [...new Set([...(bestAt[id]?.bestAt ?? []), ...(override.addBestAt ?? [])])].map(playerLabelToNumber);
+        const recommended = [...new Set([...(bestAt[id]?.recommendedAt ?? []).map(playerLabelToNumber), ...best])];
+        const image = text(item, 'image') || text(item, 'thumbnail');
+        const myRating = num(attr(item, 'rating', 'value'));
+        const rank = item.match(/<rank type="subtype"[^>]*name="boardgame"[^>]*value="(\d+)"/);
+
+        games[id] = {
+            id,
+            name: text(item, 'name'),
+            year: num(text(item, 'yearpublished')),
+            expansion: item.includes('subtype="boardgameexpansion"'),
+            cover: covers.has(`${id}.jpg`) ? `covers/${id}.jpg` : image,
+            image,
+            minPlayers: override.minPlayers ?? (num(attr(item, 'stats', 'minplayers')) ?? 0),
+            maxPlayers: override.maxPlayers ?? (num(attr(item, 'stats', 'maxplayers')) ?? 0),
+            time: num(attr(item, 'stats', 'playingtime')) ?? 0,
+            bggRating: num(attr(item, 'average', 'value')),
+            bggRank: rank ? Number(rank[1]) : null,
+            myRating,
+            plays: num(text(item, 'numplays')) ?? 0,
+            lastPlayed: null,
+            designers: (designers[id]?.designers ?? []).filter(d => d !== '(Uncredited)'),
+            bestAt: best.sort((a, b) => a - b),
+            recommendedAt: recommended.sort((a, b) => a - b),
+            lists,
+            comment: text(item, 'comment'),
+            wishlistComment: status('wishlistcomment'),
+        };
+    }
+    return games;
+}
+
+/** Games only BGG Market sellers list (not in the collection), from seller-games.json. */
+export function addSellerGames(games: Record<string, Game>) {
+    const sellerGames = readJson<Record<string, { image?: string; minPlayers?: number; maxPlayers?: number; playingTime?: number; rating?: number; bestAt?: string[] }>>('seller-games.json', {});
+    const sellers = readJson<{ sellers: Record<string, { listings: { objectId: string; name: string; year?: string; image?: string }[] }> }>('sellers.json', { sellers: {} });
+    const covers = new Set(existsSync(COVERS) ? readdirSync(COVERS) : []);
+    for (const data of Object.values(sellers.sellers)) {
+        for (const l of data.listings) {
+            if (games[l.objectId]) continue;
+            const g = sellerGames[l.objectId] ?? {};
+            const image = g.image || l.image || '';
+            games[l.objectId] = {
+                id: l.objectId, name: l.name, year: num(l.year), expansion: false,
+                cover: covers.has(`${l.objectId}.jpg`) ? `covers/${l.objectId}.jpg` : image, image,
+                minPlayers: g.minPlayers ?? 0, maxPlayers: g.maxPlayers ?? 0, time: g.playingTime ?? 0,
+                bggRating: g.rating ?? null, bggRank: null, myRating: null, plays: 0, lastPlayed: null, designers: [],
+                bestAt: (g.bestAt ?? []).map(playerLabelToNumber), recommendedAt: (g.bestAt ?? []).map(playerLabelToNumber),
+                lists: [], comment: '', wishlistComment: '',
+            };
+        }
+    }
+}
+
+// ---------- plays ----------
+
+function buildPlays(games: Record<string, Game>): Play[] {
+    const dir = join(RAW, 'plays');
+    const plays: Play[] = [];
+    for (const file of readdirSync(dir).filter(f => f.endsWith('.xml')).sort()) {
+        const xml = readFileSync(join(dir, file), 'utf8');
+        for (const p of xml.match(/<play\b[\s\S]*?<\/play>/g) ?? []) {
+            plays.push({
+                id: attr(p, 'play', 'id'),
+                date: attr(p, 'play', 'date'),
+                gameId: attr(p, 'item', 'objectid'),
+                name: attr(p, 'item', 'name'),
+                quantity: num(attr(p, 'play', 'quantity')) ?? 1,
+                length: num(attr(p, 'play', 'length')) ?? 0,
+            });
+        }
+    }
+    plays.sort((a, b) => b.date.localeCompare(a.date));
+    for (const play of plays) {
+        const game = games[play.gameId];
+        if (game && (!game.lastPlayed || play.date > game.lastPlayed)) game.lastPlayed = play.date;
+    }
+    return plays;
+}
+
+// ---------- offers ----------
+
+export interface AvailabilityEntry {
+    available?: boolean;
+    price?: string | null;
+    url?: string | null;
+    lastChecked?: string;
+    lastCheckSuccess?: boolean;
+    deal?: { discountPercent?: number; previousPrice?: string } | null;
+    listings?: { price: string; seller?: string; condition?: string; url: string; firstSeen?: string; ignored?: boolean }[];
+}
+export type Availability = Record<string, Record<string, AvailabilityEntry>>;
+
+const BUYING_LISTS: ListKey[] = ['wantToBuy', 'likeToHave', 'thinkingAbout'];
+
+/** Games bought second hand only: no new-in-box store offers for them. */
+function onlyTradeWanted(game: Game | undefined): boolean {
+    return !!game && game.lists.includes('wantInTrade') && !game.lists.some(l => BUYING_LISTS.includes(l));
+}
+
+/** Every current offer for the games. `now` decides which store checks are stale (a replay passes the run's time). */
+export function buildOffers(games: Record<string, Game>, now = Date.now()): Offer[] {
+    const skipped = new Set(readJson<string[]>('skipped-sellers.json', []).map(s => s.toLowerCase()));
+    // Our own store checker covers Want to Buy (and Want in Trade, for its BGG Market listings). Like to
+    // Have and Thinking About get their store prices from MeepleTracker only.
+    const availability = readJson<Availability>('availability.json', {});
+
+    const offers: Offer[] = [];
+    const seenUrls = new Set<string>();
+    const blank = { city: '', condition: '', firstSeen: null, previousPrice: null, changedAt: null };
+
+    // Our own store checks.
+    for (const [gameId, stores] of Object.entries(availability)) {
+        if (onlyTradeWanted(games[gameId])) continue;
+        for (const store of STORES) {
+            const entry = stores[store.key];
+            if (!entry?.available || !entry.url) continue;
+            if (!entry.lastChecked || now - Date.parse(entry.lastChecked) > STALE_DAYS * 86_400_000) continue;
+            const price = toCad(entry.price, store.currency);
+            if (price === null || price <= MIN_PRICE) continue;
+            const was = entry.deal?.previousPrice ? toCad(entry.deal.previousPrice, store.currency) : null;
+            offers.push({
+                ...blank, gameId, source: 'store', where: store.name, storeKey: store.key, country: store.country,
+                city: store.city ?? '', price, original: String(entry.price), url: entry.url,
+                checked: entry.lastChecked ?? null, previousPrice: was && was > price ? was : null,
+            });
+        }
+    }
+
+    // Tracked BGG Market sellers.
+    const sellers = readJson<{ sellers: Record<string, { checked?: string; listings: { objectId: string; price: number; currency: string; symbol?: string; condition?: string; listed?: string; url: string }[] }> }>('sellers.json', { sellers: {} });
+    for (const [seller, data] of Object.entries(sellers.sellers)) {
+        if (skipped.has(seller.toLowerCase())) continue;
+        for (const l of data.listings) {
+            const price = toCad(l.price, l.currency);
+            if (price === null || price <= MIN_PRICE || seenUrls.has(l.url)) continue;
+            seenUrls.add(l.url);
+            offers.push({
+                ...blank, gameId: l.objectId, source: 'seller', where: seller, storeKey: null, country: 'CA',
+                price, original: `${l.symbol ?? ''}${l.price} ${l.currency}`, condition: l.condition ?? '', url: l.url,
+                firstSeen: l.listed ?? null, checked: data.checked ?? null,
+            });
+        }
+    }
+
+    // Any BGG Market listing our store check found.
+    for (const [gameId, stores] of Object.entries(availability)) {
+        const market = stores.bggMarket;
+        for (const l of market?.listings ?? []) {
+            if (l.ignored || (l.seller && skipped.has(l.seller.toLowerCase())) || seenUrls.has(l.url)) continue;
+            const price = toCad(l.price);
+            if (price === null || price <= MIN_PRICE) continue;
+            seenUrls.add(l.url);
+            offers.push({
+                ...blank, gameId, source: 'bggMarket', where: l.seller ?? 'BGG Market', storeKey: 'bggMarket', country: 'CA',
+                price, original: l.price, condition: l.condition ?? '', url: l.url,
+                firstSeen: l.firstSeen ?? null, checked: market?.lastChecked ?? null,
+            });
+        }
+    }
+
+    // Canadian BGG users with the game up for trade.
+    const forTrade = readJson<{ updated?: string; games: Record<string, { listers: { username: string; city?: string; state?: string; condition?: string; comment?: string; updated?: string }[] }> }>('fortrade.json', { games: {} });
+    for (const [gameId, data] of Object.entries(forTrade.games)) {
+        for (const t of data.listers) {
+            if (skipped.has(t.username.toLowerCase())) continue;
+            offers.push({
+                ...blank, gameId, source: 'trader', where: t.username, storeKey: null, country: 'CA',
+                city: [t.city, t.state].filter(Boolean).join(', '), price: null, original: '',
+                condition: t.condition ?? '', url: `https://boardgamegeek.com/collection/user/${encodeURIComponent(t.username)}?trade=1`,
+                firstSeen: null, checked: forTrade.updated ?? null,
+            });
+        }
+    }
+
+    // MeepleTracker: extra stores, never instead of our own check of the same store.
+    const mt = readJson<{ games: Record<string, { lists?: string[]; offers: { store: string; country: string; price: number; url: string; lastSeen?: string; stale?: boolean }[] }> }>('meepletracker.json', { games: {} });
+    const ownStoreOffers = new Set(offers.filter(o => o.source === 'store').map(o => `${o.gameId}|${o.storeKey}`));
+    const ownChecked = new Set(Object.entries(availability).flatMap(([id, stores]) => Object.keys(stores).map(k => `${id}|${k}`)));
+    for (const [gameId, data] of Object.entries(mt.games)) {
+        if (onlyTradeWanted(games[gameId]) || data.lists?.every(l => l === 'wantintrade')) continue;
+        for (const o of data.offers) {
+            if (o.price <= MIN_PRICE || IGNORED_STORES.includes(normalizeStoreName(o.store))) continue;
+            const store = findStore(o.store);
+            if (store && ownStoreOffers.has(`${gameId}|${store.key}`)) continue;
+            offers.push({
+                ...blank, gameId, source: 'meepletracker', where: store?.name ?? o.store, storeKey: store?.key ?? null,
+                country: o.country, city: store?.city ?? '', price: round(o.price), original: `$${o.price.toFixed(2)}`,
+                url: o.url, checked: o.lastSeen ?? null,
+                // Our checker looked at this store and found nothing: worth knowing.
+                condition: store && ownChecked.has(`${gameId}|${store.key}`) ? 'not found by our check' : '',
+            });
+        }
+    }
+
+    return offers;
+}
+
+interface HistoryEntry { firstSeen: string | null; price: number | null; previousPrice: number | null; changedAt: string | null }
+
+/** Fills firstSeen and previousPrice from state/offer-history.json and updates it. */
+function applyHistory(offers: Offer[]) {
+    const hadHistory = existsSync(HISTORY);
+    const history: Record<string, HistoryEntry> = hadHistory ? JSON.parse(readFileSync(HISTORY, 'utf8')) : {};
+    const next: Record<string, HistoryEntry> = {};
+    for (const offer of offers) {
+        const key = `${offer.source}|${offer.where}|${offer.gameId}`;
+        const old = history[key];
+        let entry: HistoryEntry;
+        if (!old) {
+            // On the very first build everything is "old": we don't know when it appeared.
+            entry = { firstSeen: offer.firstSeen ?? (hadHistory ? NOW : null), price: offer.price, previousPrice: null, changedAt: null };
+        } else if (offer.price !== null && old.price !== null && Math.abs(offer.price - old.price) >= 0.01) {
+            entry = { ...old, price: offer.price, previousPrice: old.price, changedAt: NOW };
+        } else {
+            entry = old;
+        }
+        next[key] = entry;
+        offer.firstSeen = entry.firstSeen;
+        offer.changedAt = entry.changedAt;
+        if (entry.previousPrice !== null && offer.price !== null && entry.previousPrice > offer.price) {
+            offer.previousPrice = Math.max(offer.previousPrice ?? 0, entry.previousPrice);
+        }
+    }
+    mkdirSync(dirname(HISTORY), { recursive: true });
+    writeFileSync(HISTORY, JSON.stringify(next, null, 1));
+}
+
+// ---------- health ----------
+
+function buildHealth(): SourceHealth[] {
+    const health: SourceHealth[] = [];
+    const collectionTime = statSync(join(RAW, 'collection.xml')).mtime.toISOString();
+    health.push({ name: 'BGG collection & plays', checked: collectionTime, ok: true, note: '' });
+
+    const merged: Record<string, { checked: string | null; ok: number; failed: number }> = {};
+    for (const stores of Object.values(readJson<Availability>('availability.json', {}))) {
+        for (const [key, entry] of Object.entries(stores)) {
+            const m = (merged[key] ??= { checked: null, ok: 0, failed: 0 });
+            if (entry.lastChecked && (!m.checked || entry.lastChecked > m.checked)) m.checked = entry.lastChecked;
+            if (entry.lastCheckSuccess === false) m.failed++; else m.ok++;
+        }
+    }
+    for (const store of [...STORES, { key: 'bggMarket', name: 'BGG Market' }]) {
+        const m = merged[store.key];
+        if (!m) continue;
+        health.push({
+            name: store.name, checked: m.checked, ok: m.failed === 0,
+            note: m.failed === 0 ? '' : m.ok === 0 ? 'every check failed' : `${m.failed} of ${m.ok + m.failed} checks failed`,
+        });
+    }
+
+    const mt = readJson<{ checked?: string }>('meepletracker.json', {});
+    const sellers = readJson<{ updated?: string }>('sellers.json', {});
+    const trade = readJson<{ updated?: string }>('fortrade.json', {});
+    health.push({ name: 'MeepleTracker', checked: mt.checked ?? null, ok: !!mt.checked, note: '' });
+    health.push({ name: 'Tracked sellers', checked: sellers.updated ?? null, ok: !!sellers.updated, note: '' });
+    health.push({ name: 'Traders in Canada', checked: trade.updated ?? null, ok: !!trade.updated, note: '' });
+    return health;
+}
+
+// ---------- recommendations ----------
+
+function buildRecommendations(games: Record<string, Game>): Recommendation[] {
+    const covers = new Set(existsSync(COVERS) ? readdirSync(COVERS) : []);
+    const data = readJson<{ recommendations: any[] }>('recommendations.json', { recommendations: [] });
+    return data.recommendations
+        .filter(r => !games[r.objectId]?.lists.length)
+        .map(r => ({
+            gameId: r.objectId,
+            name: r.name,
+            year: num(r.yearPublished),
+            cover: covers.has(`${r.objectId}.jpg`) ? `covers/${r.objectId}.jpg` : (r.highResUrl || r.coverUrl || ''),
+            bggRating: r.bggRating ?? null,
+            bggRank: r.bggRank ?? null,
+            minPlayers: r.minPlayers ?? 0,
+            maxPlayers: r.maxPlayers ?? 0,
+            time: r.playingTime ?? 0,
+            description: r.description ?? '',
+            score: Math.round(r.matchScore ?? 0),
+            because: (r.recommendedBy ?? []).map((b: any) => b.ownedName).slice(0, 4),
+        }));
+}
+
+// ---------- main ----------
+
+// Only when run directly: build-feed.ts imports the functions above.
+if (import.meta.main) {
+    const games = buildGames();
+    addSellerGames(games);
+    const plays = buildPlays(games);
+    const offers = buildOffers(games);
+    applyHistory(offers);
+
+    const site: SiteData = {
+        generatedAt: NOW,
+        games,
+        offers,
+        plays,
+        health: buildHealth(),
+        recommendations: buildRecommendations(games),
+    };
+    mkdirSync(dirname(OUT), { recursive: true });
+    writeFileSync(OUT, JSON.stringify(site));
+
+    const count = (l: ListKey) => Object.values(games).filter(g => g.lists.includes(l)).length;
+    console.log(`games: ${Object.keys(games).length} (owned ${count('owned')}, want to buy ${count('wantToBuy')}, want in trade ${count('wantInTrade')})`);
+    console.log(`offers: ${offers.length} (${['store', 'bggMarket', 'seller', 'trader', 'meepletracker'].map(s => `${s} ${offers.filter(o => o.source === s).length}`).join(', ')})`);
+    console.log(`plays: ${plays.length} · recommendations: ${site.recommendations.length}`);
+    console.log(`wrote ${OUT} (${Math.round(JSON.stringify(site).length / 1024)} KB)`);
+}

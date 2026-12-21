@@ -1,0 +1,46 @@
+name: Collection
+
+# Your BGG collection and plays, and covers for new games. Cheap, so it runs every 3 hours and new
+# plays reach the Feed the same evening.
+on:
+  schedule:
+    - cron: "20 */3 * * *"
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collection
+  cancel-in-progress: false
+
+jobs:
+  collection:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Fetch the collection and plays
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+        run: node pipeline/fetch-bgg.js
+
+      - name: Make covers for new games
+        run: node pipeline/make-covers.js
+
+      - name: Commit
+        run: |
+          .github/scripts/commit-and-push.sh "chore: update collection & plays ($(date -u +%F))" raw/collection.xml raw/plays public/covers
+
+      - name: Email the failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node pipeline/send-email.js --subject "Board games: Collection failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

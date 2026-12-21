@@ -1,0 +1,81 @@
+name: Deploy
+
+# Builds the site and publishes it to GitHub Pages: after every data run, after every push of code,
+# or by hand. Also adds the new runs to the Feed (from this repo's history of raw/), and emails when
+# a source has been broken 3 checks in a row or works again.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [Collection, Metadata, Stock, Market, Run now]
+    types: [completed]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      # The whole history: the Feed is built from it. The newest commit, not the one that triggered
+      # the run, so a deploy never publishes older data than what's already pushed.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - uses: ./.github/actions/setup
+
+      - name: Tests
+        run: |
+          npm test
+          npm run test:pipeline
+          npm run typecheck
+
+      - name: Site data
+        run: npm run data
+      - name: Feed
+        run: npm run feed
+
+      - name: Source health
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node scripts/health.ts "$RUNNER_TEMP/health.json"
+          if [ -f "$RUNNER_TEMP/health.json" ]; then node pipeline/send-email.js "$RUNNER_TEMP/health.json"; fi
+
+      # First-seen dates of offers and the health streaks: kept between runs.
+      - name: Commit state
+        run: |
+          .github/scripts/commit-and-push.sh "chore: update site state ($(date -u +%F))" state/offer-history.json state/health.json
+
+      - name: Build
+        run: npm run build
+      - uses: actions/configure-pages@v5
+        id: pages
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+
+      - name: Email the failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node pipeline/send-email.js --subject "Board games: Deploy failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

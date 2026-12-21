@@ -1,0 +1,382 @@
+:root {
+    --bg: #F5F4F0;
+    --surface: #FFFFFF;
+    --sunken: #ECEAE3;
+    --ink: #16171B;
+    --ink-2: #3A3D44;
+    --muted: #5B5E66;
+    --line: #E3E1DA;
+    --line-2: #D6D3CA;
+    --green: #0F6B4F; --green-bg: #DDF2E8; --green-ink: #0F5640;
+    --orange: #9A3412; --orange-bg: #FDE7D6; --orange-ink: #8A2E0E;
+    --blue-bg: #E0E8FD; --blue-ink: #1E40AF;
+    --purple-bg: #F0E4FA; --purple-ink: #5B1A8F;
+    --radius: 14px;
+    --display: 'Space Grotesk', Inter, system-ui, sans-serif;
+    color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 Inter, system-ui, sans-serif; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--green); }
+button, input, select { font: inherit; color: inherit; }
+h1, h2, h3 { margin: 0; }
+h1 { font-family: var(--display); font-size: 34px; line-height: 1.1; }
+h2 { font-size: 16px; }
+:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ---------- shell ---------- */
+.topbar { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+.topbar__inner { max-width: 1240px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.brand { font-family: var(--display); font-weight: 700; font-size: 19px; display: flex; gap: 10px; align-items: center; }
+.nav { display: flex; flex-wrap: wrap; gap: 2px; flex: 1 1 auto; }
+.nav a { padding: 9px 14px; border-radius: 8px; font-weight: 500; color: #4A4D55; }
+.nav a:hover { background: var(--sunken); color: var(--ink); }
+.nav a[aria-current='page'] { background: var(--ink); color: #fff; }
+.sync { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #4A4D55; background: var(--bg); padding: 7px 12px; border-radius: 999px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); flex: none; }
+.dot--warn { background: #B45309; }
+.page { max-width: 1240px; margin: 0 auto; padding: 28px 24px 80px; display: flex; flex-direction: column; gap: 20px; }
+.page-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.page-head__title { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.eyebrow { margin: 0 0 6px; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.panel__head { padding: 16px 20px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.panel__body { padding: 16px 20px; }
+.columns { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.columns__main { flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.columns__side { flex: 1 1 300px; display: flex; flex-direction: column; gap: 24px; }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+.link { color: var(--green); font-weight: 600; }
+.big-number { font-family: var(--display); font-size: 30px; font-weight: 700; line-height: 1.1; }
+.stats { display: flex; gap: 28px; flex-wrap: wrap; }
+.empty { padding: 40px 20px; text-align: center; color: var(--muted); }
+.loading { padding: 80px; text-align: center; color: var(--muted); }
+
+/* ---------- controls ---------- */
+.toolbar { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; padding: 14px 18px; }
+.filter { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.filter__label { font-size: 13px; font-weight: 600; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chip { font-size: 14px; padding: 7px 12px; min-height: 38px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--surface); cursor: pointer; }
+.chip:hover { border-color: var(--ink); }
+.chip[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.chip--dashed { border-style: dashed; color: #4A4D55; }
+.segmented { display: inline-flex; gap: 2px; background: var(--sunken); padding: 3px; border-radius: 9px; }
+.segmented button { border: 0; background: transparent; padding: 7px 11px; border-radius: 7px; font-size: 13px; color: #4A4D55; cursor: pointer; }
+.segmented button[aria-checked='true'], .segmented button[aria-pressed='true'] { background: var(--surface); color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; background: var(--sunken); padding: 4px; border-radius: 11px; }
+.tabs a { padding: 8px 14px; border-radius: 8px; font-size: 14px; color: #4A4D55; display: flex; gap: 6px; align-items: center; }
+.tabs a[aria-current='page'] { background: var(--surface); color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.tabs__count { font-size: 12px; color: var(--muted); font-weight: 500; }
+.search input { width: 260px; max-width: 100%; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--surface); }
+select { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line-2); background: var(--surface); font-size: 14px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 16px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--surface); font-weight: 600; font-size: 14px; cursor: pointer; min-height: 42px; }
+.btn--dark { background: var(--ink); color: #fff; border-color: var(--ink); }
+.btn--dark:hover { color: #fff; background: #2A2C33; }
+.result-line { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; color: #4A4D55; }
+.text-btn { border: 0; background: none; padding: 0; color: var(--green); font-weight: 600; cursor: pointer; font-size: 14px; }
+
+/* ---------- badges ---------- */
+.badge { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 6px; white-space: nowrap; background: var(--sunken); color: var(--ink-2); }
+.badge--green { background: var(--green-bg); color: var(--green-ink); }
+.badge--orange { background: var(--orange-bg); color: var(--orange-ink); }
+.badge--blue { background: var(--blue-bg); color: var(--blue-ink); }
+.badge--purple { background: var(--purple-bg); color: var(--purple-ink); }
+.badge--dark { background: var(--ink); color: #fff; }
+.badge--outline { background: transparent; border: 1px dashed var(--line-2); color: var(--muted); }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* ---------- covers & grids ---------- */
+.cover { background: var(--sunken); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex: none; overflow: hidden; }
+.cover img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 3px; }
+.cover--sm { width: 56px; height: 56px; padding: 4px; border-radius: 8px; }
+.cover--md { width: 100%; aspect-ratio: 1; padding: 10px; }
+.cover--md img { box-shadow: 0 6px 16px rgba(22,23,27,.18); transition: transform .15s; }
+.cover--lg { width: 100%; aspect-ratio: 1; padding: 20px; }
+.cover--lg img { box-shadow: 0 10px 30px rgba(22,23,27,.22); }
+.cover__none { font-family: var(--display); font-size: 28px; font-weight: 700; color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 24px 18px; }
+.card { display: flex; flex-direction: column; gap: 6px; position: relative; }
+.card:hover .cover--md img { transform: translateY(-3px); }
+.card__name { font-weight: 600; font-size: 14px; line-height: 1.3; }
+.card__meta { font-size: 13px; color: var(--muted); }
+.card__rating { position: absolute; top: 8px; right: 8px; min-width: 28px; text-align: center; padding: 3px 6px; border-radius: 6px; background: var(--ink); color: #fff; font-size: 12px; font-weight: 700; }
+@media (max-width: 600px) { .grid { grid-template-columns: repeat(auto-fill, minmax(105px, 1fr)); gap: 16px 10px; } .card__meta { display: none; } h1 { font-size: 28px; } }
+
+/* ---------- rows (feeds, hunt list) ---------- */
+.rows > * + * { border-top: 1px solid #EFEDE7; }
+.row { display: flex; gap: 16px; align-items: center; padding: 14px 20px; }
+a.row:hover, .row--link:hover { background: #FAFAF7; color: inherit; }
+.row__main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.row__title { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.row__title strong { font-size: 16px; }
+.row__aside { text-align: right; flex: none; }
+.price { font-family: var(--display); font-weight: 700; font-size: 19px; }
+.price-was { font-size: 12px; color: var(--muted); text-decoration: line-through; }
+
+/* ---------- offers ---------- */
+.offers { display: flex; flex-wrap: wrap; gap: 6px; }
+.offer-chip { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; padding: 5px 9px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); }
+.offer-chip:hover { border-color: var(--ink); color: var(--ink); }
+.offer-chip--meepletracker { border-style: dashed; }
+.offer-chip--seller, .offer-chip--bggMarket { background: #F7F5FF; }
+.offer-chip__where { max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.offer-chip__mt { font-size: 10px; font-weight: 700; color: var(--muted); border: 1px solid var(--line-2); border-radius: 4px; padding: 0 3px; }
+.offer-chip__drop { font-weight: 700; color: var(--orange); }
+.country { font-size: 15px; line-height: 1; flex: none; cursor: default; }
+
+/* ---------- tables ---------- */
+.table-wrap { overflow-x: auto; }
+table.t { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px; }
+.t th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.t td { padding: 10px 12px; border-bottom: 1px solid #EFEDE7; vertical-align: middle; }
+.t tbody tr:last-child td { border-bottom: 0; }
+.t .num { text-align: right; font-variant-numeric: tabular-nums; }
+.t tbody tr:hover td { background: #FAFAF7; }
+
+/* ---------- calendar ---------- */
+.calendar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.calendar__dow { font-size: 12px; font-weight: 600; color: var(--muted); text-align: center; padding-bottom: 4px; }
+.day { min-height: 112px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 6px; display: flex; flex-direction: column; gap: 4px; }
+.day--empty { background: transparent; border-color: transparent; }
+.day--today { border-color: var(--ink); }
+.day__n { font-size: 12px; font-weight: 600; color: var(--muted); }
+.day__games { display: flex; flex-wrap: wrap; gap: 4px; }
+.day__games a { width: calc(50% - 2px); aspect-ratio: 1; background: var(--sunken); border-radius: 6px; display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative; }
+.day__games img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.day__qty { position: absolute; bottom: 2px; right: 2px; background: var(--ink); color: #fff; font-size: 10px; font-weight: 700; border-radius: 4px; padding: 0 4px; }
+.bars { display: flex; align-items: flex-end; gap: 6px; height: 120px; }
+.bars__bar { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; height: 100%; font-size: 11px; color: var(--muted); }
+.bars__fill { width: 100%; background: var(--ink); border-radius: 4px 4px 0 0; min-height: 2px; }
+.bars__bar--current .bars__fill { background: var(--green); }
+@media (max-width: 700px) { .day { min-height: 64px; } .day__games a { width: 100%; } }
+
+/* ---------- game page ---------- */
+.game-hero { display: flex; flex-wrap: wrap; gap: 32px; }
+.game-hero__cover { flex: 0 1 340px; }
+.game-hero__info { flex: 999 1 420px; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.fact { background: var(--surface); padding: 12px 14px; }
+.fact__label { font-size: 12px; color: var(--muted); font-weight: 600; }
+.fact__value { font-family: var(--display); font-size: 20px; font-weight: 700; }
+@media (max-width: 600px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.note { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 14px; }
+
+/* ---------- smart buy ---------- */
+.cover--xs { width: 40px; height: 40px; padding: 3px; border-radius: 6px; }
+.plan { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); overflow: hidden; border-radius: 0 0 var(--radius) var(--radius); }
+.plan__store { padding: 12px 20px; box-shadow: 1px 1px 0 var(--line); display: flex; flex-direction: column; gap: 4px; }
+.plan__head { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.plan__head a { display: inline-flex; gap: 6px; align-items: center; }
+.th-sort { border: 0; background: none; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+.th-sort:hover { color: var(--ink); }
+.t.smart tbody tr { cursor: pointer; }
+.t.smart tr.is-off td, .t.smart tr.is-off th { opacity: .45; }
+.t input[type='checkbox'] { width: 18px; height: 18px; accent-color: var(--ink); cursor: pointer; }
+.smart__game { display: flex; gap: 10px; align-items: center; font-weight: 600; }
+.smart__designers { max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.btn--sm { min-height: 32px; padding: 5px 10px; font-size: 13px; }
+.basket { position: sticky; bottom: 16px; margin-top: 8px; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 20px; border-radius: var(--radius); background: var(--ink); color: #fff; box-shadow: 0 10px 30px rgba(22,23,27,.25); }
+.t tbody th { padding: 10px 12px; border-bottom: 1px solid #EFEDE7; font-weight: 600; }
+.t .num, .t.smart td:first-child { white-space: nowrap; }
+.t.smart .badges { flex-wrap: nowrap; }
+
+/* Toolbars: one row on desktop, wrapping on narrow screens. */
+.toolbar { gap: 12px 22px; padding: 12px 16px; }
+.toolbar .filter { gap: 6px; flex-wrap: nowrap; }
+.toolbar .chips { gap: 4px; flex-wrap: nowrap; }
+.toolbar .chip { min-height: 34px; padding: 5px 10px; font-size: 13px; }
+.toolbar .segmented button { padding: 6px 9px; }
+.toolbar select { padding: 7px 8px; font-size: 13px; }
+@media (max-width: 900px) { .toolbar .filter, .toolbar .chips { flex-wrap: wrap; } }
+
+/* Trader names on Market › Traders cards. */
+.trader-links { display: flex; flex-direction: column; gap: 2px; font-size: 13px; }
+.trader-links a { color: var(--ink); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.trader-links a:hover strong { text-decoration: underline; }
+
+/* Hunt cards: best new/used price and the cheapest offers. */
+.hunt-prices { display: flex; flex-wrap: wrap; gap: 2px 12px; }
+.hunt-prices > div { display: flex; align-items: baseline; gap: 5px; }
+.hunt-prices .price { font-size: 16px; }
+.offer-lines { display: flex; flex-direction: column; gap: 3px; font-size: 13px; }
+.offer-lines a { display: flex; align-items: center; gap: 5px; color: var(--ink); text-decoration: none; min-width: 0; }
+.offer-lines a:hover .offer-lines__where { text-decoration: underline; }
+.offer-lines__where { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Rows laid out in columns (Plays › Most played this month). */
+.rows--grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); padding: 6px 0; }
+.rows--grid > * + * { border-top: 0; }
+
+/* Plays › History: covers with the last play date. */
+.thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 14px 10px; padding: 16px 20px 20px; }
+.thumb { display: flex; flex-direction: column; align-items: center; gap: 5px; text-decoration: none; }
+.thumb .cover { width: 100%; height: auto; aspect-ratio: 1; }
+.thumb:hover .cover { outline: 2px solid var(--ink); }
+.thumb__date { font-size: 12px; color: var(--muted); }
+
+/* Tier List: whole covers at one height, each its own width. */
+.tier { display: flex; border-top: 1px solid var(--line); }
+.tier:first-child { border-top: 0; }
+.tier__label { flex: 0 0 72px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-family: var(--display); font-size: 28px; font-weight: 700; color: var(--ink); }
+.tier:first-child .tier__label { border-top-left-radius: inherit; }
+.tier:last-child .tier__label { border-bottom-left-radius: inherit; }
+.tier__count { font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 600; opacity: .7; }
+.tier__label--s { background: #FFD5D5; }
+.tier__label--a { background: #FFE4C7; }
+.tier__label--b { background: #FFF2BF; }
+.tier__label--c { background: #E6F5C9; }
+.tier__label--d { background: #DDF2E8; }
+.tier__label--e { background: #DCEBFA; }
+.tier__label--f { background: #EAE6F8; }
+.tier__games { flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 12px; min-height: 92px; }
+.tier__cover { display: block; padding: 3px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.tier__cover:hover { border-color: var(--ink); }
+.tier__cover img { display: block; height: 72px; width: auto; aspect-ratio: auto 1; border-radius: 5px; }
+@media (max-width: 600px) { .tier__label { flex-basis: 48px; font-size: 22px; } .tier__cover img { height: 52px; } }
+
+/* Plays › Calendar: month switcher and stats with fixed sizes. */
+.month-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 16px; }
+.month-nav { display: flex; align-items: center; gap: 8px; }
+.month-nav__arrow { width: 42px; padding: 0; font-size: 18px; }
+.month-nav__name { width: 220px; text-align: center; margin: 0; font-family: var(--display); font-size: 24px; white-space: nowrap; }
+.month-nav .btn[aria-disabled='true'] { pointer-events: none; opacity: .35; }
+.month-stats > div { min-width: 64px; }
+.month-stats .big-number { font-variant-numeric: tabular-nums; }
+
+/* Shelf: cover gallery. Whole covers in rows of one height, justified to both edges. */
+.gallery { --row-h: 170px; display: flex; flex-wrap: wrap; gap: 14px; }
+/* Soaks up the last row's spare width so its covers keep their row height. */
+.gallery::after { content: ''; flex-grow: 1000000; }
+.gallery__item {
+    --ratio: 1;
+    flex: calc(var(--ratio) * 100) 1 calc(var(--ratio) * var(--row-h));
+    box-sizing: content-box; padding: 6px; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: var(--surface);
+}
+.gallery__item:hover { border-color: var(--ink); }
+/* The height comes from the image's own ratio, never from the frame, so it can't stretch. */
+.gallery__item img { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio); object-fit: contain; border-radius: 6px; }
+@media (max-width: 600px) { .gallery { --row-h: 150px; gap: 8px; } .gallery__item { padding: 3px; } }
+
+/* Every page header is one row of the same height, so titles sit at the same place on every page. */
+.page-head { min-height: 48px; }
+.result-line strong { color: var(--ink); }
+.result-line__aside { font-size: 14px; white-space: nowrap; }
+/* Dropdowns in a toolbar stay compact, so Market's three fit beside the filters. */
+.toolbar select { max-width: 150px; text-overflow: ellipsis; }
+
+/* Cards (Hunt, Market, Discover): the cover in a white frame like the Shelf gallery, and names
+   always two lines tall, so prices and details line up across a row. */
+.card .cover--md { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 6px; }
+.card .cover--md img { box-shadow: none; border-radius: 6px; width: 100%; height: 100%; object-fit: contain; }
+.card:hover .cover--md, .card a:hover .cover--md { border-color: var(--ink); }
+.card:hover .cover--md img { transform: none; }
+.card__name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: calc(2 * 1.3em); }
+.toolbar { min-height: 63px; box-sizing: border-box; }
+.card__meta { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card__why { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: calc(2 * 1.45em); }
+/* Hunt cards: New and Used always on their own lines, so every card has the same shape. */
+.hunt-prices { flex-direction: column; flex-wrap: nowrap; gap: 0; }
+.hunt-prices > div { justify-content: space-between; }
+.hunt-prices > div { min-height: 22px; align-items: center; }
+
+/* Feed (old layout, unused): the feed full width, then three equal panels. */
+.today-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; align-items: stretch; }
+.today-next { padding: 0; }
+
+/* Smart Buy tables: fixed column widths, so the columns line up from one store to the next. */
+.t.smart { table-layout: fixed; width: 100%; }
+.smart__game { font-size: 14px; color: var(--ink); min-width: 0; }
+.smart__game span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.t.smart td, .t.smart th { overflow: hidden; }
+.t tbody tr:last-child th { border-bottom: 0; }
+
+/* Tier List: bigger covers. */
+.tier__cover img { height: 96px; }
+.tier__games { min-height: 116px; gap: 10px; }
+@media (max-width: 600px) { .tier__cover img { height: 60px; } .tier__games { min-height: 80px; } }
+
+/* Tab counts sit on the same baseline as the label. */
+.tabs a { align-items: baseline; }
+.tabs__count { font-variant-numeric: tabular-nums; line-height: 1; }
+
+/* Plays › Calendar: thumbnails as on the old site. Whole covers at one height, each its own width,
+   in a thin frame, with the play count in the top-right corner. */
+.day { gap: 6px; }
+.day__games { gap: 5px; }
+.day__games a { width: auto; max-width: 100%; aspect-ratio: auto; background: var(--surface); border: 1px solid var(--line-2); border-radius: 8px; padding: 0; overflow: hidden; display: block; }
+.day__games a:hover { border-color: var(--ink); }
+.day__games img { display: block; height: 60px; width: auto; max-width: 100%; max-height: none; aspect-ratio: auto 1; object-fit: cover; border-radius: 7px; }
+.day__games a > span.small { display: flex; align-items: center; justify-content: center; width: 60px; height: 60px; background: var(--sunken); }
+.day__qty { top: 3px; right: 3px; bottom: auto; background: rgba(22, 23, 27, .78); padding: 0 4px; line-height: 1.4; }
+.day--today { background: var(--green-bg); border-color: var(--green); }
+.day--today .day__n { color: var(--green); }
+@media (max-width: 768px) { .day__games img, .day__games a > span.small { height: 32px; } .day__games a > span.small { width: 32px; } }
+
+/* Feed: the runs. */
+.feed { display: flex; flex-direction: column; gap: 12px; }
+.feed-run__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.feed-run__head .badge { margin-left: 8px; }
+.feed-run__events { display: flex; flex-direction: column; }
+.feed-event { display: grid; grid-template-columns: auto minmax(0, 1fr) 132px 104px; align-items: center; gap: 12px; padding: 8px 16px; }
+.feed-event + .feed-event { border-top: 1px solid #EFEDE7; }
+.feed-event__main { display: flex; flex-direction: column; min-width: 0; }
+.feed-event__name { font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.feed-event__where { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); min-width: 0; white-space: nowrap; overflow: hidden; }
+.feed-event__where a { color: inherit; overflow: hidden; text-overflow: ellipsis; }
+.feed-event__where a:hover { color: var(--green); text-decoration: underline; }
+.feed-event .badge { justify-self: start; }
+.feed-event__price { display: flex; flex-direction: column; align-items: flex-end; font-variant-numeric: tabular-nums; font-size: 14px; }
+.feed-quiet { text-align: center; font-size: 13px; color: var(--muted); padding: 2px 0; }
+.feed-divider { display: flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--blue-ink); }
+.feed-divider::before, .feed-divider::after { content: ''; flex: 1; border-top: 1px dashed var(--blue-ink); opacity: .5; }
+.feed-more { align-self: center; min-width: 200px; }
+@media (max-width: 600px) { .feed-event { grid-template-columns: auto minmax(0, 1fr) auto; } .feed-event .badge { display: none; } }
+.feed-event__names { overflow: hidden; text-overflow: ellipsis; }
+
+/* Red: bad news (price up, out of stock). Price drops are green, as good news. */
+:root { --red: #B42318; --red-bg: #FDE4E1; --red-ink: #9F1C14; }
+.badge--red { background: var(--red-bg); color: var(--red-ink); }
+.offer-chip__drop { color: var(--green); }
+
+/* Dropdowns: our own chevron, set in from the right edge, instead of the browser's arrow. */
+select {
+    appearance: none; -webkit-appearance: none;
+    padding-right: 34px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235B5E66' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 12px 8px;
+    cursor: pointer;
+}
+.toolbar select { padding-right: 32px; background-position: right 11px center; }
+select:hover { border-color: var(--ink); }
+
+/* Galleries everywhere: the frame holds the cover link and, on Hunt, Market and Discover, the details
+   under it. */
+.gallery { align-items: flex-start; }
+.gallery__item { display: flex; flex-direction: column; min-width: 0; }
+.gallery__cover { display: block; }
+.gallery__cover img { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio); object-fit: contain; border-radius: 6px; }
+/* With details, equal columns instead of justified rows: a card's width never depends on its
+   neighbours, so filtering doesn't resize every card. The frame still hugs the cover's own shape. */
+/* Stacked: 4 px rows, and each card spans as many as it needs (GalleryItem), plus 18 px of space. */
+.gallery--captions { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); grid-auto-rows: 4px; gap: 0 16px; align-items: start; }
+.gallery--captions::after { content: none; }
+.gallery--captions .gallery__item { flex: none; width: auto; box-sizing: border-box; }
+.gallery__caption { display: flex; flex-direction: column; gap: 5px; padding: 10px 4px 4px; min-width: 0; }
+.gallery__caption .card__name { min-height: 0; }
+@media (max-width: 600px) { .gallery--captions { grid-template-columns: repeat(2, 1fr); column-gap: 10px; } }
+
+/* Used copies listed on BGG (tracked sellers, BGG Market) get a light brown background, so they
+   never look like a store. */
+:root { --bgg-bg: #F3E8D9; --bgg-line: #E4D3BC; }
+.offer-lines a.is-bgg { background: var(--bgg-bg); margin: 0 -6px; padding: 2px 6px; border-radius: 6px; }
+.offer-chip.is-bgg { background: var(--bgg-bg); border-color: var(--bgg-line); }
+tr.is-bgg > * { background: var(--bgg-bg); }
+.feed-event.is-bgg { background: var(--bgg-bg); }

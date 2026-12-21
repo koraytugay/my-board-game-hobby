@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" userid="4151779" total="18" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<play id="115704784" date="2026-06-30" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Poison" objecttype="thing" objectid="17025">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115704764" date="2026-06-30" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="SET" objecttype="thing" objectid="1198">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115704766" date="2026-06-30" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Swish" objecttype="thing" objectid="99219">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115669882" date="2026-06-29" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Onitama" objecttype="thing" objectid="160477">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115592875" date="2026-06-27" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Ingenious" objecttype="thing" objectid="9674">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115544325" date="2026-06-26" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Dimension" objecttype="thing" objectid="153318">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115480996" date="2026-06-24" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Cascadia" objecttype="thing" objectid="295947">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115480992" date="2026-06-24" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Ingenious" objecttype="thing" objectid="9674">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115386588" date="2026-06-21" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Ingenious" objecttype="thing" objectid="9674">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115380615" date="2026-06-21" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Ingenious" objecttype="thing" objectid="9674">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115132812" date="2026-06-14" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="BraveRats" objecttype="thing" objectid="112373">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115099502" date="2026-06-13" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="On Tour" objecttype="thing" objectid="251412">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="115014981" date="2026-06-11" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Dimension" objecttype="thing" objectid="153318">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="114960055" date="2026-06-09" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Sky Team" objecttype="thing" objectid="373106">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="114893838" date="2026-06-07" quantity="2" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Captain Flip" objecttype="thing" objectid="393325">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="114879949" date="2026-06-07" quantity="3" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Chess" objecttype="thing" objectid="171">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="114908623" date="2026-06-07" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Dimension" objecttype="thing" objectid="153318">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="114659256" date="2026-06-01" quantity="1" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="Calico" objecttype="thing" objectid="283155">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	</plays>

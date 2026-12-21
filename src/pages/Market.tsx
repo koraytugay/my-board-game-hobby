@@ -1,0 +1,176 @@
+import { useMemo } from 'preact/hooks';
+import type { Offer, SiteData } from '../types.ts';
+import { GalleryItem, ResultLine, plural, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
+import { href, setQuery, type Route } from '../lib/router.ts';
+import { HUNT_LISTS, matchesPlayers, matchesSearch, money, shortDate, playerModes } from '../lib/games.ts';
+
+/** A game's listings on the Sellers tab, cheapest first. */
+interface ListedGame { gameId: string; listings: Offer[]; lowest: number; newest: string }
+
+const SORTS: Record<string, [string, (a: ListedGame, b: ListedGame) => number]> = {
+    newest: ['Newest', (a, b) => b.newest.localeCompare(a.newest)],
+    cheap: ['Price: low to high', (a, b) => a.lowest - b.lowest],
+    dear: ['Price: high to low', (a, b) => b.lowest - a.lowest],
+};
+
+export function Market({ data, route, since }: { data: SiteData; route: Route; since: string }) {
+    const tab = route.path[1] === 'traders' ? 'traders' : 'sellers';
+    const sellerOffers = data.offers.filter(o => o.source === 'seller' || o.source === 'bggMarket');
+    const traderOffers = data.offers.filter(o => o.source === 'trader');
+
+    return (
+        <main class="page">
+            <div class="page-head">
+                <div class="page-head__title">
+                    <h1>Market</h1>
+                    <Tabs current={tab} tabs={[
+                        { key: 'sellers', label: 'Sellers', count: new Set(sellerOffers.map(o => o.gameId)).size, to: href('market/sellers') },
+                        { key: 'traders', label: 'Traders', count: new Set(traderOffers.map(o => o.gameId)).size, to: href('market/traders') },
+                    ]} />
+                </div>
+                <Search route={route} placeholder="Search games" />
+            </div>
+            {tab === 'sellers'
+                ? <Sellers data={data} route={route} offers={sellerOffers} since={since} />
+                : <Traders data={data} route={route} offers={traderOffers} since={since} />}
+        </main>
+    );
+}
+
+function Sellers({ data, route, offers, since }: { data: SiteData; route: Route; offers: Offer[]; since: string }) {
+    const q = route.query;
+    const sort = q.get('sort') ?? 'newest';
+    const sellers = [...new Set(offers.map(o => o.where))].sort((a, b) => a.localeCompare(b));
+    const conditions = [...new Set(offers.map(o => o.condition).filter(Boolean))].sort();
+
+    const shown = useMemo(() => {
+        const p = q.get('p');
+        const mode = playerModes(q);
+        const kept = offers.filter(o => {
+            const g = data.games[o.gameId];
+            if (!g || g.lists.includes('owned') || g.lists.includes('dontBuy')) return false;
+            return (q.get('mine') !== '1' || g.lists.some(l => HUNT_LISTS.includes(l) || l === 'wantToPlay'))
+                && (!q.get('seller') || o.where === q.get('seller'))
+                && (!q.get('cond') || o.condition === q.get('cond'))
+                && (q.get('new') !== '1' || (o.firstSeen ?? '') > since)
+                && (!p || matchesPlayers(g, Number(p), mode))
+                && matchesSearch(g, q.get('q') ?? '');
+        });
+        // One card per game, with every listing that passed the filters.
+        const byGame = new Map<string, Offer[]>();
+        for (const o of kept) byGame.set(o.gameId, [...(byGame.get(o.gameId) ?? []), o]);
+        return [...byGame].map(([gameId, list]): ListedGame => {
+            const listings = list.sort((a, b) => (a.price ?? 0) - (b.price ?? 0) || a.where.localeCompare(b.where));
+            return { gameId, listings, lowest: listings[0].price ?? 0, newest: listings.map(o => o.firstSeen ?? '').sort().at(-1) ?? '' };
+        }).sort((a, b) => (SORTS[sort]?.[1] ?? SORTS.newest[1])(a, b) || data.games[a.gameId].name.localeCompare(data.games[b.gameId].name));
+    }, [data, q.toString(), since]);
+    const listingCount = shown.reduce((n, s) => n + s.listings.length, 0);
+
+    return (
+        <>
+            <section class="panel toolbar" aria-label="Filters">
+                <div class="filter">
+                    <Toggle route={route} name="mine">On my lists</Toggle>
+                    <Toggle route={route} name="new" title="New since your last visit">New</Toggle>
+                </div>
+                <PlayerFilter route={route} />
+                <div class="filter" style="margin-left:auto">
+                    <label class="sr-only" for="seller">Seller</label>
+                    <select id="seller" value={q.get('seller') ?? ''} onChange={e => setQuery(route, { seller: (e.currentTarget as HTMLSelectElement).value })}>
+                        <option value="">All sellers</option>
+                        {sellers.map(s => <option value={s}>{s} ({offers.filter(o => o.where === s).length})</option>)}
+                    </select>
+                    <label class="sr-only" for="cond">Condition</label>
+                    <select id="cond" value={q.get('cond') ?? ''} onChange={e => setQuery(route, { cond: (e.currentTarget as HTMLSelectElement).value })}>
+                        <option value="">Any condition</option>
+                        {conditions.map(c => <option value={c}>{c}</option>)}
+                    </select>
+                    <label class="sr-only" for="sort">Sort</label>
+                    <select id="sort" value={sort} onChange={e => setQuery(route, { sort: (e.currentTarget as HTMLSelectElement).value })}>
+                        {Object.entries(SORTS).map(([k, [label]]) => <option value={k}>{label}</option>)}
+                    </select>
+                </div>
+            </section>
+            <ResultLine lead={plural(shown.length, 'game')} note={`${plural(listingCount, 'listing')} from ${sellers.length} BGG Market sellers · games you own or marked “don't buy” are hidden`} />
+            {shown.length === 0 && <Empty>No listings match these filters.</Empty>}
+            <div class="gallery gallery--captions">
+                {shown.map(({ gameId, listings }) => {
+                    const g = data.games[gameId];
+                    return (
+                        <GalleryItem cover={g} to={href(`game/${g.id}`)}>
+                            <GameLink id={g.id} class="card__name">{g.name}</GameLink>
+                            <div class="offer-lines">
+                                {listings.map(o => (
+                                    <a class="is-bgg" href={o.url} target="_blank" rel="noopener"
+                                        title={`Open the listing on BGG${o.condition ? ` (${o.condition})` : ''}${o.firstSeen ? ` · listed ${shortDate(o.firstSeen)}` : ''}`}>
+                                        <span class="offer-lines__where">{o.where}</span>
+                                        <strong>{money(o.price)}</strong>
+                                    </a>
+                                ))}
+                            </div>
+                        </GalleryItem>
+                    );
+                })}
+            </div>
+        </>
+    );
+}
+
+function Traders({ data, route, offers, since }: { data: SiteData; route: Route; offers: Offer[]; since: string }) {
+    const q = route.query;
+    const traders = [...new Set(offers.map(o => o.where))].sort((a, b) => a.localeCompare(b));
+
+    const shown = useMemo(() => {
+        const p = q.get('p');
+        const mode = playerModes(q);
+        const byGame = new Map<string, Offer[]>();
+        for (const o of offers) byGame.set(o.gameId, [...(byGame.get(o.gameId) ?? []), o]);
+        return [...byGame.entries()]
+            .map(([id, list]) => ({ game: data.games[id], list }))
+            .filter(({ game, list }) => game && !game.lists.includes('owned')
+                && (!q.get('trader') || list.some(o => o.where === q.get('trader')))
+                && (q.get('new') !== '1' || list.some(o => (o.firstSeen ?? '') > since))
+                && (!p || matchesPlayers(game, Number(p), mode))
+                && matchesSearch(game, q.get('q') ?? ''))
+            .sort((a, b) => (q.get('sort') === 'name' ? 0 : b.list.length - a.list.length) || a.game.name.localeCompare(b.game.name));
+    }, [data, q.toString(), since]);
+
+    return (
+        <>
+            <section class="panel toolbar" aria-label="Filters">
+                <div class="filter">
+                    <Toggle route={route} name="new" title="New since your last visit">New</Toggle>
+                </div>
+                <PlayerFilter route={route} />
+                <div class="filter" style="margin-left:auto">
+                    <label class="sr-only" for="trader">Trader</label>
+                    <select id="trader" value={q.get('trader') ?? ''} onChange={e => setQuery(route, { trader: (e.currentTarget as HTMLSelectElement).value })}>
+                        <option value="">All traders</option>
+                        {traders.map(t => <option value={t}>{t} ({offers.filter(o => o.where === t).length})</option>)}
+                    </select>
+                    <label class="sr-only" for="sort">Sort</label>
+                    <select id="sort" value={q.get('sort') ?? 'traders'} onChange={e => setQuery(route, { sort: (e.currentTarget as HTMLSelectElement).value === 'traders' ? null : (e.currentTarget as HTMLSelectElement).value })}>
+                        <option value="traders">Most traders</option>
+                        <option value="name">Name</option>
+                    </select>
+                </div>
+            </section>
+            <ResultLine lead={plural(shown.length, 'game')} note={`marked for trade by ${traders.length} BGG users in Canada · games you own are hidden`} />
+            {shown.length === 0 && <Empty>No traders match these filters.</Empty>}
+            <div class="gallery gallery--captions">
+                {shown.map(({ game: g, list }) => (
+                    <GalleryItem cover={g} to={href(`game/${g.id}`)}>
+                        <GameLink id={g.id} class="card__name">{g.name}</GameLink>
+                        <div class="trader-links">
+                            {list.map(o => (
+                                <a href={o.url} target="_blank" rel="noopener" title={o.condition || 'Open the trader on BGG'}>
+                                    <strong>{o.where}</strong> <span class="muted">{o.city || 'Canada'}</span>
+                                </a>
+                            ))}
+                        </div>
+                    </GalleryItem>
+                ))}
+            </div>
+        </>
+    );
+}

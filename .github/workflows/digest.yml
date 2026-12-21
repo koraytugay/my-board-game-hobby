@@ -1,0 +1,54 @@
+name: Digest
+
+# One email a day with the good news since the last one: in stock, price drops, new listings, new
+# traders, and yesterday's plays. Built from the Feed, so it says what the site says. No news, no email.
+on:
+  schedule:
+    - cron: "0 13 * * *"   # 8 AM Toronto (EST)
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/setup
+
+      - name: Site data and feed
+        run: |
+          npm run data
+          npm run feed
+
+      - name: Write and send the digest
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node scripts/digest.ts "$RUNNER_TEMP/digest.json"
+          if [ -f "$RUNNER_TEMP/digest.json" ]; then node pipeline/send-email.js "$RUNNER_TEMP/digest.json"; fi
+
+      # Only after the email went out: a failed send leaves the same news for tomorrow.
+      - name: Remember the digest
+        run: |
+          .github/scripts/commit-and-push.sh "chore: digest sent ($(date -u +%F))" state/digest.json
+
+      - name: Email the failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node pipeline/send-email.js --subject "Board games: Digest failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

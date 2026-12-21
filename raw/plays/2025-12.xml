@@ -1,0 +1,720 @@
+<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" userid="4151779" total="104" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<play id="108088652" date="2025-12-31" quantity="2" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Food Chain Island" objecttype="thing" objectid="309110">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="108117886" date="2025-12-31" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Poison" objecttype="thing" objectid="17025">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="108057634" date="2025-12-30" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Pixies" objecttype="thing" objectid="411875">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="108065832" date="2025-12-30" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Point City" objecttype="thing" objectid="368017">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="108001680" date="2025-12-29" quantity="3" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Arkham Horror: Lovecraft Letter" objecttype="thing" objectid="424784">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107942329" date="2025-12-28" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Bandido" objecttype="thing" objectid="191925">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107928517" date="2025-12-28" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Harmonies" objecttype="thing" objectid="414317">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="108262357" date="2025-12-28" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Jaipur" objecttype="thing" objectid="54043">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107940454" date="2025-12-28" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Project L" objecttype="thing" objectid="260180">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107942343" date="2025-12-28" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Sprawlopolis" objecttype="thing" objectid="251658">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107940470" date="2025-12-28" quantity="1" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="World Wonders" objecttype="thing" objectid="365258">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107829831" date="2025-12-27" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Cascadia" objecttype="thing" objectid="295947">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107864750" date="2025-12-27" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Machi Koro" objecttype="thing" objectid="143884">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107829845" date="2025-12-27" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Marvel: Remix" objecttype="thing" objectid="359152">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107795063" date="2025-12-26" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Machi Koro" objecttype="thing" objectid="143884">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107795058" date="2025-12-26" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Marvel: Remix" objecttype="thing" objectid="359152">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107777568" date="2025-12-26" quantity="2" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Next Station: Tokyo" objecttype="thing" objectid="380165">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107795047" date="2025-12-26" quantity="1" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="World Wonders" objecttype="thing" objectid="365258">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107723277" date="2025-12-25" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Machi Koro" objecttype="thing" objectid="143884">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107706277" date="2025-12-25" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Machi Koro" objecttype="thing" objectid="143884">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107723368" date="2025-12-25" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="World Wonders" objecttype="thing" objectid="365258">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107706321" date="2025-12-25" quantity="1" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="World Wonders" objecttype="thing" objectid="365258">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107634638" date="2025-12-24" quantity="2" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Agent Avenue" objecttype="thing" objectid="422732">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107643781" date="2025-12-24" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Machi Koro" objecttype="thing" objectid="143884">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107634626" date="2025-12-24" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Machi Koro" objecttype="thing" objectid="143884">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107653845" date="2025-12-24" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="On Tour" objecttype="thing" objectid="251412">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107635605" date="2025-12-24" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Point Galaxy" objecttype="thing" objectid="431998">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107657115" date="2025-12-24" quantity="1" length="40" incomplete="0" nowinstats="0" location="">
+			<item name="Stone Age" objecttype="thing" objectid="34635">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107578589" date="2025-12-23" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Machi Koro" objecttype="thing" objectid="143884">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107596993" date="2025-12-23" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Trekking Through History" objecttype="thing" objectid="353288">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107588196" date="2025-12-23" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Trekking Through History" objecttype="thing" objectid="353288">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107553010" date="2025-12-22" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Harmonies" objecttype="thing" objectid="414317">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107526852" date="2025-12-22" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="The Last Lighthouse" objecttype="thing" objectid="378117">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107553026" date="2025-12-22" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Machi Koro" objecttype="thing" objectid="143884">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107558597" date="2025-12-22" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Sushi Go!" objecttype="thing" objectid="133473">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107477647" date="2025-12-21" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Arkham Horror: Lovecraft Letter" objecttype="thing" objectid="424784">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107477666" date="2025-12-21" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Food Chain Island" objecttype="thing" objectid="309110">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107505303" date="2025-12-21" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Harmonies" objecttype="thing" objectid="414317">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107513181" date="2025-12-21" quantity="1" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="Machi Koro" objecttype="thing" objectid="143884">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107442298" date="2025-12-20" quantity="1" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="Forest Shuffle" objecttype="thing" objectid="391163">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107446719" date="2025-12-20" quantity="1" length="40" incomplete="0" nowinstats="0" location="">
+			<item name="Trekking Through History" objecttype="thing" objectid="353288">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107405144" date="2025-12-19" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Harmonies" objecttype="thing" objectid="414317">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107396320" date="2025-12-19" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Harmonies" objecttype="thing" objectid="414317">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107394189" date="2025-12-19" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Harmonies" objecttype="thing" objectid="414317">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107392200" date="2025-12-19" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Harmonies" objecttype="thing" objectid="414317">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107391265" date="2025-12-19" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Harmonies" objecttype="thing" objectid="414317">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107407294" date="2025-12-19" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Point Galaxy" objecttype="thing" objectid="431998">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107370281" date="2025-12-18" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Cascadia" objecttype="thing" objectid="295947">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107370290" date="2025-12-18" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Qwixx" objecttype="thing" objectid="131260">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107370300" date="2025-12-18" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Sushi Go!" objecttype="thing" objectid="133473">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107370285" date="2025-12-18" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Tacta" objecttype="thing" objectid="401636">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107370987" date="2025-12-18" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Yahtzee" objecttype="thing" objectid="2243">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107336986" date="2025-12-17" quantity="1" length="40" incomplete="0" nowinstats="0" location="">
+			<item name="Cascadia" objecttype="thing" objectid="295947">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107339013" date="2025-12-17" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Resist!" objecttype="thing" objectid="352697">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107295645" date="2025-12-16" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Point Galaxy" objecttype="thing" objectid="431998">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107274437" date="2025-12-15" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Patchwork" objecttype="thing" objectid="163412">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107274432" date="2025-12-15" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Project L" objecttype="thing" objectid="260180">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107271316" date="2025-12-15" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Qwixx" objecttype="thing" objectid="131260">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107271319" date="2025-12-15" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="ROVE: Results-Oriented Versatile Explorer" objecttype="thing" objectid="342562">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107276175" date="2025-12-15" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Swish" objecttype="thing" objectid="99219">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107246961" date="2025-12-14" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Project L" objecttype="thing" objectid="260180">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107233015" date="2025-12-14" quantity="1" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="Resist!" objecttype="thing" objectid="352697">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107246975" date="2025-12-14" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Swish" objecttype="thing" objectid="99219">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107246968" date="2025-12-14" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Tacta" objecttype="thing" objectid="401636">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107194044" date="2025-12-13" quantity="2" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Downtown Farmers Market" objecttype="thing" objectid="360503">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107184067" date="2025-12-13" quantity="3" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="Point Galaxy" objecttype="thing" objectid="431998">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107184094" date="2025-12-13" quantity="3" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Project L" objecttype="thing" objectid="260180">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107194076" date="2025-12-13" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="ROVE: Results-Oriented Versatile Explorer" objecttype="thing" objectid="342562">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107194064" date="2025-12-13" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Swish" objecttype="thing" objectid="99219">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107184048" date="2025-12-13" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Tacta" objecttype="thing" objectid="401636">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107145460" date="2025-12-12" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Dungeon Mayhem" objecttype="thing" objectid="260300">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107145452" date="2025-12-12" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Point Galaxy" objecttype="thing" objectid="431998">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107147087" date="2025-12-12" quantity="4" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Qwixx" objecttype="thing" objectid="131260">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107110436" date="2025-12-11" quantity="3" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="On Tour" objecttype="thing" objectid="251412">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107110814" date="2025-12-11" quantity="3" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Onitama" objecttype="thing" objectid="160477">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107111890" date="2025-12-11" quantity="2" length="40" incomplete="0" nowinstats="0" location="">
+			<item name="Project L" objecttype="thing" objectid="260180">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107078300" date="2025-12-10" quantity="3" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="BraveRats" objecttype="thing" objectid="112373">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107083718" date="2025-12-10" quantity="3" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Onitama" objecttype="thing" objectid="160477">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107045882" date="2025-12-09" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Onitama" objecttype="thing" objectid="160477">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107045867" date="2025-12-09" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Project L" objecttype="thing" objectid="260180">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107009296" date="2025-12-08" quantity="6" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Onitama" objecttype="thing" objectid="160477">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107007948" date="2025-12-08" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Wizards Cup" objecttype="thing" objectid="400756">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="107007060" date="2025-12-08" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Wizards Cup" objecttype="thing" objectid="400756">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106976661" date="2025-12-07" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Cat Lady" objecttype="thing" objectid="228504">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106976668" date="2025-12-07" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Next Station: London" objecttype="thing" objectid="353545">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106914573" date="2025-12-06" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Forest Shuffle" objecttype="thing" objectid="391163">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106925229" date="2025-12-06" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="On Tour" objecttype="thing" objectid="251412">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106925237" date="2025-12-06" quantity="1" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="Stone Age" objecttype="thing" objectid="34635">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106893185" date="2025-12-05" quantity="1" length="50" incomplete="0" nowinstats="0" location="">
+			<item name="Stone Age" objecttype="thing" objectid="34635">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106835384" date="2025-12-04" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="On Tour" objecttype="thing" objectid="251412">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106834057" date="2025-12-04" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="On Tour" objecttype="thing" objectid="251412">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106846958" date="2025-12-04" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="ROVE: Results-Oriented Versatile Explorer" objecttype="thing" objectid="342562">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106835905" date="2025-12-04" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Sea Salt &amp; Paper" objecttype="thing" objectid="367220">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106836463" date="2025-12-04" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Swish" objecttype="thing" objectid="99219">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106801527" date="2025-12-03" quantity="2" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="Machi Koro" objecttype="thing" objectid="143884">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106762748" date="2025-12-02" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Lost Cities" objecttype="thing" objectid="50">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106766838" date="2025-12-02" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Marvel: Remix" objecttype="thing" objectid="359152">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106766454" date="2025-12-02" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Point Salad" objecttype="thing" objectid="274960">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	<play id="106766460" date="2025-12-02" quantity="3" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Swish" objecttype="thing" objectid="99219">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+	</plays>

@@ -1,0 +1,45 @@
+name: Metadata
+
+# Recommendations, designers and "best at" player counts. They barely change, so once a week.
+on:
+  schedule:
+    - cron: "30 9 * * 1"   # Mondays, 4:30 AM Toronto
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metadata
+  cancel-in-progress: false
+
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Recommendations
+        run: node pipeline/generate-recommendations.js
+      - name: Designers
+        run: node pipeline/fetch-designers.js
+      - name: Best at
+        run: node pipeline/fetch-best-at.js
+      - name: Covers
+        run: node pipeline/make-covers.js
+
+      - name: Commit
+        run: |
+          .github/scripts/commit-and-push.sh "chore: update game recommendations & metadata ($(date -u +%F))" raw/recommendations.json raw/bgg-recs-cache.json raw/designers.json raw/best-at.json public/covers
+
+      - name: Email the failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node pipeline/send-email.js --subject "Board games: Metadata failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

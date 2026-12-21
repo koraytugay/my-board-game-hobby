@@ -1,0 +1,31 @@
+{
+  "name": "my-board-game-hobby",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/",
+    "test:pipeline": "npm test --prefix pipeline",
+    "data": "node scripts/build-data.ts",
+    "feed": "node scripts/build-feed.ts",
+    "fetch:collection": "node pipeline/fetch-bgg.js && node pipeline/make-covers.js",
+    "fetch:metadata": "node pipeline/generate-recommendations.js && node pipeline/fetch-designers.js && node pipeline/fetch-best-at.js && node pipeline/make-covers.js",
+    "fetch:want-to-buy": "node pipeline/check-availability.js && node pipeline/check-availability.js",
+    "fetch:sellers": "node pipeline/fetch-sellers.js && node pipeline/make-covers.js",
+    "fetch:traders": "node pipeline/fetch-fortrade.js",
+    "fetch:meepletracker": "node pipeline/fetch-meepletracker.js"
+  },
+  "dependencies": {
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

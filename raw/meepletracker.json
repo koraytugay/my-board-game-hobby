@@ -1,0 +1,576 @@
+{
+  "checked": "2026-12-21T19:23:43.942Z",
+  "country": "CA",
+  "currency": "CAD",
+  "games": {
+    "196526": {
+      "name": "Coffee Roaster",
+      "lists": [
+        "wanttobuy"
+      ],
+      "checked": "2026-12-21T19:23:39.443Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/coffee-roaster",
+      "moreOffers": 0,
+      "offers": [
+        {
+          "store": "Noble Knight Games",
+          "country": "US",
+          "price": 397.01,
+          "title": "Coffee Roaster",
+          "languages": [],
+          "url": "https://meepletracker.com/go/8k-OLgPDpLw?from=mcp&price=397.01&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T05:25:04.51362Z",
+          "stale": false
+        }
+      ]
+    },
+    "216600": {
+      "name": "Fantastic Factories",
+      "lists": [
+        "liketohave"
+      ],
+      "checked": "2026-12-21T19:23:11.276Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/fantastic-factories",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "244995": {
+      "name": "Illusion",
+      "lists": [
+        "wanttobuy"
+      ],
+      "checked": "2026-12-21T19:23:42.819Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/illusion",
+      "moreOffers": 0,
+      "offers": [
+        {
+          "store": "Noble Knight Games",
+          "country": "US",
+          "price": 72.18,
+          "title": "Illusion",
+          "languages": [],
+          "url": "https://meepletracker.com/go/_I04TCjZb5s?from=mcp&price=72.18&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T01:38:41.652163Z",
+          "stale": false
+        }
+      ]
+    },
+    "303837": {
+      "name": "Destinies: Myth & Folklore",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:25.952Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/destinies-myth-and-folklore",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "304783": {
+      "name": "Hadrian's Wall",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:33.829Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/hadrians-wall",
+      "moreOffers": 3,
+      "offers": [
+        {
+          "store": "J&J Cards & Collectibles",
+          "country": "CA",
+          "price": 61.99,
+          "title": "Hadrian's Wall",
+          "languages": [],
+          "url": "https://meepletracker.com/go/VN5E89J9YAk?from=mcp&price=61.99&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T08:39:16.718281Z",
+          "stale": false
+        },
+        {
+          "store": "Across The Board Game Cafe",
+          "country": "CA",
+          "price": 75.99,
+          "title": "Hadrian’s Wall",
+          "languages": [],
+          "url": "https://meepletracker.com/go/lkUTyNcezN0?from=mcp&price=75.99&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T14:09:13.48217Z",
+          "stale": false
+        },
+        {
+          "store": "Table Top Cafe",
+          "country": "CA",
+          "price": 79.99,
+          "title": "Hadrian's Wall",
+          "languages": [],
+          "url": "https://meepletracker.com/go/kxKnwMUQIKM?from=mcp&price=79.99&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T16:44:32.489624Z",
+          "stale": false
+        }
+      ]
+    },
+    "319035": {
+      "name": "Fantastic Factories: Manufactions",
+      "lists": [
+        "liketohave"
+      ],
+      "checked": "2026-12-21T19:23:12.406Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/fantastic-factories-manufactions",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "320242": {
+      "name": "Fantastic Factories: Subterfuge",
+      "lists": [
+        "liketohave"
+      ],
+      "checked": "2026-12-21T19:23:13.529Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/fantastic-factories-subterfuge",
+      "moreOffers": 0,
+      "offers": [
+        {
+          "store": "The Gamers Table",
+          "country": "CA",
+          "price": 7.99,
+          "title": "FANTASTIC FACTORIES: SUBTERFUGE",
+          "languages": [],
+          "url": "https://meepletracker.com/go/dVqrQ9E10uw?from=mcp&price=7.99&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T16:41:30.410384Z",
+          "stale": false
+        },
+        {
+          "store": "Legends Warehouse",
+          "country": "CA",
+          "price": 16.95,
+          "title": "FANTASTIC FACTORIES - SUBTERFUGE   EXPANSION",
+          "languages": [],
+          "url": "https://meepletracker.com/go/bVfkBqy-Uv4?from=mcp&price=16.95&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T15:48:10.881259Z",
+          "stale": false
+        },
+        {
+          "store": "Dragon’s Den Games",
+          "country": "CA",
+          "price": 16.99,
+          "title": "Fantastic Factories: Subterfuge",
+          "languages": [],
+          "url": "https://meepletracker.com/go/FoHJkPxbPNM?from=mcp&price=16.99&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T16:58:37.438217Z",
+          "stale": false
+        }
+      ]
+    },
+    "329873": {
+      "name": "Grove: 9 card solitaire game",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:32.705Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/grove-9-card-solitaire-game",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "334011": {
+      "name": "A Gentle Rain",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:30.440Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/a-gentle-rain",
+      "moreOffers": 7,
+      "offers": [
+        {
+          "store": "The Gamers Table",
+          "country": "CA",
+          "price": 22.99,
+          "title": "A GENTLE RAIN BLOOM EDITION (restock preorder)",
+          "languages": [],
+          "url": "https://meepletracker.com/go/8BMBnfGZt5o?from=mcp&price=22.99&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T16:41:30.410384Z",
+          "stale": false
+        },
+        {
+          "store": "Eureka Puzzles",
+          "country": "US",
+          "price": 28.87,
+          "title": "A Gentle Rain - cozy edition",
+          "languages": [],
+          "url": "https://meepletracker.com/go/9S5RIqCkQ_k?from=mcp&price=28.87&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T16:26:50.242339Z",
+          "stale": false
+        }
+      ]
+    },
+    "352418": {
+      "name": "Fliptown",
+      "lists": [
+        "wanttobuy"
+      ],
+      "checked": "2026-12-21T19:23:41.694Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/fliptown",
+      "moreOffers": 0,
+      "offers": [
+        {
+          "store": "Noble Knight Games",
+          "country": "US",
+          "price": 101.06,
+          "title": "Fliptown",
+          "languages": [],
+          "url": "https://meepletracker.com/go/aOyTzmxX0EE?from=mcp&price=101.06&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T04:45:01.000811Z",
+          "stale": false
+        }
+      ]
+    },
+    "354934": {
+      "name": "Legacy of Yu",
+      "lists": [
+        "wanttobuy"
+      ],
+      "checked": "2026-12-21T19:23:43.942Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/legacy-of-yu",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "370210": {
+      "name": "Diatoms",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:28.198Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/diatoms",
+      "moreOffers": 0,
+      "offers": [
+        {
+          "store": "Mission: Fun & Games",
+          "country": "CA",
+          "price": 69.95,
+          "title": "Diatoms",
+          "languages": [],
+          "url": "https://meepletracker.com/go/7vGcvXipC6o?from=mcp&price=69.95&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T16:47:46.222361Z",
+          "stale": false
+        }
+      ]
+    },
+    "373553": {
+      "name": "Destinies: Witchwood – All That Glitters Scenario Pack",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:27.072Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/destinies-witchwood-all-that-glitters-scenario-pack",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "373577": {
+      "name": "Forage: A 9 card solitaire game",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:29.316Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/forage-a-9-card-solitaire-game",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "396895": {
+      "name": "Corps of Discovery: A Game Set in the World of Manifest Destiny",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:24.811Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/corps-of-discovery-a-game-set-in-the-world-of-manifest-destiny",
+      "moreOffers": 0,
+      "offers": [
+        {
+          "store": "Board Game Bliss",
+          "country": "CA",
+          "price": 56,
+          "title": "Corps of Discovery: A Game Set in the World of Manifest Destiny",
+          "languages": [],
+          "url": "https://meepletracker.com/go/rhoCtUHcl7g?from=mcp&price=56.00&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T13:03:30.046212Z",
+          "stale": false
+        },
+        {
+          "store": "Mission: Fun & Games",
+          "country": "CA",
+          "price": 59.95,
+          "title": "Corps of Discovery",
+          "languages": [],
+          "url": "https://meepletracker.com/go/gWoKYklbs3A?from=mcp&price=59.95&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-20T22:34:36.952382Z",
+          "stale": false
+        }
+      ]
+    },
+    "408836": {
+      "name": "Aqua ROVE: Results-Oriented Versatile Explorer",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:23.691Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/aqua-rove-results-oriented-versatile-explorer",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "419291": {
+      "name": "A Wayfarer's Tale: The Journey Begins",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:38.323Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/a-wayfarers-tale-the-journey-begins",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "425532": {
+      "name": "Otter",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:34.967Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/otter",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "428280": {
+      "name": "Final Titan",
+      "lists": [
+        "wanttobuy"
+      ],
+      "checked": "2026-12-21T19:23:40.570Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/final-titan",
+      "moreOffers": 0,
+      "offers": [
+        {
+          "store": "Game Shack",
+          "country": "CA",
+          "price": 52.99,
+          "title": "Final Titan - Board Game",
+          "languages": [],
+          "url": "https://meepletracker.com/go/FSkoFHfj6MA?from=mcp&price=52.99&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T16:41:36.779685Z",
+          "stale": false
+        },
+        {
+          "store": "Screen Free Games",
+          "country": "CA",
+          "price": 53.94,
+          "title": "Final Titan **Pre-Order**",
+          "languages": [],
+          "url": "https://meepletracker.com/go/yEP8Pdjwn7s?from=mcp&price=53.94&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T16:41:33.614693Z",
+          "stale": false
+        },
+        {
+          "store": "As Des Jeux",
+          "country": "CA",
+          "price": 59.99,
+          "title": "Final Titan (EN)",
+          "languages": [
+            "en"
+          ],
+          "url": "https://meepletracker.com/go/XaI4LpyVjuE?from=mcp&price=59.99&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T16:41:30.801245Z",
+          "stale": false
+        },
+        {
+          "store": "The Gamers Table",
+          "country": "CA",
+          "price": 61.99,
+          "title": "FINAL TITAN (Preorder)",
+          "languages": [],
+          "url": "https://meepletracker.com/go/ppj7rsPtMIc?from=mcp&price=61.99&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T16:41:30.410384Z",
+          "stale": false
+        }
+      ]
+    },
+    "438732": {
+      "name": "The Path of the Priest",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:36.085Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/the-path-of-the-priest",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "438975": {
+      "name": "Sail Legacy",
+      "lists": [
+        "thinkingabout"
+      ],
+      "checked": "2026-12-21T19:23:21.419Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/sail-legacy",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "440926": {
+      "name": "Go Poo! The Game",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:31.564Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/go-poo-the-game",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "448740": {
+      "name": "Orapa Space",
+      "lists": [
+        "liketohave",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:18.045Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/orapa-space",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "449484": {
+      "name": "Table Fables: Big Bad Wolf",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-21T19:23:37.204Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/table-fables-big-bad-wolf",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "454119": {
+      "name": "Queen of Spies",
+      "lists": [
+        "liketohave"
+      ],
+      "checked": "2026-12-21T19:23:20.282Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/queen-of-spies",
+      "moreOffers": 0,
+      "offers": [
+        {
+          "store": "Cuarto de Juegos",
+          "country": "ES",
+          "price": 48.68,
+          "title": "Queen of Spies",
+          "languages": [],
+          "url": "https://meepletracker.com/go/2lA5FP5Ow7c?from=mcp&price=48.68&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T18:09:13.435014Z",
+          "stale": false
+        }
+      ]
+    },
+    "463437": {
+      "name": "Tippi Toppi: Hoch Hinaus!",
+      "lists": [
+        "thinkingabout"
+      ],
+      "checked": "2026-12-21T19:23:22.553Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/tippi-toppi-hoch-hinaus",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "465735": {
+      "name": "King of Tokyo: Duel – Tokyo Bay",
+      "lists": [
+        "thinkingabout"
+      ],
+      "checked": "2026-12-21T19:23:15.791Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/king-of-tokyo-duel-tokyo-bay",
+      "moreOffers": 0,
+      "offers": [
+        {
+          "store": "401 Games",
+          "country": "CA",
+          "price": 32.95,
+          "title": "King of Tokyo: Duel - Tokyo Bay",
+          "languages": [],
+          "url": "https://meepletracker.com/go/QUaUuj0T5vU?from=mcp&price=32.95&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T12:00:07.338947Z",
+          "stale": false
+        },
+        {
+          "store": "Dragon’s Den Games",
+          "country": "CA",
+          "price": 38.99,
+          "title": "King of Tokyo: Duel - Tokyo Bay",
+          "languages": [],
+          "url": "https://meepletracker.com/go/6AoQZxT1lQk?from=mcp&price=38.99&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-21T16:58:37.438217Z",
+          "stale": false
+        }
+      ]
+    },
+    "467811": {
+      "name": "Menu of the Day",
+      "lists": [
+        "thinkingabout"
+      ],
+      "checked": "2026-12-21T19:23:16.913Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/menu-of-the-day",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "469542": {
+      "name": "Pizza Otter Double Bingo!",
+      "lists": [
+        "thinkingabout"
+      ],
+      "checked": "2026-12-21T19:23:19.163Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/pizza-otter-double-bingo",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "475339": {
+      "name": "Dice Tea",
+      "lists": [
+        "thinkingabout"
+      ],
+      "checked": "2026-12-21T19:23:10.148Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/dice-tea",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "477459": {
+      "name": "Got Five: Ghost!",
+      "lists": [
+        "thinkingabout"
+      ],
+      "checked": "2026-12-21T19:23:14.664Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/got-five-ghost",
+      "moreOffers": 0,
+      "offers": []
+    }
+  }
+}

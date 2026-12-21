@@ -1,0 +1,8092 @@
+{
+  "5": {
+    "name": "Acquire",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:15:41.866Z"
+  },
+  "11": {
+    "name": "Bohnanza",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "lastUpdated": "2026-12-21T03:15:24.689Z"
+  },
+  "12": {
+    "name": "Ra",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:55.329Z"
+  },
+  "41": {
+    "name": "Can't Stop",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:30.197Z"
+  },
+  "49": {
+    "name": "Mamma Mia!",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:30.272Z"
+  },
+  "50": {
+    "name": "Lost Cities",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:15.891Z"
+  },
+  "51": {
+    "name": "Ricochet Robots",
+    "bestAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "lastUpdated": "2026-12-21T03:14:26.261Z"
+  },
+  "88": {
+    "name": "Torres",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:05.402Z"
+  },
+  "115": {
+    "name": "I'm the Boss!",
+    "bestAt": [
+      "6"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:17:03.188Z"
+  },
+  "118": {
+    "name": "Modern Art",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:53.134Z"
+  },
+  "171": {
+    "name": "Chess",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:03.097Z"
+  },
+  "172": {
+    "name": "For Sale",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:10.386Z"
+  },
+  "181": {
+    "name": "Risk",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:17:44.136Z"
+  },
+  "188": {
+    "name": "Go",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:31.446Z"
+  },
+  "199": {
+    "name": "Manhattan",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:23.143Z"
+  },
+  "220": {
+    "name": "High Society",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:13.591Z"
+  },
+  "372": {
+    "name": "Schotten Totten",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:27.415Z"
+  },
+  "432": {
+    "name": "Take 5",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "lastUpdated": "2026-12-21T03:14:33.637Z"
+  },
+  "624": {
+    "name": "Quoridor",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:15.522Z"
+  },
+  "634": {
+    "name": "River Dragons",
+    "bestAt": [
+      "4",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:56.577Z"
+  },
+  "925": {
+    "name": "Werewolf",
+    "bestAt": [
+      "13"
+    ],
+    "recommendedAt": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "lastUpdated": "2026-12-21T03:16:59.077Z"
+  },
+  "1198": {
+    "name": "SET",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "lastUpdated": "2026-12-21T03:14:28.763Z"
+  },
+  "1219": {
+    "name": "Labyrinth",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:15.234Z"
+  },
+  "1406": {
+    "name": "Monopoly",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:18.302Z"
+  },
+  "1961": {
+    "name": "5 Alive",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:17:08.721Z"
+  },
+  "2083": {
+    "name": "Checkers",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:19.812Z"
+  },
+  "2136": {
+    "name": "Pachisi",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:31.583Z"
+  },
+  "2223": {
+    "name": "UNO",
+    "bestAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:14:37.698Z"
+  },
+  "2243": {
+    "name": "Yahtzee",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:40.116Z"
+  },
+  "2389": {
+    "name": "Othello",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:15:48.529Z"
+  },
+  "2394": {
+    "name": "Dominoes",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:15.235Z"
+  },
+  "2398": {
+    "name": "Cribbage",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:17.386Z"
+  },
+  "2448": {
+    "name": "Kalah",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:06.637Z"
+  },
+  "2452": {
+    "name": "Jenga",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:13.763Z"
+  },
+  "2719": {
+    "name": "Connect Four",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:04.021Z"
+  },
+  "2944": {
+    "name": "Halli Galli",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:17:43.370Z"
+  },
+  "3076": {
+    "name": "Puerto Rico",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:40.657Z"
+  },
+  "3190": {
+    "name": "Quixo",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:07.262Z"
+  },
+  "5782": {
+    "name": "Coloretto",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:03.668Z"
+  },
+  "6249": {
+    "name": "Alhambra",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:45.966Z"
+  },
+  "7803": {
+    "name": "ONO 99",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:21.608Z"
+  },
+  "8203": {
+    "name": "Hey, That's My Fish!",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:38.404Z"
+  },
+  "8946": {
+    "name": "Da Vinci Code",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:30.954Z"
+  },
+  "9209": {
+    "name": "Ticket to Ride",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:34.208Z"
+  },
+  "9674": {
+    "name": "Ingenious",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:13.198Z"
+  },
+  "9851": {
+    "name": "Shut the Box",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:23.550Z"
+  },
+  "11971": {
+    "name": "Cockroach Poker",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:03.381Z"
+  },
+  "12942": {
+    "name": "No Thanks!",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "lastUpdated": "2026-12-21T03:15:25.151Z"
+  },
+  "13230": {
+    "name": "Gobblers",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:16.540Z"
+  },
+  "15512": {
+    "name": "Diamant",
+    "bestAt": [
+      "6",
+      "7",
+      "8"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:15:22.741Z"
+  },
+  "15818": {
+    "name": "Pick-omino",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:17.441Z"
+  },
+  "16395": {
+    "name": "Blokus Duo",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:15.797Z"
+  },
+  "16747": {
+    "name": "Tumblin' Dice",
+    "bestAt": [
+      "4",
+      "6"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:50.921Z"
+  },
+  "16986": {
+    "name": "Ubongo",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:30.614Z"
+  },
+  "17025": {
+    "name": "Poison",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:24.344Z"
+  },
+  "17053": {
+    "name": "Sleeping Queens",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:13:53.760Z"
+  },
+  "21763": {
+    "name": "Mr. Jack",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:27.214Z"
+  },
+  "25314": {
+    "name": "Bowling Solitaire",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:17:07.011Z"
+  },
+  "28086": {
+    "name": "Age of War",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:05.836Z"
+  },
+  "30549": {
+    "name": "Pandemic",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:24.409Z"
+  },
+  "31260": {
+    "name": "Agricola",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:38.906Z"
+  },
+  "31627": {
+    "name": "Ticket to Ride: Nordic Countries",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:17:28.870Z"
+  },
+  "34373": {
+    "name": "Tiki Topple",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:30.901Z"
+  },
+  "34635": {
+    "name": "Stone Age",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:31.847Z"
+  },
+  "36235": {
+    "name": "The Duke",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:52.950Z"
+  },
+  "36553": {
+    "name": "Time's Up! Title Recall!",
+    "bestAt": [
+      "6"
+    ],
+    "recommendedAt": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "lastUpdated": "2026-12-21T03:17:10.601Z"
+  },
+  "42215": {
+    "name": "Tobago",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:41.737Z"
+  },
+  "43570": {
+    "name": "Friday",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:11.190Z"
+  },
+  "46396": {
+    "name": "Ubongo 3D",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:37.031Z"
+  },
+  "54043": {
+    "name": "Jaipur",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:13.481Z"
+  },
+  "56692": {
+    "name": "Parade",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:49.698Z"
+  },
+  "63975": {
+    "name": "Mountain Goats",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:19.031Z"
+  },
+  "67877": {
+    "name": "Anomia",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:17:43.655Z"
+  },
+  "70919": {
+    "name": "Takenoko",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:30.558Z"
+  },
+  "71836": {
+    "name": "Onirim",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T16:57:13.971Z"
+  },
+  "72287": {
+    "name": "Mr. Jack Pocket",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:24.118Z"
+  },
+  "73761": {
+    "name": "K2",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:33.790Z"
+  },
+  "83195": {
+    "name": "Ghost Blitz",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:11.847Z"
+  },
+  "90009": {
+    "name": "Eselsbrücke",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:15:59.421Z"
+  },
+  "92415": {
+    "name": "Skull",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:29.502Z"
+  },
+  "98778": {
+    "name": "Hanabi",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:21.717Z"
+  },
+  "99219": {
+    "name": "Swish",
+    "bestAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:32.907Z"
+  },
+  "102794": {
+    "name": "Caverna: The Cave Farmers",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:39.192Z"
+  },
+  "103649": {
+    "name": "The City",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:13:51.394Z"
+  },
+  "107529": {
+    "name": "Kingdom Builder",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:49.100Z"
+  },
+  "112373": {
+    "name": "BraveRats",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:13:58.266Z"
+  },
+  "118048": {
+    "name": "Targi",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:15:34.170Z"
+  },
+  "118215": {
+    "name": "Sausage Sizzle!",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:53.681Z"
+  },
+  "120580": {
+    "name": "Battleship: Card Game",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:13:57.763Z"
+  },
+  "123540": {
+    "name": "Tokaido",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:33.241Z"
+  },
+  "124361": {
+    "name": "Concordia",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:21.706Z"
+  },
+  "125311": {
+    "name": "Okiya",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:42.428Z"
+  },
+  "126163": {
+    "name": "Tzolk'in: The Mayan Calendar",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:55.614Z"
+  },
+  "127784": {
+    "name": "Suspend",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:24.170Z"
+  },
+  "128621": {
+    "name": "Viticulture",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:38.577Z"
+  },
+  "128664": {
+    "name": "Timeline",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "lastUpdated": "2026-12-21T03:14:34.541Z"
+  },
+  "128882": {
+    "name": "The Resistance: Avalon",
+    "bestAt": [
+      "7",
+      "8"
+    ],
+    "recommendedAt": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "lastUpdated": "2026-12-21T03:15:34.832Z"
+  },
+  "129556": {
+    "name": "Tapple",
+    "bestAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:15:39.998Z"
+  },
+  "131260": {
+    "name": "Qwixx",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:25.616Z"
+  },
+  "131357": {
+    "name": "Coup",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:00.808Z"
+  },
+  "133473": {
+    "name": "Sushi Go!",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:32.245Z"
+  },
+  "136063": {
+    "name": "Forbidden Desert",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:18.124Z"
+  },
+  "140934": {
+    "name": "Arboretum",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:13:55.928Z"
+  },
+  "141572": {
+    "name": "Paperback",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:45.593Z"
+  },
+  "142992": {
+    "name": "Gravwell: Escape from the 9th Dimension",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:44.969Z"
+  },
+  "143884": {
+    "name": "Machi Koro",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:16.451Z"
+  },
+  "145501": {
+    "name": "Fun Farm",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:55.475Z"
+  },
+  "147151": {
+    "name": "Concept",
+    "bestAt": [
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "lastUpdated": "2026-12-21T03:16:28.707Z"
+  },
+  "148203": {
+    "name": "Dutch Blitz",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:16.201Z"
+  },
+  "148228": {
+    "name": "Splendor",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:30.510Z"
+  },
+  "148729": {
+    "name": "Maquis",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:58.875Z"
+  },
+  "148949": {
+    "name": "Istanbul",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:51.759Z"
+  },
+  "149155": {
+    "name": "Dead Man's Draw",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:02.377Z"
+  },
+  "150312": {
+    "name": "Welcome to the Dungeon",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:21.990Z"
+  },
+  "153318": {
+    "name": "Dimension",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:06.357Z"
+  },
+  "154597": {
+    "name": "Hive Pocket",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:22.512Z"
+  },
+  "155426": {
+    "name": "Castles of Mad King Ludwig",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:41.226Z"
+  },
+  "156009": {
+    "name": "Port Royal",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:42.147Z"
+  },
+  "157354": {
+    "name": "Five Tribes: The Djinns of Naqala",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:50.994Z"
+  },
+  "158882": {
+    "name": "Elevenses for One",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:53.805Z"
+  },
+  "158899": {
+    "name": "Colt Express",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:57.303Z"
+  },
+  "160477": {
+    "name": "Onitama",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:21.255Z"
+  },
+  "160851": {
+    "name": "Lanterns: The Harvest Festival",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:32.014Z"
+  },
+  "163412": {
+    "name": "Patchwork",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:22.173Z"
+  },
+  "164840": {
+    "name": "Monopoly Deal Pocket",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:18.642Z"
+  },
+  "164928": {
+    "name": "Orléans",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:55.896Z"
+  },
+  "169426": {
+    "name": "Roll Player",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:59.806Z"
+  },
+  "171131": {
+    "name": "Captain Sonar",
+    "bestAt": [
+      "8"
+    ],
+    "recommendedAt": [
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:17:23.847Z"
+  },
+  "171273": {
+    "name": "FUSE",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:11.565Z"
+  },
+  "171623": {
+    "name": "The Voyages of Marco Polo",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:14.381Z"
+  },
+  "171668": {
+    "name": "The Grizzled",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:15.575Z"
+  },
+  "173090": {
+    "name": "The Game",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:31.487Z"
+  },
+  "175117": {
+    "name": "Celestia",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:09.275Z"
+  },
+  "176494": {
+    "name": "Isle of Skye: From Chieftain to King",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:18.755Z"
+  },
+  "177524": {
+    "name": "ICECOOL",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:59.085Z"
+  },
+  "178900": {
+    "name": "Codenames",
+    "bestAt": [
+      "6",
+      "8"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:15:23.551Z"
+  },
+  "180593": {
+    "name": "The Bloody Inn",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:10.526Z"
+  },
+  "180974": {
+    "name": "Potion Explosion",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:39.312Z"
+  },
+  "183006": {
+    "name": "Qwinto",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:08.988Z"
+  },
+  "183251": {
+    "name": "Karuba",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:46.577Z"
+  },
+  "184921": {
+    "name": "Bunny Kingdom",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:38.081Z"
+  },
+  "187617": {
+    "name": "Nemo's War (Second Edition)",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:04.476Z"
+  },
+  "188465": {
+    "name": "Otrio",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:01.821Z"
+  },
+  "191095": {
+    "name": "Scoundrel",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:27.697Z"
+  },
+  "191189": {
+    "name": "Aeon&#039;s End",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:46.043Z"
+  },
+  "191300": {
+    "name": "Archaeology: The New Expedition",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:47.041Z"
+  },
+  "191862": {
+    "name": "Imhotep",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:44.960Z"
+  },
+  "191925": {
+    "name": "Bandido",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:13:57.432Z"
+  },
+  "194626": {
+    "name": "Happy Salmon",
+    "bestAt": [
+      "5",
+      "6",
+      "8"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:16:27.664Z"
+  },
+  "195314": {
+    "name": "Herbaceous",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:13:52.259Z"
+  },
+  "196326": {
+    "name": "Love Letter: Premium Edition",
+    "bestAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:17:42.087Z"
+  },
+  "196526": {
+    "name": "Coffee Roaster",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:12.293Z"
+  },
+  "198773": {
+    "name": "Codenames: Pictures",
+    "bestAt": [
+      "6"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:15:28.074Z"
+  },
+  "200853": {
+    "name": "Habitats",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:38.469Z"
+  },
+  "201808": {
+    "name": "Clank!: A Deck-Building Adventure",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:28.358Z"
+  },
+  "202670": {
+    "name": "Ticket to Ride: Rails & Sails",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:01.521Z"
+  },
+  "202723": {
+    "name": "The Bogey",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:10.299Z"
+  },
+  "203427": {
+    "name": "Fabled Fruit",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:28.211Z"
+  },
+  "203715": {
+    "name": "The Shooting Party",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:20.044Z"
+  },
+  "204175": {
+    "name": "Batman: The Animated Series Dice Game",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:48.206Z"
+  },
+  "204498": {
+    "name": "Match Madness",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:35.432Z"
+  },
+  "204583": {
+    "name": "Kingdomino",
+    "bestAt": [
+      "2",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:14.490Z"
+  },
+  "205059": {
+    "name": "Mansions of Madness: Second Edition",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:11.297Z"
+  },
+  "205597": {
+    "name": "Jump Drive",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:55.307Z"
+  },
+  "206084": {
+    "name": "Nautilion",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:48.382Z"
+  },
+  "206931": {
+    "name": "Encore!",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:00.185Z"
+  },
+  "208895": {
+    "name": "New York Slice",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:08.363Z"
+  },
+  "209685": {
+    "name": "Century: Spice Road",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:32.957Z"
+  },
+  "211534": {
+    "name": "Bears vs Babies",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:16.951Z"
+  },
+  "216439": {
+    "name": "Trash Pandas",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:35.271Z"
+  },
+  "216459": {
+    "name": "The Lost Expedition",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:15:27.621Z"
+  },
+  "216497": {
+    "name": "District Noir",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:06.643Z"
+  },
+  "216600": {
+    "name": "Fantastic Factories",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:40.874Z"
+  },
+  "217372": {
+    "name": "The Quest for El Dorado",
+    "bestAt": [
+      "2",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:48.817Z"
+  },
+  "217861": {
+    "name": "Paper Tales",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:44.636Z"
+  },
+  "218129": {
+    "name": "Catch the Moon",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:17.841Z"
+  },
+  "219430": {
+    "name": "Math Fluxx",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:13:53.304Z"
+  },
+  "220133": {
+    "name": "Endangered",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:46.448Z"
+  },
+  "220193": {
+    "name": "Chemistry Fluxx",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:11.537Z"
+  },
+  "223040": {
+    "name": "Fantasy Realms",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:08.075Z"
+  },
+  "224037": {
+    "name": "Codenames: Duet",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:15:31.040Z"
+  },
+  "225244": {
+    "name": "Ticket to Ride: Germany",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:29.205Z"
+  },
+  "225694": {
+    "name": "Decrypto",
+    "bestAt": [
+      "4",
+      "6"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:15:27.007Z"
+  },
+  "226605": {
+    "name": "Fire Tower",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:13:51.974Z"
+  },
+  "227758": {
+    "name": "Kokoro: Avenue of the Kodama",
+    "bestAt": [
+      "2",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:15:17.047Z"
+  },
+  "228452": {
+    "name": "Adamastor",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:45.762Z"
+  },
+  "228504": {
+    "name": "Cat Lady",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:02.094Z"
+  },
+  "228570": {
+    "name": "Raging Bulls",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:17:27.531Z"
+  },
+  "228855": {
+    "name": "Set a Watch",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:38.746Z"
+  },
+  "230802": {
+    "name": "Azul",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:13:56.501Z"
+  },
+  "231218": {
+    "name": "Black Sonata",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:48.655Z"
+  },
+  "231748": {
+    "name": "Time Bomb Evolution",
+    "bestAt": [
+      "6"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:17:39.565Z"
+  },
+  "232832": {
+    "name": "Century: Golem Edition",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:35.750Z"
+  },
+  "233371": {
+    "name": "Clank! In! Space!: A Deck-Building Adventure",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:18.213Z"
+  },
+  "233867": {
+    "name": "Welcome To...",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "lastUpdated": "2026-12-21T03:14:38.807Z"
+  },
+  "234190": {
+    "name": "Unstable Unicorns",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:28.003Z"
+  },
+  "234432": {
+    "name": "Video Game Champion",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:47.077Z"
+  },
+  "234621": {
+    "name": "Tybor the Builder",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:04.745Z"
+  },
+  "242302": {
+    "name": "Space Base",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:45.638Z"
+  },
+  "244521": {
+    "name": "Quacks",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:22.280Z"
+  },
+  "244522": {
+    "name": "That&#039;s Pretty Clever!",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:33.926Z"
+  },
+  "244608": {
+    "name": "Menara",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:47.961Z"
+  },
+  "244918": {
+    "name": "EXIT: The Game – The Mysterious Museum",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:15:13.534Z"
+  },
+  "244995": {
+    "name": "Illusion",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:16.345Z"
+  },
+  "245487": {
+    "name": "Orchard: 9 card solitaire game",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:36.393Z"
+  },
+  "246192": {
+    "name": "Gizmos",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:42.428Z"
+  },
+  "246784": {
+    "name": "Cryptid",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:28.642Z"
+  },
+  "247367": {
+    "name": "Air, Land, & Sea",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:14.098Z"
+  },
+  "251412": {
+    "name": "On Tour",
+    "bestAt": [
+      "2",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:14:20.935Z"
+  },
+  "251658": {
+    "name": "Sprawlopolis",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:30.846Z"
+  },
+  "252929": {
+    "name": "Planet",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:16.254Z"
+  },
+  "253284": {
+    "name": "Ticket to Ride: New York",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:43.391Z"
+  },
+  "253664": {
+    "name": "Taco Cat Goat Cheese Pizza",
+    "bestAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:14:33.243Z"
+  },
+  "253759": {
+    "name": "Paint the Roses",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:35.177Z"
+  },
+  "254640": {
+    "name": "Just One",
+    "bestAt": [
+      "6",
+      "7"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "lastUpdated": "2026-12-21T03:15:24.122Z"
+  },
+  "256606": {
+    "name": "Spirits of the Wild",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:32.802Z"
+  },
+  "256804": {
+    "name": "Exploding Kittens: Party Pack",
+    "bestAt": [
+      "5",
+      "6",
+      "7"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "lastUpdated": "2026-12-21T03:16:35.831Z"
+  },
+  "257614": {
+    "name": "Tussie Mussie",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:36.748Z"
+  },
+  "258036": {
+    "name": "Between Two Castles of Mad King Ludwig",
+    "bestAt": [
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "lastUpdated": "2026-12-21T03:15:39.650Z"
+  },
+  "260180": {
+    "name": "Project L",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:25.054Z"
+  },
+  "260300": {
+    "name": "Dungeon Mayhem",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:07.472Z"
+  },
+  "262543": {
+    "name": "Wavelength",
+    "bestAt": [
+      "6",
+      "8"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "lastUpdated": "2026-12-21T03:15:49.386Z"
+  },
+  "263918": {
+    "name": "Cartographers",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:14:01.339Z"
+  },
+  "264055": {
+    "name": "Draftosaurus",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:34.549Z"
+  },
+  "264241": {
+    "name": "Mandala",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:35.034Z"
+  },
+  "264566": {
+    "name": "Card Capture",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:10.750Z"
+  },
+  "265256": {
+    "name": "PUSH",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:04.150Z"
+  },
+  "265524": {
+    "name": "Ramen Fury",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:56.251Z"
+  },
+  "265736": {
+    "name": "Tiny Towns",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:03.771Z"
+  },
+  "266083": {
+    "name": "L.L.A.M.A.",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:14.906Z"
+  },
+  "266722": {
+    "name": "Rumble Nation",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:26.933Z"
+  },
+  "266830": {
+    "name": "QE",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:40.939Z"
+  },
+  "267127": {
+    "name": "Aerion",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:13:55.244Z"
+  },
+  "267979": {
+    "name": "Tiwanaku",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:04.101Z"
+  },
+  "268620": {
+    "name": "Similo",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:29.090Z"
+  },
+  "269207": {
+    "name": "The Taverns of Tiefenthal",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:29.118Z"
+  },
+  "270314": {
+    "name": "Ohanami",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:10.245Z"
+  },
+  "271321": {
+    "name": "CABO (Second Edition)",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:57.652Z"
+  },
+  "271324": {
+    "name": "It's a Wonderful World",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:01.538Z"
+  },
+  "271460": {
+    "name": "UNO Flip!",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "lastUpdated": "2026-12-21T03:16:58.749Z"
+  },
+  "271601": {
+    "name": "Feed the Kraken",
+    "bestAt": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "recommendedAt": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "lastUpdated": "2026-12-21T03:15:55.593Z"
+  },
+  "272993": {
+    "name": "Dragonrealm",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:00.471Z"
+  },
+  "274093": {
+    "name": "Quirky Circuits",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:45.254Z"
+  },
+  "274960": {
+    "name": "Point Salad",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:23.869Z"
+  },
+  "275089": {
+    "name": "Mental Blocks",
+    "bestAt": [
+      "4",
+      "6"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "lastUpdated": "2026-12-21T03:14:59.156Z"
+  },
+  "277085": {
+    "name": "Love Letter",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:16.172Z"
+  },
+  "277659": {
+    "name": "Final Girl Core Box",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:49.353Z"
+  },
+  "279537": {
+    "name": "The Search for Planet X",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:01.927Z"
+  },
+  "280191": {
+    "name": "Machi Koro: The Harbor &amp; Millionaire&#039;s Row Expansions",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:07.417Z"
+  },
+  "281132": {
+    "name": "Cover Your Kingdom",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:30.671Z"
+  },
+  "281549": {
+    "name": "Beast",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:21.967Z"
+  },
+  "282524": {
+    "name": "Horrified",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:58.295Z"
+  },
+  "283155": {
+    "name": "Calico",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:13:59.931Z"
+  },
+  "283864": {
+    "name": "Trails of Tucana",
+    "bestAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:15:04.423Z"
+  },
+  "284083": {
+    "name": "The Crew: The Quest for Planet Nine",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:04.428Z"
+  },
+  "284108": {
+    "name": "Pictures",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:05.965Z"
+  },
+  "285192": {
+    "name": "Destinies",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:14:05.646Z"
+  },
+  "287322": {
+    "name": "Mystic Market",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:43.012Z"
+  },
+  "287954": {
+    "name": "Azul: Summer Pavilion",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:23.267Z"
+  },
+  "288169": {
+    "name": "The Fox in the Forest Duet",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:34.751Z"
+  },
+  "288454": {
+    "name": "Gridcannon",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:17:21.031Z"
+  },
+  "290236": {
+    "name": "Canvas",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:57.179Z"
+  },
+  "291453": {
+    "name": "SCOUT",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:28.106Z"
+  },
+  "294702": {
+    "name": "Tenpenny Parks",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:41.011Z"
+  },
+  "295192": {
+    "name": "Tinderblox",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:34.825Z"
+  },
+  "295577": {
+    "name": "Dungeon Mayhem: Monster Madness",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:53.272Z"
+  },
+  "295947": {
+    "name": "Cascadia",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:01.721Z"
+  },
+  "296108": {
+    "name": "Terraforming Mars: The Dice Game",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:33.253Z"
+  },
+  "296237": {
+    "name": "Warp's Edge",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:26.086Z"
+  },
+  "296912": {
+    "name": "Fort",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:05.685Z"
+  },
+  "297129": {
+    "name": "Jekyll vs. Hyde",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:21.685Z"
+  },
+  "298065": {
+    "name": "Santa Monica",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:47.003Z"
+  },
+  "298069": {
+    "name": "Cubitos",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:26.371Z"
+  },
+  "298231": {
+    "name": "Skyrise",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:52.461Z"
+  },
+  "299571": {
+    "name": "Bandida",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:13:57.149Z"
+  },
+  "300531": {
+    "name": "Paleo",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:25.092Z"
+  },
+  "300683": {
+    "name": "Meeple Land",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:56.240Z"
+  },
+  "301767": {
+    "name": "Mysterium Park",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:15:56.721Z"
+  },
+  "302388": {
+    "name": "Back to the Future: Back in Time",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:13:56.784Z"
+  },
+  "303553": {
+    "name": "Skulls of Sedlec",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:17:20.711Z"
+  },
+  "303837": {
+    "name": "Destinies: Myth &amp; Folklore",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:14:51.512Z"
+  },
+  "304285": {
+    "name": "Infinity Gauntlet: A Love Letter Game",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:12.913Z"
+  },
+  "304679": {
+    "name": "Ctrl",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:56.958Z"
+  },
+  "304783": {
+    "name": "Hadrian&#039;s Wall",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:14:57.173Z"
+  },
+  "306735": {
+    "name": "Under Falling Skies",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:37.413Z"
+  },
+  "307002": {
+    "name": "Regicide",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:19.723Z"
+  },
+  "308412": {
+    "name": "マストフォローソリティア (Follow-the-Suit Solitaire)",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:15:21.292Z"
+  },
+  "309105": {
+    "name": "Sagani",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:54.910Z"
+  },
+  "309110": {
+    "name": "Food Chain Island",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:09.623Z"
+  },
+  "309113": {
+    "name": "Ticket to Ride: Amsterdam",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:13:54.378Z"
+  },
+  "309629": {
+    "name": "Dungeon Bounty",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:13.200Z"
+  },
+  "310632": {
+    "name": "Dice Miner",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:28.493Z"
+  },
+  "311322": {
+    "name": "Herd Mentality",
+    "bestAt": [
+      "7",
+      "8"
+    ],
+    "recommendedAt": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "lastUpdated": "2026-12-21T03:16:44.433Z"
+  },
+  "312484": {
+    "name": "Lost Ruins of Arnak",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:11.584Z"
+  },
+  "314088": {
+    "name": "Agropolis",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:00.936Z"
+  },
+  "317311": {
+    "name": "Switch & Signal",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:03.506Z"
+  },
+  "317515": {
+    "name": "Águeda: City of Umbrellas",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:06.247Z"
+  },
+  "318182": {
+    "name": "Imperium: Legends",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:15:53.221Z"
+  },
+  "318243": {
+    "name": "Hitster",
+    "bestAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "lastUpdated": "2026-12-21T03:17:09.672Z"
+  },
+  "318556": {
+    "name": "Tucano",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:36.385Z"
+  },
+  "319035": {
+    "name": "Fantastic Factories: Manufactions",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:41.417Z"
+  },
+  "319793": {
+    "name": "Happy City",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:57.597Z"
+  },
+  "319910": {
+    "name": "Pagan: Fate of Roanoke",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:58.013Z"
+  },
+  "320242": {
+    "name": "Fantastic Factories: Subterfuge",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:41.789Z"
+  },
+  "321539": {
+    "name": "A Game of Cat & Mouth",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:09.102Z"
+  },
+  "322703": {
+    "name": "Death Valley",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:32.769Z"
+  },
+  "324856": {
+    "name": "The Crew: Mission Deep Sea",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:23.835Z"
+  },
+  "325698": {
+    "name": "Juicy Fruits",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:37.149Z"
+  },
+  "327778": {
+    "name": "ito",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "lastUpdated": "2026-12-21T03:17:38.126Z"
+  },
+  "328124": {
+    "name": "Bot Factory",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:31.301Z"
+  },
+  "328479": {
+    "name": "Living Forest",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:29.040Z"
+  },
+  "329465": {
+    "name": "Red Rising",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:31.893Z"
+  },
+  "329483": {
+    "name": "Clear the Dungeon",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:37.390Z"
+  },
+  "329873": {
+    "name": "Grove: 9 card solitaire game",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:56.892Z"
+  },
+  "329954": {
+    "name": "Carcassonne: 20th Anniversary Edition",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:00.728Z"
+  },
+  "330174": {
+    "name": "Explorers",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:09.961Z"
+  },
+  "331265": {
+    "name": "Port Royal: Big Box",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:40.660Z"
+  },
+  "331328": {
+    "name": "Unsurmountable",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:38.359Z"
+  },
+  "332170": {
+    "name": "Donut Shop",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:39.091Z"
+  },
+  "332944": {
+    "name": "Sobek: 2 Players",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:19.106Z"
+  },
+  "334011": {
+    "name": "A Gentle Rain",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:55.824Z"
+  },
+  "334065": {
+    "name": "Verdant",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:05.438Z"
+  },
+  "334590": {
+    "name": "For Northwood! A Solo Trick-Taking Game",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:10.057Z"
+  },
+  "336131": {
+    "name": "Halls of Hegra",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:17:05.120Z"
+  },
+  "336794": {
+    "name": "Galaxy Trucker (Second Edition)",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:31.848Z"
+  },
+  "337787": {
+    "name": "Summer Camp",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:24.463Z"
+  },
+  "337833": {
+    "name": "Bag of Butts",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:47.850Z"
+  },
+  "338460": {
+    "name": "The Isle of Cats: Explore & Draw",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:17:25.300Z"
+  },
+  "338628": {
+    "name": "Trails",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:12.772Z"
+  },
+  "339484": {
+    "name": "Savannah Park",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:16.718Z"
+  },
+  "339789": {
+    "name": "Welcome to the Moon",
+    "bestAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:15:38.061Z"
+  },
+  "340420": {
+    "name": "Throw Throw Avocado",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:24.807Z"
+  },
+  "341164": {
+    "name": "Exploding Minions",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:02.904Z"
+  },
+  "341530": {
+    "name": "Super Mega Lucky Box",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:15:36.812Z"
+  },
+  "341876": {
+    "name": "Taco Back Goat Cheese Pizza",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:16:19.524Z"
+  },
+  "342562": {
+    "name": "ROVE: Results-Oriented Versatile Explorer",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:26.593Z"
+  },
+  "342942": {
+    "name": "Ark Nova",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:17:32.415Z"
+  },
+  "344189": {
+    "name": "Spirits of Christmas",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:02.828Z"
+  },
+  "344258": {
+    "name": "That Time You Killed Me",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:04.412Z"
+  },
+  "344841": {
+    "name": "All Is Bomb",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:21.424Z"
+  },
+  "345122": {
+    "name": "Holly Jolly",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:19.067Z"
+  },
+  "345972": {
+    "name": "Cat in the Box: Deluxe Edition",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:37.431Z"
+  },
+  "346703": {
+    "name": "7 Wonders: Architects",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "lastUpdated": "2026-12-21T03:14:45.447Z"
+  },
+  "346742": {
+    "name": "Fishing Lessons",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:22.412Z"
+  },
+  "346965": {
+    "name": "Azul: Queen's Garden",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:32.675Z"
+  },
+  "347013": {
+    "name": "Get on Board: New York & London",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:32.314Z"
+  },
+  "347703": {
+    "name": "First Rat",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:47.708Z"
+  },
+  "347805": {
+    "name": "Green Team Wins",
+    "bestAt": [
+      "7",
+      "9",
+      "11"
+    ],
+    "recommendedAt": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "lastUpdated": "2026-12-21T03:17:08.328Z"
+  },
+  "348406": {
+    "name": "Marvel Dice Throne",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:26.053Z"
+  },
+  "349463": {
+    "name": "Dungeons, Dice &amp; Danger",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:07.793Z"
+  },
+  "349992": {
+    "name": "Tiger & Dragon",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:12.557Z"
+  },
+  "350184": {
+    "name": "Earth",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:33.885Z"
+  },
+  "350736": {
+    "name": "Voyages",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:15:20.981Z"
+  },
+  "350948": {
+    "name": "Familiar Tales",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:54.191Z"
+  },
+  "351476": {
+    "name": "My City: Roll & Build",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:07.929Z"
+  },
+  "352179": {
+    "name": "Astro Knights",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:47.394Z"
+  },
+  "352418": {
+    "name": "Fliptown",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:14.796Z"
+  },
+  "352454": {
+    "name": "Trailblazers",
+    "bestAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:15:43.615Z"
+  },
+  "352515": {
+    "name": "Trio",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:21.362Z"
+  },
+  "352591": {
+    "name": "The Royal Limited",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:26.317Z"
+  },
+  "352593": {
+    "name": "River Wild",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:39.837Z"
+  },
+  "352697": {
+    "name": "Resist!",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:25.936Z"
+  },
+  "352710": {
+    "name": "Ouch!",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:29.584Z"
+  },
+  "353152": {
+    "name": "Framework",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:11.014Z"
+  },
+  "353288": {
+    "name": "Trekking Through History",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:35.551Z"
+  },
+  "353470": {
+    "name": "Star Wars: Jabba&#039;s Palace – A Love Letter Game",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:31.185Z"
+  },
+  "353545": {
+    "name": "Next Station: London",
+    "bestAt": [
+      "2",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:19.666Z"
+  },
+  "353942": {
+    "name": "Santa's Workshop (Second Edition)",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:59.756Z"
+  },
+  "354934": {
+    "name": "Legacy of Yu",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:17.500Z"
+  },
+  "355208": {
+    "name": "Q-Less",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:17:37.539Z"
+  },
+  "355737": {
+    "name": "Sweet &amp; Spicy",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:32.581Z"
+  },
+  "356554": {
+    "name": "Flip Freighters",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:14.513Z"
+  },
+  "357028": {
+    "name": "Dungeon Fighter: Second Edition",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:02.147Z"
+  },
+  "358078": {
+    "name": "The Emissary",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:55.048Z"
+  },
+  "358080": {
+    "name": "Skyway",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:17:13.296Z"
+  },
+  "358081": {
+    "name": "Loot the Loop",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:17.837Z"
+  },
+  "358320": {
+    "name": "Sleeping Gods: Distant Skies",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:30.225Z"
+  },
+  "358557": {
+    "name": "The Search for Lost Species",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:23.788Z"
+  },
+  "359152": {
+    "name": "Marvel: Remix",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:17.220Z"
+  },
+  "359838": {
+    "name": "Almost Innocent",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:44.684Z"
+  },
+  "359878": {
+    "name": "Splito",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:17:41.112Z"
+  },
+  "359893": {
+    "name": "Sounds Fishy",
+    "bestAt": [
+      "6",
+      "7",
+      "8"
+    ],
+    "recommendedAt": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "lastUpdated": "2026-12-21T03:15:46.251Z"
+  },
+  "359970": {
+    "name": "Challengers!",
+    "bestAt": [
+      "4",
+      "6",
+      "8"
+    ],
+    "recommendedAt": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:16:37.797Z"
+  },
+  "360503": {
+    "name": "Downtown Farmers Market",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:07.152Z"
+  },
+  "360843": {
+    "name": "Stellarion",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:24.561Z"
+  },
+  "360987": {
+    "name": "The Sandwich Guy",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:17:01.254Z"
+  },
+  "361387": {
+    "name": "Weavlings in the Wilds",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:17:37.143Z"
+  },
+  "361598": {
+    "name": "At the Helm",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:12.389Z"
+  },
+  "362020": {
+    "name": "Cosmoctopus",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:20.416Z"
+  },
+  "362976": {
+    "name": "Beacon Patrol",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:02.476Z"
+  },
+  "362986": {
+    "name": "Tribes of the Wind",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:29.976Z"
+  },
+  "363247": {
+    "name": "Azul: Master Chocolatier",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:55.918Z"
+  },
+  "363307": {
+    "name": "Evergreen",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:46.734Z"
+  },
+  "365258": {
+    "name": "World Wonders",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:39.764Z"
+  },
+  "365717": {
+    "name": "Clank!: Catacombs",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:36.039Z"
+  },
+  "366322": {
+    "name": "Skoventyr",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:01.193Z"
+  },
+  "366456": {
+    "name": "My Shelfie",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:52.227Z"
+  },
+  "367059": {
+    "name": "Unsurmountable: Expansion Collection",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:05.085Z"
+  },
+  "367220": {
+    "name": "Sea Salt &amp; Paper",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:28.388Z"
+  },
+  "367246": {
+    "name": "The Blob that Ate the City",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "lastUpdated": "2026-12-21T03:17:36.822Z"
+  },
+  "367498": {
+    "name": "Horizons of Spirit Island",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:15:58.177Z"
+  },
+  "368017": {
+    "name": "Point City",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:23.159Z"
+  },
+  "368113": {
+    "name": "Calico:  Opposites Attract Tantrum House Promo Tiles",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:14:49.135Z"
+  },
+  "368173": {
+    "name": "Let's Go! To Japan",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:43.053Z"
+  },
+  "368517": {
+    "name": "Dice Manor",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:59.474Z"
+  },
+  "370210": {
+    "name": "Diatoms",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:52.138Z"
+  },
+  "370597": {
+    "name": "Fugitive (Second Edition)",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:54.925Z"
+  },
+  "370913": {
+    "name": "Star Wars: The Clone Wars",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:45.299Z"
+  },
+  "371140": {
+    "name": "Ticket to Ride: Northern Lights",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:43.678Z"
+  },
+  "372559": {
+    "name": "Spots",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:33.603Z"
+  },
+  "373106": {
+    "name": "Sky Team",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:29.886Z"
+  },
+  "373547": {
+    "name": "Destinies: Adversity Module",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:14:50.831Z"
+  },
+  "373548": {
+    "name": "Destinies: Character Traits Module",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:14:51.156Z"
+  },
+  "373553": {
+    "name": "Destinies: Witchwood – All That Glitters Scenario Pack",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:14:51.830Z"
+  },
+  "373577": {
+    "name": "Forage: A 9 card solitaire game",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:54.629Z"
+  },
+  "373778": {
+    "name": "Burger ASAP!",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:13:58.586Z"
+  },
+  "374145": {
+    "name": "Dungeon Pages: Core Set",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:17:27.885Z"
+  },
+  "374541": {
+    "name": "Numbsters",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:57.613Z"
+  },
+  "375557": {
+    "name": "I Made You a Mixtape",
+    "bestAt": [
+      "Solo",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:13.054Z"
+  },
+  "375651": {
+    "name": "That&#039;s Not a Hat",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:15:20.326Z"
+  },
+  "376472": {
+    "name": "Noobs in Space",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:15.439Z"
+  },
+  "376683": {
+    "name": "In the Footsteps of Darwin",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:14.953Z"
+  },
+  "376893": {
+    "name": "Cyberion",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:04.876Z"
+  },
+  "377420": {
+    "name": "Mind Space",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:19.501Z"
+  },
+  "377470": {
+    "name": "Sail",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:27.132Z"
+  },
+  "378117": {
+    "name": "The Last Lighthouse",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:15.568Z"
+  },
+  "378367": {
+    "name": "Really Loud Librarians",
+    "bestAt": [
+      "4",
+      "6"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:17:39.914Z"
+  },
+  "380165": {
+    "name": "Next Station: Tokyo",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:20.424Z"
+  },
+  "380887": {
+    "name": "Deduckto",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:05.361Z"
+  },
+  "381249": {
+    "name": "Rebel Princess",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:17:09.389Z"
+  },
+  "383109": {
+    "name": "Dragonkeepers",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:42.770Z"
+  },
+  "383452": {
+    "name": "Lunar",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:04.780Z"
+  },
+  "383459": {
+    "name": "Aurum",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:36.142Z"
+  },
+  "383499": {
+    "name": "Witchcraft!",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:39.154Z"
+  },
+  "385582": {
+    "name": "Dead Center",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:17:07.340Z"
+  },
+  "387378": {
+    "name": "MLEM: Space Agency",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:23.469Z"
+  },
+  "388036": {
+    "name": "Ticket To Ride: Berlin",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:14.670Z"
+  },
+  "388570": {
+    "name": "Jokkmokk: The Winter Market",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:28.422Z"
+  },
+  "389593": {
+    "name": "The Crows of Coppershell Bay",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:50.498Z"
+  },
+  "391163": {
+    "name": "Forest Shuffle",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:10.814Z"
+  },
+  "391795": {
+    "name": "Kinfire Delve: Vainglory's Grotto",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:15:32.201Z"
+  },
+  "392023": {
+    "name": "Mycelia",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:53.965Z"
+  },
+  "392611": {
+    "name": "Sushi Go!: Spin Some for Dim Sum",
+    "bestAt": [
+      "3",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:47.117Z"
+  },
+  "393114": {
+    "name": "Barbecubes",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:31.728Z"
+  },
+  "393325": {
+    "name": "Captain Flip",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:00.299Z"
+  },
+  "394889": {
+    "name": "Cabanga!",
+    "bestAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:13:59.600Z"
+  },
+  "394961": {
+    "name": "Penny Black",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:48.731Z"
+  },
+  "395375": {
+    "name": "Art Society",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:41.395Z"
+  },
+  "395906": {
+    "name": "Exploding Kittens: Good vs Evil",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:52.513Z"
+  },
+  "396251": {
+    "name": "Invincible: The Hero-Building Game",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:34.406Z"
+  },
+  "396545": {
+    "name": "Sea Salt &amp; Paper: Extra Salt",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:08.482Z"
+  },
+  "396727": {
+    "name": "Fantasy Map Maker",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:13.889Z"
+  },
+  "396749": {
+    "name": "Magic Maze Tower",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:13:52.976Z"
+  },
+  "396895": {
+    "name": "Corps of Discovery: A Game Set in the World of Manifest Destiny",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:50.100Z"
+  },
+  "397931": {
+    "name": "Deep Regrets",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:07.595Z"
+  },
+  "398684": {
+    "name": "Skyrockets: Festivals of Fire",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:29.951Z"
+  },
+  "398996": {
+    "name": "Panda Royale",
+    "bestAt": [
+      "5",
+      "6",
+      "7"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "lastUpdated": "2026-12-21T03:14:59.963Z"
+  },
+  "399088": {
+    "name": "UNO: Show &#039;Em No Mercy",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:37.981Z"
+  },
+  "400113": {
+    "name": "Panda Panda",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:21.892Z"
+  },
+  "400498": {
+    "name": "Light Speed: Arena",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:13:52.542Z"
+  },
+  "400752": {
+    "name": "Piles!",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T03:17:15.079Z"
+  },
+  "400756": {
+    "name": "Wizards Cup",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:39.476Z"
+  },
+  "401240": {
+    "name": "Vitreum",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:15:20.651Z"
+  },
+  "401493": {
+    "name": "FateFlip: Washed Ashore",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:08.930Z"
+  },
+  "401505": {
+    "name": "FantasyForm",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:26.651Z"
+  },
+  "401636": {
+    "name": "Tacta",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:13:54.093Z"
+  },
+  "402024": {
+    "name": "Conservas",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:49.763Z"
+  },
+  "402111": {
+    "name": "Kronologic: Paris 1920",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:58.462Z"
+  },
+  "402207": {
+    "name": "YRO",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:00.442Z"
+  },
+  "402324": {
+    "name": "Eternitium",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:26.868Z"
+  },
+  "402676": {
+    "name": "Cities",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:50.136Z"
+  },
+  "402678": {
+    "name": "Fritanga",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:17:07.774Z"
+  },
+  "402679": {
+    "name": "Rock Hard: 1977",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:34.711Z"
+  },
+  "403116": {
+    "name": "Next Station: Paris",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:19.952Z"
+  },
+  "404538": {
+    "name": "Kinfire Delve: Scorn's Stockade",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:15:44.053Z"
+  },
+  "404883": {
+    "name": "Lairs",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:41.296Z"
+  },
+  "405537": {
+    "name": "DroPolter",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:37.840Z"
+  },
+  "406174": {
+    "name": "Kinfire Delve: Callous' Lab",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:43.038Z"
+  },
+  "406291": {
+    "name": "스플렌더: Pokémon (Splendor: Pokémon)",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:44.026Z"
+  },
+  "406619": {
+    "name": "Kronologic: Cuzco 1450",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:03.905Z"
+  },
+  "406652": {
+    "name": "Compile: Main 1",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:17.809Z"
+  },
+  "406660": {
+    "name": "Seaside",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:22.863Z"
+  },
+  "406854": {
+    "name": "Odin",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:08.647Z"
+  },
+  "408545": {
+    "name": "Fairy",
+    "bestAt": [
+      "7"
+    ],
+    "recommendedAt": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "lastUpdated": "2026-12-21T03:16:13.460Z"
+  },
+  "408637": {
+    "name": "The Anarchy",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:46.440Z"
+  },
+  "408828": {
+    "name": "Casinopolis",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:33.223Z"
+  },
+  "408836": {
+    "name": "Aqua ROVE: Results-Oriented Versatile Explorer",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:46.757Z"
+  },
+  "408839": {
+    "name": "A Nice Cuppa",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:14.094Z"
+  },
+  "410624": {
+    "name": "Club Fight",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:23.117Z"
+  },
+  "410991": {
+    "name": "Looot",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:34.076Z"
+  },
+  "411404": {
+    "name": "Power Hungry Pets",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:24.771Z"
+  },
+  "411567": {
+    "name": "The Gang",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:15:29.401Z"
+  },
+  "411875": {
+    "name": "Pixies",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:22.824Z"
+  },
+  "412576": {
+    "name": "Forest Shuffle: Alpine",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:06.572Z"
+  },
+  "412911": {
+    "name": "Monkey Palace",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:21.079Z"
+  },
+  "412963": {
+    "name": "Regicide Legacy",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:01.271Z"
+  },
+  "413246": {
+    "name": "Bomb Busters",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:25.678Z"
+  },
+  "413248": {
+    "name": "R.A.V.E.L.",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:17:24.969Z"
+  },
+  "413252": {
+    "name": "Mayor of Chicago",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:17.929Z"
+  },
+  "413364": {
+    "name": "Bottle Imp",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:12.910Z"
+  },
+  "414317": {
+    "name": "Harmonies",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:12.545Z"
+  },
+  "414764": {
+    "name": "Madcala",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:33.992Z"
+  },
+  "414864": {
+    "name": "Phanerozoic",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:22.492Z"
+  },
+  "415054": {
+    "name": "Piña Coladice",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:47.628Z"
+  },
+  "415090": {
+    "name": "Rainbow",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:50.711Z"
+  },
+  "415092": {
+    "name": "Prey",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:42.024Z"
+  },
+  "415465": {
+    "name": "Citizens of the Spark",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:54.002Z"
+  },
+  "415780": {
+    "name": "Lure",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:06.978Z"
+  },
+  "415792": {
+    "name": "Neko Syndicate",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:05.424Z"
+  },
+  "416780": {
+    "name": "Adulthood",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:33.581Z"
+  },
+  "416850": {
+    "name": "Piggy Piggy",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:03.865Z"
+  },
+  "416851": {
+    "name": "Castle Combo",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:11.189Z"
+  },
+  "417197": {
+    "name": "Rebirth",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:41.557Z"
+  },
+  "417518": {
+    "name": "Floristry",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:17:10.883Z"
+  },
+  "418542": {
+    "name": "Rome: Fate of an Empire",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:01.622Z"
+  },
+  "418556": {
+    "name": "Rebel Princess: Deluxe Edition",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:17:19.866Z"
+  },
+  "419074": {
+    "name": "Fairy Ring",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:52.129Z"
+  },
+  "419130": {
+    "name": "Hutan: Life in the Rainforest",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:44.719Z"
+  },
+  "419195": {
+    "name": "Fishing",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:02.942Z"
+  },
+  "419291": {
+    "name": "A Wayfarer&#039;s Tale: The Journey Begins",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:05.803Z"
+  },
+  "420087": {
+    "name": "Flip 7",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "lastUpdated": "2026-12-21T03:14:09.240Z"
+  },
+  "420242": {
+    "name": "VIVO",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:25.765Z"
+  },
+  "420385": {
+    "name": "The Yellow House",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:54.701Z"
+  },
+  "420498": {
+    "name": "Unstoppable",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:15:49.853Z"
+  },
+  "420539": {
+    "name": "Keystone: North America – Second Edition",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:58.444Z"
+  },
+  "420931": {
+    "name": "Spooktacular",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:11.614Z"
+  },
+  "421232": {
+    "name": "Captain Tsubasa: The Card Game",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:49.480Z"
+  },
+  "421233": {
+    "name": "Cavern Shuffle: Maze of the Minotaur",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:02.747Z"
+  },
+  "421630": {
+    "name": "Moose Match Mayhem",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:50.583Z"
+  },
+  "422019": {
+    "name": "Duck & Cover",
+    "bestAt": [
+      "6"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "lastUpdated": "2026-12-21T03:15:29.909Z"
+  },
+  "422484": {
+    "name": "King of Tokyo: Duel",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:14.097Z"
+  },
+  "422732": {
+    "name": "Agent Avenue",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:13:55.594Z"
+  },
+  "422780": {
+    "name": "Mistborn: The Deckbuilding Game",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:18.469Z"
+  },
+  "424152": {
+    "name": "Orapa Mine",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:01.880Z"
+  },
+  "424751": {
+    "name": "Cat and the Tower",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:53.654Z"
+  },
+  "424784": {
+    "name": "Arkham Horror: Lovecraft Letter",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:13:56.211Z"
+  },
+  "424816": {
+    "name": "Jungo",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:17.121Z"
+  },
+  "424981": {
+    "name": "Eternal Decks",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:02.661Z"
+  },
+  "425276": {
+    "name": "Unmatched Adventures: Teenage Mutant Ninja Turtles",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:26.408Z"
+  },
+  "425428": {
+    "name": "Survive The Island",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:52.851Z"
+  },
+  "425532": {
+    "name": "Otter",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:59.593Z"
+  },
+  "425549": {
+    "name": "Moon Colony Bloodbath",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:35.408Z"
+  },
+  "426796": {
+    "name": "Stamp Swap",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:46.052Z"
+  },
+  "426994": {
+    "name": "Urbion (Second Edition)",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:09.621Z"
+  },
+  "427388": {
+    "name": "Tend",
+    "bestAt": [
+      "Solo",
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T16:57:14.652Z"
+  },
+  "427870": {
+    "name": "Awaken the Ancients",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:09.929Z"
+  },
+  "428058": {
+    "name": "Up or Down?",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:41.698Z"
+  },
+  "428280": {
+    "name": "Final Titan",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:14.175Z"
+  },
+  "428635": {
+    "name": "Ruins",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:40.175Z"
+  },
+  "428664": {
+    "name": "Fantasy Realms: Greek Legends",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:08.485Z"
+  },
+  "429446": {
+    "name": "Moirai",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:50.018Z"
+  },
+  "429849": {
+    "name": "Red Carpet",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:40.235Z"
+  },
+  "429861": {
+    "name": "Ace of Spades",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:13:54.925Z"
+  },
+  "430592": {
+    "name": "MANTIS: Grab &amp; Game",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:16.860Z"
+  },
+  "430726": {
+    "name": "The Peak Team",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:35.117Z"
+  },
+  "430856": {
+    "name": "Gachapon Trick",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:36.466Z"
+  },
+  "431566": {
+    "name": "Chronicles of Civilization",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:15:11.962Z"
+  },
+  "431998": {
+    "name": "Point Galaxy",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:23.584Z"
+  },
+  "432250": {
+    "name": "52 Realms: Adventures",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:09.177Z"
+  },
+  "432456": {
+    "name": "dnup",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:37.778Z"
+  },
+  "434654": {
+    "name": "Toy Battle",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:15:35.756Z"
+  },
+  "434848": {
+    "name": "Adventurous",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:22.794Z"
+  },
+  "434860": {
+    "name": "Dionysia",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:42.709Z"
+  },
+  "434862": {
+    "name": "Embers",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:03.354Z"
+  },
+  "434865": {
+    "name": "Lands of Amazement",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:42.342Z"
+  },
+  "434906": {
+    "name": "Tag Team",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:29.590Z"
+  },
+  "435131": {
+    "name": "Judgemint of the Realm Lords",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:16.763Z"
+  },
+  "435330": {
+    "name": "Pondscape",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:00.107Z"
+  },
+  "435360": {
+    "name": "Waddle",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:27.244Z"
+  },
+  "436038": {
+    "name": "Hercules and the 12 Labors",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:17:14.742Z"
+  },
+  "436215": {
+    "name": "The Hobbit: There & Back Again",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:04.859Z"
+  },
+  "436217": {
+    "name": "The Lord of the Rings: Fate of the Fellowship",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:38.751Z"
+  },
+  "436219": {
+    "name": "Stitch: The Fix for 626",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:14:31.505Z"
+  },
+  "436751": {
+    "name": "Under the Leaves",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:51.261Z"
+  },
+  "438231": {
+    "name": "Forest Shuffle: Exploration",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:06.976Z"
+  },
+  "438417": {
+    "name": "The Last Droids",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:51.469Z"
+  },
+  "438732": {
+    "name": "The Path of the Priest",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:00.400Z"
+  },
+  "438975": {
+    "name": "Sail Legacy",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:14:44.733Z"
+  },
+  "439742": {
+    "name": "Dewan",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:50.300Z"
+  },
+  "439803": {
+    "name": "L'oaf",
+    "bestAt": [
+      "4",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:17:18.579Z"
+  },
+  "439826": {
+    "name": "Six Sojourns",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:36.553Z"
+  },
+  "440022": {
+    "name": "Aliens Attack!",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:15:09.501Z"
+  },
+  "440065": {
+    "name": "Trial by Fire",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:36.100Z"
+  },
+  "440926": {
+    "name": "Go Poo! The Game",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:14:56.539Z"
+  },
+  "441707": {
+    "name": "Pixies: Flower Power",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:07.796Z"
+  },
+  "442250": {
+    "name": "Sea Salt &amp; Paper: Extra Pepper",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:08.131Z"
+  },
+  "444226": {
+    "name": "Dicemancy",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:52.668Z"
+  },
+  "444547": {
+    "name": "Llama Llama",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:20.750Z"
+  },
+  "445045": {
+    "name": "Dice Pool Party",
+    "bestAt": [
+      "2",
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:06.075Z"
+  },
+  "446249": {
+    "name": "Piñatas",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:51.801Z"
+  },
+  "446496": {
+    "name": "Heureka",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:14:57.991Z"
+  },
+  "446670": {
+    "name": "Into the Machine",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:17:25.582Z"
+  },
+  "446953": {
+    "name": "Soda Jerk",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:46.382Z"
+  },
+  "447174": {
+    "name": "A Wild Venture",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:40.728Z"
+  },
+  "447243": {
+    "name": "Duel for Cardia",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:13:51.687Z"
+  },
+  "447583": {
+    "name": "Viva Catrina",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:06.597Z"
+  },
+  "447707": {
+    "name": "3 Witches",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:17:20.221Z"
+  },
+  "447952": {
+    "name": "The Siege of Shaddis Horne",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:02.438Z"
+  },
+  "448116": {
+    "name": "Borealis: Arctic Expeditions",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:30.342Z"
+  },
+  "448271": {
+    "name": "The Lord of the Rings: The Two Towers – Trick-Taking Game",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:15:52.748Z"
+  },
+  "448500": {
+    "name": "Formidable Farm",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:36.231Z"
+  },
+  "448740": {
+    "name": "Orapa Space",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:43.406Z"
+  },
+  "448756": {
+    "name": "Oh My Socks!",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:45.008Z"
+  },
+  "449185": {
+    "name": "FlipToons",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:45.848Z"
+  },
+  "449484": {
+    "name": "Table Fables: Big Bad Wolf",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:03.147Z"
+  },
+  "449969": {
+    "name": "Growing Grounds",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:15:16.007Z"
+  },
+  "449974": {
+    "name": "Space Lab",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:35.462Z"
+  },
+  "450281": {
+    "name": "Insurrection",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:06.284Z"
+  },
+  "450335": {
+    "name": "Super Auto Pets Card Battle: Classic Pack",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:16:39.472Z"
+  },
+  "450539": {
+    "name": "The Glasgow Train Robbery",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:56.159Z"
+  },
+  "450685": {
+    "name": "Pinched!",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:15.971Z"
+  },
+  "451594": {
+    "name": "A Carnivore Did It!",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:01.054Z"
+  },
+  "451772": {
+    "name": "Shards of Creation",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:11.333Z"
+  },
+  "453526": {
+    "name": "Got Five!",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:12.264Z"
+  },
+  "453620": {
+    "name": "Plague of Dracula",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:00.795Z"
+  },
+  "453893": {
+    "name": "Collect!",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:16:49.070Z"
+  },
+  "453934": {
+    "name": "DC Breakout: Arkham Asylum",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:15:47.323Z"
+  },
+  "454103": {
+    "name": "Magical Athlete",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:15:54.569Z"
+  },
+  "454119": {
+    "name": "Queen of Spies",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:14:44.312Z"
+  },
+  "454909": {
+    "name": "Origin Story",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-21T03:15:40.284Z"
+  },
+  "455161": {
+    "name": "Solatro",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:46.744Z"
+  },
+  "456440": {
+    "name": "Cozy Stickerville",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:17:10.104Z"
+  },
+  "457364": {
+    "name": "A Dragon's Gift",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:16:37.025Z"
+  },
+  "457611": {
+    "name": "52 Duels",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:15:08.832Z"
+  },
+  "459101": {
+    "name": "Marvel: Remix the Cosmos",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:17.646Z"
+  },
+  "463085": {
+    "name": "Dice Horde",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:12.865Z"
+  },
+  "463296": {
+    "name": "Forest Shuffle: Smoky Mountains",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "recommendedAt": [
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:17:12.276Z"
+  },
+  "463297": {
+    "name": "King of Tokyo: Godzilla",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:16:45.368Z"
+  },
+  "463437": {
+    "name": "Tippi Toppi: Hoch Hinaus!",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:14:45.164Z"
+  },
+  "463441": {
+    "name": "Flip 7: With A Vengeance",
+    "bestAt": [
+      "4",
+      "5",
+      "6"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "lastUpdated": "2026-12-21T16:57:14.270Z"
+  },
+  "463605": {
+    "name": "Hell of a Deal",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:12.061Z"
+  },
+  "464164": {
+    "name": "BYTE:SHIFT",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:13:59.199Z"
+  },
+  "464261": {
+    "name": "Next Station: Berlin",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:14:19.316Z"
+  },
+  "464729": {
+    "name": "Thunder Road: Ignition",
+    "bestAt": [
+      "4"
+    ],
+    "recommendedAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:54.335Z"
+  },
+  "465027": {
+    "name": "Witch Hunter",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:06.234Z"
+  },
+  "465735": {
+    "name": "King of Tokyo: Duel – Tokyo Bay",
+    "bestAt": [
+      "2"
+    ],
+    "recommendedAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-21T03:14:42.675Z"
+  },
+  "465819": {
+    "name": "Concordia: Special Edition",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:15:12.578Z"
+  },
+  "466239": {
+    "name": "Fugu",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:25.436Z"
+  },
+  "467811": {
+    "name": "Menu of the Day",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:14:42.995Z"
+  },
+  "469542": {
+    "name": "Pizza Otter Double Bingo!",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:14:43.749Z"
+  },
+  "470190": {
+    "name": "Questline",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-21T03:14:25.336Z"
+  },
+  "470544": {
+    "name": "The Thing That Should Not Be",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:15:03.489Z"
+  },
+  "472278": {
+    "name": "Super Auto Pets Card Battle: Golden Pack",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:17:47.399Z"
+  },
+  "473242": {
+    "name": "Master of Coin",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-21T03:15:18.124Z"
+  },
+  "473508": {
+    "name": "Wingspan Pocket",
+    "bestAt": [
+      "3"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:17:11.896Z"
+  },
+  "473739": {
+    "name": "FlipToons: Season 2",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "recommendedAt": [
+      "Solo",
+      "2",
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-21T03:16:20.098Z"
+  },
+  "473799": {
+    "name": "One Page Quest",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:18.606Z"
+  },
+  "475339": {
+    "name": "Dice Tea",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:14:40.441Z"
+  },
+  "476117": {
+    "name": "Forgotten Paths",
+    "bestAt": [
+      "Solo"
+    ],
+    "recommendedAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-21T03:15:15.252Z"
+  },
+  "477459": {
+    "name": "Got Five: Ghost!",
+    "bestAt": [],
+    "recommendedAt": [],
+    "lastUpdated": "2026-12-21T03:14:42.338Z"
+  }
+}

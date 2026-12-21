@@ -1,0 +1,182 @@
+{
+  "1219": {
+    "name": "Labyrinth",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "5782": {
+    "name": "Coloretto",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "9209": {
+    "name": "Ticket to Ride",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "46396": {
+    "name": "Ubongo 3D",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "63975": {
+    "name": "Mountain Goats",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "83195": {
+    "name": "Ghost Blitz",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "133473": {
+    "name": "Sushi Go!",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "143884": {
+    "name": "Machi Koro",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "148228": {
+    "name": "Splendor",
+    "addBestAt": [
+      "4"
+    ]
+  },
+  "153318": {
+    "name": "Dimension",
+    "addBestAt": [
+      "2",
+      "3"
+    ]
+  },
+  "164840": {
+    "name": "Monopoly Deal Pocket",
+    "addBestAt": [
+      "4"
+    ]
+  },
+  "171273": {
+    "name": "FUSE",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "195314": {
+    "name": "Herbaceous",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "204583": {
+    "name": "Kingdomino",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "223040": {
+    "name": "Fantasy Realms",
+    "addBestAt": [
+      "4"
+    ]
+  },
+  "251412": {
+    "name": "On Tour",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "260180": {
+    "name": "Project L",
+    "addBestAt": [
+      "4"
+    ]
+  },
+  "274960": {
+    "name": "Point Salad",
+    "addBestAt": [
+      "4"
+    ]
+  },
+  "353288": {
+    "name": "Trekking Through History",
+    "addBestAt": [
+      "4"
+    ]
+  },
+  "353545": {
+    "name": "Next Station: London",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "359152": {
+    "name": "Marvel: Remix",
+    "addBestAt": [
+      "4"
+    ]
+  },
+  "360503": {
+    "name": "Downtown Farmers Market",
+    "addBestAt": [
+      "4"
+    ]
+  },
+  "393325": {
+    "name": "Captain Flip",
+    "addBestAt": [
+      "4"
+    ]
+  },
+  "400498": {
+    "name": "Light Speed: Arena",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "401636": {
+    "name": "Tacta",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "428664": {
+    "name": "Fantasy Realms: Greek Legends",
+    "addBestAt": [
+      "4"
+    ]
+  },
+  "431998": {
+    "name": "Point Galaxy",
+    "addBestAt": [
+      "4"
+    ]
+  },
+  "445045": {
+    "name": "Dice Pool Party",
+    "addBestAt": [
+      "3"
+    ]
+  },
+  "447243": {
+    "name": "Duel for Cardia",
+    "minPlayers": 2,
+    "maxPlayers": 2
+  },
+  "453526": {
+    "name": "Got Five!",
+    "addBestAt": [
+      "4"
+    ]
+  }
+}

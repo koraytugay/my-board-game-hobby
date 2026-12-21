@@ -1,0 +1,96 @@
+name: Market
+
+# Used copies and trades, once a day, as three independent jobs: one failing doesn't stop the others.
+#   Sellers: the BGG Market listings of the tracked sellers (and covers for the games they list)
+#   Traders: Canadian BGG users with your Want in Trade games up for trade (logs in to BGG)
+#   MeepleTracker: in-stock offers from stores we don't check ourselves
+on:
+  schedule:
+    - cron: "15 10 * * *"   # 5:15 AM Toronto
+  workflow_dispatch:
+    inputs:
+      only:
+        description: Run one source, or all
+        type: choice
+        options: [all, sellers, traders, meepletracker]
+        default: all
+  workflow_call:
+    inputs:
+      only:
+        type: string
+        default: all
+
+permissions:
+  contents: write
+
+jobs:
+  sellers:
+    if: ${{ !inputs.only || inputs.only == 'all' || inputs.only == 'sellers' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency: { group: market-sellers, cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - name: Fetch the listings
+        run: node pipeline/fetch-sellers.js
+      - name: Make covers for listed games
+        run: node pipeline/make-covers.js
+      - name: Commit
+        run: |
+          .github/scripts/commit-and-push.sh "chore: update seller listings ($(date -u +%F))" raw/sellers.json raw/seller-games.json raw/tracked-sellers.json public/covers
+      - name: Email the failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node pipeline/send-email.js --subject "Board games: Sellers failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+  traders:
+    if: ${{ !inputs.only || inputs.only == 'all' || inputs.only == 'traders' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    concurrency: { group: market-traders, cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - name: Find the traders
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+        run: node pipeline/fetch-fortrade.js
+      - name: Commit
+        run: |
+          .github/scripts/commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" raw/fortrade.json
+      - name: Email the failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node pipeline/send-email.js --subject "Board games: Traders failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+  meepletracker:
+    if: ${{ !inputs.only || inputs.only == 'all' || inputs.only == 'meepletracker' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    concurrency: { group: market-meepletracker, cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - name: Fetch the prices
+        run: node pipeline/fetch-meepletracker.js
+      - name: Commit
+        run: |
+          .github/scripts/commit-and-push.sh "chore: update meepletracker prices ($(date -u +%F))" raw/meepletracker.json
+      - name: Email the failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node pipeline/send-email.js --subject "Board games: MeepleTracker failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

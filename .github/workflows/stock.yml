@@ -1,0 +1,58 @@
+name: Stock
+
+# Store stock and prices for Want to Buy (and BGG Market listings for Want in Trade), 4 times a day.
+# Each run checks every store, then right away re-checks only what failed (a store checked fine in
+# the last hour is skipped). Like to Have and Thinking About get store prices from MeepleTracker only.
+# The commit message names the list: the Feed reads it to label the run.
+on:
+  schedule:
+    - cron: "40 4,10,16,22 * * *"
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stock
+  cancel-in-progress: false
+
+jobs:
+  stock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      FRESH_HOURS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Check the stores
+        run: node pipeline/check-availability.js
+
+      - name: Re-check what failed
+        run: |
+          sleep 30
+          node pipeline/check-availability.js
+
+      - name: Commit
+        run: |
+          .github/scripts/commit-and-push.sh "chore: update wanted game availability ($(date -u +%F))" raw/availability.json
+
+      - name: Keep the run log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stock-runlogs-${{ github.run_id }}
+          path: pipeline/runlogs/
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Email the failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node pipeline/send-email.js --subject "Board games: Stock check failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

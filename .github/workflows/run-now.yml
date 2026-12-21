@@ -1,0 +1,45 @@
+name: Run now
+
+# One button for any job: Actions → Run now → Run workflow, then pick the job.
+# The site is redeployed when it finishes (Deploy listens for this workflow).
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: What to run
+        type: choice
+        options:
+          - collection
+          - want-to-buy
+          - sellers
+          - traders
+          - meepletracker
+          - metadata
+          - digest
+
+permissions:
+  contents: write
+
+jobs:
+  collection:
+    if: inputs.job == 'collection'
+    uses: ./.github/workflows/collection.yml
+    secrets: inherit
+  stock:
+    if: inputs.job == 'want-to-buy'
+    uses: ./.github/workflows/stock.yml
+    secrets: inherit
+  market:
+    if: inputs.job == 'sellers' || inputs.job == 'traders' || inputs.job == 'meepletracker'
+    uses: ./.github/workflows/market.yml
+    with:
+      only: ${{ inputs.job }}
+    secrets: inherit
+  metadata:
+    if: inputs.job == 'metadata'
+    uses: ./.github/workflows/metadata.yml
+    secrets: inherit
+  digest:
+    if: inputs.job == 'digest'
+    uses: ./.github/workflows/digest.yml
+    secrets: inherit
