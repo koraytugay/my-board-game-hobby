@@ -78,15 +78,16 @@ Every filter is in the URL, so any view can be bookmarked.
 | Stock | 4× a day | Want to Buy at every store, then a re-check of only what failed |
 | Market | daily | sellers, traders and MeepleTracker as three separate jobs |
 | Metadata | weekly | recommendations, designers, best-at |
-| Deploy | after each of the above, and on push | tests, site data, the Feed, health alerts, publish to GitHub Pages |
-| Digest | daily, 8 AM Toronto | one email of the good news since the last one, new sellers tracked, and yesterday's plays |
+| Deploy | after each of the above, and on push | tests, site data, the Feed, the in-stock email, health alerts, publish to GitHub Pages |
+| Digest | daily, 8 AM Toronto | price drops, new traders, new sellers tracked, and yesterday's plays |
 | Run now | by hand | pick any job above |
 
 Each data job commits its files to `raw/` with a message the Feed recognises ("chore: update wanted
 game availability" and so on); the Feed is rebuilt from that history on every deploy.
 
-Emails: the daily digest, a failed job, and a source broken 3 checks in a row (and when it works
-again). No "success" emails.
+Emails: in stock and new used copies of games on your lists right after the run that found them
+(linked to the store or listing), the morning digest, a failed job, an expired BGG login, and a source
+broken 3 checks in a row (and when it works again). No "success" emails.
 
 ### Setting up the repo
 
