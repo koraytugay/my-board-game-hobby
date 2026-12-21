@@ -78,4 +78,4 @@ jobs:
           ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
           NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
         run: |
-          node pipeline/send-email.js --subject "Board games: Deploy failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          node pipeline/alert.js "Deploy" --failed

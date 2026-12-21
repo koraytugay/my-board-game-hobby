@@ -46,7 +46,7 @@ jobs:
           ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
           NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
         run: |
-          node pipeline/send-email.js --subject "Board games: Sellers failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          node pipeline/alert.js "Sellers" --failed
 
   traders:
     if: ${{ !inputs.only || inputs.only == 'all' || inputs.only == 'traders' }}
@@ -64,14 +64,16 @@ jobs:
       - name: Commit
         run: |
           .github/scripts/commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" raw/fortrade.json
-      - name: Email the failure
-        if: failure()
+      # Always: an expired BGG login doesn't fail this job (the first 50 traders per game are public),
+      # but it still needs an email.
+      - name: Email a failure or an expired login
+        if: always()
         env:
           ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
           ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
           NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
         run: |
-          node pipeline/send-email.js --subject "Board games: Traders failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          node pipeline/alert.js "Traders" ${{ job.status == 'failure' && '--failed' || '' }}
 
   meepletracker:
     if: ${{ !inputs.only || inputs.only == 'all' || inputs.only == 'meepletracker' }}
@@ -93,4 +95,4 @@ jobs:
           ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
           NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
         run: |
-          node pipeline/send-email.js --subject "Board games: MeepleTracker failed" --text "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          node pipeline/alert.js "MeepleTracker" --failed

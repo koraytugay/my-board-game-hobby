@@ -3,8 +3,7 @@ const path = require('path');
 const { data } = require('./lib/paths');
 const https = require('https');
 
-const BGG_USER = process.env.BGG_USER || 'koraytugay';
-const BGG_PASSWORD = process.env.BGG_PASSWORD || '';
+const { BGG_USER, bggCookie, bggRefused } = require('./lib/bgg-auth');
 const COLLECTION_FILE = data('collection.xml');
 const PLAYS_DIR = data('plays');
 
@@ -22,18 +21,11 @@ function sleep(ms) {
 
 function fetchXmlWithRetry(url, name, maxRetries = 15, delayMs = 20000) {
     return new Promise(async (resolve) => {
-        const headers = {
-            'Accept': 'application/xml',
-            'User-Agent': USER_AGENT
-        };
-
-        if (BGG_USER && BGG_PASSWORD) {
-            headers['Cookie'] = `bggusername=${BGG_USER}; bggpassword=${BGG_PASSWORD}`;
-        }
-
         console.log(`Starting fetch for ${name}...`);
 
         for (let attempt = 1; attempt <= maxRetries; attempt++) {
+            const headers = { 'Accept': 'application/xml', 'User-Agent': USER_AGENT };
+            if (bggCookie()) headers['Cookie'] = bggCookie();
             try {
                 const result = await new Promise((resAttempt) => {
                     const req = https.get(url, { headers, timeout: 30000 }, (res) => {
@@ -61,6 +53,10 @@ function fetchXmlWithRetry(url, name, maxRetries = 15, delayMs = 20000) {
                     }
                 } else if (result.statusCode === 202) {
                     console.log(`BGG is preparing ${name} (202). Sleeping ${delayMs / 1000}s... (Attempt ${attempt}/${maxRetries})`);
+                } else if (result.statusCode === 401) {
+                    // Not logged in: waiting won't help (lib/bgg-auth.js explains the token).
+                    bggRefused('the collection and plays');
+                    return resolve(null);
                 } else {
                     console.log(`Unexpected status ${result.statusCode} for ${name}.`);
                 }

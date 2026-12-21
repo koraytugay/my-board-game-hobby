@@ -95,5 +95,10 @@ again). No "success" emails.
 2. Settings → Pages → Source: **GitHub Actions**.
 3. Settings → Secrets and variables → Actions: `BGG_PASSWORD`, `ICLOUD_EMAIL`, `ICLOUD_APP_PASSWORD`,
    `NOTIFICATION_EMAIL` (the same as the old repo).
+
+   `BGG_PASSWORD` is **not** the BGG password: it is the value of the `bggpassword` cookie BGG sets when
+   you log in (browser developer tools → Application → Cookies → boardgamegeek.com). BGG refuses the
+   collection API without it. When it expires, Collection (and Traders) email "BGG login expired, update
+   BGG_PASSWORD" with these steps.
 4. Actions → Deploy → Run workflow, for the first publish.
 5. Turn off the old repo's workflows, so the stores aren't checked twice.
