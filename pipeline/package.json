@@ -4,7 +4,7 @@
   "description": "Fetches the site's data into ../raw: BGG collection and plays, store stock, MeepleTracker, sellers, traders.",
   "type": "commonjs",
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test \"test/*.test.js\""
   },
   "dependencies": {
     "nodemailer": "^9.0.5",

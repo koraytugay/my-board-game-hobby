@@ -8,7 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
-    "test": "node --test test/",
+    "test": "node --test \"test/*.test.ts\"",
     "test:pipeline": "npm test --prefix pipeline",
     "data": "node scripts/build-data.ts",
     "feed": "node scripts/build-feed.ts",
