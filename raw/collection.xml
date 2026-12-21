@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><items totalitems="483"><item objecttype="thing" objectid="423517" subtype="boardgame" collid="148161790">
+<?xml version="1.0" encoding="utf-8"?><items totalitems="482"><item objecttype="thing" objectid="423517" subtype="boardgame" collid="148161790">
 	<name sortindex="1">3 Chapters</name>
 		<yearpublished>2024</yearpublished>			<image>https://cf.geekdo-images.com/es3F2drfUOIVnqsTds3BDQ__original/img/aagzL4ORPemw2xi3FL4575gKYhA=/0x0/filters:format(png)/pic8940639.png</image>
 		<thumbnail>https://cf.geekdo-images.com/es3F2drfUOIVnqsTds3BDQ__small/img/bCpN5Ool_-QFKQbPlAfmIfFUdRI=/fit-in/200x150/filters:strip_icc()/pic8940639.png</thumbnail>
@@ -587,6 +587,30 @@
 																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="316" bayesaverage="6.70659" />
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="1" wishlistpriority="5" preordered="0" lastmodified="2026-08-21 08:58:47" />
+	<numplays>0</numplays>							</item>
+<item objecttype="thing" objectid="373547" subtype="boardgame" collid="152293045">
+	<name sortindex="1">Destinies: Adversity Module</name>
+		<yearpublished>2023</yearpublished>			<image>https://cf.geekdo-images.com/YwXbNMQzDYT86SfCx_hkQQ__original/img/OOTLbCWftr8dU6i1pgMMNDb-Tac=/0x0/filters:format(jpeg)/pic7150038.jpg</image>
+		<thumbnail>https://cf.geekdo-images.com/YwXbNMQzDYT86SfCx_hkQQ__small/img/Qpe-CF-ZL3NJJnSfE0xD2yfdHy0=/fit-in/200x150/filters:strip_icc()/pic7150038.jpg</thumbnail>
+		<stats 																																																																																					numowned="1763" >
+				<rating value="N/A">			<usersrated value="110" />			<average value="7.25727" />
+			<bayesaverage value="5.56545" />			<stddev value="1.84541" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.56545" />
+											</ranks>		</rating>
+			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="1" wishlistpriority="5" preordered="0" lastmodified="2026-12-21 11:33:56" />
+	<numplays>0</numplays>							</item>
+<item objecttype="thing" objectid="373548" subtype="boardgame" collid="152293042">
+	<name sortindex="1">Destinies: Character Traits Module</name>
+		<yearpublished>2023</yearpublished>			<image>https://cf.geekdo-images.com/m__6WmAH8EtSQjbUD8VboA__original/img/fQgx7yubilWyOOlXyRaCGX44wIs=/0x0/filters:format(jpeg)/pic7155761.jpg</image>
+		<thumbnail>https://cf.geekdo-images.com/m__6WmAH8EtSQjbUD8VboA__small/img/J8aqPKzhniuoDPhlxOX6GT7FiUE=/fit-in/200x150/filters:strip_icc()/pic7155761.jpg</thumbnail>
+		<stats 																																																																																					numowned="1816" >
+				<rating value="N/A">			<usersrated value="122" />			<average value="7.87459" />
+			<bayesaverage value="5.60492" />			<stddev value="1.3172" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.60492" />
+											</ranks>		</rating>
+			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="1" wishlistpriority="5" preordered="0" lastmodified="2026-12-21 11:34:13" />
 	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="475339" subtype="boardgame" collid="151268328">
 	<name sortindex="1">Dice Tea</name>
@@ -3400,30 +3424,6 @@
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-24 17:13:59" />
 	<numplays>0</numplays>							</item>
-<item objecttype="thing" objectid="373547" subtype="boardgame" collid="152293045">
-	<name sortindex="1">Destinies: Adversity Module</name>
-		<yearpublished>2023</yearpublished>			<image>https://cf.geekdo-images.com/YwXbNMQzDYT86SfCx_hkQQ__original/img/OOTLbCWftr8dU6i1pgMMNDb-Tac=/0x0/filters:format(jpeg)/pic7150038.jpg</image>
-		<thumbnail>https://cf.geekdo-images.com/YwXbNMQzDYT86SfCx_hkQQ__small/img/Qpe-CF-ZL3NJJnSfE0xD2yfdHy0=/fit-in/200x150/filters:strip_icc()/pic7150038.jpg</thumbnail>
-		<stats 																																																																																					numowned="1763" >
-				<rating value="N/A">			<usersrated value="110" />			<average value="7.25727" />
-			<bayesaverage value="5.56545" />			<stddev value="1.84541" />
-			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.56545" />
-											</ranks>		</rating>
-			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-12-05 17:50:24" />
-	<numplays>0</numplays>							</item>
-<item objecttype="thing" objectid="373548" subtype="boardgame" collid="152293042">
-	<name sortindex="1">Destinies: Character Traits Module</name>
-		<yearpublished>2023</yearpublished>			<image>https://cf.geekdo-images.com/m__6WmAH8EtSQjbUD8VboA__original/img/fQgx7yubilWyOOlXyRaCGX44wIs=/0x0/filters:format(jpeg)/pic7155761.jpg</image>
-		<thumbnail>https://cf.geekdo-images.com/m__6WmAH8EtSQjbUD8VboA__small/img/J8aqPKzhniuoDPhlxOX6GT7FiUE=/fit-in/200x150/filters:strip_icc()/pic7155761.jpg</thumbnail>
-		<stats 																																																																																					numowned="1816" >
-				<rating value="N/A">			<usersrated value="122" />			<average value="7.87459" />
-			<bayesaverage value="5.60492" />			<stddev value="1.3172" />
-			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.60492" />
-											</ranks>		</rating>
-			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-12-05 17:50:28" />
-	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="303837" subtype="boardgame" collid="152293026">
 	<name sortindex="1">Destinies: Myth &amp; Folklore</name>
 		<yearpublished>2021</yearpublished>			<image>https://cf.geekdo-images.com/r0YNb_QoWq2HNymkCVx6Cw__original/img/3o-LaNjsOcGdqiqa19sBeYNE1do=/0x0/filters:format(jpeg)/pic6184344.jpg</image>
@@ -4321,18 +4321,6 @@ Sorry if this sounds harsh. You may end up loving it, I just didn&#039;t enjoy i
 																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="2994" bayesaverage="5.54418" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-10-25 10:23:18" />
-	<numplays>0</numplays>							</item>
-<item objecttype="thing" objectid="202723" subtype="boardgame" collid="148757811">
-	<name sortindex="5">The Bogey</name>
-		<yearpublished>2016</yearpublished>			<image>https://cf.geekdo-images.com/PWDp_IwqtURfw0gitSRtCg__original/img/sndjEy_h6djlR0ss8tLBLPaKsWU=/0x0/filters:format(jpeg)/pic3070709.jpg</image>
-		<thumbnail>https://cf.geekdo-images.com/PWDp_IwqtURfw0gitSRtCg__small/img/KAdcmZQqrzYjc4SBeDovxFgU_Wk=/fit-in/200x150/filters:strip_icc()/pic3070709.jpg</thumbnail>
-		<stats minplayers="1"																	maxplayers="1"																	minplaytime="5"																	maxplaytime="10"																	playingtime="10"																	numowned="117" >
-				<rating value="N/A">			<usersrated value="115" />			<average value="6.60348" />
-			<bayesaverage value="5.54423" />			<stddev value="1.34001" />
-			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="14498" bayesaverage="5.54423" />
-											</ranks>		</rating>
-			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="1" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-21 17:16:06" />
 	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="112373" subtype="boardgame" collid="137662200">
 	<name sortindex="1">BraveRats</name>
