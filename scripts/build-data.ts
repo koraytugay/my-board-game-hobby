@@ -11,6 +11,7 @@
 //
 // state/offer-history.json remembers when each offer was first seen and its last price, so the
 // site can show what is new and what got cheaper.
+import { spawnSync } from 'node:child_process';
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -362,7 +363,14 @@ function applyHistory(offers: Offer[]) {
 
 function buildHealth(): SourceHealth[] {
     const health: SourceHealth[] = [];
-    const collectionTime = statSync(join(RAW, 'collection.xml')).mtime.toISOString();
+    // When the collection was last fetched: its last commit (a checkout makes every file new), or the
+    // file's own time outside git or when it has changes not committed yet.
+    const file = join(RAW, 'collection.xml');
+    const committed = spawnSync('git', ['-C', ROOT, 'log', '-1', '--format=%cI', '--', 'raw/collection.xml'], { encoding: 'utf8' });
+    const dirty = spawnSync('git', ['-C', ROOT, 'status', '--porcelain', '--', 'raw/collection.xml'], { encoding: 'utf8' }).stdout.trim();
+    const collectionTime = committed.status === 0 && committed.stdout.trim() && !dirty
+        ? new Date(committed.stdout.trim()).toISOString()
+        : statSync(file).mtime.toISOString();
     health.push({ name: 'BGG collection & plays', checked: collectionTime, ok: true, note: '' });
 
     const merged: Record<string, { checked: string | null; ok: number; failed: number }> = {};

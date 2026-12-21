@@ -92,9 +92,9 @@ function App() {
                         ))}
                     </nav>
                     {data && (
-                        <a class="sync" href={href('feed')} title={failing.map(f => `${f.name}: ${f.note || 'failed'}`).join('\n')}>
+                        <a class="sync" href={href('feed')} title={[`Stock checked ${ago(checked)}`, ...failing.map(f => `${f.name}: ${f.note || 'failed'}`)].join('\n')}>
                             <span class={`dot${failing.length ? ' dot--warn' : ''}`} />
-                            Stock checked {ago(checked)} · {failing.length ? `${failing.length} source${failing.length > 1 ? 's' : ''} failing` : 'all sources OK'}
+                            {failing.length ? `${failing.length} failing` : 'All OK'}
                         </a>
                     )}
                 </div>
