@@ -1,7 +1,7 @@
 {
   "user": "koraytugay",
   "country": "CA",
-  "updated": "2026-12-22T18:15:40.334Z",
+  "updated": "2026-12-22T19:03:38.889Z",
   "listings": [
     {
       "gameId": "440022",
@@ -208,7 +208,7 @@
         "buy": 650,
         "trade": 287
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "Blisscraft",
@@ -235,9 +235,323 @@
           "city": "",
           "state": "Ontario",
           "lists": [
+            "buy",
             "trade"
           ],
           "updated": "2026-06-03 12:33:08",
+          "comment": ""
+        },
+        {
+          "username": "Bryle",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-01-27 05:40:13",
+          "comment": ""
+        },
+        {
+          "username": "CaptCrumpet",
+          "city": "Pickering",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-11-07 13:06:05",
+          "comment": ""
+        },
+        {
+          "username": "Taylorgg12",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-08-19 10:17:54",
+          "comment": ""
+        },
+        {
+          "username": "FortDave",
+          "city": "Duncan",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-05-22 05:04:10",
+          "comment": ""
+        },
+        {
+          "username": "Z3nko_Kitsune",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-02-20 15:19:36",
+          "comment": ""
+        },
+        {
+          "username": "refusetoshine",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-01-27 15:36:43",
+          "comment": ""
+        },
+        {
+          "username": "ifiwasadog",
+          "city": "Montreal",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-12-01 08:36:24",
+          "comment": ""
+        },
+        {
+          "username": "Fielro",
+          "city": "Montréal",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-10-27 16:16:08",
+          "comment": ""
+        },
+        {
+          "username": "ELKRAZ",
+          "city": "Gatineau",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-05-19 20:16:40",
+          "comment": ""
+        },
+        {
+          "username": "halohogg",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-12-04 11:47:23",
+          "comment": ""
+        },
+        {
+          "username": "Flaow31",
+          "city": "Montréal",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-11-23 12:07:12",
+          "comment": ""
+        },
+        {
+          "username": "Jwjhillier",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-11-06 16:38:26",
+          "comment": ""
+        },
+        {
+          "username": "ajaster",
+          "city": "Aldergrove",
+          "state": "BC",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-08-14 03:55:10",
+          "comment": ""
+        },
+        {
+          "username": "Mirvelt",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-01-02 11:25:08",
+          "comment": ""
+        },
+        {
+          "username": "yeungfun",
+          "city": "伦敦",
+          "state": "安大略省",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-12-26 23:58:28",
+          "comment": ""
+        },
+        {
+          "username": "ConnorDela",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-11-02 23:37:10",
+          "comment": ""
+        },
+        {
+          "username": "chaosensues",
+          "city": "Markham",
+          "state": "Ontario",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2022-08-01 22:51:31",
+          "comment": ""
+        },
+        {
+          "username": "NightwalkerMTL",
+          "city": "",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-08-01 11:11:38",
+          "comment": ""
+        },
+        {
+          "username": "adamthemute",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-03-10 18:13:37",
+          "comment": ""
+        },
+        {
+          "username": "Hdadrah234",
+          "city": "Calgary",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-01-20 16:14:31",
+          "comment": ""
+        },
+        {
+          "username": "ntwiebe",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-05-23 14:05:24",
+          "comment": ""
+        },
+        {
+          "username": "EJFindlay11",
+          "city": "Burlington",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2020-12-28 18:58:46",
+          "comment": ""
+        },
+        {
+          "username": "Jp1326",
+          "city": "Drummondville",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2020-10-01 20:39:23",
+          "comment": ""
+        },
+        {
+          "username": "mgosselin85",
+          "city": "Quebec",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2020-01-16 11:58:50",
+          "comment": "** Sans dépendance de la langue / Imaginaire"
+        },
+        {
+          "username": "Xist",
+          "city": "Vancouver",
+          "state": "BC",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2019-12-21 01:17:24",
+          "comment": ""
+        },
+        {
+          "username": "fserb",
+          "city": "Montreal",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2019-12-16 09:20:42",
+          "comment": ""
+        },
+        {
+          "username": "TheFrankton",
+          "city": "Sherbrooke",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2018-06-05 19:35:02",
+          "comment": ""
+        },
+        {
+          "username": "v4r0n1k3",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2018-02-21 10:40:04",
+          "comment": ""
+        },
+        {
+          "username": "ElyseJeux",
+          "city": "Quebec",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2017-05-08 23:53:23",
+          "comment": ""
+        },
+        {
+          "username": "zbarnaclez",
+          "city": "Victoria",
+          "state": "BC",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2017-04-18 16:19:08",
+          "comment": ""
+        },
+        {
+          "username": "sizzling_roller",
+          "city": "",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "0000-00-00 00:00:00",
           "comment": ""
         },
         {
@@ -259,16 +573,146 @@
           ],
           "updated": "2025-09-18 11:31:45",
           "comment": ""
+        },
+        {
+          "username": "briansaccount",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2021-12-20 07:36:12",
+          "comment": ""
+        },
+        {
+          "username": "pezzicle",
+          "city": "Toronto",
+          "state": "",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2021-10-20 09:37:46",
+          "comment": ""
+        },
+        {
+          "username": "Overexposed",
+          "city": "Sooke",
+          "state": "BC",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2021-10-06 14:36:10",
+          "comment": "2 player Knizia, same as Battle Line."
+        },
+        {
+          "username": "PartyMummy",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2018-09-03 12:40:25",
+          "comment": ""
+        },
+        {
+          "username": "Bitterblue",
+          "city": "Saskatoon",
+          "state": "BC",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2017-05-11 03:28:43",
+          "comment": ""
+        },
+        {
+          "username": "AlainJ",
+          "city": "",
+          "state": "",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2017-02-16 23:43:29",
+          "comment": ""
+        },
+        {
+          "username": "kotonado",
+          "city": "",
+          "state": "",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2017-02-12 21:54:06",
+          "comment": ""
+        },
+        {
+          "username": "knighted",
+          "city": "Toronto (Newmarket)",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2015-03-02 20:03:52",
+          "comment": "Don't really need this with battleline, though I appreciate the artwork."
+        },
+        {
+          "username": "joncormier",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2014-09-18 09:25:24",
+          "comment": "I think I'd like this over Battle Line (yes I know they're the same game).  This theme just looks more fun."
+        },
+        {
+          "username": "RobertaTaylor",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2013-09-30 12:29:21",
+          "comment": ""
+        },
+        {
+          "username": "shikosaki",
+          "city": "Victoria",
+          "state": "British Columbia",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2012-07-22 16:26:37",
+          "comment": ""
+        },
+        {
+          "username": "adal",
+          "city": "Montreal",
+          "state": "",
+          "lists": [
+            "trade"
+          ],
+          "updated": "0000-00-00 00:00:00",
+          "comment": ""
+        },
+        {
+          "username": "iberci",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "0000-00-00 00:00:00",
+          "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:14:11.004Z"
+      "checked": "2026-12-22T19:00:27.011Z"
     },
     "17053": {
       "total": {
         "buy": 138,
         "trade": 48
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "Ryan_Paton",
@@ -292,6 +736,46 @@
           "comment": ""
         },
         {
+          "username": "Chachamandu",
+          "city": "Montreal",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-07-12 16:44:09",
+          "comment": ""
+        },
+        {
+          "username": "Fourbits",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-07-15 03:58:09",
+          "comment": ""
+        },
+        {
+          "username": "Taylorgg12",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2020-01-01 17:13:47",
+          "comment": ""
+        },
+        {
+          "username": "vangamer1578",
+          "city": "Burnaby",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2019-02-06 12:49:36",
+          "comment": ""
+        },
+        {
           "username": "Logandee",
           "city": "Eastern Passage",
           "state": "NS",
@@ -312,14 +796,14 @@
           "comment": "for kids"
         }
       ],
-      "checked": "2026-12-22T18:14:23.950Z"
+      "checked": "2026-12-22T19:00:45.250Z"
     },
     "103649": {
       "total": {
         "buy": 74,
         "trade": 71
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "MiZuMoon",
@@ -363,6 +847,17 @@
           "comment": ""
         },
         {
+          "username": "neoshmengi",
+          "city": "Lethbridge",
+          "state": "Montana",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2014-06-03 23:55:29",
+          "comment": "German"
+        },
+        {
           "username": "briansaccount",
           "city": "Hamilton",
           "state": "Ontario",
@@ -391,16 +886,26 @@
           ],
           "updated": "2020-06-23 18:09:31",
           "comment": ""
+        },
+        {
+          "username": "rotondan",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2013-05-15 14:12:02",
+          "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:15:05.977Z"
+      "checked": "2026-12-22T19:01:43.255Z"
     },
     "125921": {
       "total": {
         "buy": 157,
         "trade": 51
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "MiZuMoon",
@@ -423,6 +928,56 @@
           "comment": ""
         },
         {
+          "username": "Fuzzymonster",
+          "city": "Calgary",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-12-06 16:33:09",
+          "comment": ""
+        },
+        {
+          "username": "thunderDan9",
+          "city": "Victoria",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-02-16 14:23:34",
+          "comment": ""
+        },
+        {
+          "username": "Octopusmountain",
+          "city": "",
+          "state": "BC",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2019-07-09 12:18:04",
+          "comment": ""
+        },
+        {
+          "username": "kzizzlez",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2018-03-02 17:09:16",
+          "comment": ""
+        },
+        {
+          "username": "Admiral_brad",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2016-01-06 12:19:51",
+          "comment": ""
+        },
+        {
           "username": "baltamouf",
           "city": "Gatineau",
           "state": "QC",
@@ -433,14 +988,14 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:11:06.564Z"
+      "checked": "2026-12-22T18:50:56.653Z"
     },
     "191925": {
       "total": {
         "buy": 254,
         "trade": 60
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "MiZuMoon",
@@ -450,6 +1005,86 @@
             "buy"
           ],
           "updated": "2026-05-10 10:37:10",
+          "comment": ""
+        },
+        {
+          "username": "FortDave",
+          "city": "Duncan",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-10-07 02:48:50",
+          "comment": ""
+        },
+        {
+          "username": "suviey1997c",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-09-08 00:57:15",
+          "comment": ""
+        },
+        {
+          "username": "CharlieDeSloth",
+          "city": "Montreal",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-09-16 21:28:04",
+          "comment": ""
+        },
+        {
+          "username": "vangamer1578",
+          "city": "Burnaby",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-02-19 14:01:29",
+          "comment": ""
+        },
+        {
+          "username": "jbrisson53",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-12-03 21:38:19",
+          "comment": ""
+        },
+        {
+          "username": "Sylbre",
+          "city": "Beaumont",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-07-04 20:51:19",
+          "comment": ""
+        },
+        {
+          "username": "OrangeCoco",
+          "city": "Granby",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-01-02 10:20:45",
+          "comment": ""
+        },
+        {
+          "username": "pagostinho",
+          "city": "Winnipeg",
+          "state": "Manitoba",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-05-19 23:53:55",
           "comment": ""
         },
         {
@@ -463,14 +1098,14 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:10:48.787Z"
+      "checked": "2026-12-22T18:50:29.216Z"
     },
     "195314": {
       "total": {
         "buy": 405,
         "trade": 173
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "ljcolasanto",
@@ -503,6 +1138,241 @@
           "comment": ""
         },
         {
+          "username": "MiZuMoon",
+          "city": "Halifax",
+          "state": "Nova Scotia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-08-09 11:20:12",
+          "comment": "Have to look more into how to play it, watch come YouTube vids, see if it is actually relaxing, might help with my anxiety."
+        },
+        {
+          "username": "harruku",
+          "city": "St. John's",
+          "state": "Newfoundland and Labrador",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-10-12 13:33:45",
+          "comment": "1-4 player"
+        },
+        {
+          "username": "Taylorgg12",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-09-23 03:19:36",
+          "comment": ""
+        },
+        {
+          "username": "CharlieDeSloth",
+          "city": "Montreal",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-09-16 21:28:17",
+          "comment": ""
+        },
+        {
+          "username": "Springwood",
+          "city": "Arden",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-02-07 06:11:56",
+          "comment": ""
+        },
+        {
+          "username": "Osama308",
+          "city": "Calgary",
+          "state": "Alberta",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2023-06-06 09:32:21",
+          "comment": ""
+        },
+        {
+          "username": "nkhorasi",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2023-04-17 20:06:29",
+          "comment": ""
+        },
+        {
+          "username": "alsonot",
+          "city": "Waterdown",
+          "state": "Ontario",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2022-06-09 19:17:31",
+          "comment": ""
+        },
+        {
+          "username": "Mikedx01",
+          "city": "Montreal",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-01-10 09:35:42",
+          "comment": ""
+        },
+        {
+          "username": "Wolimorb",
+          "city": "White Rock",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-10-10 23:14:06",
+          "comment": ""
+        },
+        {
+          "username": "fosterthemeeple",
+          "city": "",
+          "state": "Nova Scotia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-07-20 06:27:59",
+          "comment": ""
+        },
+        {
+          "username": "CMB87",
+          "city": "Windsor",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-05-22 23:05:06",
+          "comment": ""
+        },
+        {
+          "username": "LacePendragon",
+          "city": "Kingston",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-01-19 04:28:28",
+          "comment": ""
+        },
+        {
+          "username": "Peiiep",
+          "city": "St. John's",
+          "state": "Newfoundland and Labrador",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2020-12-29 00:05:42",
+          "comment": "Age 8+(6+) Culinary Herbs"
+        },
+        {
+          "username": "docemama",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2020-04-12 15:09:07",
+          "comment": ""
+        },
+        {
+          "username": "caelet",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2020-01-21 14:37:10",
+          "comment": ""
+        },
+        {
+          "username": "pininforthefjords",
+          "city": "Halifax",
+          "state": "Nova Scotia",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2019-03-09 09:54:01",
+          "comment": ""
+        },
+        {
+          "username": "Ahuge",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2018-12-06 22:58:36",
+          "comment": ""
+        },
+        {
+          "username": "jhsloan",
+          "city": "Maple Ridge",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2018-12-06 18:53:04",
+          "comment": ""
+        },
+        {
+          "username": "jhounsome",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2018-03-30 18:52:59",
+          "comment": ""
+        },
+        {
+          "username": "_Drakkar_",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2017-12-27 21:31:09",
+          "comment": ""
+        },
+        {
+          "username": "OliveFrog",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2017-03-24 14:03:21",
+          "comment": ""
+        },
+        {
+          "username": "chaosensues",
+          "city": "Markham",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2017-03-12 23:07:29",
+          "comment": ""
+        },
+        {
           "username": "mancora",
           "city": "Chilliwack",
           "state": "British Columbia",
@@ -513,24 +1383,74 @@
           "comment": ""
         },
         {
-          "username": "Osama308",
-          "city": "Calgary",
-          "state": "Alberta",
+          "username": "stratysphere",
+          "city": "Burnaby",
+          "state": "British Columbia",
           "lists": [
             "trade"
           ],
-          "updated": "2023-06-06 09:32:21",
+          "updated": "2021-05-28 19:47:10",
+          "comment": ""
+        },
+        {
+          "username": "CegVanDyke",
+          "city": "Tiohtià:ke",
+          "state": "Québec",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2020-10-18 15:42:49",
+          "comment": "Intérêt 5/10: Petit jeux simple, zen et intéressante. Illustration 10/10, peut-être trop simple, mais bien comme filler et calme solo."
+        },
+        {
+          "username": "michaelglamoureux",
+          "city": "Halifax",
+          "state": "Nova Scotia",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2020-05-09 21:09:16",
+          "comment": ""
+        },
+        {
+          "username": "Thingvellir",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2019-03-14 03:03:44",
+          "comment": ""
+        },
+        {
+          "username": "graciebirdy",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2018-10-22 15:08:29",
+          "comment": ""
+        },
+        {
+          "username": "woocash",
+          "city": "Montreal",
+          "state": "Quebec",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2017-11-03 23:59:24",
           "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:12:07.223Z"
+      "checked": "2026-12-22T18:54:12.948Z"
     },
     "219430": {
       "total": {
         "buy": 53,
         "trade": 22
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "PiplessDie",
@@ -565,14 +1485,14 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:12:54.789Z"
+      "checked": "2026-12-22T18:55:24.024Z"
     },
     "226605": {
       "total": {
         "buy": 496,
         "trade": 87
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "Rapunz3lRage",
@@ -592,6 +1512,198 @@
             "buy"
           ],
           "updated": "2026-09-02 11:33:55",
+          "comment": ""
+        },
+        {
+          "username": "B00Jay",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-04-07 13:17:11",
+          "comment": ""
+        },
+        {
+          "username": "maagspoeler",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-03-01 23:53:07",
+          "comment": ""
+        },
+        {
+          "username": "DeXidious",
+          "city": "Greater Sudbury",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-11-30 21:13:07",
+          "comment": ""
+        },
+        {
+          "username": "ZaxF",
+          "city": "",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-11-24 05:24:27",
+          "comment": ""
+        },
+        {
+          "username": "Purp_Boi1234",
+          "city": "Beloeil",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-11-02 21:20:33",
+          "comment": ""
+        },
+        {
+          "username": "Taylorgg12",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-08-14 22:50:39",
+          "comment": ""
+        },
+        {
+          "username": "RMstorm",
+          "city": "Oshawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-01-03 09:13:42",
+          "comment": ""
+        },
+        {
+          "username": "MattAspire",
+          "city": "Lethbridge",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-08-02 21:12:37",
+          "comment": ""
+        },
+        {
+          "username": "DakkonBlack",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-03-16 21:23:11",
+          "comment": ""
+        },
+        {
+          "username": "jasminechristiansen",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-02-17 16:09:43",
+          "comment": ""
+        },
+        {
+          "username": "MiZuMoon",
+          "city": "Halifax",
+          "state": "Nova Scotia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-01-23 19:52:51",
+          "comment": ""
+        },
+        {
+          "username": "emilyeansor",
+          "city": "Windsor",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-01-15 02:56:08",
+          "comment": ""
+        },
+        {
+          "username": "AllThePieces",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-12-27 21:38:01",
+          "comment": ""
+        },
+        {
+          "username": "CaptnFranky",
+          "city": "Repentigny",
+          "state": "Quebec",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2023-12-08 05:22:52",
+          "comment": ""
+        },
+        {
+          "username": "athenamcxx",
+          "city": "Burnaby",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-03-21 13:20:17",
+          "comment": ""
+        },
+        {
+          "username": "DizzyFire",
+          "city": "Whitehorse",
+          "state": "Yukon",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-02-17 19:59:50",
+          "comment": ""
+        },
+        {
+          "username": "babydragoon",
+          "city": "Montréal",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-10-03 11:59:10",
+          "comment": ""
+        },
+        {
+          "username": "gabe73",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2019-02-09 15:15:12",
+          "comment": ""
+        },
+        {
+          "username": "MizuRyuu",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2019-01-13 00:59:39",
           "comment": ""
         },
         {
@@ -615,16 +1727,6 @@
           "comment": ""
         },
         {
-          "username": "CaptnFranky",
-          "city": "Repentigny",
-          "state": "Quebec",
-          "lists": [
-            "trade"
-          ],
-          "updated": "2023-12-08 05:22:52",
-          "comment": ""
-        },
-        {
           "username": "Garo1",
           "city": "Toronto",
           "state": "Ontario",
@@ -633,16 +1735,46 @@
           ],
           "updated": "2023-10-05 01:38:21",
           "comment": ""
+        },
+        {
+          "username": "krangor_",
+          "city": "Montreal",
+          "state": "Quebec",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2021-10-02 10:32:37",
+          "comment": ""
+        },
+        {
+          "username": "Vive_le_Quebec_libre",
+          "city": "Montréal",
+          "state": "Quebec",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2020-12-27 08:06:06",
+          "comment": ""
+        },
+        {
+          "username": "Chronos08",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2019-11-28 20:20:36",
+          "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:11:49.414Z"
+      "checked": "2026-12-22T18:53:12.448Z"
     },
     "251412": {
       "total": {
         "buy": 351,
         "trade": 171
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "g6grim",
@@ -665,13 +1797,225 @@
           "comment": ""
         },
         {
+          "username": "Mikaak",
+          "city": "Burnaby",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-04-06 03:17:25",
+          "comment": ""
+        },
+        {
+          "username": "Mckinnpa",
+          "city": "Peterborough",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-01-02 18:47:47",
+          "comment": ""
+        },
+        {
           "username": "Goluffy",
           "city": "",
           "state": "Quebec",
           "lists": [
+            "buy",
             "trade"
           ],
           "updated": "2024-12-03 14:20:47",
+          "comment": ""
+        },
+        {
+          "username": "Chachamandu",
+          "city": "Montreal",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-07-06 12:21:25",
+          "comment": ""
+        },
+        {
+          "username": "nmaycher",
+          "city": "Calgary",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-08-15 21:30:14",
+          "comment": ""
+        },
+        {
+          "username": "sweetgoose",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-03-22 21:56:40",
+          "comment": ""
+        },
+        {
+          "username": "Lady_Licorne",
+          "city": "Montréal",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-02-14 11:30:49",
+          "comment": ""
+        },
+        {
+          "username": "lmenard30",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-01-07 19:08:04",
+          "comment": ""
+        },
+        {
+          "username": "acondus",
+          "city": "Miramichi",
+          "state": "New Brunswick",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-05-29 17:34:49",
+          "comment": ""
+        },
+        {
+          "username": "Pargiter",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-04-21 03:02:27",
+          "comment": ""
+        },
+        {
+          "username": "Badbri",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-03-27 10:19:08",
+          "comment": ""
+        },
+        {
+          "username": "adamthemute",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-03-13 18:51:14",
+          "comment": ""
+        },
+        {
+          "username": "pcpro",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-01-18 20:54:09",
+          "comment": ""
+        },
+        {
+          "username": "Eleruche",
+          "city": "Montréal",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-01-05 20:48:36",
+          "comment": ""
+        },
+        {
+          "username": "koalaqueen",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-09-05 12:47:23",
+          "comment": ""
+        },
+        {
+          "username": "aweaponofchoice",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2021-01-12 20:10:58",
+          "comment": "Decide between the 2 editions.  More Players vs better quality"
+        },
+        {
+          "username": "FatMike",
+          "city": "Calgary",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2019-11-07 21:49:57",
+          "comment": ""
+        },
+        {
+          "username": "MizuRyuu",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2019-10-03 23:49:18",
+          "comment": ""
+        },
+        {
+          "username": "docemama",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2019-08-23 17:40:49",
+          "comment": ""
+        },
+        {
+          "username": "NFLepage",
+          "city": "Saskatoon",
+          "state": "Saskatchewan",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2019-04-16 12:23:53",
+          "comment": ""
+        },
+        {
+          "username": "farbovwest",
+          "city": "oak bay",
+          "state": "bc",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2019-03-11 14:56:56",
+          "comment": ""
+        },
+        {
+          "username": "Zixtis",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2019-01-02 05:17:28",
           "comment": ""
         },
         {
@@ -703,16 +2047,76 @@
           ],
           "updated": "2024-01-12 18:45:15",
           "comment": ""
+        },
+        {
+          "username": "Garo1",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2022-07-19 13:43:34",
+          "comment": ""
+        },
+        {
+          "username": "catssie",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2022-04-05 00:05:13",
+          "comment": ""
+        },
+        {
+          "username": "qidbui",
+          "city": "",
+          "state": "",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2022-01-17 09:25:13",
+          "comment": ""
+        },
+        {
+          "username": "rotondan",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2021-10-11 23:50:42",
+          "comment": ""
+        },
+        {
+          "username": "tropical",
+          "city": "Toronto",
+          "state": "On",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2019-10-17 14:33:15",
+          "comment": ""
+        },
+        {
+          "username": "johncraven",
+          "city": "Granby",
+          "state": "Quebec",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2019-08-03 09:16:12",
+          "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:13:28.666Z"
+      "checked": "2026-12-22T18:56:39.403Z"
     },
     "260180": {
       "total": {
         "buy": 963,
         "trade": 334
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "Bournemaus",
@@ -735,13 +2139,13 @@
           "comment": ""
         },
         {
-          "username": "kyrastormfury",
-          "city": "",
-          "state": "",
+          "username": "Katbennett",
+          "city": "Nanaimo",
+          "state": "British Columbia",
           "lists": [
-            "trade"
+            "buy"
           ],
-          "updated": "2026-08-08 11:30:16",
+          "updated": "2026-03-29 01:46:38",
           "comment": ""
         },
         {
@@ -749,9 +2153,447 @@
           "city": "Québec",
           "state": "Québec",
           "lists": [
+            "buy",
             "trade"
           ],
           "updated": "2026-01-23 08:45:03",
+          "comment": ""
+        },
+        {
+          "username": "BobbieS13",
+          "city": "Oshawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-01-20 12:53:18",
+          "comment": ""
+        },
+        {
+          "username": "TimGj",
+          "city": "Coquitlam",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-12-21 20:41:34",
+          "comment": ""
+        },
+        {
+          "username": "MiZuMoon",
+          "city": "Halifax",
+          "state": "Nova Scotia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-08-30 18:01:10",
+          "comment": ""
+        },
+        {
+          "username": "Vemiline",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-06-15 18:41:07",
+          "comment": ""
+        },
+        {
+          "username": "jimboulay",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-04-26 14:05:13",
+          "comment": ""
+        },
+        {
+          "username": "fortheloveofdice",
+          "city": "Toronto",
+          "state": "ON",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2025-01-15 19:39:43",
+          "comment": ""
+        },
+        {
+          "username": "Data_Reaper",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-12-26 15:54:26",
+          "comment": ""
+        },
+        {
+          "username": "andrew_tjz",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-12-18 03:11:55",
+          "comment": ""
+        },
+        {
+          "username": "Goguen1",
+          "city": "Moncton",
+          "state": "New Brunswick",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-11-23 14:52:40",
+          "comment": ""
+        },
+        {
+          "username": "EmptyMist",
+          "city": "Victoria",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-11-03 23:46:47",
+          "comment": ""
+        },
+        {
+          "username": "Genuinenard",
+          "city": "Surrey",
+          "state": "British Columbia",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2024-11-02 14:05:51",
+          "comment": ""
+        },
+        {
+          "username": "HiDrew",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-10-13 23:09:10",
+          "comment": ""
+        },
+        {
+          "username": "fserb",
+          "city": "Montreal",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-07-08 13:35:09",
+          "comment": ""
+        },
+        {
+          "username": "zuzusdad",
+          "city": "BOBCAYGEON",
+          "state": "ONTARIO",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2024-05-25 19:21:30",
+          "comment": ""
+        },
+        {
+          "username": "detenbeck",
+          "city": "Vancouver",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-03-29 14:43:53",
+          "comment": ""
+        },
+        {
+          "username": "Chachamandu",
+          "city": "Montreal",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-03-03 18:28:39",
+          "comment": ""
+        },
+        {
+          "username": "MapleSweet",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-01-14 17:18:51",
+          "comment": ""
+        },
+        {
+          "username": "Badcaptainchris",
+          "city": "Québec City",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-10-24 15:16:55",
+          "comment": ""
+        },
+        {
+          "username": "Eloico",
+          "city": "Montréal",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-10-21 23:07:05",
+          "comment": ""
+        },
+        {
+          "username": "mattborges07",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-04-06 13:27:10",
+          "comment": ""
+        },
+        {
+          "username": "jblue22",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-02-06 09:37:23",
+          "comment": ""
+        },
+        {
+          "username": "Bernardjr",
+          "city": "Montréal",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-02-01 12:09:30",
+          "comment": ""
+        },
+        {
+          "username": "Thrakkorzog",
+          "city": "Mission",
+          "state": "British Columbia",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2022-12-08 13:24:25",
+          "comment": ""
+        },
+        {
+          "username": "JustCrystal",
+          "city": "Vermilion",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-11-25 23:32:26",
+          "comment": ""
+        },
+        {
+          "username": "Brassardb",
+          "city": "Québec",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-10-21 06:41:15",
+          "comment": ""
+        },
+        {
+          "username": "TrsJD",
+          "city": "Trois-Rivières",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-09-23 12:45:50",
+          "comment": ""
+        },
+        {
+          "username": "lemec78",
+          "city": "lethbridge",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-09-20 16:06:34",
+          "comment": ""
+        },
+        {
+          "username": "Cherri_",
+          "city": "Laval",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-06-09 17:47:21",
+          "comment": ""
+        },
+        {
+          "username": "johncraven",
+          "city": "Granby",
+          "state": "Quebec",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2022-05-22 17:17:25",
+          "comment": "Nice game, great production,  elegant mechanics"
+        },
+        {
+          "username": "shelbywya",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-03-02 01:10:27",
+          "comment": ""
+        },
+        {
+          "username": "Mdzealot",
+          "city": "Armstrong",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-02-06 12:48:56",
+          "comment": ""
+        },
+        {
+          "username": "Showboat32",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-12-22 10:32:44",
+          "comment": ""
+        },
+        {
+          "username": "Takesitstoll",
+          "city": "",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-10-28 15:16:26",
+          "comment": ""
+        },
+        {
+          "username": "JayKayEdmonton",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-09-13 01:43:18",
+          "comment": ""
+        },
+        {
+          "username": "Imogenery",
+          "city": "",
+          "state": "Newfoundland & Labrador",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-08-19 09:15:06",
+          "comment": ""
+        },
+        {
+          "username": "Harleytaz",
+          "city": "Medicine Hat",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-08-15 18:46:27",
+          "comment": ""
+        },
+        {
+          "username": "DeathInc",
+          "city": "Kitchener",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-08-10 12:12:52",
+          "comment": ""
+        },
+        {
+          "username": "Nbert",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-04-30 19:19:31",
+          "comment": ""
+        },
+        {
+          "username": "Becca1411",
+          "city": "Halifax",
+          "state": "Nova Scotia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-03-03 12:57:53",
+          "comment": ""
+        },
+        {
+          "username": "theCrabbyDice",
+          "city": "Dollard des ormeux",
+          "state": "Quebec",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2021-02-08 10:39:29",
+          "comment": ""
+        },
+        {
+          "username": "alsonot",
+          "city": "Waterdown",
+          "state": "Ontario",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2021-01-03 11:09:32",
+          "comment": ""
+        },
+        {
+          "username": "EJFindlay11",
+          "city": "Burlington",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2020-10-18 20:54:25",
+          "comment": ""
+        },
+        {
+          "username": "kyrastormfury",
+          "city": "",
+          "state": "",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2026-08-08 11:30:16",
           "comment": ""
         },
         {
@@ -765,24 +2607,134 @@
           "comment": ""
         },
         {
-          "username": "zuzusdad",
-          "city": "BOBCAYGEON",
-          "state": "ONTARIO",
+          "username": "Noescobar",
+          "city": "Vancouver",
+          "state": "British Columbia",
           "lists": [
             "trade"
           ],
-          "updated": "2024-05-25 19:21:30",
+          "updated": "2025-08-04 18:15:12",
           "comment": ""
+        },
+        {
+          "username": "Lizzygav",
+          "city": "London",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-04-12 07:57:45",
+          "comment": ""
+        },
+        {
+          "username": "werewinterwolf",
+          "city": "Woodbridge",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-04-04 15:32:45",
+          "comment": ""
+        },
+        {
+          "username": "AmandaDesignsGames",
+          "city": "Montreal Suburbs",
+          "state": "Quebec",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2023-11-10 11:07:36",
+          "comment": ""
+        },
+        {
+          "username": "aadrian13",
+          "city": "Kitchener",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2023-11-06 15:17:55",
+          "comment": ""
+        },
+        {
+          "username": "Redaries",
+          "city": "Calgary",
+          "state": "Alberta",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2022-08-31 13:50:06",
+          "comment": ""
+        },
+        {
+          "username": "briansaccount",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2022-02-16 17:36:59",
+          "comment": ""
+        },
+        {
+          "username": "ontguy",
+          "city": "Mississauga",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2022-01-11 23:06:50",
+          "comment": ""
+        },
+        {
+          "username": "archange01",
+          "city": "",
+          "state": "Québec",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2022-01-07 21:25:54",
+          "comment": ""
+        },
+        {
+          "username": "Farks4",
+          "city": "Windsor",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2021-12-31 10:04:20",
+          "comment": ""
+        },
+        {
+          "username": "ced356",
+          "city": "Cambridge",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2021-10-03 21:12:04",
+          "comment": ""
+        },
+        {
+          "username": "CdnTiger",
+          "city": "Winnipeg",
+          "state": "Manitoba",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2021-08-08 14:09:02",
+          "comment": "Age 8-8\nSolo\nSimple enough that all family members could likely play (with M benefiting from one or two house rules). Have 3 actions each turn: take a level 1 piece, upgrade a piece by 1 level, trade a piece for another of the same level, take a shape card to fill, or play a piece on a shape card you own. Benefit from completing cards with new pieces and points, so some satisfying engine building"
         }
       ],
-      "checked": "2026-12-22T18:13:53.791Z"
+      "checked": "2026-12-22T18:58:54.649Z"
     },
     "299571": {
       "total": {
         "buy": 78,
         "trade": 29
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "CobaltCrayon",
@@ -826,6 +2778,16 @@
           "comment": ""
         },
         {
+          "username": "Bigjac09",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2021-03-21 21:30:38",
+          "comment": ""
+        },
+        {
           "username": "Timilie5",
           "city": "Thetford Mines",
           "state": "Québec",
@@ -836,7 +2798,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:10:31.408Z"
+      "checked": "2026-12-22T18:49:52.398Z"
     },
     "302463": {
       "total": {
@@ -856,14 +2818,14 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:14:49.426Z"
+      "checked": "2026-12-22T19:01:26.048Z"
     },
     "309113": {
       "total": {
         "buy": 99,
         "trade": 59
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "Ghost6Fire",
@@ -884,6 +2846,26 @@
             "buy"
           ],
           "updated": "2023-12-28 20:53:47",
+          "comment": ""
+        },
+        {
+          "username": "Sir Casca",
+          "city": "CALGARY",
+          "state": "ALBERTA",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-04-15 12:24:28",
+          "comment": ""
+        },
+        {
+          "username": "Abrien",
+          "city": "Hinton",
+          "state": "AB",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2022-11-19 16:45:33",
           "comment": ""
         },
         {
@@ -917,7 +2899,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:15:22.818Z"
+      "checked": "2026-12-22T19:02:00.956Z"
     },
     "365084": {
       "total": {
@@ -937,14 +2919,14 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:11:15.123Z"
+      "checked": "2026-12-22T18:51:05.441Z"
     },
     "365258": {
       "total": {
         "buy": 656,
         "trade": 328
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "dennisworld",
@@ -954,6 +2936,322 @@
             "buy"
           ],
           "updated": "2026-10-19 15:00:52",
+          "comment": ""
+        },
+        {
+          "username": ".Slinky.",
+          "city": "Duncan",
+          "state": "BC",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2026-04-02 16:41:21",
+          "comment": ""
+        },
+        {
+          "username": "Wodan_Asason",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-12-15 00:44:34",
+          "comment": ""
+        },
+        {
+          "username": "BlueyMcTuna",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-12-14 07:38:05",
+          "comment": ""
+        },
+        {
+          "username": "pcw3384",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-11-21 14:57:58",
+          "comment": ""
+        },
+        {
+          "username": "MiZuMoon",
+          "city": "Halifax",
+          "state": "Nova Scotia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-08-12 12:17:43",
+          "comment": ""
+        },
+        {
+          "username": "mykalberta",
+          "city": "Calgary",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-04-21 13:11:26",
+          "comment": ""
+        },
+        {
+          "username": "Pareto_Games",
+          "city": "Sherbrooke",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-04-16 20:39:06",
+          "comment": ""
+        },
+        {
+          "username": "ucky",
+          "city": "Abbotsford",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-02-25 12:44:04",
+          "comment": ""
+        },
+        {
+          "username": "Bizowikc",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-02-10 01:07:38",
+          "comment": ""
+        },
+        {
+          "username": "Winsplod",
+          "city": "Richmond",
+          "state": "BC",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-01-01 23:09:46",
+          "comment": ""
+        },
+        {
+          "username": "Vincto",
+          "city": "Drummondville",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-09-09 07:07:04",
+          "comment": ""
+        },
+        {
+          "username": "theCrabbyDice",
+          "city": "Dollard des ormeux",
+          "state": "Quebec",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2024-08-08 18:32:56",
+          "comment": ""
+        },
+        {
+          "username": "Sligel",
+          "city": "Québec",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-06-11 17:20:12",
+          "comment": ""
+        },
+        {
+          "username": "Rustysquash",
+          "city": "Agassiz",
+          "state": "British Columbia",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2024-05-06 00:57:59",
+          "comment": ""
+        },
+        {
+          "username": "Noch1979",
+          "city": "Rouyn-Noranda",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-04-07 14:44:31",
+          "comment": ""
+        },
+        {
+          "username": "RinxVulpes",
+          "city": "Calgary",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-02-20 12:33:29",
+          "comment": ""
+        },
+        {
+          "username": "Jwjhillier",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-02-09 06:56:42",
+          "comment": ""
+        },
+        {
+          "username": "Springwood",
+          "city": "Arden",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-02-03 07:54:32",
+          "comment": ""
+        },
+        {
+          "username": "xXazn_romeoXx",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2024-01-17 15:39:21",
+          "comment": ""
+        },
+        {
+          "username": "headhunterp",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-01-02 09:03:45",
+          "comment": ""
+        },
+        {
+          "username": "EZSundayMorning",
+          "city": "Richmond",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-01-01 15:12:23",
+          "comment": ""
+        },
+        {
+          "username": "Acid1970",
+          "city": "Saint-Lambert",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-12-23 23:22:19",
+          "comment": ""
+        },
+        {
+          "username": "geocost",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-12-15 19:00:25",
+          "comment": ""
+        },
+        {
+          "username": "ArleyKing",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2023-11-23 02:24:24",
+          "comment": ""
+        },
+        {
+          "username": "tzr100",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-10-08 13:16:04",
+          "comment": ""
+        },
+        {
+          "username": "knighted",
+          "city": "Toronto (Newmarket)",
+          "state": "Ontario",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2023-09-22 00:49:06",
+          "comment": ""
+        },
+        {
+          "username": "lmenard30",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-08-29 06:29:07",
+          "comment": ""
+        },
+        {
+          "username": "siuwaicheng",
+          "city": "Calgary",
+          "state": "AB",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-08-21 14:26:41",
+          "comment": ""
+        },
+        {
+          "username": "Theebline",
+          "city": "Lethbridge",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-08-02 01:35:57",
+          "comment": ""
+        },
+        {
+          "username": "Princessbooksie",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-07-01 21:06:20",
+          "comment": ""
+        },
+        {
+          "username": "Kellogs510",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2023-06-27 11:43:53",
           "comment": ""
         },
         {
@@ -995,16 +3293,236 @@
           ],
           "updated": "2026-04-27 08:59:19",
           "comment": "Smaller, les heavy game that offers lots of decision and ways to make points.\n\nI really had fun with this one. Didn't expect to like it so much. This will definitely be added to my collection eventually."
+        },
+        {
+          "username": "Madmatt7",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2026-03-30 14:22:18",
+          "comment": ""
+        },
+        {
+          "username": "Miniblond",
+          "city": "",
+          "state": "",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-08-10 22:39:03",
+          "comment": ""
+        },
+        {
+          "username": "ChrRome",
+          "city": "Kingston",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-05-13 12:30:26",
+          "comment": ""
+        },
+        {
+          "username": "Lizzygav",
+          "city": "London",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-04-12 08:01:04",
+          "comment": ""
+        },
+        {
+          "username": "bennytoo",
+          "city": "Markham",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-04-02 03:23:14",
+          "comment": ""
+        },
+        {
+          "username": "golden_guy_1999",
+          "city": "Kitchener",
+          "state": "",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-01-23 18:00:36",
+          "comment": ""
+        },
+        {
+          "username": "Rivs19",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-01-23 13:07:09",
+          "comment": ""
+        },
+        {
+          "username": "familygaming",
+          "city": "",
+          "state": "",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2024-12-18 14:34:13",
+          "comment": ""
+        },
+        {
+          "username": "willhoag",
+          "city": "Gibsons",
+          "state": "British Columbia",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2024-10-08 12:24:32",
+          "comment": ""
+        },
+        {
+          "username": "BigRedGamer",
+          "city": "Sarnia",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2024-09-26 07:43:35",
+          "comment": ""
+        },
+        {
+          "username": "aadrian13",
+          "city": "Kitchener",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2024-09-10 15:39:53",
+          "comment": ""
+        },
+        {
+          "username": "samsagace418",
+          "city": "Matane",
+          "state": "Quebec",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2024-06-26 10:40:14",
+          "comment": ""
+        },
+        {
+          "username": "mancora",
+          "city": "Chilliwack",
+          "state": "British Columbia",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2024-06-18 16:52:34",
+          "comment": ""
+        },
+        {
+          "username": "xXfeNNXx",
+          "city": "St. Catharines",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2024-06-10 20:10:25",
+          "comment": ""
+        },
+        {
+          "username": "atmospro",
+          "city": "Bradford",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2024-05-18 08:52:26",
+          "comment": ""
+        },
+        {
+          "username": "Overexposed",
+          "city": "Sooke",
+          "state": "BC",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2024-04-14 23:36:41",
+          "comment": "Gaurav has this."
+        },
+        {
+          "username": "kingpin414",
+          "city": "Stratford",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2023-12-31 11:06:34",
+          "comment": ""
+        },
+        {
+          "username": "Farks4",
+          "city": "Windsor",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2023-12-30 12:09:30",
+          "comment": ""
+        },
+        {
+          "username": "briansaccount",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2023-12-15 10:38:50",
+          "comment": ""
+        },
+        {
+          "username": "ijslh",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2023-11-14 23:34:18",
+          "comment": ""
+        },
+        {
+          "username": "Charchuk",
+          "city": "Mississauga",
+          "state": "ON",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2023-10-07 00:01:31",
+          "comment": ""
+        },
+        {
+          "username": "PickyBulldog",
+          "city": "Mont-Saint-Hilaire",
+          "state": "Quebec",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2023-08-06 18:12:32",
+          "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:15:40.334Z"
+      "checked": "2026-12-22T19:03:38.889Z"
     },
     "396749": {
       "total": {
         "buy": 113,
         "trade": 56
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "CobaltCrayon",
@@ -1037,6 +3555,36 @@
           "comment": ""
         },
         {
+          "username": "RMstorm",
+          "city": "Oshawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-11-24 17:59:59",
+          "comment": ""
+        },
+        {
+          "username": "jblue22",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-11-03 18:28:29",
+          "comment": ""
+        },
+        {
+          "username": "Remstar1210",
+          "city": "Rimouski",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-01-02 07:08:11",
+          "comment": ""
+        },
+        {
           "username": "willhoag",
           "city": "Gibsons",
           "state": "British Columbia",
@@ -1045,16 +3593,26 @@
           ],
           "updated": "2025-02-22 18:36:40",
           "comment": ""
+        },
+        {
+          "username": "gregburbidge",
+          "city": "Calgary",
+          "state": "Alberta",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2024-07-11 12:45:57",
+          "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:12:41.616Z"
+      "checked": "2026-12-22T18:55:11.224Z"
     },
     "400498": {
       "total": {
         "buy": 244,
         "trade": 128
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "fuzzysquirrel",
@@ -1065,6 +3623,89 @@
             "trade"
           ],
           "updated": "2026-12-11 16:18:05",
+          "comment": ""
+        },
+        {
+          "username": "ghost_tempest",
+          "city": "Vaughan",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-08-04 04:21:12",
+          "comment": ""
+        },
+        {
+          "username": "LaDameDeCoeur",
+          "city": "Contrecoeur",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-03-08 19:19:13",
+          "comment": ""
+        },
+        {
+          "username": "Wodan_Asason",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-12-15 00:31:08",
+          "comment": ""
+        },
+        {
+          "username": "evergreyskies",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-12-10 17:41:20",
+          "comment": ""
+        },
+        {
+          "username": "limboshark",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2025-11-22 17:07:50",
+          "comment": ""
+        },
+        {
+          "username": "DicedOut",
+          "city": "Etobicoke",
+          "state": "Ontario",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2025-11-02 18:27:51",
+          "comment": ""
+        },
+        {
+          "username": "Haze01",
+          "city": "Calgary",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2024-06-04 20:21:49",
+          "comment": ""
+        },
+        {
+          "username": "patty3123",
+          "city": "Saint John",
+          "state": "New Brunswick",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2024-04-09 07:40:14",
           "comment": ""
         },
         {
@@ -1098,14 +3739,14 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:12:24.983Z"
+      "checked": "2026-12-22T18:54:49.061Z"
     },
     "401636": {
       "total": {
         "buy": 242,
         "trade": 54
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "Kiraaa",
@@ -1138,13 +3779,104 @@
           "comment": ""
         },
         {
+          "username": "Jasonofthefifth",
+          "city": "",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-07-04 08:48:25",
+          "comment": ""
+        },
+        {
+          "username": "estherp",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-05-30 21:40:39",
+          "comment": ""
+        },
+        {
           "username": "Rox813",
           "city": "Laval",
           "state": "Québec",
           "lists": [
+            "buy",
             "trade"
           ],
           "updated": "2026-04-10 11:14:02",
+          "comment": ""
+        },
+        {
+          "username": "Papou86",
+          "city": "Barraute",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-04-04 05:22:10",
+          "comment": ""
+        },
+        {
+          "username": "Noordvyk",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-03-25 01:40:05",
+          "comment": ""
+        },
+        {
+          "username": "docemama",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-10-12 00:24:14",
+          "comment": ""
+        },
+        {
+          "username": "emilywright33",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-09-12 18:43:16",
+          "comment": ""
+        },
+        {
+          "username": "Taylorgg12",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-08-22 13:40:01",
+          "comment": ""
+        },
+        {
+          "username": "Kasesadilla",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-07-11 09:07:29",
+          "comment": ""
+        },
+        {
+          "username": "Darkfart",
+          "city": "Dartmouth",
+          "state": "NS",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-06-05 13:05:57",
           "comment": ""
         },
         {
@@ -1178,14 +3910,14 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:14:41.162Z"
+      "checked": "2026-12-22T19:01:17.515Z"
     },
     "413252": {
       "total": {
         "buy": 129,
         "trade": 93
       },
-      "complete": false,
+      "complete": true,
       "people": [
         {
           "username": "Aggressor_",
@@ -1205,6 +3937,16 @@
             "buy"
           ],
           "updated": "2026-09-19 00:30:54",
+          "comment": ""
+        },
+        {
+          "username": "eudoxia",
+          "city": "Toronto, GTA",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-06-17 08:31:23",
           "comment": ""
         },
         {
@@ -1236,9 +3978,29 @@
           ],
           "updated": "2026-10-07 11:47:13",
           "comment": ""
+        },
+        {
+          "username": "tokrakree",
+          "city": "Regina",
+          "state": "Saskatchewan",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2026-07-09 16:27:20",
+          "comment": ""
+        },
+        {
+          "username": "briansaccount",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2024-08-23 14:35:44",
+          "comment": ""
         }
       ],
-      "checked": "2026-12-22T18:13:11.535Z"
+      "checked": "2026-12-22T18:55:46.236Z"
     },
     "414864": {
       "total": {
@@ -1247,7 +4009,7 @@
       },
       "complete": true,
       "people": [],
-      "checked": "2026-12-22T18:13:37.022Z"
+      "checked": "2026-12-22T18:56:48.066Z"
     },
     "440022": {
       "total": {
@@ -1256,16 +4018,248 @@
       },
       "complete": true,
       "people": [],
-      "checked": "2026-12-22T18:10:18.573Z"
+      "checked": "2026-12-22T18:49:39.002Z"
     },
     "447243": {
       "total": {
         "buy": 539,
         "trade": 164
       },
-      "complete": false,
-      "people": [],
-      "checked": "2026-12-22T18:11:32.414Z"
+      "complete": true,
+      "people": [
+        {
+          "username": "Player_01",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-11-05 15:32:29",
+          "comment": ""
+        },
+        {
+          "username": "AdelaidebeatsIsaac",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-10-10 02:33:12",
+          "comment": ""
+        },
+        {
+          "username": "Princess_1",
+          "city": "Calgary",
+          "state": "Alberta",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-09-30 11:41:38",
+          "comment": ""
+        },
+        {
+          "username": "daishoryu",
+          "city": "Toronto",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-09-28 00:53:04",
+          "comment": ""
+        },
+        {
+          "username": "littlemint3",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-09-24 21:15:25",
+          "comment": ""
+        },
+        {
+          "username": "CobaltCrayon",
+          "city": "Victoria",
+          "state": "British Columbia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-09-23 00:49:53",
+          "comment": ""
+        },
+        {
+          "username": "dyomides",
+          "city": "Gatineau",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-08-02 13:39:08",
+          "comment": ""
+        },
+        {
+          "username": "SuitedAJ",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-04-26 14:54:36",
+          "comment": ""
+        },
+        {
+          "username": "KiviK",
+          "city": "Joliette",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-03-17 19:12:25",
+          "comment": ""
+        },
+        {
+          "username": "Dolfin",
+          "city": "Surrey",
+          "state": "BC",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-12-15 13:52:36",
+          "comment": ""
+        },
+        {
+          "username": "AlexZooKpr",
+          "city": "Granby",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-12-07 13:52:43",
+          "comment": ""
+        },
+        {
+          "username": "sammyb2pizza",
+          "city": "Cambridge",
+          "state": "Ontario",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-11-30 13:44:57",
+          "comment": ""
+        },
+        {
+          "username": "SlyQC",
+          "city": "Quebec City",
+          "state": "Quebec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-11-22 12:46:31",
+          "comment": ""
+        },
+        {
+          "username": "limboshark",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy",
+            "trade"
+          ],
+          "updated": "2025-11-21 12:02:15",
+          "comment": ""
+        },
+        {
+          "username": "TBud",
+          "city": "Québec",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-10-15 00:54:06",
+          "comment": ""
+        },
+        {
+          "username": "Taylorgg12",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-10-02 13:04:04",
+          "comment": ""
+        },
+        {
+          "username": "Dhias",
+          "city": "",
+          "state": "",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-09-15 14:23:10",
+          "comment": ""
+        },
+        {
+          "username": "MiZuMoon",
+          "city": "Halifax",
+          "state": "Nova Scotia",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2025-09-09 16:54:34",
+          "comment": ""
+        },
+        {
+          "username": "jimi_king",
+          "city": "",
+          "state": "",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2026-05-14 11:05:27",
+          "comment": ""
+        },
+        {
+          "username": "Tithonous",
+          "city": "Kitchener",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-12-17 16:06:47",
+          "comment": ""
+        },
+        {
+          "username": "briansaccount",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-09-03 14:45:39",
+          "comment": ""
+        },
+        {
+          "username": "rotondan",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-08-20 22:00:11",
+          "comment": ""
+        },
+        {
+          "username": "watsonMD",
+          "city": "",
+          "state": "",
+          "lists": [
+            "trade"
+          ],
+          "updated": "2025-08-06 20:04:57",
+          "comment": ""
+        }
+      ],
+      "checked": "2026-12-22T18:52:15.440Z"
     }
   }
 }
