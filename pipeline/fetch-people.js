@@ -11,46 +11,22 @@
 //
 // Usage:  node fetch-people.js [--users=name1,name2] [--force]
 const fs = require('fs');
-const https = require('https');
 const { data } = require('./lib/paths');
 const { parseItems } = require('./lib/bgg-xml');
 const { bggCookie } = require('./lib/bgg-auth');
-const { decodeEntities } = require('./fetch-fortrade');
+const { sleep, decodeEntities, writeFileAtomic } = require('./lib/util');
+const { get, getJson } = require('./lib/bgg-http');
 
 const BUYERS_FILE = data('buyers.json');
 const OUTPUT_FILE = data('people.json');
 const REFRESH_DAYS = 7;
 const BUDGET_MINUTES = Number(process.env.PEOPLE_MINUTES) || 30;   // the rest wait for the next run, stalest first
 const DELAY_MS = 3000;
-const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36';
 const BATCH = 10;                  // people whose collections are asked for together
 const ROUNDS = 5;                  // times to come back for collections BGG was still preparing
 const ROUND_PAUSE_MS = 20000;
 const XML_DELAY_MS = 5000;         // BGG asks for about one XML request every 5 seconds
 const TOO_MANY_PAUSE_MS = 60000;   // after a 429
-
-const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
-
-function get(url, { cookie = false, accept = 'application/json' } = {}) {
-    return new Promise(resolve => {
-        const headers = { 'User-Agent': USER_AGENT, 'Accept': accept };
-        if (cookie && bggCookie()) headers['Cookie'] = bggCookie();
-        const req = https.get(url, { headers, timeout: 30000 }, res => {
-            let body = '';
-            res.setEncoding('utf8');
-            res.on('data', chunk => { body += chunk; });
-            res.on('end', () => resolve({ status: res.statusCode, body }));
-        });
-        req.on('timeout', () => req.destroy(new Error('timeout')));
-        req.on('error', () => resolve({ status: 0, body: '' }));
-    });
-}
-
-async function getJson(url) {
-    const res = await get(url);
-    if (res.status !== 200) throw new Error(`HTTP ${res.status} for ${url}`);
-    return JSON.parse(res.body);
-}
 
 /** One request to the XML collection API: 200 with the list, 202 while BGG prepares it (ask again later),
  *  429 when asked too often, 401/403 without a valid login. */
@@ -142,12 +118,6 @@ function mergeWants(wanttobuy, want) {
         }
     }
     return [...byId.values()].map(({ condition, ...g }) => g);
-}
-
-function writeFileAtomic(filePath, text) {
-    const tmpPath = `${filePath}.tmp.${Date.now()}`;
-    fs.writeFileSync(tmpPath, text, 'utf8');
-    fs.renameSync(tmpPath, filePath);
 }
 
 async function main() {

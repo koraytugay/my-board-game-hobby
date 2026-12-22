@@ -15,9 +15,10 @@
 const fs = require('fs');
 const path = require('path');
 const { data } = require('./lib/paths');
-const https = require('https');
 const { parsePlayerCounts } = require('./common');
 const { discoverSellers } = require('./lib/seller-discovery');
+const { sleep, writeFileAtomic } = require('./lib/util');
+const { getJson } = require('./lib/bgg-http');
 
 const SELLERS_FILE = data('tracked-sellers.json');
 const OUTPUT_FILE = data('sellers.json');
@@ -29,8 +30,6 @@ const GAME_DELAY_MS = 500;
 const MAX_PAGES = 40;           // 50 listings per page
 const PAGE_DELAY_MS = 3000;
 const RETRY_DELAYS_MS = [8000, 20000, 45000];
-
-const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 const pageUrl = (userid, page) => `https://api.geekdo.com/api/market/products?ajax=1&marketdomain=boardgame&nosession=1&productstate=active&stock=instock&sort=title&pageid=${page}&userid=${userid}`;
 
@@ -62,23 +61,6 @@ function parsePage(data, userid) {
         throw new Error('response contains listings from other users');
     }
     return { products: data.products, total: Number(data.config && data.config.numitems) || 0 };
-}
-
-function getJson(url) {
-    return new Promise((resolve, reject) => {
-        const headers = { 'User-Agent': 'my-board-game-collection', 'Accept': 'application/json' };
-        const req = https.get(url, { headers, timeout: 30000 }, res => {
-            let data = '';
-            res.setEncoding('utf8');
-            res.on('data', chunk => { data += chunk; });
-            res.on('end', () => {
-                if (res.statusCode !== 200) return reject(new Error(`HTTP ${res.statusCode}`));
-                try { resolve(JSON.parse(data)); } catch (e) { reject(new Error('response was not JSON')); }
-            });
-        });
-        req.on('timeout', () => req.destroy(new Error('timeout')));
-        req.on('error', reject);
-    });
 }
 
 async function fetchPage(userid, page) {
@@ -153,10 +135,8 @@ async function updateGames(objectIds) {
     console.log(`Game stats: ${fetched} fetched, ${failed} failed, ${Object.keys(games).length} saved`);
 }
 
-function writeJson(file, data) {
-    const tmpPath = `${file}.tmp.${Date.now()}`;
-    fs.writeFileSync(tmpPath, JSON.stringify(data, null, 2) + '\n', 'utf8');
-    fs.renameSync(tmpPath, file);
+function writeJson(file, value) {
+    writeFileAtomic(file, JSON.stringify(value, null, 2) + '\n');
 }
 
 function readJson(file, fallback) {

@@ -14,27 +14,17 @@
 const fs = require('fs');
 const path = require('path');
 const { data } = require('./lib/paths');
-const https = require('https');
 
 const COLLECTION_FILE = data('collection.xml');
 const OUTPUT_FILE = data('fortrade.json');
-const { bggCookie } = require('./lib/bgg-auth');
 const { parseItems } = require('./lib/bgg-xml');
-const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36';
+const { sleep, decodeEntities, writeFileAtomic } = require('./lib/util');
+const { getJson } = require('./lib/bgg-http');
 
 const PAGE_SIZE = 50;
 const MAX_PAGES = 10;           // 500 listers per game is plenty
 const PAGE_DELAY_MS = 4000;     // pause between pages / games
 const RETRY_DELAYS_MS = [8000, 20000, 45000, 90000];
-
-const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
-
-function decodeEntities(text) {
-    return text
-        .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-        .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
-        .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
-}
 
 // Games marked "Want in Trade" (want="1") or "Want to Buy" (wanttobuy="1") in collection.xml,
 // the same games the For Trade page shows.
@@ -69,36 +59,15 @@ function summarize(items, countryCode, complete, reportedTotal) {
     };
 }
 
-function getJson(url) {
-    return new Promise((resolve, reject) => {
-        const headers = { 'User-Agent': USER_AGENT, 'Accept': 'application/json' };
-        if (bggCookie()) headers['Cookie'] = bggCookie();
-        const req = https.get(url, { headers, timeout: 30000 }, res => {
-            let data = '';
-            res.on('data', chunk => { data += chunk; });
-            res.on('end', () => {
-                if (res.statusCode !== 200) {
-                    const error = new Error(`HTTP ${res.statusCode}`);
-                    error.status = res.statusCode;
-                    error.permanent = res.statusCode === 401 || res.statusCode === 403;   // retrying will not help
-                    return reject(error);
-                }
-                try { resolve(JSON.parse(data)); } catch (e) { reject(new Error('response was not JSON')); }
-            });
-        });
-        req.on('timeout', () => req.destroy(new Error('timeout')));
-        req.on('error', reject);
-    });
-}
-
 async function fetchPage(id, page, status = 'fortrade') {
     const url = `https://boardgamegeek.com/api/collections?ajax=1&objectid=${id}&objecttype=thing&status=${status}&pageid=${page}&showcount=${PAGE_SIZE}`;
     for (let attempt = 0; ; attempt++) {
         try {
-            const data = await getJson(url);
+            const data = await getJson(url, { cookie: true });
             return { items: Array.isArray(data.items) ? data.items : [], total: data.config && data.config.numitems };
         } catch (error) {
-            if (error.permanent || attempt >= RETRY_DELAYS_MS.length) throw error;
+            const permanent = error.status === 401 || error.status === 403;   // retrying will not help
+            if (permanent || attempt >= RETRY_DELAYS_MS.length) throw error;
             console.log(`    page ${page} failed (${error.message}); retrying in ${RETRY_DELAYS_MS[attempt] / 1000}s`);
             await sleep(RETRY_DELAYS_MS[attempt]);
         }
@@ -125,12 +94,6 @@ async function fetchGameListings(id, { status = 'fortrade', maxPages = MAX_PAGES
         await sleep(PAGE_DELAY_MS);
     }
     return { items, total, complete: false };
-}
-
-function writeFileAtomic(filePath, data) {
-    const tmpPath = `${filePath}.tmp.${Date.now()}`;
-    fs.writeFileSync(tmpPath, data, 'utf8');
-    fs.renameSync(tmpPath, filePath);
 }
 
 async function main() {
@@ -169,7 +132,7 @@ async function main() {
     if (games.length > 0 && failed === games.length) process.exit(1);
 }
 
-module.exports = { parseWantInTradeGames, summarize, toLister, fetchGameListings, decodeEntities, PAGE_DELAY_MS };
+module.exports = { parseWantInTradeGames, summarize, toLister, fetchGameListings, PAGE_DELAY_MS };
 
 if (require.main === module) {
     main().catch(error => { console.error(error); process.exit(1); });

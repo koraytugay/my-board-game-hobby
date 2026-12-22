@@ -6,10 +6,10 @@ const path = require('path');
 const sharp = require('sharp');
 const { data, COVERS_DIR } = require('./lib/paths');
 const { parseItems } = require('./lib/bgg-xml');
+const { USER_AGENT } = require('./lib/bgg-http');
 
 const COVER_SIZE = 500;
 const BATCH = 5;
-const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 
 function readJson(file, fallback) {
     try { return JSON.parse(fs.readFileSync(data(file), 'utf8')); } catch { return fallback; }

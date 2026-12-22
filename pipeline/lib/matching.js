@@ -1,5 +1,5 @@
 // Decides whether a store product title is the BGG game we are looking for.
-const { decodeXmlEntities, cleanName } = require('./util');
+const { decodeEntities, cleanName } = require('./util');
 
 const GAME_ALIASES = {
 };
@@ -26,7 +26,7 @@ function normalizeTitle(str) {
 
 function isMatch(bggName, shopifyProduct) {
     if (!bggName || !shopifyProduct) return false;
-    const shopifyTitle = decodeXmlEntities(shopifyProduct.title || '');
+    const shopifyTitle = decodeEntities(shopifyProduct.title || '');
     const shopifyType = shopifyProduct.type || '';
     
     const cleanBgg = cleanName(bggName) || '';
@@ -97,13 +97,13 @@ function findBestShopifyMatch(products, gameName) {
     const nBgg = normalizeTitle(cleanBgg);
     
     // 1. Exact normalized match first
-    const exact = products.find(p => normalizeTitle(cleanName(decodeXmlEntities(p.title || ''))) === nBgg);
+    const exact = products.find(p => normalizeTitle(cleanName(decodeEntities(p.title || ''))) === nBgg);
     if (exact) return exact;
 
     // 2. Exact alias match
     const aliases = GAME_ALIASES[gameName] || GAME_ALIASES[cleanBgg] || [];
     for (const alias of aliases) {
-        const aliasMatch = products.find(p => normalizeTitle(cleanName(decodeXmlEntities(p.title || ''))) === normalizeTitle(alias));
+        const aliasMatch = products.find(p => normalizeTitle(cleanName(decodeEntities(p.title || ''))) === normalizeTitle(alias));
         if (aliasMatch) return aliasMatch;
     }
     

@@ -1,6 +1,6 @@
 // Applies skipped-matches.js rules (store + game pairs to ignore).
 const { buildStoreKeyAliases } = require('../store-registry');
-const { decodeXmlEntities } = require('./util');
+const { decodeEntities } = require('./util');
 
 const STORE_KEY_ALIASES = buildStoreKeyAliases();
 
@@ -12,7 +12,7 @@ function resolveStoreKey(storeInput) {
 
 function normalizeGameTitle(str) {
     if (!str) return '';
-    return decodeXmlEntities(String(str))
+    return decodeEntities(String(str))
         .toLowerCase()
         .replace(/['’`]/g, '')
         .replace(/[^a-z0-9]/g, '');

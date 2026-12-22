@@ -1,64 +1,34 @@
 const fs = require('fs');
 const path = require('path');
 const { data } = require('./lib/paths');
-const https = require('https');
 
-const { BGG_USER, bggCookie, bggRefused } = require('./lib/bgg-auth');
+const { BGG_USER, bggRefused } = require('./lib/bgg-auth');
+const { sleep, writeFileAtomic } = require('./lib/util');
+const { get } = require('./lib/bgg-http');
 const COLLECTION_FILE = data('collection.xml');
 const PLAYS_DIR = data('plays');
-
-const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36';
-
-function writeFileAtomic(filePath, data) {
-    const tmpPath = `${filePath}.tmp.${Date.now()}`;
-    fs.writeFileSync(tmpPath, data, 'utf8');
-    fs.renameSync(tmpPath, filePath);
-}
-
-function sleep(ms) {
-    return new Promise(resolve => setTimeout(resolve, ms));
-}
 
 function fetchXmlWithRetry(url, name, maxRetries = 15, delayMs = 20000) {
     return new Promise(async (resolve) => {
         console.log(`Starting fetch for ${name}...`);
 
         for (let attempt = 1; attempt <= maxRetries; attempt++) {
-            const headers = { 'Accept': 'application/xml', 'User-Agent': USER_AGENT };
-            if (bggCookie()) headers['Cookie'] = bggCookie();
             try {
-                const result = await new Promise((resAttempt) => {
-                    const req = https.get(url, { headers, timeout: 30000 }, (res) => {
-                        let data = '';
-                        res.on('data', chunk => { data += chunk; });
-                        res.on('end', () => {
-                            resAttempt({ statusCode: res.statusCode, body: data });
-                        });
-                    });
+                const result = await get(url, { cookie: true, accept: 'application/xml' });
 
-                    req.on('timeout', () => {
-                        req.destroy();
-                        resAttempt({ statusCode: 0, body: '' });
-                    });
-
-                    req.on('error', (err) => {
-                        resAttempt({ statusCode: 0, body: '', error: err });
-                    });
-                });
-
-                if (result.statusCode === 200) {
+                if (result.status === 200) {
                     if (result.body.includes('<items') || result.body.includes('<plays')) {
                         console.log(`SUCCESS: ${name} fetched correctly.`);
                         return resolve(result.body);
                     }
-                } else if (result.statusCode === 202) {
+                } else if (result.status === 202) {
                     console.log(`BGG is preparing ${name} (202). Sleeping ${delayMs / 1000}s... (Attempt ${attempt}/${maxRetries})`);
-                } else if (result.statusCode === 401) {
+                } else if (result.status === 401) {
                     // Not logged in: waiting won't help (lib/bgg-auth.js explains the token).
                     bggRefused('the collection and plays');
                     return resolve(null);
                 } else {
-                    console.log(`Unexpected status ${result.statusCode} for ${name}.`);
+                    console.log(`Unexpected status ${result.status} for ${name}.`);
                 }
             } catch (err) {
                 console.error(`Error during fetch for ${name}:`, err.message);

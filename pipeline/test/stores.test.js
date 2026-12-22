@@ -10,7 +10,7 @@ const NOT_FOUND = { available: false, price: null, url: null };
 const CASES = [
     ['greatBoardgames', '156336', 'Onirim (Second Edition)', { available: false, price: '$27.95', url: 'https://www.greatboardgames.ca/games/onirim' }],
     ['greatBoardgames', '1197', 'Blink', null],
-    // the stray "#x3D;..." fragment comes from an HTML entity decodeXmlEntities doesn't handle; the link still works
+    // the stray "#x3D;..." fragment comes from an HTML entity decodeEntities doesn't handle; the link still works
     ['cardhaus', '156336', 'Onirim (Second Edition)', { available: false, price: '$21.99', url: 'https://www.cardhaus.com/onirim/' }],
     ['meeplemart', '196526', 'Coffee Roaster', null],
     ['kbHobbies', '196526', 'Coffee Roaster', { available: false, price: '$52.99', url: 'https://www.kbhobbies.com/product/coffee-roaster/143' }],

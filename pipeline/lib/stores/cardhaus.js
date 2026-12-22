@@ -1,5 +1,5 @@
 // Stock checking for cardhaus.
-const { decodeXmlEntities } = require('../util');
+const { decodeEntities } = require('../util');
 const { findBestShopifyMatch } = require('../matching');
 
 // Parser for Cardhaus HTML
@@ -14,7 +14,7 @@ function parseCardhaus(html, gameName) {
 
         const nameMatch = art.match(/data-name="([^"]+)"/) ||
                           art.match(/class="card-title"[^>]*>[\s\S]*?<a[^>]*>([\s\S]*?)<\/a>/);
-        const title = nameMatch ? decodeXmlEntities(nameMatch[1].trim()) : null;
+        const title = nameMatch ? decodeEntities(nameMatch[1].trim()) : null;
         if (!title) continue;
 
         const categoryMatch = art.match(/data-product-category="([^"]+)"/);
@@ -22,8 +22,8 @@ function parseCardhaus(html, gameName) {
 
         const urlMatch = art.match(/<a\s+[^>]*class="card-figure__link"[^>]*href="([^"]+)"/) ||
                          art.match(/class="card-title"[^>]*>[\s\S]*?<a\s+[^>]*href="([^"]+)"/);
-        // Links escape '=' as &#x3D;, which decodeXmlEntities leaves alone.
-        let url = urlMatch ? decodeXmlEntities(urlMatch[1].replace(/&#x([0-9a-f]+);/gi, (m, hex) => String.fromCharCode(parseInt(hex, 16)))) : null;
+        // Links escape '=' as &#x3D;, which decodeEntities leaves alone.
+        let url = urlMatch ? decodeEntities(urlMatch[1].replace(/&#x([0-9a-f]+);/gi, (m, hex) => String.fromCharCode(parseInt(hex, 16)))) : null;
         if (url) {
             try {
                 const pu = new URL(url);

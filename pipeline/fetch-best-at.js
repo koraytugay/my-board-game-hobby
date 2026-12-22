@@ -1,5 +1,4 @@
 const fs = require('fs');
-const https = require('https');
 const path = require('path');
 const { data } = require('./lib/paths');
 const { parseItems } = require('./lib/bgg-xml');
@@ -7,61 +6,14 @@ const { parseItems } = require('./lib/bgg-xml');
 const COLLECTION_FILE = data('collection.xml');
 const RECOMMENDATIONS_FILE = data('recommendations.json');
 const BEST_AT_FILE = data('best-at.json');
-const { staleGames } = require('./lib/util');
+const { staleGames, writeFileAtomic } = require('./lib/util');
 const { parsePlayerCounts } = require('./common');
+const { getJsonOrNull } = require('./lib/bgg-http');
 
 // BGG's player-count votes keep moving, so entries are refetched after this many days,
 // at most REFRESH_PER_RUN of them per run (the pipeline runs twice a day).
 const REFRESH_AFTER_DAYS = 60;
 const REFRESH_PER_RUN = 40;
-
-const DEFAULT_HEADERS = {
-    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-    'Accept': 'application/json'
-};
-
-function writeFileAtomic(filePath, data) {
-    const tmpPath = `${filePath}.tmp.${Date.now()}`;
-    fs.writeFileSync(tmpPath, data, 'utf8');
-    fs.renameSync(tmpPath, filePath);
-}
-
-function fetchJson(url) {
-    return new Promise((resolve) => {
-        const u = new URL(url);
-        const options = {
-            hostname: u.hostname,
-            path: u.pathname + u.search,
-            headers: DEFAULT_HEADERS,
-            timeout: 10000
-        };
-
-        const req = https.get(options, (res) => {
-            if (res.statusCode !== 200) {
-                resolve(null);
-                return;
-            }
-            let data = '';
-            res.on('data', chunk => { data += chunk; });
-            res.on('end', () => {
-                try {
-                    resolve(JSON.parse(data));
-                } catch {
-                    resolve(null);
-                }
-            });
-        });
-
-        req.on('timeout', () => {
-            req.destroy();
-            resolve(null);
-        });
-
-        req.on('error', () => {
-            resolve(null);
-        });
-    });
-}
 
 function getAllTargetGames() {
     const gameMap = new Map();
@@ -157,7 +109,7 @@ async function fetchBestAt() {
     for (let i = 0; i < missingGames.length; i++) {
         const game = missingGames[i];
 
-        const res = await fetchJson(`https://api.geekdo.com/api/dynamicinfo?objectid=${game.objectId}&objecttype=thing`);
+        const res = await getJsonOrNull(`https://api.geekdo.com/api/dynamicinfo?objectid=${game.objectId}&objecttype=thing`, { timeout: 10000 });
         if (res && res.item) {
             const { bestAt, recommendedAt } = parsePlayerPoll(res);
 

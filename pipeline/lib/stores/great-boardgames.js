@@ -1,5 +1,5 @@
 // Stock checking for great boardgames.
-const { decodeXmlEntities } = require('../util');
+const { decodeEntities } = require('../util');
 const { isMatch } = require('../matching');
 
 // Parser for Great Boardgames Waterloo HTML
@@ -16,7 +16,7 @@ function parseGreatBoardgames(html, gameName) {
         if (!linkMatch) continue;
         
         const url = linkMatch[1];
-        const title = decodeXmlEntities(linkMatch[2].trim());
+        const title = decodeEntities(linkMatch[2].trim());
         
         const priceMatch = /<span class="">\s*\$([0-9.]+)\s*<\/span>/i.exec(cardHtml);
         let price = priceMatch ? priceMatch[1].trim() : null;

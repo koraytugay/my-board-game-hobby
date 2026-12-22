@@ -1,5 +1,5 @@
 // Stock checking for philibert.
-const { decodeXmlEntities, cleanName } = require('../util');
+const { decodeEntities, cleanName } = require('../util');
 const { fetchJson, fetchHtml } = require('../http');
 const { isMatch } = require('../matching');
 const { sleep } = require('../util');
@@ -37,7 +37,7 @@ async function checkPhilibertStock(gameName) {
             const titleMatch = card.match(/<a[^>]*class="[^"]*product-card__title[^"]*"[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/i);
             if (!titleMatch) continue;
             const relativeUrl = titleMatch[1].trim();
-            const rawTitle = decodeXmlEntities(titleMatch[2].trim());
+            const rawTitle = decodeEntities(titleMatch[2].trim());
             const url = relativeUrl.startsWith('http') ? relativeUrl : `https://www.philibertnet.com${relativeUrl}`;
 
             const priceMatch = card.match(/class="product-card__price[^"]*"[^>]*>([^<]+)<\/p>/i);

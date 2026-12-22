@@ -1,5 +1,4 @@
 const fs = require('fs');
-const https = require('https');
 const path = require('path');
 const { data } = require('./lib/paths');
 const { parseItems } = require('./lib/bgg-xml');
@@ -7,59 +6,12 @@ const { parseItems } = require('./lib/bgg-xml');
 const COLLECTION_FILE = data('collection.xml');
 const RECOMMENDATIONS_FILE = data('recommendations.json');
 const DESIGNERS_FILE = data('designers.json');
-const { staleGames } = require('./lib/util');
+const { staleGames, writeFileAtomic } = require('./lib/util');
+const { getJsonOrNull } = require('./lib/bgg-http');
 
 // Designer credits rarely change: refetch entries after this many days, a few per run.
 const REFRESH_AFTER_DAYS = 180;
 const REFRESH_PER_RUN = 20;
-
-const DEFAULT_HEADERS = {
-    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-    'Accept': 'application/json'
-};
-
-function writeFileAtomic(filePath, data) {
-    const tmpPath = `${filePath}.tmp.${Date.now()}`;
-    fs.writeFileSync(tmpPath, data, 'utf8');
-    fs.renameSync(tmpPath, filePath);
-}
-
-function fetchJson(url) {
-    return new Promise((resolve) => {
-        const u = new URL(url);
-        const options = {
-            hostname: u.hostname,
-            path: u.pathname + u.search,
-            headers: DEFAULT_HEADERS,
-            timeout: 10000
-        };
-
-        const req = https.get(options, (res) => {
-            if (res.statusCode !== 200) {
-                resolve(null);
-                return;
-            }
-            let data = '';
-            res.on('data', chunk => { data += chunk; });
-            res.on('end', () => {
-                try {
-                    resolve(JSON.parse(data));
-                } catch {
-                    resolve(null);
-                }
-            });
-        });
-
-        req.on('timeout', () => {
-            req.destroy();
-            resolve(null);
-        });
-
-        req.on('error', () => {
-            resolve(null);
-        });
-    });
-}
 
 function getAllTargetGames() {
     const gameMap = new Map();
@@ -142,7 +94,7 @@ async function fetchDesigners() {
         const game = missingGames[i];
         console.log(`[${i + 1}/${missingGames.length}] Fetching designers for "${game.name}" (ID: ${game.objectId})...`);
         
-        const res = await fetchJson(`https://api.geekdo.com/api/geekitems?objectid=${game.objectId}&objecttype=thing`);
+        const res = await getJsonOrNull(`https://api.geekdo.com/api/geekitems?objectid=${game.objectId}&objecttype=thing`, { timeout: 10000 });
         if (res && res.item) {
             const designerLinks = res.item.links?.boardgamedesigner || [];
             const designers = designerLinks

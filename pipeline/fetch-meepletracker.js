@@ -15,6 +15,7 @@ const { parseItems } = require('./lib/bgg-xml');
 const { buildStoreKeyAliases } = require('./store-registry');
 const SKIPPED_MATCHES = require('./skipped-matches');
 const { isIgnoredStore } = require('./common');
+const { sleep } = require('./lib/util');
 
 const COLLECTION_FILE = data('collection.xml');
 const OUTPUT_FILE = data('meepletracker.json');
@@ -23,8 +24,6 @@ const COUNTRY = 'CA';
 const PAUSE_MS = 1000;
 const ATTEMPTS = 3;
 const MAX_FAILED_SHARE = 0.5;   // fail the run when more than this share of games could not be checked
-
-const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 // Same list rules as api.js: wanttobuy="1", want="1", wishlist priority 4 for Thinking About and 3 for Like to Have.
 function parseListedGames(xml) {

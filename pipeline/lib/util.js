@@ -5,17 +5,12 @@ function sleep(ms) {
     return new Promise(resolve => setTimeout(resolve, ms));
 }
 
-function decodeXmlEntities(str) {
-    if (!str) return '';
-    return str
-        .replace(/&amp;/g, '&')
-        .replace(/&lt;/g, '<')
-        .replace(/&gt;/g, '>')
-        .replace(/&quot;/g, '"')
-        .replace(/&#039;/g, "'")
-        .replace(/&apos;/g, "'")
-        .replace(/&#x27;/g, "'")
-        .replace(/&#(\d+);/g, (match, dec) => String.fromCharCode(dec));
+function decodeEntities(text) {
+    if (!text) return '';
+    return text
+        .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+        .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+        .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 }
 
 function cleanName(name) {
@@ -46,4 +41,4 @@ function staleGames(games, cache, maxAgeDays, limit, now = Date.now()) {
         .slice(0, limit);
 }
 
-module.exports = { sleep, decodeXmlEntities, cleanName, extractNumericPrice, writeFileAtomic, staleGames };
+module.exports = { sleep, decodeEntities, cleanName, extractNumericPrice, writeFileAtomic, staleGames };

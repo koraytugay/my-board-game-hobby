@@ -2,53 +2,12 @@ const fs = require('fs');
 const path = require('path');
 const { data } = require('./lib/paths');
 const { parseItems } = require('./lib/bgg-xml');
-const https = require('https');
+const { sleep, writeFileAtomic } = require('./lib/util');
+const { getJsonOrNull } = require('./lib/bgg-http');
 
 const COLLECTION_FILE = data('collection.xml');
 const OUTPUT_FILE = data('recommendations.json');
 const CACHE_FILE = data('bgg-recs-cache.json');
-const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)';
-
-
-function writeFileAtomic(filePath, data) {
-    const tmpPath = `${filePath}.tmp.${Date.now()}`;
-    fs.writeFileSync(tmpPath, data, 'utf8');
-    fs.renameSync(tmpPath, filePath);
-}
-
-function sleep(ms) {
-    return new Promise(resolve => setTimeout(resolve, ms));
-}
-
-function fetchJson(url) {
-    return new Promise((resolve) => {
-        const req = https.get(url, {
-            headers: {
-                'User-Agent': USER_AGENT,
-                'Accept': 'application/json'
-            }
-        }, (res) => {
-            if (res.statusCode !== 200) {
-                res.resume();
-                return resolve(null);
-            }
-            let data = '';
-            res.on('data', chunk => data += chunk);
-            res.on('end', () => {
-                try {
-                    resolve(JSON.parse(data));
-                } catch (e) {
-                    resolve(null);
-                }
-            });
-        });
-        req.on('error', () => resolve(null));
-        req.setTimeout(8000, () => {
-            req.destroy();
-            resolve(null);
-        });
-    });
-}
 
 
 /**
@@ -149,7 +108,7 @@ async function generateRecommendations() {
         } else {
             const apiUrl = `https://boardgamegeek.com/api/geekitem/recs?objectid=${source.objectId}&objecttype=boardgame`;
             console.log(`[${i + 1}/${gamesToAnalyze.length}] [FETCH] Fetching BGG recs for: "${source.name}" (User Score: ${source.userRating})...`);
-            const json = await fetchJson(apiUrl);
+            const json = await getJsonOrNull(apiUrl, { timeout: 10000 });
             await sleep(300);
 
             if (json && Array.isArray(json.recs)) {
@@ -264,7 +223,7 @@ async function generateRecommendations() {
             rec.highResUrl = cachedMeta.highResUrl || rec.coverUrl;
         } else {
             const geekUrl = `https://api.geekdo.com/api/geekitems?objectid=${rec.objectId}&objecttype=boardgame`;
-            const geekData = await fetchJson(geekUrl);
+            const geekData = await getJsonOrNull(geekUrl, { timeout: 10000 });
             metadataLookups++;
             await sleep(120);
 

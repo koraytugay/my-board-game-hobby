@@ -11,10 +11,11 @@
 //
 // Usage:  node fetch-buyers.js [--country=CA] [--ids=260180,372]
 const fs = require('fs');
-const https = require('https');
 const { data } = require('./lib/paths');
 const { BGG_USER } = require('./lib/bgg-auth');
-const { fetchGameListings, decodeEntities, PAGE_DELAY_MS } = require('./fetch-fortrade');
+const { fetchGameListings, PAGE_DELAY_MS } = require('./fetch-fortrade');
+const { sleep, decodeEntities, writeFileAtomic } = require('./lib/util');
+const { getJson } = require('./lib/bgg-http');
 
 const OUTPUT_FILE = data('buyers.json');
 const MAX_PAGES = 20;   // 1000 people per list: popular games have that many worldwide, few in Canada
@@ -22,25 +23,6 @@ const LISTS = [
     { status: 'wanttobuy', key: 'buy' },
     { status: 'want', key: 'trade' },
 ];
-const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36';
-const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
-
-function getJson(url) {
-    return new Promise((resolve, reject) => {
-        const req = https.get(url, { headers: { 'User-Agent': USER_AGENT, 'Accept': 'application/json' }, timeout: 30000 }, res => {
-            let body = '';
-            res.setEncoding('utf8');
-            res.on('data', chunk => { body += chunk; });
-            res.on('end', () => {
-                if (res.statusCode !== 200) return reject(new Error(`HTTP ${res.statusCode} for ${url}`));
-                try { resolve(JSON.parse(body)); } catch (e) { reject(new Error('response was not JSON')); }
-            });
-        });
-        req.on('timeout', () => req.destroy(new Error('timeout')));
-        req.on('error', reject);
-    });
-}
-
 async function userId(username) {
     const users = await getJson(`https://boardgamegeek.com/api/user?username=${encodeURIComponent(username)}`);
     const user = (Array.isArray(users) ? users : [users]).find(u => u && String(u.username).toLowerCase() === username.toLowerCase());
@@ -104,12 +86,6 @@ function people(results, country) {
     }
     // Want to Buy first, then the most recently updated.
     return [...byUser.values()].sort((a, b) => Number(b.lists.includes('buy')) - Number(a.lists.includes('buy')) || b.updated.localeCompare(a.updated));
-}
-
-function writeFileAtomic(filePath, text) {
-    const tmpPath = `${filePath}.tmp.${Date.now()}`;
-    fs.writeFileSync(tmpPath, text, 'utf8');
-    fs.renameSync(tmpPath, filePath);
 }
 
 async function main() {

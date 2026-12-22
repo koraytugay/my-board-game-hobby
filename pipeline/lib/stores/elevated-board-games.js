@@ -1,5 +1,5 @@
 // Stock checking for elevated board games.
-const { decodeXmlEntities, cleanName } = require('../util');
+const { decodeEntities, cleanName } = require('../util');
 const { fetchHtml } = require('../http');
 const { isMatch } = require('../matching');
 
@@ -23,7 +23,7 @@ async function getElevatedBoardGamesProductUrl(query) {
                     let title = '';
                     const titleMatch = /<image:title>([^<]+)<\/image:title>/i.exec(block);
                     if (titleMatch) {
-                        title = decodeXmlEntities(titleMatch[1].replace(/\s+(board|card)\s+game$/i, '').trim());
+                        title = decodeEntities(titleMatch[1].replace(/\s+(board|card)\s+game$/i, '').trim());
                     }
                     if (!title) {
                         title = slug.replace(/-/g, ' ');
