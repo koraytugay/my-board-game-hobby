@@ -77,7 +77,7 @@ function num(value: string | undefined | null): number | null {
 // ---------- prices ----------
 
 /** "£40.09", "C$42.00 CAD", "$59.95" with the store's currency → CAD. */
-function toCad(price: string | number | null | undefined, currency = 'CAD'): number | null {
+export function toCad(price: string | number | null | undefined, currency = 'CAD'): number | null {
     if (price === null || price === undefined || price === '') return null;
     if (typeof price === 'number') return round(price * (CAD_RATES[currency] ?? 1));
     const str = String(price);
