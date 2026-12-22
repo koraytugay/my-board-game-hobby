@@ -11,16 +11,18 @@
 // Feed page loads one at a time with "Load more".
 // The games and their lists are today's, so a change shows on the game as it is now.
 import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { FeedIndex, FeedRun, Offer, ListKey } from '../src/types.ts';
-import { addSellerGames, buildGames, buildOffers, setRawReader, type Availability } from './build-data.ts';
+import type { FeedEvent, FeedIndex, FeedRun, Offer, ListKey } from '../src/types.ts';
+import { addSellerGames, buildGames, buildOffers, onlyTradeWanted, setRawReader, type Availability } from './build-data.ts';
 import { diffOffers, dropBlips, foldQuiet, jobName, paginate } from '../src/lib/feed.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'public', 'data', 'feed');
 const ARCHIVE = join(ROOT, 'state', 'feed-archive.json');
+const CACHE = join(ROOT, '.cache', 'feed.json');
 const PAGE_SIZE = 20;
 
 // availability-liketohave.json: only in the old repo's history (Like to Have is MeepleTracker-only now).
@@ -48,10 +50,44 @@ addSellerGames(games);
 const snapshot = new Map<string, unknown>();
 setRawReader(file => snapshot.get(file));
 
+/**
+ * What this repo's history has been turned into, so the next build only replays new commits (the workflows
+ * keep it between runs; without it the whole history is replayed). The runs here aren't yet filtered by
+ * today's games.
+ */
+interface Cache { key: string; head: string; offers: Offer[]; runs: FeedRun[] }
+
+/** Anything that changes what an old commit turns into: the rules, and which games get no store offers. */
+function cacheKey(): string {
+    const hash = createHash('sha256');
+    for (const file of ['scripts/build-data.ts', 'scripts/build-feed.ts', 'src/stores.ts', 'src/lib/feed.ts', 'src/lib/games.ts']) {
+        hash.update(readFileSync(join(ROOT, file)));
+    }
+    hash.update(Object.values(games).filter(onlyTradeWanted).map(g => g.id).sort().join());
+    return hash.digest('hex');
+}
+
+function readCache(repo: string, key: string): Cache | null {
+    try {
+        const cache: Cache = JSON.parse(readFileSync(CACHE, 'utf8'));
+        const ancestor = spawnSync('git', ['-C', repo, 'merge-base', '--is-ancestor', cache.head, 'HEAD']).status === 0;
+        return cache.key === key && ancestor ? cache : null;
+    } catch {
+        return null;
+    }
+}
+
+/** A file as a commit had it, parsed; undefined when it wasn't there or isn't JSON. */
+function fileAt(repo: string, hash: string, path: string): unknown {
+    const r = spawnSync('git', ['-C', repo, 'show', `${hash}:${path}`], { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
+    try { return r.status === 0 ? JSON.parse(r.stdout) : undefined; } catch { return undefined; }
+}
+
 /** The runs in a repo's history of the data files, which sit in `dir` ('' for the old repo's root). */
-function historyRuns(repo: string, dir: string): { runs: FeedRun[]; commits: number } {
+function historyRuns(repo: string, dir: string, cache: Cache | null = null): { runs: FeedRun[]; offers: Offer[]; commits: number } {
     const paths = FILES.map(f => dir + f);
-    const log = git(repo, 'log', '--reverse', '--format=>%H%x09%cI%x09%s', '--name-only', '--', ...paths);
+    const range = cache ? [`${cache.head}..HEAD`] : [];
+    const log = git(repo, 'log', '--reverse', '--format=>%H%x09%cI%x09%s', '--name-only', ...range, '--', ...paths);
     const commits: { hash: string; at: string; subject: string; files: string[] }[] = [];
     for (const line of log.split('\n')) {
         if (line.startsWith('>')) {
@@ -61,15 +97,19 @@ function historyRuns(repo: string, dir: string): { runs: FeedRun[]; commits: num
     }
 
     snapshot.clear();
-    let before: Offer[] = [];
-    const runs: FeedRun[] = [];
+    let before: Offer[] = cache?.offers ?? [];
+    if (cache && commits.length) {
+        for (const file of FILES) {
+            const parsed = fileAt(repo, cache.head, dir + file);
+            if (parsed !== undefined) snapshot.set(file, parsed);
+        }
+    }
+    const runs: FeedRun[] = [...(cache?.runs ?? [])];
     for (const c of commits) {
         const fresh = new Set<string>();
         for (const file of c.files) {
             if (!snapshot.has(file)) fresh.add(file);
-            const r = spawnSync('git', ['-C', repo, 'show', `${c.hash}:${dir}${file}`], { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
-            let parsed: unknown;
-            try { parsed = r.status === 0 ? JSON.parse(r.stdout) : undefined; } catch { parsed = undefined; }
+            const parsed = fileAt(repo, c.hash, dir + file);
             if (parsed === undefined) snapshot.delete(file); else snapshot.set(file, parsed);
         }
         const after = buildOffers(games, Date.parse(c.at));
@@ -83,17 +123,21 @@ function historyRuns(repo: string, dir: string): { runs: FeedRun[]; commits: num
                     for (const [key, entry] of Object.entries(stores)) if (entry.lastCheckSuccess === false) failed.add(`stock|${key}|${id}`);
                 }
             }
-            const events = diffOffers(before, after, (key, o) =>
-                failed.has(key)
-                || SOURCE_FILES[o.source].some(f => fresh.has(f))
-                || !games[o.gameId]
-                || (key.startsWith('listing|') && !games[o.gameId].lists.some(l => LISTING_LISTS.includes(l))));
+            const events = diffOffers(before, after, (key, o) => failed.has(key) || SOURCE_FILES[o.source].some(f => fresh.has(f)));
             runs.push({ at: c.at, job, events });
         }
         before = after;
     }
-    return { runs, commits: commits.length };
+    return { runs, offers: before, commits: commits.length };
 }
+
+/** Only changes to games I know, and listings only of games I want. Judged by today's lists. */
+function isNews(e: FeedEvent): boolean {
+    const game = games[e.gameId];
+    if (!game) return false;
+    return (e.source !== 'seller' && e.source !== 'bggMarket') || game.lists.some(l => LISTING_LISTS.includes(l));
+}
+const filterNews = (runs: FeedRun[]) => runs.map(r => ({ ...r, events: r.events.filter(isNews) }));
 
 const started = Date.now();
 const archiveAt = process.argv.indexOf('--archive');
@@ -101,18 +145,29 @@ if (archiveAt !== -1) {
     const repo = resolve(process.argv[archiveAt + 1] ?? join(ROOT, '..', '..', 'koraytugay', 'my-board-game-collection'));
     const { runs, commits } = historyRuns(repo, '');
     mkdirSync(dirname(ARCHIVE), { recursive: true });
-    writeFileSync(ARCHIVE, JSON.stringify(runs));
+    writeFileSync(ARCHIVE, JSON.stringify(filterNews(runs)));
     console.log(`${commits} commits in ${repo} → ${runs.length} runs saved to state/feed-archive.json · ${Math.round((Date.now() - started) / 1000)}s`);
     process.exit(0);
 }
 
 const archive: FeedRun[] = existsSync(ARCHIVE) ? JSON.parse(readFileSync(ARCHIVE, 'utf8')) : [];
 const isRepo = spawnSync('git', ['-C', ROOT, 'rev-parse', '--is-inside-work-tree'], { encoding: 'utf8' }).status === 0;
-const own = isRepo ? historyRuns(ROOT, 'raw/') : { runs: [], commits: 0 };
+let own: FeedRun[] = [];
+let replayed = 0;
+if (isRepo) {
+    const key = cacheKey();
+    const history = historyRuns(ROOT, 'raw/', readCache(ROOT, key));
+    replayed = history.commits;
+    mkdirSync(dirname(CACHE), { recursive: true });
+    // Before dropBlips, which changes the runs.
+    const cache: Cache = { key, head: git(ROOT, 'rev-parse', 'HEAD').trim(), offers: history.offers, runs: history.runs };
+    writeFileSync(CACHE, JSON.stringify(cache));
+    own = filterNews(history.runs);
+}
 // The archive ends where this repo's history starts.
 const archiveEnd = archive.at(-1)?.at ?? '';
-const runs = [...archive, ...own.runs.filter(r => r.at > archiveEnd)];
-const commitsSeen = `${archive.length} archived runs + ${own.commits} commits here`;
+const runs = [...archive, ...own.filter(r => r.at > archiveEnd)];
+const commitsSeen = `${archive.length} archived runs + ${own.length} runs here (${replayed} commits replayed)`;
 
 const blips = dropBlips(runs);
 const entries = foldQuiet(runs);

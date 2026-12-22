@@ -229,7 +229,7 @@ export type Availability = Record<string, Record<string, AvailabilityEntry>>;
 const BUYING_LISTS: ListKey[] = ['wantToBuy', 'likeToHave', 'thinkingAbout'];
 
 /** Games bought second hand only: no new-in-box store offers for them. */
-function onlyTradeWanted(game: Game | undefined): boolean {
+export function onlyTradeWanted(game: Game | undefined): boolean {
     return !!game && game.lists.includes('wantInTrade') && !game.lists.some(l => BUYING_LISTS.includes(l));
 }
 
