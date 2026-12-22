@@ -1,6 +1,7 @@
 import type { Offer, SiteData } from '../types.ts';
 import { Badge, Country, Cover, Empty } from '../components.tsx';
 import { href } from '../lib/router.ts';
+import { personHref } from '../lib/people.ts';
 import { LIST_LABELS, countLabel, dropPercent, isBggListing, money, playersLabel, shortDate, sortOffers, ago } from '../lib/games.ts';
 
 const GROUPS: { title: string; note: string; test: (o: Offer) => boolean }[] = [
@@ -79,14 +80,14 @@ export function GamePage({ data, id }: { data: SiteData; id: string }) {
                                         {list.map(o => (
                                             <tr class={isBggListing(o) ? 'is-bgg' : undefined}>
                                                 <th scope="row" style="text-align:left;font-weight:600">
-                                                    <a href={o.url} target="_blank" rel="noopener" style="display:inline-flex;gap:8px;align-items:center">
+                                                    <a {...(personHref(o) ? { href: personHref(o)! } : { href: o.url, target: '_blank', rel: 'noopener' })} style="display:inline-flex;gap:8px;align-items:center">
                                                         {!isBggListing(o) && <Country code={o.country} />}{o.where}{o.city && <span class="small muted" style="font-weight:400">{o.city}</span>}
                                                     </a>
                                                 </th>
                                                 <td>{o.condition || (o.source === 'store' || o.source === 'meepletracker' ? 'New' : '')}</td>
                                                 <td class="muted">{o.firstSeen && o.source !== 'store' ? `listed ${shortDate(o.firstSeen)}` : `checked ${ago(o.checked)}`}</td>
                                                 <td class="num">
-                                                    <strong>{money(o.price)}</strong>
+                                                    <a href={o.url} target="_blank" rel="noopener" title={isBggListing(o) ? 'Open the listing on BGG' : 'Open at the store'}><strong>{money(o.price)}</strong> ↗</a>
                                                     {dropPercent(o) && <div class="price-was">{money(o.previousPrice)}</div>}
                                                     {o.original && !o.original.includes(o.price!.toFixed(2)) && <div class="small muted">{o.original}</div>}
                                                 </td>
@@ -102,7 +103,7 @@ export function GamePage({ data, id }: { data: SiteData; id: string }) {
                             <p class="eyebrow">For trade in Canada · {traders.length}</p>
                             <div class="offers">
                                 {traders.map(o => (
-                                    <a class="offer-chip" href={o.url} target="_blank" rel="noopener"><strong>{o.where}</strong><span class="muted">{o.city || 'Canada'}</span></a>
+                                    <a class="offer-chip" href={personHref(o)!}><strong>{o.where}</strong><span class="muted">{o.city || 'Canada'}</span></a>
                                 ))}
                             </div>
                         </div>

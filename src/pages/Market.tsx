@@ -2,6 +2,7 @@ import { useMemo } from 'preact/hooks';
 import type { BuyerGame, Offer, SiteData } from '../types.ts';
 import { Badge, GalleryItem, ResultLine, plural, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
 import { href, setQuery, type Route } from '../lib/router.ts';
+import { personHref } from '../lib/people.ts';
 import { HUNT_LISTS, matchesPlayers, matchesSearch, money, shortDate, playerModes } from '../lib/games.ts';
 
 /** A game's listings on the Sellers tab, cheapest first. */
@@ -101,19 +102,25 @@ function Sellers({ data, route, offers, since }: { data: SiteData; route: Route;
                         <GalleryItem cover={g} to={href(`game/${g.id}`)}>
                             <GameLink id={g.id} class="card__name">{g.name}</GameLink>
                             <div class="offer-lines">
-                                {listings.map(o => (
-                                    <a class="is-bgg" href={o.url} target="_blank" rel="noopener"
-                                        title={`Open the listing on BGG${o.condition ? ` (${o.condition})` : ''}${o.firstSeen ? ` · listed ${shortDate(o.firstSeen)}` : ''}`}>
-                                        <span class="offer-lines__where">{o.where}</span>
-                                        <strong>{money(o.price)}</strong>
-                                    </a>
-                                ))}
+                                {listings.map(o => <ListingLine offer={o} />)}
                             </div>
                         </GalleryItem>
                     );
                 })}
             </div>
         </>
+    );
+}
+
+/** A used listing: the name opens the person, the price the listing on BGG. */
+export function ListingLine({ offer: o, label = o.where }: { offer: Offer; label?: string }) {
+    const person = personHref(o);
+    const listing = { href: o.url, target: '_blank', rel: 'noopener', title: `Open the listing on BGG${o.condition ? ` (${o.condition})` : ''}${o.firstSeen ? ` · listed ${shortDate(o.firstSeen)}` : ''}` };
+    return (
+        <div class="offer-line is-bgg">
+            <a class="offer-lines__where" {...(person ? { href: person } : listing)}>{label}</a>
+            <a {...listing}><strong>{money(o.price)}</strong> ↗</a>
+        </div>
     );
 }
 
@@ -164,7 +171,7 @@ function Traders({ data, route, offers, since }: { data: SiteData; route: Route;
                         <GameLink id={g.id} class="card__name">{g.name}</GameLink>
                         <div class="trader-links">
                             {list.map(o => (
-                                <a href={o.url} target="_blank" rel="noopener" title={o.condition || 'Open the trader on BGG'}>
+                                <a href={personHref(o)!} title={o.condition}>
                                     <strong>{o.where}</strong> <span class="muted">{o.city || 'Canada'}</span>
                                 </a>
                             ))}

@@ -4,6 +4,7 @@ import { useJson } from '../lib/useJson.ts';
 import { Badge, Empty, GalleryItem } from '../components.tsx';
 import { href } from '../lib/router.ts';
 import { ago } from '../lib/games.ts';
+import { fromOffers } from '../lib/people.ts';
 
 /** Your lists that mean "I'd take this": what they trade or sell that's worth asking about. */
 const MY_WANTS = ['wantToBuy', 'wantInTrade', 'likeToHave', 'thinkingAbout'] as const;
@@ -11,7 +12,8 @@ const WANT_LABEL: Record<(typeof MY_WANTS)[number], string> = {
     wantToBuy: 'You: Want to Buy', wantInTrade: 'You: Want in Trade', likeToHave: 'You: Like to Have', thinkingAbout: 'You: Thinking About',
 };
 
-/** A BGG user from the Buyers tab: what of yours they want, what of theirs you want, then all their lists. */
+/** A BGG user: what of yours they want, what of theirs you want, then all their lists. Buyers have their
+ *  profile and lists (people.json); for other traders and sellers it's what their offers say. */
 export function PersonPage({ data, name }: { data: SiteData; name: string }) {
     const { data: people, error } = useJson<People>('data/people.json');
     const person: Person | undefined = people?.[name];
@@ -21,18 +23,17 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
         return p ? [{ listing: b, lists: p.lists, comment: p.comment }] : [];
     // Most expensive first: the cards, the message and the subject lead with the games worth the most.
     }).sort((a, b) => b.listing.price - a.listing.price || a.listing.name.localeCompare(b.listing.name));
-    // Without the file the page still shows what the Buyers tab knows.
+    // Without the file the page still shows what the Buyers tab and the offers know.
     if (!people && !error) return <main class="page"><div class="loading">Loading…</div></main>;
-    if (!person && !yourListings.length) {
-        return <main class="page"><Empty>{name} isn't on the Buyers tab. <a class="link" href={href('market/buyers')}>Back to Buyers</a></Empty></main>;
-    }
-    const city = person?.city || data.buyers.flatMap(b => b.buyers).find(p => p.username === name)?.city || 'Canada';
+    const offered = fromOffers(data.offers, data.games, name);
+    const city = person?.city || data.buyers.flatMap(b => b.buyers).find(p => p.username === name)?.city || offered.city || 'Canada';
     const mine = (id: string): Game | undefined => data.games[id];
     const listed = new Set(yourListings.map(y => y.listing.gameId));
 
     const wants = person?.wants ?? null;
-    const forTrade = person?.forTrade ?? null;
-    const listings = person?.listings ?? [];
+    // Read from BGG when we have it; else only what's on the site, which is what matters to me.
+    const forTrade = person?.forTrade ?? (offered.forTrade.length ? offered.forTrade : null);
+    const listings = person?.listings ?? offered.listings;
     // Games you own (not already listed) that they want: something else to offer them.
     const ownedTheyWant = (wants ?? []).filter(w => !listed.has(w.gameId) && mine(w.gameId)?.lists.includes('owned'));
     // What they have that's on your lists.
@@ -64,24 +65,26 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
             <div class="person-facts">
                 <Fact label="Wants of your listings" value={yourListings.length} />
                 <Fact label="Wants of your other games" value={wants ? ownedTheyWant.length : '—'} />
-                <Fact label="Has that you want" value={wants || listings.length ? theirsYouWant.length : '—'} />
-                <Fact label="For sale" value={person ? listings.length : '—'} />
+                <Fact label="Has that you want" value={wants || forTrade || listings.length ? theirsYouWant.length : '—'} />
+                <Fact label="For sale" value={person || listings.length ? listings.length : '—'} />
                 <Fact label="For trade" value={forTrade ? forTrade.length : '—'} />
                 <Fact label="Wants" value={wants ? wants.length : '—'} />
             </div>
 
-            <Section title="Wants from your listings" note="your BGG Marketplace listings on their lists">
-                <div class="gallery gallery--captions">
-                    {yourListings.map(({ listing, lists, comment }) => (
-                        <GalleryItem cover={listing} to={mine(listing.gameId) ? href(`game/${listing.gameId}`) : listing.url} external={!mine(listing.gameId)}>
-                            <div class="card__name">{listing.name}</div>
-                            <ListsBadge lists={lists} />
-                            <a class="buyer-listing" href={listing.url} target="_blank" rel="noopener">Your listing: <strong>{listing.symbol}{listing.price.toFixed(2)}</strong> <span class="muted">{listing.condition}</span></a>
-                            {comment && <div class="person-comment">“{comment}”</div>}
-                        </GalleryItem>
-                    ))}
-                </div>
-            </Section>
+            {yourListings.length > 0 && (
+                <Section title="Wants from your listings" note="your BGG Marketplace listings on their lists">
+                    <div class="gallery gallery--captions">
+                        {yourListings.map(({ listing, lists, comment }) => (
+                            <GalleryItem cover={listing} to={mine(listing.gameId) ? href(`game/${listing.gameId}`) : listing.url} external={!mine(listing.gameId)}>
+                                <div class="card__name">{listing.name}</div>
+                                <ListsBadge lists={lists} />
+                                <a class="buyer-listing" href={listing.url} target="_blank" rel="noopener">Your listing: <strong>{listing.symbol}{listing.price.toFixed(2)}</strong> <span class="muted">{listing.condition}</span></a>
+                                {comment && <div class="person-comment">“{comment}”</div>}
+                            </GalleryItem>
+                        ))}
+                    </div>
+                </Section>
+            )}
 
             {wants && ownedTheyWant.length > 0 && (
                 <Section title="Also wants games you own" note="not listed for sale: something else you could offer">
@@ -106,8 +109,9 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
 
             {!wants && (
                 <div class="note">
-                    Their Want to Buy, Want in Trade and For Trade lists haven't been read yet: BGG shows them only with your
-                    login, so they fill in after the next daily run on GitHub.
+                    {yourListings.length
+                        ? "Their Want to Buy, Want in Trade and For Trade lists haven't been read yet: BGG shows them only with your login, so they fill in after the next daily run on GitHub."
+                        : "Only the games the site already tracks are shown here. Full lists are read for buyers of your listings."}
                 </div>
             )}
 
@@ -122,8 +126,9 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
                     </div>
                 </Section>
             )}
-            {forTrade && forTrade.length > 0 && (
-                <Section title={`For trade · ${forTrade.length}`} note={person?.listsChecked ? `read ${ago(person.listsChecked)}` : ''}>
+            {/* Without their own list, the games on yours are already shown above. */}
+            {forTrade && forTrade.length > 0 && (person?.forTrade || !forTrade.every(wantedFrom)) && (
+                <Section title={`For trade · ${forTrade.length}`} note={person?.forTrade ? (person.listsChecked ? `read ${ago(person.listsChecked)}` : '') : 'games the site tracks'}>
                     <Games games={forTrade} data={data} />
                 </Section>
             )}
@@ -200,7 +205,9 @@ function draft(name: string, city: string, listings: { listing: BuyerGame; lists
     if (owned.length) {
         lines.push(`${listings.length ? 'I also have' : 'I noticed you want'} ${names(owned)}${listings.length ? ', which you want too,' : ', which I have, and I'} would consider letting ${owned.length === 1 ? 'it' : 'them'} go.`, '');
     }
-    if (theirs.length) {
+    if (theirs.length && !listings.length && !owned.length) {
+        lines.push(`I noticed you have ${names(theirs.slice(0, 5))}, and I'm interested.`, '');
+    } else if (theirs.length) {
         lines.push(`I'd also be happy to trade instead: I'm interested in ${names(theirs.slice(0, 5))} from your collection.`, '');
     } else if (listings.some(l => l.lists.includes('trade'))) {
         lines.push(`If you'd rather trade, let me know what you have.`, '');

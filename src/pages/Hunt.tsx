@@ -2,6 +2,7 @@ import { useMemo } from 'preact/hooks';
 import type { Game, ListKey, Offer, SiteData } from '../types.ts';
 import { Country, ResultLine, plural, Cover, GalleryItem, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
 import { href, setQuery, type Route } from '../lib/router.ts';
+import { ListingLine } from './Market.tsx';
 import { cheapest, dropPercent, groupOffers, isNew, isUsed, LIST_LABELS, matchesPlayers, matchesSearch, isBggListing, money, sortOffers, playerModes } from '../lib/games.ts';
 
 // Each list is its own tab with its own URL: the lists are not mixed.
@@ -105,11 +106,12 @@ function HuntCard({ row, list }: { row: HuntRow; list: ListKey }) {
                 <div class="offer-lines">
                     {shown.map(o => {
                         const drop = dropPercent(o);
+                        // BGG listings are all in Canada: the brown background says enough.
+                        if (isBggListing(o)) return <ListingLine offer={o} label={`${o.where} · used`} />;
                         return (
-                            <a class={isBggListing(o) ? 'is-bgg' : undefined} href={o.url} target="_blank" rel="noopener" title={`${isBggListing(o) ? 'BGG listing: ' : ''}${o.where}${o.condition ? ` (${o.condition})` : ''}`}>
-                                {/* BGG listings are all in Canada: the brown background says enough. */}
-                                {!isBggListing(o) && <Country code={o.country} />}
-                                <span class="offer-lines__where">{o.where}{isBggListing(o) ? ' · used' : ''}</span>
+                            <a href={o.url} target="_blank" rel="noopener" title={`${o.where}${o.condition ? ` (${o.condition})` : ''}`}>
+                                <Country code={o.country} />
+                                <span class="offer-lines__where">{o.where}</span>
                                 {o.source === 'meepletracker' && <span class="offer-chip__mt" title="Via MeepleTracker, not our own check">MT</span>}
                                 <strong>{money(o.price)}</strong>
                                 {drop && <span class="offer-chip__drop">−{drop}%</span>}

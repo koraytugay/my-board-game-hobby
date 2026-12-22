@@ -206,6 +206,13 @@ table.t { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 
 .offer-lines { display: flex; flex-direction: column; gap: 3px; font-size: 13px; }
 .offer-lines a { display: flex; align-items: center; gap: 5px; color: var(--ink); text-decoration: none; min-width: 0; }
 .offer-lines a:hover .offer-lines__where { text-decoration: underline; }
+.offer-line { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.offer-line a:first-child { flex: 1; }
+.offer-line a.offer-lines__where { display: block; }
+.offer-line a.offer-lines__where:hover { text-decoration: underline; }
+.feed-event__price a { color: inherit; text-decoration: none; }
+.feed-event__price a:hover, table.t td.num a:hover { text-decoration: underline; }
+table.t td.num a { color: inherit; text-decoration: none; }
 .offer-lines__where { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* Rows laid out in columns (Plays › Most played this month). */
@@ -376,7 +383,7 @@ select:hover { border-color: var(--ink); }
 /* Used copies listed on BGG (tracked sellers, BGG Market) get a light brown background, so they
    never look like a store. */
 :root { --bgg-bg: #F3E8D9; --bgg-line: #E4D3BC; }
-.offer-lines a.is-bgg { background: var(--bgg-bg); margin: 0 -6px; padding: 2px 6px; border-radius: 6px; }
+.offer-lines .is-bgg { background: var(--bgg-bg); margin: 0 -6px; padding: 2px 6px; border-radius: 6px; }
 .offer-chip.is-bgg { background: var(--bgg-bg); border-color: var(--bgg-line); }
 tr.is-bgg > * { background: var(--bgg-bg); }
 .feed-event.is-bgg { background: var(--bgg-bg); }

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { FeedEntry, FeedEvent, FeedIndex, FeedKind, FeedQuiet, FeedRun, Play, SiteData } from '../types.ts';
 import { Badge, Chip, Country, Cover, GameLink, Empty, type Tone } from '../components.tsx';
 import { getList, href, setQuery, toggleInList, type Route } from '../lib/router.ts';
+import { personHref } from '../lib/people.ts';
 import { money, ago, isBggListing, shortDate, metaLine, bestAtLabel, monthKey } from '../lib/games.ts';
 
 const KIND: Record<FeedKind, { label: string; tone: Tone; plural: string }> = {
@@ -155,7 +156,7 @@ function EventRow({ group, data }: { group: FeedEvent[]; data: SiteData }) {
                 <GameLink id={e.gameId} class="feed-event__name">{game?.name ?? `Game ${e.gameId}`}</GameLink>
                 <span class="feed-event__where">
                     {group.length === 1 && !isBggListing(e) && <Country code={e.country} />}
-                    <span class="feed-event__names">{group.map((x, i) => <>{i > 0 && ', '}<a href={x.url} target="_blank" rel="noopener">{x.where}</a></>)}</span>
+                    <span class="feed-event__names">{group.map((x, i) => <>{i > 0 && ', '}<a {...(personHref(x) ? { href: personHref(x)! } : { href: x.url, target: '_blank', rel: 'noopener' })}>{x.where}</a></>)}</span>
                     {group.length === 1 && e.source === 'meepletracker' && <span class="offer-chip__mt" title="Via MeepleTracker, not our own check">MT</span>}
                     {group.length === 1 && e.condition && e.source !== 'meepletracker' && <span class="muted">· {e.condition}</span>}
                 </span>
@@ -163,7 +164,7 @@ function EventRow({ group, data }: { group: FeedEvent[]; data: SiteData }) {
             <Badge tone={KIND[e.kind].tone}>{group.length > 1 ? `${group.length} × ` : ''}{KIND[e.kind].label}</Badge>
             <span class="feed-event__price">
                 {e.was !== null && <span class="price-was">{money(e.was)}</span>}
-                {priced ? <strong>{group.length > 1 ? 'from ' : ''}{money(e.price)}</strong> : <span class="muted">trade</span>}
+                {priced ? <a href={e.url} target="_blank" rel="noopener" title={isBggListing(e) ? 'Open the listing on BGG' : 'Open at the store'}><strong>{group.length > 1 ? 'from ' : ''}{money(e.price)}</strong> ↗</a> : <span class="muted">trade</span>}
             </span>
         </div>
     );
