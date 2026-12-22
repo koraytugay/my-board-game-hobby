@@ -46,32 +46,10 @@ jobs:
       - name: Site data
         run: npm run data
       - name: Feed
+        id: feed
         run: npm run feed
 
-      # Right away, not in tomorrow's digest: what came in stock and new used copies, linked to the store.
-      - name: In-stock alert
-        env:
-          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
-          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
-          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
-        run: |
-          node scripts/alerts.ts "$RUNNER_TEMP/alerts.json"
-          if [ -f "$RUNNER_TEMP/alerts.json" ]; then node pipeline/send-email.js "$RUNNER_TEMP/alerts.json"; fi
-
-      - name: Source health
-        env:
-          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
-          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
-          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
-        run: |
-          node scripts/health.ts "$RUNNER_TEMP/health.json"
-          if [ -f "$RUNNER_TEMP/health.json" ]; then node pipeline/send-email.js "$RUNNER_TEMP/health.json"; fi
-
-      # First-seen dates of offers, the health streaks and the last run alerted on: kept between runs.
-      - name: Commit state
-        run: |
-          .github/scripts/commit-and-push.sh "chore: update site state ($(date -u +%F))" state/offer-history.json state/health.json state/alerts.json
-
+      # The site first: a mail outage must not keep it from being published.
       - name: Build
         run: npm run build
       - uses: actions/configure-pages@v5
@@ -80,6 +58,37 @@ jobs:
         with:
           path: dist
       - uses: actions/deploy-pages@v4
+
+      # Right away, not in tomorrow's digest: what came in stock and new used copies, linked to the store.
+      # If the send fails the state goes back, so the next run sends the same news.
+      - name: In-stock alert
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node scripts/alerts.ts "$RUNNER_TEMP/alerts.json"
+          if [ -f "$RUNNER_TEMP/alerts.json" ]; then
+            node pipeline/send-email.js "$RUNNER_TEMP/alerts.json" || { git checkout -- state/alerts.json; exit 1; }
+          fi
+
+      - name: Source health
+        if: ${{ !cancelled() && steps.feed.outcome == 'success' }}
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node scripts/health.ts "$RUNNER_TEMP/health.json"
+          if [ -f "$RUNNER_TEMP/health.json" ]; then
+            node pipeline/send-email.js "$RUNNER_TEMP/health.json" || { git checkout -- state/health.json; exit 1; }
+          fi
+
+      # First-seen dates of offers, the health streaks and the last run alerted on: kept between runs.
+      - name: Commit state
+        if: ${{ !cancelled() && steps.feed.outcome == 'success' }}
+        run: |
+          .github/scripts/commit-and-push.sh "chore: update site state ($(date -u +%F))" state/offer-history.json state/health.json state/alerts.json
 
       - name: Email the failure
         if: failure()
