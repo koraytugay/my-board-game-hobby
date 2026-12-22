@@ -25,12 +25,15 @@ npm run fetch:sellers        # tracked BGG Market sellers
 npm run fetch:traders        # Canadian traders (BGG_USER, BGG_PASSWORD)
 npm run fetch:meepletracker
 npm run fetch:metadata       # recommendations, designers, best-at
+npm run fetch:buyers         # Canadians who want the games you list, and their lists (BGG_USER, BGG_PASSWORD)
 ```
 
 ## How it fits together
 
 ```
 pipeline/                the fetchers and store checkers (Node, CommonJS), their tests, send-email.js
+  lib/bgg-xml.js, bgg-http.js   how BGG is read: its XML and its requests
+  validate-raw.js        refuses a fetch that lost most of its data
 raw/                     what the fetchers write
   collection.xml         BGG collection
   plays/YYYY-MM.xml      BGG plays
@@ -39,7 +42,10 @@ raw/                     what the fetchers write
   meepletracker.json     extra stores; the only store prices for Like to Have and Thinking About
   sellers.json           tracked BGG Market sellers
   fortrade.json          Canadian BGG users with my wanted games for trade
-scripts/build-data.ts    every rule about what to show; writes public/data/site.json
+  buyers.json            my BGG listings and the Canadians who want those games
+  people.json            those people's profiles, listings and lists
+src/stores.json          the stores, ignored stores and exchange rates
+scripts/build-data.ts    every rule about what to show; writes site.json, recommendations.json and people.json
 scripts/build-feed.ts    the Feed: state/feed-archive.json (the old repo's runs) + this repo's history of raw/
 scripts/digest.ts        the daily email, from the Feed
 scripts/health.ts        the alert when a source stays broken
@@ -49,7 +55,8 @@ public/covers/           small box covers
 src/                     the site (Preact + Vite)
 ```
 
-The site only reads `public/data/site.json`. The data build converts prices to CAD and applies all the
+The site loads `public/data/site.json` up front, and `recommendations.json`, `people.json` and the Feed's
+pages when they're opened. The data build converts prices to CAD and applies all the
 rules: offers of $5 or less are wrong matches, skipped sellers and ignored stores are dropped, games only
 on Want in Trade get no new-in-box offers, Like to Have and Thinking About get store prices from
 MeepleTracker only, and our own store check wins over MeepleTracker for the same store.
@@ -64,7 +71,8 @@ MeepleTracker only, and our own store check wins over MeepleTracker for the same
 | Plays | Calendar tab: month calendar with covers, most played, first plays, last 12 months. History tab: when I last played each game (this month, earlier this year, last year) |
 | Hunt | Want to Buy / Want in Trade / Like to Have / Thinking About, each its own tab, as cards; Want in Trade shows used prices only |
 | Smart Buy | In-stock Want to Buy and Like to Have games by store, basket total (no Want in Trade: used price only) |
-| Market | BGG Market listings from sellers; Canadian traders |
+| Market | BGG Market listings from sellers; Canadian traders; buyers for your listings |
+| Person | One buyer: what you could offer them, and what of theirs you want |
 | Discover | Recommendations based on the games I rate highest |
 | Game | Everything about one game: facts, every offer by source, traders, plays |
 
@@ -76,10 +84,11 @@ Every filter is in the URL, so any view can be bookmarked.
 |---|---|---|
 | Collection | every 3 hours | BGG collection and plays, covers for new games |
 | Stock | 4× a day | Want to Buy at every store, then a re-check of only what failed |
-| Market | daily | sellers, traders and MeepleTracker as three separate jobs |
+| Market | daily | sellers, traders (and buyers) and MeepleTracker as three separate jobs |
 | Metadata | weekly | recommendations, designers, best-at |
 | Deploy | after each of the above, and on push | tests, site data, the Feed, the in-stock email, health alerts, publish to GitHub Pages |
 | Digest | daily, 8 AM Toronto | price drops, new traders, new sellers tracked, and yesterday's plays |
+| CI | on pull requests | tests, typecheck and a build |
 | Run now | by hand | pick any job above |
 
 A fetched file that lost most of its entries is not committed, and the job fails (`pipeline/validate-raw.js`;
