@@ -132,11 +132,12 @@ export function dropBlips(runs: FeedRun[], windowMs = 36 * 3_600_000): number {
 export const BUYERS_JUMP = 60;
 
 /** buyers.json → one event per person and game, keyed like eventKey; plus the games still listed. */
-export function buyerEvents(file: unknown): { events: Map<string, FeedEvent>; listed: Set<string> } {
+export function buyerEvents(file: unknown, ignored: Set<string> = new Set()): { events: Map<string, FeedEvent>; listed: Set<string> } {
     const data = file as { listings?: { gameId: string; price?: number }[]; games?: Record<string, { people?: { username: string; lists?: string[] }[] }> } | undefined;
     const events = new Map<string, FeedEvent>();
     for (const [gameId, g] of Object.entries(data?.games ?? {})) {
         for (const p of g.people ?? []) {
+            if (ignored.has(p.username.toLowerCase())) continue;
             events.set(`buyer|${p.username.toLowerCase()}|${gameId}`, {
                 kind: 'buyer', gameId, source: 'buyer', where: p.username, country: 'CA', price: null, was: null,
                 condition: (p.lists ?? []).includes('buy') ? 'Want to Buy' : 'Want in Trade',

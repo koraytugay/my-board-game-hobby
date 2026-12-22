@@ -421,6 +421,7 @@ function buildHealth(): SourceHealth[] {
 function buildBuyers(games: Record<string, Game>): BuyerGame[] {
     const covers = new Set(existsSync(COVERS) ? readdirSync(COVERS) : []);
     const file = readJson<{ listings: any[]; games: Record<string, { total: { buy: number; trade: number }; complete: boolean; people: any[] }> }>('buyers.json', { listings: [], games: {} });
+    const ignored = new Set(readJson<string[]>('skipped-sellers.json', []).map(s => s.toLowerCase()));
     return file.listings.map(l => {
         const found = file.games[l.gameId];
         const game = games[l.gameId];
@@ -435,7 +436,7 @@ function buildBuyers(games: Record<string, Game>): BuyerGame[] {
             url: l.url,
             total: found?.total ?? { buy: 0, trade: 0 },
             complete: found?.complete ?? false,
-            buyers: (found?.people ?? []).map(p => ({
+            buyers: (found?.people ?? []).filter(p => !ignored.has(p.username.toLowerCase())).map(p => ({
                 username: p.username, city: [p.city, p.state].filter(Boolean).join(', '),
                 lists: p.lists, updated: p.updated ?? '', comment: p.comment ?? '',
             })),
@@ -446,6 +447,8 @@ function buildBuyers(games: Record<string, Game>): BuyerGame[] {
 /** The people on the Buyers tab: profile, listings and lists (pipeline/fetch-people.js). */
 function buildPeople(): Record<string, Person> {
     const file = readJson<{ users: Record<string, any> }>('people.json', { users: {} });
+    const ignored = new Set(readJson<string[]>('skipped-sellers.json', []).map(s => s.toLowerCase()));
+    for (const name of Object.keys(file.users)) if (ignored.has(name.toLowerCase())) delete file.users[name];
     const game = (g: any): PersonGame => ({
         gameId: String(g.gameId), name: g.name ?? '', year: g.year ?? '', image: g.image ?? '', comment: g.comment ?? '',
         ...(g.lists ? { lists: g.lists, priority: g.priority ?? null } : {}),

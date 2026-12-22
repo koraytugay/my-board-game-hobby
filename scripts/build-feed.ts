@@ -107,7 +107,9 @@ function historyRuns(repo: string, dir: string, cache: Cache | null = null): { r
         }
     }
     const runs: FeedRun[] = [...(cache?.runs ?? [])];
-    let buyersBefore = buyerEvents(snapshot.get('buyers.json'));
+    // Today's ignore list, so ignoring someone never shows as "buyer gone".
+    const ignored = new Set((JSON.parse(readFileSync(join(ROOT, 'raw', 'skipped-sellers.json'), 'utf8')) as string[]).map(s => s.toLowerCase()));
+    let buyersBefore = buyerEvents(snapshot.get('buyers.json'), ignored);
     for (const c of commits) {
         const fresh = new Set<string>();
         for (const file of c.files) {
@@ -128,12 +130,12 @@ function historyRuns(repo: string, dir: string, cache: Cache | null = null): { r
             }
             const events = diffOffers(before, after, (key, o) => failed.has(key) || SOURCE_FILES[o.source].some(f => fresh.has(f)));
             if (c.files.includes('buyers.json') && !fresh.has('buyers.json') && c.at >= BUYERS_SINCE) {
-                events.push(...diffBuyers(buyersBefore, buyerEvents(snapshot.get('buyers.json'))));
+                events.push(...diffBuyers(buyersBefore, buyerEvents(snapshot.get('buyers.json'), ignored)));
             }
             runs.push({ at: c.at, job, events });
         }
         before = after;
-        if (c.files.includes('buyers.json')) buyersBefore = buyerEvents(snapshot.get('buyers.json'));
+        if (c.files.includes('buyers.json')) buyersBefore = buyerEvents(snapshot.get('buyers.json'), ignored);
     }
     return { runs, offers: before, commits: commits.length };
 }

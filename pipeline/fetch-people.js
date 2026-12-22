@@ -144,7 +144,11 @@ async function main() {
     const arg = name => (process.argv.find(a => a.startsWith(`--${name}=`)) || '').split('=')[1];
     const force = process.argv.includes('--force');
     const buyers = JSON.parse(fs.readFileSync(BUYERS_FILE, 'utf8'));
-    const wanted = [...new Set(Object.values(buyers.games || {}).flatMap(g => (g.people || []).map(p => p.username)))];
+    // Not the BGG users you ignore (skipped-sellers.json).
+    let ignored = [];
+    try { ignored = JSON.parse(fs.readFileSync(data('skipped-sellers.json'), 'utf8')); } catch { /* none */ }
+    const skip = new Set(ignored.map(u => u.toLowerCase()));
+    const wanted = [...new Set(Object.values(buyers.games || {}).flatMap(g => (g.people || []).map(p => p.username)))].filter(n => !skip.has(n.toLowerCase()));
     const only = arg('users') ? new Set(arg('users').split(',')) : null;
 
     let previous = {};

@@ -17,6 +17,9 @@ const { fetchGameListings, PAGE_DELAY_MS } = require('./fetch-fortrade');
 const { sleep, decodeEntities, writeFileAtomic } = require('./lib/util');
 const { getJson } = require('./lib/bgg-http');
 
+// BGG users you ignore everywhere (their listings, trades and wants): skipped-sellers.json.
+const IGNORED = new Set((() => { try { return JSON.parse(fs.readFileSync(data('skipped-sellers.json'), 'utf8')); } catch { return []; } })().map(u => u.toLowerCase()));
+
 const OUTPUT_FILE = data('buyers.json');
 const MAX_PAGES = 20;   // 1000 people per list: popular games have that many worldwide, few in Canada
 const LISTS = [
@@ -67,7 +70,7 @@ function people(results, country) {
     for (const { key, items } of results) {
         for (const item of items) {
             const user = item.user || {};
-            if (!user.username || user.isocountry !== country) continue;
+            if (!user.username || user.isocountry !== country || IGNORED.has(user.username.toLowerCase())) continue;
             if (!(item.status && item.status[key === 'buy' ? 'wanttobuy' : 'want'])) continue;
             const text = k => String((item.textfield && item.textfield[k] && item.textfield[k].value) || '').trim();
             const entry = byUser.get(user.username) || {

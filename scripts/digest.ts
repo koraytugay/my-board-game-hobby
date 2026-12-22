@@ -66,9 +66,10 @@ function newBuyers(): Line[] {
     type File = { listings: { gameId: string; name: string }[]; games: Record<string, { people: { username: string; city: string; lists: string[] }[] }> };
     const before: File = JSON.parse(git('show', `${rev}:${file}`).stdout || '{"listings":[],"games":{}}');
     const now: File = JSON.parse(readFileSync(join(ROOT, file), 'utf8'));
+    const ignored = new Set((JSON.parse(readFileSync(join(ROOT, 'raw', 'skipped-sellers.json'), 'utf8')) as string[]).map(s => s.toLowerCase()));
     return now.listings.flatMap(l => {
         const had = new Set((before.games[l.gameId]?.people ?? []).map(p => p.username));
-        const fresh = (now.games[l.gameId]?.people ?? []).filter(p => !had.has(p.username));
+        const fresh = (now.games[l.gameId]?.people ?? []).filter(p => !had.has(p.username) && !ignored.has(p.username.toLowerCase()));
         if (!fresh.length) return [];
         const who = fresh.map(p => `${p.username}${p.city ? ` (${p.city})` : ''}, ${p.lists.includes('buy') ? 'Want to Buy' : 'Want in Trade'}`);
         return [{ href: siteUrl ? `${siteUrl}#/market/buyers` : '', text: `${l.name}: ${who.join('; ')}` }];
