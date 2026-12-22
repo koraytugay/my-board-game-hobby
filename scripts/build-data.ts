@@ -18,6 +18,7 @@ import { fileURLToPath } from 'node:url';
 import type { BuyerGame, Game, Person, PersonGame, ListKey, Offer, Play, Recommendation, SiteData, SourceHealth } from '../src/types.ts';
 import { STORES, IGNORED_STORES, CAD_RATES, findStore, normalizeStoreName } from '../src/stores.ts';
 import { MAX_AGE_HOURS, newest, source } from '../src/lib/health.ts';
+import { isBggListing } from '../src/lib/games.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = join(ROOT, 'raw');
@@ -330,22 +331,36 @@ export function buildOffers(games: Record<string, Game>, now = Date.now()): Offe
     return offers;
 }
 
-interface HistoryEntry { firstSeen: string | null; price: number | null; previousPrice: number | null; changedAt: string | null }
+export interface HistoryEntry { firstSeen: string | null; price: number | null; previousPrice: number | null; changedAt: string | null }
 
-/** Fills firstSeen and previousPrice from state/offer-history.json and updates it. */
-function applyHistory(offers: Offer[]) {
-    const hadHistory = existsSync(HISTORY);
-    const history: Record<string, HistoryEntry> = hadHistory ? JSON.parse(readFileSync(HISTORY, 'utf8')) : {};
+/** A BGG listing is its own URL: one seller can list two copies of a game. Everything else is one per place and game. */
+const historyKey = (o: Offer) => isBggListing(o) ? `listing|${o.url}` : `${o.source}|${o.where}|${o.gameId}`;
+/** How listings were keyed before; read once so they don't all come back as new. */
+const oldListingKey = (o: Offer) => `${o.source}|${o.where}|${o.gameId}`;
+
+/**
+ * Fills firstSeen and previousPrice on the offers from the history, and returns the new history.
+ * `history` is null on the very first build.
+ */
+export function mergeHistory(offers: Offer[], history: Record<string, HistoryEntry> | null, now: string): Record<string, HistoryEntry> {
     const next: Record<string, HistoryEntry> = {};
+    const sharing = new Map<string, number>();
+    for (const o of offers) if (isBggListing(o)) sharing.set(oldListingKey(o), (sharing.get(oldListingKey(o)) ?? 0) + 1);
+
     for (const offer of offers) {
-        const key = `${offer.source}|${offer.where}|${offer.gameId}`;
-        const old = history[key];
+        const key = historyKey(offer);
+        let old = history?.[key];
+        if (!old && isBggListing(offer)) {
+            old = history?.[oldListingKey(offer)];
+            // Two copies shared this entry: its prices belong to neither, only the date is worth keeping.
+            if (old && sharing.get(oldListingKey(offer))! > 1) old = { firstSeen: old.firstSeen, price: offer.price, previousPrice: null, changedAt: null };
+        }
         let entry: HistoryEntry;
         if (!old) {
             // On the very first build everything is "old": we don't know when it appeared.
-            entry = { firstSeen: offer.firstSeen ?? (hadHistory ? NOW : null), price: offer.price, previousPrice: null, changedAt: null };
+            entry = { firstSeen: offer.firstSeen ?? (history ? now : null), price: offer.price, previousPrice: null, changedAt: null };
         } else if (offer.price !== null && old.price !== null && Math.abs(offer.price - old.price) >= 0.01) {
-            entry = { ...old, price: offer.price, previousPrice: old.price, changedAt: NOW };
+            entry = { ...old, price: offer.price, previousPrice: old.price, changedAt: now };
         } else {
             entry = old;
         }
@@ -356,6 +371,13 @@ function applyHistory(offers: Offer[]) {
             offer.previousPrice = Math.max(offer.previousPrice ?? 0, entry.previousPrice);
         }
     }
+    return next;
+}
+
+/** Fills firstSeen and previousPrice from state/offer-history.json and updates it. */
+function applyHistory(offers: Offer[]) {
+    const history: Record<string, HistoryEntry> | null = existsSync(HISTORY) ? JSON.parse(readFileSync(HISTORY, 'utf8')) : null;
+    const next = mergeHistory(offers, history, NOW);
     mkdirSync(dirname(HISTORY), { recursive: true });
     writeFileSync(HISTORY, JSON.stringify(next, null, 1));
 }

@@ -87,7 +87,7 @@ game availability" and so on); the Feed is rebuilt from that history on every de
 
 Emails: in stock and new used copies of games on your lists right after the run that found them
 (linked to the store or listing), the morning digest, a failed job, an expired BGG login, and a source
-broken 3 checks in a row (and when it works again). No "success" emails.
+broken 3 checks in a row or without a successful check for too long (and when it works again). No "success" emails.
 
 ### Setting up the repo
 
