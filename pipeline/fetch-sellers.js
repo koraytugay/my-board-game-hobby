@@ -9,11 +9,10 @@
 // A seller whose fetch fails keeps their previous data instead of being overwritten.
 //
 // Before fetching, Ontario sellers within driving distance that the BGG Market stock check found
-// (availability*.json) are added to tracked-sellers.json, unless they are in skipped-sellers.json.
+// (availability.json) are added to tracked-sellers.json, unless they are in skipped-sellers.json.
 //
 // Usage:  node fetch-sellers.js
 const fs = require('fs');
-const path = require('path');
 const { data } = require('./lib/paths');
 const { parsePlayerCounts } = require('./common');
 const { discoverSellers } = require('./lib/seller-discovery');
@@ -24,7 +23,7 @@ const SELLERS_FILE = data('tracked-sellers.json');
 const OUTPUT_FILE = data('sellers.json');
 const GAMES_FILE = data('seller-games.json');
 const SKIPPED_FILE = data('skipped-sellers.json');
-const AVAILABILITY_FILES = ['availability.json', 'availability-liketohave.json'].map(data);
+const AVAILABILITY_FILE = data('availability.json');
 const GAME_MAX_AGE_DAYS = 30;   // ratings drift slowly
 const GAME_DELAY_MS = 500;
 const MAX_PAGES = 40;           // 50 listings per page
@@ -146,7 +145,7 @@ function readJson(file, fallback) {
 // Adds newly found local sellers to tracked-sellers.json and returns the full list.
 function trackNewSellers() {
     const sellers = JSON.parse(fs.readFileSync(SELLERS_FILE, 'utf8'));
-    const found = discoverSellers(AVAILABILITY_FILES.map(f => readJson(f, {})), sellers, readJson(SKIPPED_FILE, []));
+    const found = discoverSellers([readJson(AVAILABILITY_FILE, {})], sellers, readJson(SKIPPED_FILE, []));
     if (found.length === 0) return sellers;
     found.forEach(s => console.log(`Now tracking ${s.username} (${s.city})`));
     const updated = [...sellers, ...found.map(({ username, userid }) => ({ username, userid }))];

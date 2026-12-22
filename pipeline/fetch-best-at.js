@@ -1,5 +1,4 @@
 const fs = require('fs');
-const path = require('path');
 const { data } = require('./lib/paths');
 const { parseItems } = require('./lib/bgg-xml');
 

@@ -1,7 +1,7 @@
 // Stock checking for kb hobbies.
 const { sleep, cleanName } = require('../util');
 const { fetchJson } = require('../http');
-const { GAME_ALIASES, isMatch } = require('../matching');
+const { isMatch } = require('../matching');
 
 function parseKbHobbies(res, gameName) {
     const items = res?.data;
@@ -31,11 +31,6 @@ async function fetchKbHobbies(gameName) {
     if (withoutArticle !== clean && !queries.includes(withoutArticle)) {
         queries.push(withoutArticle);
     }
-    const aliases = GAME_ALIASES[gameName] || GAME_ALIASES[clean] || [];
-    for (const a of aliases) {
-        if (!queries.includes(a)) queries.push(a);
-    }
-
     for (let qi = 0; qi < queries.length; qi++) {
         if (qi > 0) await sleep(200);
         const q = queries[qi];

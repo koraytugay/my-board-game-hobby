@@ -1,5 +1,5 @@
 // Checks every wanted game against every store in store-registry.js and writes the results to
-// availability.json (or availability-liketohave.json with --like-to-have).
+// availability.json.
 // The store checkers, matching, HTTP and deal logic live in lib/.
 const fs = require('fs');
 const path = require('path');
@@ -14,20 +14,19 @@ const { isPriceUnderThreshold, computeDealInfo } = require('./lib/deals');
 const { fetchShopifyStore } = require('./lib/stores/shopify');
 const { getStoreConfigs } = require('./lib/store-configs');
 
-const isLikeToHave = process.argv.includes('--like-to-have') || process.argv.includes('--liketohave') || process.env.CHECK_TYPE === 'liketohave';
 const COLLECTION_FILE = data('collection.xml');
-const OUTPUT_FILE = data(isLikeToHave ? 'availability-liketohave.json' : 'availability.json');
+const OUTPUT_FILE = data('availability.json');
 const POLITENESS_DELAY_MS = parseInt(process.env.CHECK_DELAY_MS || '5000', 10);
 const FRESH_HOURS = Number(process.env.FRESH_HOURS || '6');
 
 // --- RUN LOGGING & MONITORING SETUP ---
-const runType = isLikeToHave ? 'liketohave' : 'wanttobuy';
+const runType = 'wanttobuy';
 const { logFileName, logStream } = startRunLog(runType);
 runStats.runType = runType;
 runStats.logFileName = logFileName;
 
 async function checkAvailability() {
-    console.log(`Starting ${isLikeToHave ? 'like to have games' : 'board game'} availability check...`);
+    console.log('Starting board game availability check...');
     if (!fs.existsSync(COLLECTION_FILE)) {
         console.error('collection.xml not found.');
         return;
@@ -72,24 +71,15 @@ async function checkAvailability() {
     const wantedGames = [];
 
     const items = parseItems(fs.readFileSync(COLLECTION_FILE, 'utf8')).filter(i => i.objecttype === 'thing' && i.name);
-    if (isLikeToHave) {
-        for (const { id, name, status } of items) {
-            if (status.wishlist === '1' && status.wishlistpriority === '3') {
-                wantedGames.push({ objectId: id, name, isWantToBuy: true, isWantInTrade: false, isLikeToHave: true });
-            }
-        }
-        console.log(`Found ${wantedGames.length} games in Like to Have list.`);
-    } else {
-        for (const { id, name, status } of items) {
-            const isWantToBuy = status.wanttobuy === '1';
-            const isWantInTrade = status.want === '1';
-            if (isWantToBuy || isWantInTrade) wantedGames.push({ objectId: id, name, isWantToBuy, isWantInTrade });
-        }
-
-        const wtbCount = wantedGames.filter(g => g.isWantToBuy).length;
-        const tradeOnlyCount = wantedGames.filter(g => g.isWantInTrade && !g.isWantToBuy).length;
-        console.log(`Found ${wantedGames.length} games in Wanted list (${wtbCount} Want to Buy, ${tradeOnlyCount} Want in Trade only).`);
+    for (const { id, name, status } of items) {
+        const isWantToBuy = status.wanttobuy === '1';
+        const isWantInTrade = status.want === '1';
+        if (isWantToBuy || isWantInTrade) wantedGames.push({ objectId: id, name, isWantToBuy, isWantInTrade });
     }
+
+    const wtbCount = wantedGames.filter(g => g.isWantToBuy).length;
+    const tradeOnlyCount = wantedGames.filter(g => g.isWantInTrade && !g.isWantToBuy).length;
+    console.log(`Found ${wantedGames.length} games in Wanted list (${wtbCount} Want to Buy, ${tradeOnlyCount} Want in Trade only).`);
 
     // Clean any skipped matches from existingData right away
     for (const [id, stores] of Object.entries(existingData)) {
@@ -203,7 +193,7 @@ async function checkAvailability() {
         if (game.isWantInTrade && !game.isWantToBuy) {
             console.log(`[${i+1}/${wantedGames.length}] "${game.name}" (Want in Trade only): Checking BGG Market only...`);
         } else if (skippedStores.length > 0) {
-            console.log(`[${i+1}/${wantedGames.length}] "${game.name}": skipped ${skippedStores.length} stores checked within 6 hours. Checking remaining ${totalStoresToCheck} stores (${shopifyStoreKeys.length} Shopify, ${nonShopifyStoreKeys.length} others)...`);
+            console.log(`[${i+1}/${wantedGames.length}] "${game.name}": skipped ${skippedStores.length} stores checked within ${FRESH_HOURS} hours. Checking remaining ${totalStoresToCheck} stores (${shopifyStoreKeys.length} Shopify, ${nonShopifyStoreKeys.length} others)...`);
         } else {
             console.log(`[${i+1}/${wantedGames.length}] "${game.name}": Checking all ${storeKeys.length} stores (${shopifyStoreKeys.length} Shopify, ${nonShopifyStoreKeys.length} others)...`);
         }

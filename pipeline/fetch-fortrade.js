@@ -12,13 +12,12 @@
 //
 // Usage:  node fetch-fortrade.js [--country=CA] [--ids=448740,228452]
 const fs = require('fs');
-const path = require('path');
 const { data } = require('./lib/paths');
 
 const COLLECTION_FILE = data('collection.xml');
 const OUTPUT_FILE = data('fortrade.json');
 const { parseItems } = require('./lib/bgg-xml');
-const { sleep, decodeEntities, writeFileAtomic } = require('./lib/util');
+const { sleep, writeFileAtomic } = require('./lib/util');
 const { getJson } = require('./lib/bgg-http');
 
 const PAGE_SIZE = 50;

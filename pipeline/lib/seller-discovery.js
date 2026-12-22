@@ -13,7 +13,7 @@ const PICKUP_CITIES = [
 
 const inPickupCity = city => PICKUP_CITIES.some(name => new RegExp(`\\b${name}\\b`).test(normalize(city)));
 
-// availabilityMaps: availability*.json contents ({ objectId: { bggMarket: { listings } } }).
+// availabilityMaps: availability.json contents ({ objectId: { bggMarket: { listings } } }).
 // tracked: tracked-sellers.json entries; skipped: skipped-sellers.json usernames.
 // Returns new { username, userid, city } entries, one per seller, sorted by username.
 function discoverSellers(availabilityMaps, tracked, skipped) {

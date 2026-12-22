@@ -1,9 +1,6 @@
 // Decides whether a store product title is the BGG game we are looking for.
 const { decodeEntities, cleanName } = require('./util');
 
-const GAME_ALIASES = {
-};
-
 function stripDescriptors(str) {
     return (str || '')
         .replace(/\([^)]*\)/g, ' ')
@@ -54,15 +51,7 @@ function isMatch(bggName, shopifyProduct) {
         return true;
     }
 
-    // 4. Check known game aliases
-    const aliases = GAME_ALIASES[bggName] || GAME_ALIASES[cleanBgg] || [];
-    for (const alias of aliases) {
-        if (normalizeTitle(stripDescriptors(alias)) === nShopifyClean) {
-            return true;
-        }
-    }
-
-    // 5. If BGG name has a subtitle, ensure shopifyTitle contains key subtitle words
+    // 4. If BGG name has a subtitle, ensure shopifyTitle contains key subtitle words
     if (cleanBgg.includes(':')) {
         const parts = cleanBgg.split(':');
         const mainTitle = normalizeTitle(stripDescriptors(parts[0]));
@@ -75,17 +64,6 @@ function isMatch(bggName, shopifyProduct) {
         if (!nShopifyClean.includes(mainTitle)) {
             return false;
         }
-        if (normalizeTitle(cleanBgg) === normalizeTitle(shopifyTitle)) {
-            return true;
-        }
-    }
-
-    // 6. Word constraint: prevent single-word BGG titles matching multi-word products (e.g. "Blink" matching "Blink Dogs")
-    const wordsBgg = nBggClean ? cleanBgg.toLowerCase().split(/\s+/).filter(Boolean) : [];
-    const wordsShopify = nShopifyClean ? stripDescriptors(shopifyTitle).toLowerCase().split(/\s+/).filter(Boolean) : [];
-
-    if (wordsBgg.length === 1 && wordsShopify.length > 1) {
-        return false;
     }
 
     return false;
@@ -100,15 +78,8 @@ function findBestShopifyMatch(products, gameName) {
     const exact = products.find(p => normalizeTitle(cleanName(decodeEntities(p.title || ''))) === nBgg);
     if (exact) return exact;
 
-    // 2. Exact alias match
-    const aliases = GAME_ALIASES[gameName] || GAME_ALIASES[cleanBgg] || [];
-    for (const alias of aliases) {
-        const aliasMatch = products.find(p => normalizeTitle(cleanName(decodeEntities(p.title || ''))) === normalizeTitle(alias));
-        if (aliasMatch) return aliasMatch;
-    }
-    
-    // 3. isMatch filter
+    // 2. isMatch filter
     return products.find(p => isMatch(gameName, p)) || null;
 }
 
-module.exports = { GAME_ALIASES, stripDescriptors, normalizeTitle, isMatch, findBestShopifyMatch };
+module.exports = { stripDescriptors, normalizeTitle, isMatch, findBestShopifyMatch };
