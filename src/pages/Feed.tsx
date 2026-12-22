@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { FeedEntry, FeedEvent, FeedIndex, FeedKind, FeedQuiet, FeedRun, Play, SiteData } from '../types.ts';
 import { Badge, Chip, Country, Cover, GameLink, Empty, type Tone } from '../components.tsx';
 import { getList, href, setQuery, toggleInList, type Route } from '../lib/router.ts';
-import { money, ago, isBggListing, shortDate, metaLine, bestAtLabel } from '../lib/games.ts';
+import { money, ago, isBggListing, shortDate, metaLine, bestAtLabel, monthKey } from '../lib/games.ts';
 
 const KIND: Record<FeedKind, { label: string; tone: Tone; plural: string }> = {
     priceDown: { label: 'Price drop', tone: 'green', plural: 'price drops' },
@@ -214,7 +214,7 @@ export function Feed({ data, since, route }: { data: SiteData; since: string; ro
     const lastVisitAt = timeline.findIndex(e => entryTime(e) <= sinceTime);
     const newRuns = shown.filter(e => !('quiet' in e) && e.at > since) as FeedRun[];
 
-    const month = new Date().toISOString().slice(0, 7);
+    const month = monthKey(new Date());
     const monthPlays = data.plays.filter(p => p.date.startsWith(month));
     const lastDate = data.plays[0]?.date;
     const lastNight = data.plays.filter(p => p.date === lastDate);

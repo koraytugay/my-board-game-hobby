@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { Game, Offer } from '../src/types.ts';
-import { matchesPlayers, matchesTime, bestAtLabel, cheapest, isNew, isUsed, dropPercent, isHunted, sortOffers } from '../src/lib/games.ts';
+import { matchesPlayers, matchesTime, bestAtLabel, cheapest, isNew, isUsed, dropPercent, isHunted, sortOffers, monthKey } from '../src/lib/games.ts';
 
 function game(over: Partial<Game> = {}): Game {
     return {
@@ -74,4 +74,8 @@ test('Canadian offers first, then cheapest', () => {
 test('price drop percent', () => {
     assert.equal(dropPercent(offer({ price: 75, previousPrice: 100 })), 25);
     assert.equal(dropPercent(offer({ price: 100, previousPrice: 90 })), null);
+});
+
+test('month key uses the local date', () => {
+    assert.equal(monthKey(new Date(2026, 11, 31, 23, 30)), '2026-12');
 });

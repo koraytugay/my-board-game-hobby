@@ -1,4 +1,5 @@
 import { useMemo } from 'preact/hooks';
+import { monthKey } from '../lib/games.ts';
 import type { Play, SiteData } from '../types.ts';
 import { Cover, GameLink, Empty, Tabs } from '../components.tsx';
 import { History } from './History.tsx';
@@ -6,9 +7,6 @@ import { href, type Route } from '../lib/router.ts';
 
 const DOW = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 
-function monthKey(d: Date): string {
-    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
-}
 
 function shiftMonth(key: string, by: number): string {
     const [y, m] = key.split('-').map(Number);

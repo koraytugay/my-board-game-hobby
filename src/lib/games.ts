@@ -144,6 +144,11 @@ export const SOURCE_LABELS: Record<Offer['source'], string> = {
 
 // ---------- dates ----------
 
+/** "2026-12" in the local time zone, as play dates are. */
+export function monthKey(d: Date): string {
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+}
+
 export function daysAgo(iso: string | null, now = Date.now()): number | null {
     if (!iso) return null;
     const t = Date.parse(iso);
