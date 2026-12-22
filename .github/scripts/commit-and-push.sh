@@ -21,6 +21,8 @@ if ! suspect=$(node "$(dirname "$0")/../../pipeline/validate-raw.js" "$@"); then
 fi
 
 git add -- "$@"
+# Which files are being refused, and since when.
+if [ -f state/shrink.json ]; then git add state/shrink.json; fi
 if git diff --quiet --staged; then
     echo "No changes to commit for: $*"
     exit "$status"

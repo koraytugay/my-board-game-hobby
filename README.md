@@ -91,8 +91,8 @@ Every filter is in the URL, so any view can be bookmarked.
 | CI | on pull requests | tests, typecheck and a build |
 | Run now | by hand | pick any job above |
 
-A fetched file that lost most of its entries is not committed, and the job fails (`pipeline/validate-raw.js`;
-if the drop is real, run the fetch locally and commit it).
+A fetched file that lost most of its entries is not committed, and the job fails (`pipeline/validate-raw.js`).
+If it's still that low after 3 days, the drop is taken to be real and committed: nothing to do by hand.
 
 Each data job commits its files to `raw/` with a message the Feed recognises ("chore: update wanted
 game availability" and so on); the Feed is rebuilt from that history on every deploy.
