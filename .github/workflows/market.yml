@@ -57,23 +57,17 @@ jobs:
       - uses: actions/checkout@v5
       - uses: ./.github/actions/setup
       - name: Find the traders
-        env:
-          BGG_USER: koraytugay
-          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
         run: node pipeline/fetch-fortrade.js
       - name: Commit
         run: |
           .github/scripts/commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" raw/fortrade.json
-      # Always: an expired BGG login doesn't fail this job (the first 50 traders per game are public),
-      # but it still needs an email.
-      - name: Email a failure or an expired login
-        if: always()
+      - name: Email a failure
+        if: failure()
         env:
           ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
           ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
           NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
-        run: |
-          node pipeline/alert.js "Traders" ${{ job.status == 'failure' && '--failed' || '' }}
+        run: node pipeline/alert.js "Traders" --failed
 
   meepletracker:
     if: ${{ !inputs.only || inputs.only == 'all' || inputs.only == 'meepletracker' }}
