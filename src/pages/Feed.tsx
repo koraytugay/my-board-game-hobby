@@ -113,8 +113,11 @@ function useFeed() {
 
     const loadPage = async (n: number) => {
         setBusy(true);
+        setError('');
         try {
-            const page: FeedEntry[] = await fetch(`data/feed/${n}.json`, { cache: 'no-cache' }).then(r => r.json());
+            const res = await fetch(`data/feed/${n}.json`, { cache: 'no-cache' });
+            if (!res.ok) throw new Error(`data/feed/${n}.json: HTTP ${res.status}`);
+            const page: FeedEntry[] = await res.json();
             setPages(p => { const next = [...p]; next[n] = page; return next; });
         } catch (err) {
             setError(String(err));
