@@ -1,5 +1,6 @@
 import { useState } from 'preact/hooks';
-import type { BuyerGame, Game, Person, PersonGame, SiteData } from '../types.ts';
+import type { BuyerGame, Game, People, Person, PersonGame, SiteData } from '../types.ts';
+import { useJson } from '../lib/useJson.ts';
 import { Badge, Empty, GalleryItem } from '../components.tsx';
 import { href } from '../lib/router.ts';
 import { ago } from '../lib/games.ts';
@@ -12,13 +13,16 @@ const WANT_LABEL: Record<(typeof MY_WANTS)[number], string> = {
 
 /** A BGG user from the Buyers tab: what of yours they want, what of theirs you want, then all their lists. */
 export function PersonPage({ data, name }: { data: SiteData; name: string }) {
-    const person: Person | undefined = data.people?.[name];
+    const { data: people, error } = useJson<People>('data/people.json');
+    const person: Person | undefined = people?.[name];
     // Your listings this person wants, from the Buyers tab (known even before their lists are read).
     const yourListings = (data.buyers ?? []).flatMap(b => {
         const p = b.buyers.find(x => x.username === name);
         return p ? [{ listing: b, lists: p.lists, comment: p.comment }] : [];
     // Most expensive first: the cards, the message and the subject lead with the games worth the most.
     }).sort((a, b) => b.listing.price - a.listing.price || a.listing.name.localeCompare(b.listing.name));
+    // Without the file the page still shows what the Buyers tab knows.
+    if (!people && !error) return <main class="page"><div class="loading">Loading…</div></main>;
     if (!person && !yourListings.length) {
         return <main class="page"><Empty>{name} isn't on the Buyers tab. <a class="link" href={href('market/buyers')}>Back to Buyers</a></Empty></main>;
     }

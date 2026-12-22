@@ -1,4 +1,5 @@
 // Shapes of the files in public/data/, written by scripts/build-data.ts and read by the site.
+// site.json is loaded up front; recommendations.json and people.json only by the pages that show them.
 
 export type ListKey =
     | 'owned'
@@ -102,11 +103,11 @@ export interface SiteData {
     offers: Offer[];
     plays: Play[];
     health: SourceHealth[];
-    recommendations: Recommendation[];
     buyers: BuyerGame[];
-    /** The people on the Buyers tab, by username. */
-    people: Record<string, Person>;
 }
+
+/** people.json: the people on the Buyers tab, by username. */
+export type People = Record<string, Person>;
 
 /** A game on someone else's BGG list or Marketplace. */
 export interface PersonGame {

@@ -1,5 +1,5 @@
 // Reads everything in raw/ (BGG collection and plays, store checks, MeepleTracker, sellers, traders)
-// and writes public/data/site.json: the one file the site reads.
+// and writes what the site reads: public/data/site.json, and recommendations.json and people.json.
 //
 // All the rules about what to show live here, not in the browser:
 //   - prices are converted to CAD here, and nowhere else
@@ -514,16 +514,17 @@ if (import.meta.main) {
         offers,
         plays,
         health: buildHealth(),
-        recommendations: buildRecommendations(games),
         buyers: buildBuyers(games),
-        people: buildPeople(),
     };
+    const recommendations = buildRecommendations(games);
     mkdirSync(dirname(OUT), { recursive: true });
     writeFileSync(OUT, JSON.stringify(site));
+    writeFileSync(join(dirname(OUT), 'recommendations.json'), JSON.stringify(recommendations));
+    writeFileSync(join(dirname(OUT), 'people.json'), JSON.stringify(buildPeople()));
 
     const count = (l: ListKey) => Object.values(games).filter(g => g.lists.includes(l)).length;
     console.log(`games: ${Object.keys(games).length} (owned ${count('owned')}, want to buy ${count('wantToBuy')}, want in trade ${count('wantInTrade')})`);
     console.log(`offers: ${offers.length} (${['store', 'bggMarket', 'seller', 'trader', 'meepletracker'].map(s => `${s} ${offers.filter(o => o.source === s).length}`).join(', ')})`);
-    console.log(`plays: ${plays.length} · recommendations: ${site.recommendations.length} · listed for sale: ${site.buyers.length} (${site.buyers.reduce((n, b) => n + b.buyers.length, 0)} buyers)`);
+    console.log(`plays: ${plays.length} · recommendations: ${recommendations.length} · listed for sale: ${site.buyers.length} (${site.buyers.reduce((n, b) => n + b.buyers.length, 0)} buyers)`);
     console.log(`wrote ${OUT} (${Math.round(JSON.stringify(site).length / 1024)} KB)`);
 }
