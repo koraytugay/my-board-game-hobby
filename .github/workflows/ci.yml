@@ -1,0 +1,22 @@
+name: CI
+
+# Tests, typecheck and a build for pull requests. Pushes to main run the same tests in Deploy.
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/setup
+      - run: npm test
+      - run: npm run test:pipeline
+      - run: npm run typecheck
+      - run: npm run data
+      - run: npm run build
