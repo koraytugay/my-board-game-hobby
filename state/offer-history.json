@@ -755,6 +755,12 @@
   "previousPrice": null,
   "changedAt": null
  },
+ "seller|Kartag|180901": {
+  "firstSeen": "2026-12-21T22:58:20+00:00",
+  "price": 75,
+  "previousPrice": null,
+  "changedAt": null
+ },
  "seller|Kartag|6931": {
   "firstSeen": "2026-05-26T00:52:26+00:00",
   "price": 35,
@@ -4409,18 +4415,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|KingCoolDaddy1|373547": {
-  "firstSeen": null,
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|KingCoolDaddy1|373548": {
-  "firstSeen": null,
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|KingCoolDaddy1|373553": {
   "firstSeen": null,
   "price": null,
@@ -4519,15 +4513,15 @@
  },
  "meepletracker|Noble Knight Games|196526": {
   "firstSeen": null,
-  "price": 397.01,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 396.33,
+  "previousPrice": 397.01,
+  "changedAt": "2026-12-22T17:39:17.366Z"
  },
  "meepletracker|Noble Knight Games|244995": {
   "firstSeen": null,
-  "price": 72.18,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 72.06,
+  "previousPrice": 72.18,
+  "changedAt": "2026-12-22T17:39:17.366Z"
  },
  "meepletracker|Across The Board Game Cafe|304783": {
   "firstSeen": null,
@@ -4561,15 +4555,15 @@
  },
  "meepletracker|Eureka Puzzles|334011": {
   "firstSeen": null,
-  "price": 28.87,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 28.82,
+  "previousPrice": 28.87,
+  "changedAt": "2026-12-22T17:39:17.366Z"
  },
  "meepletracker|Noble Knight Games|352418": {
   "firstSeen": null,
-  "price": 101.06,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 100.88,
+  "previousPrice": 101.06,
+  "changedAt": "2026-12-22T17:39:17.366Z"
  },
  "meepletracker|Mission: Fun & Games|370210": {
   "firstSeen": null,
@@ -4591,9 +4585,9 @@
  },
  "meepletracker|Cuarto de Juegos|454119": {
   "firstSeen": null,
-  "price": 48.68,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 48.61,
+  "previousPrice": 48.68,
+  "changedAt": "2026-12-22T17:39:17.366Z"
  },
  "meepletracker|401 Games|465735": {
   "firstSeen": null,
