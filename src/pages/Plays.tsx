@@ -7,7 +7,6 @@ import { href, type Route } from '../lib/router.ts';
 
 const DOW = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 
-
 function shiftMonth(key: string, by: number): string {
     const [y, m] = key.split('-').map(Number);
     return monthKey(new Date(y, m - 1 + by, 1));

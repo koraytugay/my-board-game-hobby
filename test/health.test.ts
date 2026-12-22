@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { advance, newest, source, type Streak } from '../src/lib/health.ts';
+import { advance, newest, source, tooManyFailed, type Streak } from '../src/lib/health.ts';
 
 const NOW = Date.parse('2026-12-22T12:00:00Z');
 
@@ -34,4 +34,10 @@ test('a stale source alerts at once, even with no new check', () => {
     const first = advance(last, stale);
     assert.equal(first.event, 'broken');
     assert.equal(advance(first.streak, stale).event, null);
+});
+
+test('one failed game does not mark a store as failing', () => {
+    assert.equal(tooManyFailed(1, 19), false);
+    assert.equal(tooManyFailed(5, 19), true);
+    assert.equal(tooManyFailed(0, 0), false);
 });

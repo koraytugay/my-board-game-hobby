@@ -17,7 +17,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { BuyerGame, Game, Person, PersonGame, ListKey, Offer, Play, Recommendation, SiteData, SourceHealth } from '../src/types.ts';
 import { STORES, IGNORED_STORES, CAD_RATES, findStore, normalizeStoreName } from '../src/stores.ts';
-import { MAX_AGE_HOURS, newest, source } from '../src/lib/health.ts';
+import { MAX_AGE_HOURS, newest, source, tooManyFailed } from '../src/lib/health.ts';
 import { isBggListing } from '../src/lib/games.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -409,7 +409,7 @@ function buildHealth(): SourceHealth[] {
         const m = merged[store.key];
         if (!m) continue;
         const note = m.failed === 0 ? '' : m.ok === 0 ? 'every check failed' : `${m.failed} of ${m.ok + m.failed} checks failed`;
-        health.push(source(store.name, m.checked, MAX_AGE_HOURS.store, at, m.failed > 0, note));
+        health.push(source(store.name, m.checked, MAX_AGE_HOURS.store, at, tooManyFailed(m.failed, m.ok + m.failed), note));
     }
 
     // The newest check of any one game or seller: a run that failed everywhere may still move the file's

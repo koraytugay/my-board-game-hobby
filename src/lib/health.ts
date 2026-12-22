@@ -16,6 +16,11 @@ export function newest(times: (string | null | undefined)[]): string | null {
     return best;
 }
 
+/** A store is failing when more than this share of its checks did; one bad page is normal. */
+export const MAX_FAILED_SHARE = 0.25;
+
+export const tooManyFailed = (failed: number, total: number) => total > 0 && failed / total > MAX_FAILED_SHARE;
+
 /** A source is stale when its newest successful check is missing or older than it may be. */
 export function source(name: string, checked: string | null, maxAgeHours: number, now: number, failing = false, note = ''): SourceHealth {
     const stale = !checked || now - Date.parse(checked) > maxAgeHours * 3_600_000;
