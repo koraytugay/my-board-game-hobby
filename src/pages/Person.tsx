@@ -28,14 +28,11 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
     const offered = fromOffers(data.offers, data.games, name);
     const city = person?.city || data.buyers.flatMap(b => b.buyers).find(p => p.username === name)?.city || offered.city || 'Canada';
     const mine = (id: string): Game | undefined => data.games[id];
-    const listed = new Set(yourListings.map(y => y.listing.gameId));
 
     const wants = person?.wants ?? null;
     // Read from BGG when we have it; else only what's on the site, which is what matters to me.
     const forTrade = person?.forTrade ?? (offered.forTrade.length ? offered.forTrade : null);
     const listings = person?.listings ?? offered.listings;
-    // Games you own (not already listed) that they want: something else to offer them.
-    const ownedTheyWant = (wants ?? []).filter(w => !listed.has(w.gameId) && mine(w.gameId)?.lists.includes('owned'));
     // What they have that's on your lists.
     const wantedFrom = (g: PersonGame) => MY_WANTS.find(l => mine(g.gameId)?.lists.includes(l));
     const theirsYouWant = [
@@ -55,7 +52,7 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
                     </p>
                 </div>
                 <div class="chips">
-                    <CraftMessage name={name} subject={subjectLine(yourListings, ownedTheyWant, theirsYouWant.map(t => t.g))} text={draft(name, city, yourListings, ownedTheyWant, theirsYouWant.map(t => t.g))} />
+                    <CraftMessage name={name} subject={subjectLine(yourListings, theirsYouWant.map(t => t.g))} text={draft(name, city, yourListings, theirsYouWant.map(t => t.g))} />
                     <a class="btn btn--dark" href={`https://boardgamegeek.com/geekmail/compose?touser=${user}`} target="_blank" rel="noopener">Send GeekMail</a>
                     <a class="btn" href={`https://boardgamegeek.com/user/${user}`} target="_blank" rel="noopener">Profile on BGG</a>
                     <a class="btn" href={`https://boardgamegeek.com/collection/user/${user}`} target="_blank" rel="noopener">Collection on BGG</a>
@@ -64,7 +61,6 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
 
             <div class="person-facts">
                 <Fact label="Wants of your listings" value={yourListings.length} />
-                <Fact label="Wants of your other games" value={wants ? ownedTheyWant.length : '—'} />
                 <Fact label="Has that you want" value={wants || forTrade || listings.length ? theirsYouWant.length : '—'} />
                 <Fact label="For sale" value={person || listings.length ? listings.length : '—'} />
                 <Fact label="For trade" value={forTrade ? forTrade.length : '—'} />
@@ -86,11 +82,6 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
                 </Section>
             )}
 
-            {wants && ownedTheyWant.length > 0 && (
-                <Section title="Also wants games you own" note="not listed for sale: something else you could offer">
-                    <Games games={ownedTheyWant} data={data} />
-                </Section>
-            )}
 
             {theirsYouWant.length > 0 && (
                 <Section title="Has games on your lists" note="for a trade, or to buy from them">
@@ -189,9 +180,9 @@ function Games({ games, data }: { games: PersonGame[]; data: SiteData }) {
     );
 }
 
-/** The first message to someone: your listings they want (with prices), other games of yours they
- *  want, and theirs you'd take. Plain text for GeekMail. */
-function draft(name: string, city: string, listings: { listing: BuyerGame; lists: ('buy' | 'trade')[] }[], owned: PersonGame[], theirs: PersonGame[]): string {
+/** The first message to someone: only the games you've listed for sale on BGG that they want (with
+ *  prices), and theirs you'd take. Never other games you own: those aren't for sale. Plain text for GeekMail. */
+function draft(name: string, city: string, listings: { listing: BuyerGame; lists: ('buy' | 'trade')[] }[], theirs: PersonGame[]): string {
     const names = (gs: { name: string }[]) => gs.length <= 1 ? gs.map(g => g.name).join('')
         : `${gs.slice(0, -1).map(g => g.name).join(', ')} and ${gs[gs.length - 1].name}`;
     const lines = [`Hi ${name},`, ''];
@@ -202,10 +193,7 @@ function draft(name: string, city: string, listings: { listing: BuyerGame; lists
         for (const { listing: l } of listings) lines.push(`- ${l.name} (${l.condition}): ${l.symbol}${l.price.toFixed(2)}`);
         lines.push('');
     }
-    if (owned.length) {
-        lines.push(`${listings.length ? 'I also have' : 'I noticed you want'} ${names(owned)}${listings.length ? ', which you want too,' : ', which I have, and I'} would consider letting ${owned.length === 1 ? 'it' : 'them'} go.`, '');
-    }
-    if (theirs.length && !listings.length && !owned.length) {
+    if (theirs.length && !listings.length) {
         lines.push(`I noticed you have ${names(theirs.slice(0, 5))}, and I'm interested.`, '');
     } else if (theirs.length) {
         lines.push(`I'd also be happy to trade instead: I'm interested in ${names(theirs.slice(0, 5))} from your collection.`, '');
@@ -219,8 +207,8 @@ function draft(name: string, city: string, listings: { listing: BuyerGame; lists
 }
 
 /** The subject: the game names first, so they recognise it from their list. No prices. */
-function subjectLine(listings: { listing: BuyerGame; lists: ('buy' | 'trade')[] }[], owned: PersonGame[], theirs: PersonGame[]): string {
-    const games = [...listings.map(l => l.listing.name), ...owned.map(g => g.name)];
+function subjectLine(listings: { listing: BuyerGame; lists: ('buy' | 'trade')[] }[], theirs: PersonGame[]): string {
+    const games = listings.map(l => l.listing.name);
     if (games.length === 0) return theirs.length ? `Interested in your ${theirs[0].name}` : 'Board games';
     if (games.length === 1) {
         const lists = listings[0]?.lists ?? [];
