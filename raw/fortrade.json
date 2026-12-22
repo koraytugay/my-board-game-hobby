@@ -1,11 +1,11 @@
 {
   "country": "CA",
-  "updated": "2026-12-22T17:38:34.252Z",
+  "updated": "2026-12-22T17:53:33.612Z",
   "games": {
     "36235": {
       "total": 225,
-      "noCountry": 5,
-      "complete": false,
+      "noCountry": 24,
+      "complete": true,
       "listers": [
         {
           "username": "Robinator",
@@ -42,9 +42,162 @@
           "condition": "",
           "comment": "",
           "updated": "2025-08-01 10:50:21"
+        },
+        {
+          "username": "bleumare",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "mint, played once only",
+          "updated": "2025-01-17 22:17:06"
+        },
+        {
+          "username": "Cernbay",
+          "city": "Pierrefonds",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-05-16 11:45:37"
+        },
+        {
+          "username": "faizali",
+          "city": "Windsor",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-10-01 03:34:47"
+        },
+        {
+          "username": "acrah",
+          "city": "Ottawa",
+          "state": "ON",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-09-13 13:10:11"
+        },
+        {
+          "username": "Frillycakes",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-01-09 10:07:45"
+        },
+        {
+          "username": "Jmclean27",
+          "city": "Beaumont",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-10-27 21:13:44"
+        },
+        {
+          "username": "coreysteele",
+          "city": "West kelowna",
+          "state": "British Colombia",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-10-10 19:09:21"
+        },
+        {
+          "username": "Mashpotassium",
+          "city": "Toronto",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "+ The Duke: Arthurian Legends Expansion\n+ The Duke: Customization Expansion Pack\n+ The Duke: Musketeers Expansion\n+ The Duke: Robert E. Howard Expansion\n+ The Duke: Robin Hood Expansion\n(expansions unplayed)\n\nRating based on 2 players.\n\nI've seen this compared to chess, and while I see why, I found this more fun. I think the addition of randomness makes me feel less stressed about losing (chess is unique among games in making me feel that way), and it makes the game less strategic, and more tactical. The flipping mechanism is neat (and frustrating, in a good way), but does make it a little more confusing when you don't have familiarity with the pieces' movement patterns.",
+          "updated": "2022-05-10 10:39:19"
+        },
+        {
+          "username": "gabe73",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2021-03-04 18:02:56"
+        },
+        {
+          "username": "patty3123",
+          "city": "Saint John",
+          "state": "New Brunswick",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2020-06-24 20:52:03"
+        },
+        {
+          "username": "darthain",
+          "city": "Toronto",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "the piece draw and memorization of both sides required on the tiles makes what could be a solid game slightly too inaccessible for the crowd of games it tries to fit in with.",
+          "updated": "2019-06-09 17:20:50"
+        },
+        {
+          "username": "Fennic",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2019-06-08 15:09:13"
+        },
+        {
+          "username": "mbingo",
+          "city": "Oshawa",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2019-05-14 20:21:17"
+        },
+        {
+          "username": "madhattr999",
+          "city": "Windsor",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2018-12-10 15:56:11"
+        },
+        {
+          "username": "tilhumanvoiceswakeus",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2018-08-21 21:13:18"
+        },
+        {
+          "username": "aveatquevale",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2018-05-16 09:27:46"
+        },
+        {
+          "username": "MTP302",
+          "city": "",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2016-10-01 14:47:05"
         }
       ],
-      "checked": "2026-12-22T17:34:41.455Z"
+      "checked": "2026-12-22T17:47:22.324Z"
     },
     "145501": {
       "total": 23,
@@ -61,12 +214,12 @@
           "updated": "2022-01-26 14:01:18"
         }
       ],
-      "checked": "2026-12-22T17:35:11.237Z"
+      "checked": "2026-12-22T17:47:52.358Z"
     },
     "148729": {
       "total": 127,
-      "noCountry": 6,
-      "complete": false,
+      "noCountry": 20,
+      "complete": true,
       "listers": [
         {
           "username": "metabulis",
@@ -94,9 +247,72 @@
           "condition": "",
           "comment": "",
           "updated": "2026-03-07 16:05:00"
+        },
+        {
+          "username": "adamxt",
+          "city": "Waterloo",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "I can't decide what I think of this game. On the one hand I love the theme, components, and the system itself. On the other I find my logic skills aren't yet up to the task of actually doing well. Every time I play I think, \"aw crap, gotta stare at that card list again.\"\n\nUPDATED AFTER FURTHER CONSIDERATION: I find the game slowed down by the planning involved: which cards have come out? Could this particular placement result in an arrest? And for some reason my brain can't handle it. I'm sure there's lots of fun here but it doesn't work for me.",
+          "updated": "2025-03-17 12:56:06"
+        },
+        {
+          "username": "moraneb",
+          "city": "Québec",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-03-19 12:32:48"
+        },
+        {
+          "username": "pleroph",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-02-05 15:41:38"
+        },
+        {
+          "username": "eduardpop",
+          "city": "Windsor",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-03-12 21:07:33"
+        },
+        {
+          "username": "Flexfulton",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "Sleeved",
+          "updated": "2022-04-07 18:15:47"
+        },
+        {
+          "username": "Re4isnumber1",
+          "city": "",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2020-11-10 14:52:35"
+        },
+        {
+          "username": "Rakasis",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada",
+          "condition": "",
+          "comment": "SELL",
+          "updated": "2018-05-11 18:08:42"
         }
       ],
-      "checked": "2026-12-22T17:36:09.649Z"
+      "checked": "2026-12-22T17:49:13.567Z"
     },
     "158882": {
       "total": 13,
@@ -122,12 +338,12 @@
           "updated": "2021-01-07 01:46:31"
         }
       ],
-      "checked": "2026-12-22T17:34:50.306Z"
+      "checked": "2026-12-22T17:47:30.887Z"
     },
     "191189": {
       "total": 447,
-      "noCountry": 12,
-      "complete": false,
+      "noCountry": 105,
+      "complete": true,
       "listers": [
         {
           "username": "watsonMD",
@@ -155,14 +371,221 @@
           "condition": "Opened, punched but never played.",
           "comment": "Reminds me of some of my favourite games of a similar thread - Cutthroat Caverns and Cosmic Encounter because for me this is all about the monsters. Card combos are really fun and the bosses can do some really scary things to your team. Card collection allows for lots of replayability in the base box alone, but there is also infinite content for expansion.",
           "updated": "2026-09-18 09:45:34"
+        },
+        {
+          "username": "AsianPride842",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-12-31 16:06:52"
+        },
+        {
+          "username": "iulius12",
+          "city": "Sainte-Thècle",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-07-08 05:13:55"
+        },
+        {
+          "username": "tdeery",
+          "city": "Merlin",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-06-19 16:08:37"
+        },
+        {
+          "username": "ravanah",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-10-25 07:08:18"
+        },
+        {
+          "username": "frouche",
+          "city": "Montréal",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-09-24 15:09:25"
+        },
+        {
+          "username": "sbrillant",
+          "city": "",
+          "state": "Nova Scotia",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-09-30 08:18:21"
+        },
+        {
+          "username": "Voodoo257",
+          "city": "Granby",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-03-03 12:45:34"
+        },
+        {
+          "username": "Epidilius",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-03-01 09:26:01"
+        },
+        {
+          "username": "coroner",
+          "city": "Maple",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-02-23 11:01:00"
+        },
+        {
+          "username": "zaphiel",
+          "city": "The Pas",
+          "state": "Manitoba",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-01-15 10:08:09"
+        },
+        {
+          "username": "MaximalTerror",
+          "city": "Kirkland",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "[2023] For a time, Aeon's End kept appearing in what felt like every Reddit thread I skimmed through. After a while, I decided to source a copy for myself. I had intended it to hit the table, but I was never able to get a game of it going; so, I tried to play it solo, but I got bored particularly quickly. Instead, I purchased a digital copy of Aeon's End for the PC - surely that would help? It had not - the Steam implementation is an unwieldy, clunky mess for a first-timer. \n\nThough this game may be some sort of mechanical masterpiece, I could never get past the graphic design of this game. Leaching Agate, Diamond Cluster, Tainted Jade, literally just 'Crystal' - nothing exists in this game to get me remotely excited to want to learn to play it. The art partially reminds me of why I got rid of Ashes: Rise of the Phoenixborn - very basic and boring graphic design despite a visually-appealing concept. \n\nMechanically, Aeon's End can also be summarized as: Great, I deal 1 damage and get 4 coins! That coin allows me to get a card that lets me do more damage! Lovely. \n\nFrom personal experience: for all of Marvel Legendary's (many) flaws, each card just feels much more fun (with the exception the Mastermind Scheme cards): bright colors ranging across the entire color spectrum, striking iconography consisting of red slashes and bright yellow coins (or, uh, grey rectangles...), and easily-imagined thematic battles with a mastermind commanding hordes of villains for anyone particularly interested in theme as well as familiar with Marvel IP. What do I get out of Aeon's End? Uh, generic fantasy? I can't say I really resonate with any of it - shout out to Tom Vasel's 2016 review commenting that the artwork looks like \"the rejects from a 90s CCG\". \n\nI thought that perhaps I'd need to buy a few expansions to make the game be that amazing deckbuilding experience it's talked up to being - then I see a generic blue-green jade crab called the \"Blight Lord\" as one of the bosses in the Nameless expansion with a bunch of supply cards that feel as generic as the ones in the base game. After having invested so heavily in Marvel Legendary and not being particularly interested in doing so again for another game, I think I'd rather get rid of Aeon's End to make space for something new. \n\nUnfortunately, I really wanted to buy the hype, but unfortunately Aeon's End is simply too thematically-dry for me to actually engage with it.\n\nAs a super off-topic aside: Bear in mind, Aeon's End originally released in 2016; while I do not discount it's longevity, the hits of the time were games such as Dominion (2008), Thunderstone (2009), Ascension (2010), Sentinels of the Multiverse (2011), Marvel Legendary with Dark City (2012-2013), Star Realms (2014), and the original Clank (2016). Add to that conversations on Reddit threads referencing games like DC Deckbuilder, Nightfall, Dale of Merchants, Few Acres of Snow, Arctic Scavengers, Baseball Highlights, Trains... for crying out loud: Heart of Crown, Barbarossa, and Tanto Cuore were regularly raised in discussions as solid deckbuilders. Harry Potter: Hogwarts Battle was also a very popular 2016 release in my area due to its IP. Friday was released 2011 with some of the worst art I have seen in a game to date. There were so many hits released by the time Aeon's End came out, but it really stood out mechanically compared to many of those; I faintly recall the biggest sales pitch being presented to me was that it was a deckbuilder where you did not shuffle your deck. Today, so many games have attempted to reiterate upon the deckbuilding formula ranging from Paperback to El Dorado to Tyrants of the Underdark to Undaunted to Call to Adventure, let alone the many Legacy games out there including Aeon's End: Legacy. As much as I am conflicted in selling this copy largely unplayed, there exist such a wealth of other deckbuilders I have yet to experience that I can take solace in knowing perhaps someone else will have more fun with Aeon's End than I ever will.",
+          "updated": "2023-05-28 17:14:40"
+        },
+        {
+          "username": "mhost2",
+          "city": "Vancouver",
+          "state": "BC",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-10-20 22:54:14"
+        },
+        {
+          "username": "theGODofROCKvr2",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-04-30 14:17:05"
+        },
+        {
+          "username": "Zanzabarr",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-04-27 17:55:53"
+        },
+        {
+          "username": "erostal",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2021-06-26 08:07:56"
+        },
+        {
+          "username": "jgb7",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "New, Opened, Unplayed.  Only opened to put Expansions in (also unplayed)\n\nIncludes:\n\nThe Nameless (new, opened, unplayed)\nThe Depths (new, opened, unplayed)",
+          "updated": "2020-07-06 15:38:16"
+        },
+        {
+          "username": "edame",
+          "city": "Sherbrooke",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2019-09-17 19:01:41"
+        },
+        {
+          "username": "Roblivion",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "",
+          "comment": "2&3,4",
+          "updated": "2019-07-10 02:31:59"
+        },
+        {
+          "username": "Littleolme",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2019-08-01 05:25:16"
+        },
+        {
+          "username": "fortheloveofdice",
+          "city": "Toronto",
+          "state": "ON",
+          "country": "Canada",
+          "condition": "",
+          "comment": "1st ed",
+          "updated": "2019-04-19 22:49:28"
+        },
+        {
+          "username": "Slxe",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "Near perfect",
+          "comment": "First Edition - Looking to sell",
+          "updated": "2018-08-11 11:43:11"
+        },
+        {
+          "username": "Davedude77",
+          "city": "Welland",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2017-09-17 07:31:24"
+        },
+        {
+          "username": "Jacquemort",
+          "city": "Montréal",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2017-07-09 13:16:18"
         }
       ],
-      "checked": "2026-12-22T17:33:01.189Z"
+      "checked": "2026-12-22T17:45:11.557Z"
     },
     "191300": {
       "total": 148,
-      "noCountry": 12,
-      "complete": false,
+      "noCountry": 24,
+      "complete": true,
       "listers": [
         {
           "username": "MMGrad",
@@ -190,14 +613,86 @@
           "condition": "Still considering whether to trade or not",
           "comment": "",
           "updated": "2025-10-16 21:04:27"
+        },
+        {
+          "username": "joebyer",
+          "city": "Toronto",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "Pretty fun and smooth set collection",
+          "updated": "2024-09-23 13:58:14"
+        },
+        {
+          "username": "deanstupidhead",
+          "city": "Welland",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-12-18 06:55:01"
+        },
+        {
+          "username": "kingpin414",
+          "city": "Stratford",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-11-26 11:18:48"
+        },
+        {
+          "username": "Iznogood909",
+          "city": "saint-lambert",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2018-07-31 10:26:41"
+        },
+        {
+          "username": "damoki",
+          "city": "New Westminster",
+          "state": "New Westminster",
+          "country": "Canada",
+          "condition": "Very good",
+          "comment": "",
+          "updated": "2020-05-01 15:18:32"
+        },
+        {
+          "username": "Make_Walkbig",
+          "city": "Kingston",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2021-01-10 17:10:19"
+        },
+        {
+          "username": "TDJMZ",
+          "city": "Kitchener",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2020-04-16 14:35:35"
+        },
+        {
+          "username": "MrTremblay",
+          "city": "Québec",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2017-07-28 19:03:56"
         }
       ],
-      "checked": "2026-12-22T17:33:17.992Z"
+      "checked": "2026-12-22T17:45:34.435Z"
     },
     "196526": {
       "total": 167,
-      "noCountry": 11,
-      "complete": false,
+      "noCountry": 34,
+      "complete": true,
       "listers": [
         {
           "username": "dekedagger",
@@ -225,9 +720,63 @@
           "condition": "",
           "comment": "",
           "updated": "2026-08-07 14:22:49"
+        },
+        {
+          "username": "RUSH_Rocks",
+          "city": "",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-10-05 17:02:10"
+        },
+        {
+          "username": "Markus11",
+          "city": "Prince George",
+          "state": "British Columbia",
+          "country": "Canada",
+          "condition": "Excellent",
+          "comment": "",
+          "updated": "2024-12-19 16:34:56"
+        },
+        {
+          "username": "FlyingGoatGames",
+          "city": "Amherst",
+          "state": "Nova Scotia",
+          "country": "Canada",
+          "condition": "",
+          "comment": "Used",
+          "updated": "2023-09-14 13:54:01"
+        },
+        {
+          "username": "gumibumi",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-03-29 10:16:40"
+        },
+        {
+          "username": "Todd Kauk",
+          "city": "Winnipeg",
+          "state": "Manitoba",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2020-10-09 11:07:32"
+        },
+        {
+          "username": "fortheloveofdice",
+          "city": "Toronto",
+          "state": "ON",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2020-02-09 09:40:04"
         }
       ],
-      "checked": "2026-12-22T17:38:05.436Z"
+      "checked": "2026-12-22T17:52:44.246Z"
     },
     "204175": {
       "total": 11,
@@ -244,19 +793,19 @@
           "updated": "2017-07-13 12:38:31"
         }
       ],
-      "checked": "2026-12-22T17:33:34.519Z"
+      "checked": "2026-12-22T17:45:51.733Z"
     },
     "228452": {
       "total": 1,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:32:52.625Z"
+      "checked": "2026-12-22T17:44:30.618Z"
     },
     "231218": {
       "total": 152,
-      "noCountry": 11,
-      "complete": false,
+      "noCountry": 23,
+      "complete": true,
       "listers": [
         {
           "username": "rogerburrows",
@@ -275,21 +824,139 @@
           "condition": "",
           "comment": "",
           "updated": "2026-07-12 15:31:29"
+        },
+        {
+          "username": "timeodanaos",
+          "city": "Mississauga",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-02-22 12:48:49"
+        },
+        {
+          "username": "SamIAm",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-01-04 19:48:36"
+        },
+        {
+          "username": "AndyInJapan",
+          "city": "Stoney Creek",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "Excellent condition. Played twice.",
+          "comment": "Excellent condition. Played twice.",
+          "updated": "2025-10-28 12:52:04"
+        },
+        {
+          "username": "weege1973",
+          "city": "Peterborough",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-08-11 10:52:22"
+        },
+        {
+          "username": "JBreidfjord",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-08-03 10:49:07"
+        },
+        {
+          "username": "sleevan",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-02-18 12:36:39"
+        },
+        {
+          "username": "pleroph",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-02-05 15:39:52"
+        },
+        {
+          "username": "nilblank",
+          "city": "Toronto",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-07-05 13:40:09"
+        },
+        {
+          "username": "vinbomb",
+          "city": "Etobicoke",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2021-12-30 06:29:34"
+        },
+        {
+          "username": "Vive_le_Quebec_libre",
+          "city": "Montréal",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2020-11-21 08:50:58"
         }
       ],
-      "checked": "2026-12-22T17:33:42.741Z"
+      "checked": "2026-12-22T17:46:09.209Z"
     },
     "234621": {
       "total": 107,
-      "noCountry": 6,
-      "complete": false,
-      "listers": [],
-      "checked": "2026-12-22T17:37:40.750Z"
+      "noCountry": 9,
+      "complete": true,
+      "listers": [
+        {
+          "username": "kolokolo",
+          "city": "laval",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-01-31 14:30:06"
+        },
+        {
+          "username": "SDRobot",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-05-15 18:20:14"
+        },
+        {
+          "username": "mhaessler",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2019-08-12 21:47:39"
+        }
+      ],
+      "checked": "2026-12-22T17:51:55.989Z"
     },
     "244995": {
       "total": 156,
-      "noCountry": 6,
-      "complete": false,
+      "noCountry": 20,
+      "complete": true,
       "listers": [
         {
           "username": "MonstrousSpace",
@@ -317,13 +984,58 @@
           "condition": "",
           "comment": "",
           "updated": "2026-01-28 11:43:17"
+        },
+        {
+          "username": "CegVanDyke",
+          "city": "Tiohtià:ke",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "Simple game, rules are easy to learn. It's tricky and somewhat entertaning-ish. Can be fun, but it is so not my kind of game. Gave it to my parents, as a gift and will probably get it back since they ended up not really playing with this one.",
+          "updated": "2024-07-08 16:01:08"
+        },
+        {
+          "username": "MRGGen",
+          "city": "",
+          "state": "Newfoundland",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-03-01 13:08:05"
+        },
+        {
+          "username": "emspace",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "Very good",
+          "comment": "",
+          "updated": "2022-11-04 19:03:59"
+        },
+        {
+          "username": "getdafunkout",
+          "city": "Vancouver",
+          "state": "BC",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-02-08 22:24:47"
+        },
+        {
+          "username": "ccmonter",
+          "city": "Waterloo",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "Quick passtime. We like taking it to the restaurant to play before the meal is served.",
+          "updated": "2021-12-08 13:12:38"
         }
       ],
-      "checked": "2026-12-22T17:38:25.978Z"
+      "checked": "2026-12-22T17:53:15.824Z"
     },
     "265736": {
       "total": 710,
-      "noCountry": 12,
+      "noCountry": 98,
       "complete": false,
       "listers": [
         {
@@ -343,14 +1055,275 @@
           "condition": "",
           "comment": "",
           "updated": "2026-10-04 12:13:25"
+        },
+        {
+          "username": "n8th3gr83st",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-08-22 10:30:51"
+        },
+        {
+          "username": "Anewluk",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "Good",
+          "comment": "",
+          "updated": "2026-08-17 13:47:11"
+        },
+        {
+          "username": "CoachJC",
+          "city": "Terrebonne",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-03-07 08:02:51"
+        },
+        {
+          "username": "milkweed",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-12-05 21:57:07"
+        },
+        {
+          "username": "CianciulliQc",
+          "city": "Montreal",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-11-17 18:43:59"
+        },
+        {
+          "username": "RUSH_Rocks",
+          "city": "",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-10-05 16:52:50"
+        },
+        {
+          "username": "jourdo",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-09-15 18:17:54"
+        },
+        {
+          "username": "Lovallo",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-08-10 23:49:41"
+        },
+        {
+          "username": "DougInTheMachine",
+          "city": "Moncton",
+          "state": "New Brunswick",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-08-10 14:49:37"
+        },
+        {
+          "username": "Linzar",
+          "city": "Bedford",
+          "state": "Nova Scotia",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-07-02 22:08:34"
+        },
+        {
+          "username": "Gongjin",
+          "city": "",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-06-22 16:08:43"
+        },
+        {
+          "username": "Willspireite",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "Sleeved",
+          "updated": "2025-05-04 19:41:24"
+        },
+        {
+          "username": "Titecaro550",
+          "city": "Québec",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-04-05 12:51:41"
+        },
+        {
+          "username": "bleumare",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "Mint condition, played once.",
+          "comment": "",
+          "updated": "2025-02-11 03:12:56"
+        },
+        {
+          "username": "Arc13",
+          "city": "Toronto",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "In storage",
+          "updated": "2025-01-04 06:51:25"
+        },
+        {
+          "username": "Highlandspring",
+          "city": "Pointe-Claire",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-12-27 08:30:44"
+        },
+        {
+          "username": "RickSc",
+          "city": "Oshawa",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "A surprisingly charming party or newbie game with a few strategic twists in timing and punishing those who time badly.\n\nSell price: 20",
+          "updated": "2024-12-26 20:16:02"
+        },
+        {
+          "username": "RickyZhao",
+          "city": "",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "Great",
+          "comment": "",
+          "updated": "2024-11-01 22:47:09"
+        },
+        {
+          "username": "Dogtorted",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-10-29 14:01:49"
+        },
+        {
+          "username": "bundass",
+          "city": "Milton",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-10-04 07:15:40"
+        },
+        {
+          "username": "gimlianon",
+          "city": "",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-08-11 12:11:19"
+        },
+        {
+          "username": "Gen_Hospital",
+          "city": "Kitchener",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-06-27 09:52:00"
+        },
+        {
+          "username": "bazoukalex",
+          "city": "Granby",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-01-20 01:55:20"
+        },
+        {
+          "username": "captainfold2",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-01-01 14:21:23"
+        },
+        {
+          "username": "willhoag",
+          "city": "Gibsons",
+          "state": "British Columbia",
+          "country": "Canada",
+          "condition": "Contents: Like New & Complete\nBox: Like New\nVersion: English Edition\nLanguage: English\nComments: Played a few times\nTiny Towns: FLGS and Larkstone Promo Cards (2020) Included",
+          "comment": "Not much to sink your teeth into or leave you wanting more, but it's fun and the endgame is surprisingly challenging. Plus, the barrier to entry is very very very low. Minor ding for being visually boring at the start.",
+          "updated": "2020-07-08 03:27:03"
+        },
+        {
+          "username": "mhost2",
+          "city": "Vancouver",
+          "state": "BC",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-10-03 13:08:27"
+        },
+        {
+          "username": "resCube",
+          "city": "Kitchener",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-08-10 10:05:31"
+        },
+        {
+          "username": "aardvarkdv",
+          "city": "New Westminster",
+          "state": "BC",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-05-28 00:44:39"
+        },
+        {
+          "username": "Roblivion",
+          "city": "Edmonton",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "",
+          "comment": "3 4, 2, 5",
+          "updated": "2023-02-25 13:14:58"
         }
       ],
-      "checked": "2026-12-22T17:37:15.708Z"
+      "checked": "2026-12-22T17:51:24.654Z"
     },
     "267979": {
       "total": 68,
-      "noCountry": 8,
-      "complete": false,
+      "noCountry": 12,
+      "complete": true,
       "listers": [
         {
           "username": "vangamer1578",
@@ -362,12 +1335,12 @@
           "updated": "2026-08-09 19:15:17"
         }
       ],
-      "checked": "2026-12-22T17:37:24.050Z"
+      "checked": "2026-12-22T17:51:33.767Z"
     },
     "275089": {
       "total": 51,
-      "noCountry": 9,
-      "complete": false,
+      "noCountry": 10,
+      "complete": true,
       "listers": [
         {
           "username": "Jon_Stern",
@@ -406,12 +1379,12 @@
           "updated": "2020-08-16 01:33:13"
         }
       ],
-      "checked": "2026-12-22T17:36:17.914Z"
+      "checked": "2026-12-22T17:49:22.491Z"
     },
     "279537": {
       "total": 332,
-      "noCountry": 8,
-      "complete": false,
+      "noCountry": 56,
+      "complete": true,
       "listers": [
         {
           "username": "MMGrad",
@@ -430,14 +1403,113 @@
           "condition": "",
           "comment": "",
           "updated": "2026-11-19 11:01:42"
+        },
+        {
+          "username": "farchamb",
+          "city": "Sainte-Adele",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-03-16 08:19:15"
+        },
+        {
+          "username": "gimlianon",
+          "city": "",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-04-06 23:25:17"
+        },
+        {
+          "username": "Kwebec",
+          "city": "Montreal Quebec Canada",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-03-07 11:01:25"
+        },
+        {
+          "username": "SamIAm",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-01-03 18:42:04"
+        },
+        {
+          "username": "milkweed",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-12-05 21:55:27"
+        },
+        {
+          "username": "hououinKyoumaa",
+          "city": "Surrey",
+          "state": "British Columbia",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-07-11 01:49:28"
+        },
+        {
+          "username": "hersh16",
+          "city": "Mississauga",
+          "state": "ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-04-12 21:22:37"
+        },
+        {
+          "username": "Davicroquette",
+          "city": "Québec",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-01-16 01:35:21"
+        },
+        {
+          "username": "foobar666",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-11-11 22:24:41"
+        },
+        {
+          "username": "kingpin414",
+          "city": "Stratford",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-05-01 14:14:53"
+        },
+        {
+          "username": "Kaizen Zanshin",
+          "city": "Brantford",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2021-11-05 23:24:19"
         }
       ],
-      "checked": "2026-12-22T17:36:51.015Z"
+      "checked": "2026-12-22T17:50:18.870Z"
     },
     "283864": {
       "total": 99,
-      "noCountry": 11,
-      "complete": false,
+      "noCountry": 19,
+      "complete": true,
       "listers": [
         {
           "username": "Toynan",
@@ -465,9 +1537,36 @@
           "condition": "",
           "comment": "",
           "updated": "2026-03-17 13:34:36"
+        },
+        {
+          "username": "JBreidfjord",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-08-03 10:49:03"
+        },
+        {
+          "username": "paganbruins",
+          "city": "varennes",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-11-13 22:08:32"
+        },
+        {
+          "username": "Luis Francisco",
+          "city": "Richmond",
+          "state": "BC",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2021-11-15 09:28:26"
         }
       ],
-      "checked": "2026-12-22T17:37:32.262Z"
+      "checked": "2026-12-22T17:51:43.137Z"
     },
     "295577": {
       "total": 44,
@@ -493,12 +1592,12 @@
           "updated": "2024-02-22 09:20:35"
         }
       ],
-      "checked": "2026-12-22T17:34:45.676Z"
+      "checked": "2026-12-22T17:47:26.696Z"
     },
     "303837": {
       "total": 98,
-      "noCountry": 8,
-      "complete": false,
+      "noCountry": 14,
+      "complete": true,
       "listers": [
         {
           "username": "Sprayoncrayon",
@@ -537,12 +1636,12 @@
           "updated": "2025-09-19 16:54:35"
         }
       ],
-      "checked": "2026-12-22T17:34:20.785Z"
+      "checked": "2026-12-22T17:46:47.876Z"
     },
     "304783": {
       "total": 247,
-      "noCountry": 11,
-      "complete": false,
+      "noCountry": 41,
+      "complete": true,
       "listers": [
         {
           "username": "LogosLudos",
@@ -588,14 +1687,68 @@
           "condition": "",
           "comment": "",
           "updated": "2026-08-17 08:46:09"
+        },
+        {
+          "username": "milkweed",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-12-05 21:58:35"
+        },
+        {
+          "username": "Eli29000",
+          "city": "Montréal",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-03-24 21:10:09"
+        },
+        {
+          "username": "barren_sky",
+          "city": "Salmon Arm",
+          "state": "British Columbia",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-11-14 17:33:54"
+        },
+        {
+          "username": "tikitack",
+          "city": "Etobicoke",
+          "state": "ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "$50",
+          "updated": "2024-06-05 09:50:02"
+        },
+        {
+          "username": "ChrRome",
+          "city": "Kingston",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-03-17 16:41:23"
+        },
+        {
+          "username": "eduardpop",
+          "city": "Windsor",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-01-27 15:36:35"
         }
       ],
-      "checked": "2026-12-22T17:35:44.529Z"
+      "checked": "2026-12-22T17:48:40.639Z"
     },
     "319793": {
       "total": 93,
-      "noCountry": 9,
-      "complete": false,
+      "noCountry": 16,
+      "complete": true,
       "listers": [
         {
           "username": "Spymannn",
@@ -623,14 +1776,50 @@
           "condition": "",
           "comment": "",
           "updated": "2025-02-24 06:40:38"
+        },
+        {
+          "username": "Vpparty",
+          "city": "Chambly",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-12-27 20:44:07"
+        },
+        {
+          "username": "vananas",
+          "city": "Granby",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-12-26 09:40:11"
+        },
+        {
+          "username": "aleceiffel",
+          "city": "montreal",
+          "state": "quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-03-08 05:14:27"
+        },
+        {
+          "username": "OrangeCoco",
+          "city": "Granby",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-01-04 07:48:38"
         }
       ],
-      "checked": "2026-12-22T17:35:53.209Z"
+      "checked": "2026-12-22T17:48:50.169Z"
     },
     "329873": {
       "total": 63,
-      "noCountry": 12,
-      "complete": false,
+      "noCountry": 13,
+      "complete": true,
       "listers": [
         {
           "username": "Flash001",
@@ -642,12 +1831,12 @@
           "updated": "2026-04-25 13:16:46"
         }
       ],
-      "checked": "2026-12-22T17:35:36.240Z"
+      "checked": "2026-12-22T17:48:18.456Z"
     },
     "334011": {
       "total": 74,
-      "noCountry": 3,
-      "complete": false,
+      "noCountry": 7,
+      "complete": true,
       "listers": [
         {
           "username": "Le_Verbe",
@@ -657,16 +1846,134 @@
           "condition": "",
           "comment": "",
           "updated": "2026-10-07 12:05:54"
+        },
+        {
+          "username": "cbourne",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-11-01 10:07:41"
+        },
+        {
+          "username": "Dj_SyLVi0",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-10-11 14:02:29"
+        },
+        {
+          "username": "Make_Walkbig",
+          "city": "Kingston",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-06-27 16:56:44"
+        },
+        {
+          "username": "barren_sky",
+          "city": "Salmon Arm",
+          "state": "British Columbia",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-03-12 21:34:39"
+        },
+        {
+          "username": "gregburbidge",
+          "city": "Calgary",
+          "state": "Alberta",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-10-18 14:53:52"
         }
       ],
-      "checked": "2026-12-22T17:35:19.456Z"
+      "checked": "2026-12-22T17:48:00.856Z"
     },
     "334065": {
       "total": 240,
-      "noCountry": 8,
-      "complete": false,
-      "listers": [],
-      "checked": "2026-12-22T17:37:48.961Z"
+      "noCountry": 42,
+      "complete": true,
+      "listers": [
+        {
+          "username": "entica",
+          "city": "Penticton",
+          "state": "British Columbia",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-07-27 16:30:58"
+        },
+        {
+          "username": "suufo",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-01-15 14:01:51"
+        },
+        {
+          "username": "Lynxaris",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "Includes:\n\n[thing=355419][/thing]",
+          "updated": "2026-03-10 15:30:33"
+        },
+        {
+          "username": "lazuliespeedy",
+          "city": "",
+          "state": "",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-01-07 13:36:34"
+        },
+        {
+          "username": "hexabit",
+          "city": "Laval",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "CONDITION:\nEDITION:\nLANGUAGE:\n\nINCLUDES:\n+ [thing=368115]Multiple Choice Tantrum House Season 8 Promo Cards[/thing] (XXXX) EN, AAA.\n+ [thing=355419]Potless Plants Mini-Expansion[/thing] (XXXX) EN, AAA.\n+ [thing=00000]XXX[/thing] (XXXX) EN, AAA.",
+          "comment": "",
+          "updated": "2025-03-10 18:33:41"
+        },
+        {
+          "username": "mentalMidget",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-10-16 09:23:19"
+        },
+        {
+          "username": "MercuryMike",
+          "city": "Bromont",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-07-31 08:42:33"
+        },
+        {
+          "username": "SolomonGrundy",
+          "city": "Windsor",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-02-10 01:24:47"
+        }
+      ],
+      "checked": "2026-12-22T17:52:18.105Z"
     },
     "337833": {
       "total": 7,
@@ -683,26 +1990,81 @@
           "updated": "2024-09-24 22:03:17"
         }
       ],
-      "checked": "2026-12-22T17:33:30.431Z"
+      "checked": "2026-12-22T17:45:47.220Z"
     },
     "344189": {
       "total": 2,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:36:59.245Z"
+      "checked": "2026-12-22T17:50:27.238Z"
     },
     "346703": {
       "total": 205,
-      "noCountry": 9,
-      "complete": false,
-      "listers": [],
-      "checked": "2026-12-22T17:32:48.552Z"
+      "noCountry": 40,
+      "complete": true,
+      "listers": [
+        {
+          "username": "weege1973",
+          "city": "Peterborough",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-06-08 13:43:29"
+        },
+        {
+          "username": "coroner",
+          "city": "Maple",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-09-16 22:23:16"
+        },
+        {
+          "username": "Gongjin",
+          "city": "",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-01-14 19:21:17"
+        },
+        {
+          "username": "foobar666",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-11-11 22:17:20"
+        },
+        {
+          "username": "eduardpop",
+          "city": "Windsor",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-01-27 15:41:19"
+        },
+        {
+          "username": "Re4isnumber1",
+          "city": "",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2022-01-18 12:54:28"
+        }
+      ],
+      "checked": "2026-12-22T17:44:26.067Z"
     },
     "350948": {
       "total": 92,
-      "noCountry": 7,
-      "complete": false,
+      "noCountry": 17,
+      "complete": true,
       "listers": [
         {
           "username": "Flat_Tangelo",
@@ -739,14 +2101,41 @@
           "condition": "",
           "comment": "For Trade?",
           "updated": "2025-09-24 15:06:28"
+        },
+        {
+          "username": "onewaterlily",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-12-03 15:47:20"
+        },
+        {
+          "username": "gimlianon",
+          "city": "",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2024-08-11 12:06:04"
+        },
+        {
+          "username": "eduardpop",
+          "city": "Windsor",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2023-03-12 21:16:36"
         }
       ],
-      "checked": "2026-12-22T17:34:58.688Z"
+      "checked": "2026-12-22T17:47:39.491Z"
     },
     "352179": {
       "total": 80,
-      "noCountry": 7,
-      "complete": false,
+      "noCountry": 14,
+      "complete": true,
       "listers": [
         {
           "username": "Thonyjjj",
@@ -776,12 +2165,12 @@
           "updated": "2025-09-24 15:09:39"
         }
       ],
-      "checked": "2026-12-22T17:33:26.355Z"
+      "checked": "2026-12-22T17:45:42.989Z"
     },
     "352418": {
       "total": 74,
-      "noCountry": 11,
-      "complete": false,
+      "noCountry": 19,
+      "complete": true,
       "listers": [
         {
           "username": "MapsD20",
@@ -802,12 +2191,12 @@
           "updated": "2026-06-01 07:54:43"
         }
       ],
-      "checked": "2026-12-22T17:38:17.758Z"
+      "checked": "2026-12-22T17:52:57.441Z"
     },
     "354934": {
       "total": 157,
-      "noCountry": 8,
-      "complete": false,
+      "noCountry": 25,
+      "complete": true,
       "listers": [
         {
           "username": "dbast3rd",
@@ -835,9 +2224,54 @@
           "condition": "",
           "comment": "",
           "updated": "2026-08-09 22:06:45"
+        },
+        {
+          "username": "tokrakree",
+          "city": "Regina",
+          "state": "Saskatchewan",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-04-27 19:31:31"
+        },
+        {
+          "username": "Hyann",
+          "city": "St-jean-sur-Richelieu",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-04-12 04:29:16"
+        },
+        {
+          "username": "RUSH_Rocks",
+          "city": "",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-10-06 08:12:54"
+        },
+        {
+          "username": "KevTheRenegade",
+          "city": "",
+          "state": "Quebec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-08-25 12:02:14"
+        },
+        {
+          "username": "ChrRome",
+          "city": "Kingston",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-03-23 12:21:22"
         }
       ],
-      "checked": "2026-12-22T17:38:34.251Z"
+      "checked": "2026-12-22T17:53:33.612Z"
     },
     "368113": {
       "total": 9,
@@ -854,14 +2288,14 @@
           "updated": "2025-04-25 15:10:37"
         }
       ],
-      "checked": "2026-12-22T17:33:46.829Z"
+      "checked": "2026-12-22T17:46:13.403Z"
     },
     "370210": {
       "total": 16,
       "noCountry": 4,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:34:29.055Z"
+      "checked": "2026-12-22T17:46:56.328Z"
     },
     "370597": {
       "total": 27,
@@ -887,7 +2321,7 @@
           "updated": "2026-07-28 15:37:50"
         }
       ],
-      "checked": "2026-12-22T17:35:07.084Z"
+      "checked": "2026-12-22T17:47:48.097Z"
     },
     "373553": {
       "total": 25,
@@ -913,7 +2347,7 @@
           "updated": "2025-01-04 13:14:48"
         }
       ],
-      "checked": "2026-12-22T17:34:24.961Z"
+      "checked": "2026-12-22T17:46:52.099Z"
     },
     "373577": {
       "total": 29,
@@ -930,19 +2364,19 @@
           "updated": "2024-10-07 02:24:31"
         }
       ],
-      "checked": "2026-12-22T17:35:02.909Z"
+      "checked": "2026-12-22T17:47:43.864Z"
     },
     "389593": {
       "total": 6,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:34:12.488Z"
+      "checked": "2026-12-22T17:46:39.123Z"
     },
     "396895": {
       "total": 71,
-      "noCountry": 7,
-      "complete": false,
+      "noCountry": 11,
+      "complete": true,
       "listers": [
         {
           "username": "xdndxz",
@@ -979,21 +2413,30 @@
           "condition": "",
           "comment": "",
           "updated": "2026-07-01 10:30:52"
+        },
+        {
+          "username": "hang_a_shore",
+          "city": "Montréal",
+          "state": "QC",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2026-03-23 18:58:23"
         }
       ],
-      "checked": "2026-12-22T17:34:08.186Z"
+      "checked": "2026-12-22T17:46:34.841Z"
     },
     "398996": {
       "total": 12,
       "noCountry": 3,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:36:26.109Z"
+      "checked": "2026-12-22T17:49:31.025Z"
     },
     "402024": {
       "total": 89,
-      "noCountry": 9,
-      "complete": false,
+      "noCountry": 18,
+      "complete": true,
       "listers": [
         {
           "username": "captainflam",
@@ -1012,9 +2455,27 @@
           "condition": "",
           "comment": "",
           "updated": "2026-04-09 10:47:19"
+        },
+        {
+          "username": "devlee",
+          "city": "",
+          "state": "Québec",
+          "country": "Canada",
+          "condition": "",
+          "comment": "solo",
+          "updated": "2026-02-07 13:32:44"
+        },
+        {
+          "username": "trevnotronik",
+          "city": "Hamilton",
+          "state": "Ontario",
+          "country": "Canada",
+          "condition": "",
+          "comment": "",
+          "updated": "2025-10-23 20:04:22"
         }
       ],
-      "checked": "2026-12-22T17:33:59.737Z"
+      "checked": "2026-12-22T17:46:26.292Z"
     },
     "408637": {
       "total": 40,
@@ -1067,21 +2528,21 @@
           "updated": "2025-07-09 23:19:22"
         }
       ],
-      "checked": "2026-12-22T17:33:05.410Z"
+      "checked": "2026-12-22T17:45:15.815Z"
     },
     "408836": {
       "total": 12,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:33:09.521Z"
+      "checked": "2026-12-22T17:45:20.335Z"
     },
     "412963": {
       "total": 13,
       "noCountry": 3,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:36:38.422Z"
+      "checked": "2026-12-22T17:49:44.035Z"
     },
     "418542": {
       "total": 36,
@@ -1098,14 +2559,14 @@
           "updated": "2026-07-29 14:11:02"
         }
       ],
-      "checked": "2026-12-22T17:36:42.552Z"
+      "checked": "2026-12-22T17:49:48.272Z"
     },
     "419291": {
       "total": 7,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:37:53.047Z"
+      "checked": "2026-12-22T17:52:22.657Z"
     },
     "420539": {
       "total": 5,
@@ -1122,70 +2583,70 @@
           "updated": "2026-10-02 12:47:43"
         }
       ],
-      "checked": "2026-12-22T17:36:01.388Z"
+      "checked": "2026-12-22T17:48:58.794Z"
     },
     "421232": {
       "total": 4,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:33:50.900Z"
+      "checked": "2026-12-22T17:46:17.621Z"
     },
     "425532": {
       "total": 12,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:36:22.020Z"
+      "checked": "2026-12-22T17:49:26.742Z"
     },
     "428280": {
       "total": 4,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:38:09.552Z"
+      "checked": "2026-12-22T17:52:48.559Z"
     },
     "438732": {
       "total": 0,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:36:30.179Z"
+      "checked": "2026-12-22T17:49:35.200Z"
     },
     "440926": {
       "total": 1,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:35:27.951Z"
+      "checked": "2026-12-22T17:48:09.302Z"
     },
     "444226": {
       "total": 10,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:34:33.248Z"
+      "checked": "2026-12-22T17:47:00.517Z"
     },
     "446496": {
       "total": 0,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:35:57.279Z"
+      "checked": "2026-12-22T17:48:54.444Z"
     },
     "447952": {
       "total": 5,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:36:55.099Z"
+      "checked": "2026-12-22T17:50:23.061Z"
     },
     "448740": {
       "total": 10,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:32:40.293Z"
+      "checked": "2026-12-22T17:44:04.111Z"
     },
     "449484": {
       "total": 4,
@@ -1202,35 +2663,35 @@
           "updated": "2025-11-30 13:17:52"
         }
       ],
-      "checked": "2026-12-22T17:37:03.392Z"
+      "checked": "2026-12-22T17:50:31.708Z"
     },
     "450539": {
       "total": 3,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:35:23.852Z"
+      "checked": "2026-12-22T17:48:05.085Z"
     },
     "453620": {
       "total": 1,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:36:34.252Z"
+      "checked": "2026-12-22T17:49:39.536Z"
     },
     "465027": {
       "total": 4,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:37:57.184Z"
+      "checked": "2026-12-22T17:52:26.833Z"
     },
     "470544": {
       "total": 0,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-22T17:37:07.457Z"
+      "checked": "2026-12-22T17:50:35.927Z"
     }
   }
 }
