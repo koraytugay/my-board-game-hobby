@@ -17,6 +17,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { BuyerGame, Game, Person, PersonGame, ListKey, Offer, Play, Recommendation, SiteData, SourceHealth } from '../src/types.ts';
 import { STORES, IGNORED_STORES, CAD_RATES, findStore, normalizeStoreName } from '../src/stores.ts';
+import { MAX_AGE_HOURS, newest, source } from '../src/lib/health.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = join(ROOT, 'raw');
@@ -371,7 +372,8 @@ function buildHealth(): SourceHealth[] {
     const collectionTime = committed.status === 0 && committed.stdout.trim() && !dirty
         ? new Date(committed.stdout.trim()).toISOString()
         : statSync(file).mtime.toISOString();
-    health.push({ name: 'BGG collection & plays', checked: collectionTime, ok: true, note: '' });
+    const at = Date.parse(NOW);
+    health.push(source('BGG collection & plays', collectionTime, MAX_AGE_HOURS.collection, at));
 
     const merged: Record<string, { checked: string | null; ok: number; failed: number }> = {};
     for (const stores of Object.values(readJson<Availability>('availability.json', {}))) {
@@ -384,20 +386,22 @@ function buildHealth(): SourceHealth[] {
     for (const store of [...STORES, { key: 'bggMarket', name: 'BGG Market' }]) {
         const m = merged[store.key];
         if (!m) continue;
-        health.push({
-            name: store.name, checked: m.checked, ok: m.failed === 0,
-            note: m.failed === 0 ? '' : m.ok === 0 ? 'every check failed' : `${m.failed} of ${m.ok + m.failed} checks failed`,
-        });
+        const note = m.failed === 0 ? '' : m.ok === 0 ? 'every check failed' : `${m.failed} of ${m.ok + m.failed} checks failed`;
+        health.push(source(store.name, m.checked, MAX_AGE_HOURS.store, at, m.failed > 0, note));
     }
 
+    // The newest check of any one game or seller: a run that failed everywhere may still move the file's
+    // own "updated" time.
+    type Checked = { checked?: string | null };
     const mt = readJson<{ checked?: string }>('meepletracker.json', {});
-    const sellers = readJson<{ updated?: string }>('sellers.json', {});
-    const trade = readJson<{ updated?: string }>('fortrade.json', {});
-    health.push({ name: 'MeepleTracker', checked: mt.checked ?? null, ok: !!mt.checked, note: '' });
-    health.push({ name: 'Tracked sellers', checked: sellers.updated ?? null, ok: !!sellers.updated, note: '' });
-    health.push({ name: 'Traders in Canada', checked: trade.updated ?? null, ok: !!trade.updated, note: '' });
-    const buyers = readJson<{ updated?: string }>('buyers.json', {});
-    if (buyers.updated) health.push({ name: 'Buyers in Canada', checked: buyers.updated, ok: true, note: '' });
+    const sellers = readJson<{ sellers?: Record<string, Checked> }>('sellers.json', {});
+    const trade = readJson<{ games?: Record<string, Checked> }>('fortrade.json', {});
+    const latest = (entries: Record<string, Checked> | undefined) => newest(Object.values(entries ?? {}).map(e => e.checked));
+    health.push(source('MeepleTracker', mt.checked ?? null, MAX_AGE_HOURS.daily, at));
+    health.push(source('Tracked sellers', latest(sellers.sellers), MAX_AGE_HOURS.daily, at));
+    health.push(source('Traders in Canada', latest(trade.games), MAX_AGE_HOURS.daily, at));
+    const buyers = readJson<{ games?: Record<string, Checked> }>('buyers.json', {});
+    if (buyers.games) health.push(source('Buyers in Canada', latest(buyers.games), MAX_AGE_HOURS.daily, at));
     return health;
 }
 

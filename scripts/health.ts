@@ -1,44 +1,32 @@
 // Alerts when a source stays broken: a store, MeepleTracker, the sellers or the traders failing 3 checks
-// in a row, and again once it works. Run after `npm run data`; reads the health in site.json.
+// in a row or not succeeding for too long, and again once it works. Run after `npm run data`; reads the
+// health in site.json. The rules are in src/lib/health.ts.
 //
 //   node scripts/health.ts <out.json>
 //
 // Keeps the streaks in state/health.json. Writes a message for pipeline/send-email.js to <out.json>
-// only when a source crosses the line either way. A check counts once: a rebuild that sees the same
-// check time again doesn't add to the streak.
+// only when a source crosses the line either way.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { SiteData } from '../src/types.ts';
+import { advance, type Streak } from '../src/lib/health.ts';
 
-const ALERT_AFTER = 3;
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const STATE = join(ROOT, 'state', 'health.json');
 const out = process.argv[2];
 if (!out) throw new Error('usage: health.ts <out.json>');
 
-interface Streak { fails: number; lastChecked: string | null; alerted: boolean; note: string }
 const site: SiteData = JSON.parse(readFileSync(join(ROOT, 'public', 'data', 'site.json'), 'utf8'));
 const state: Record<string, Streak> = existsSync(STATE) ? JSON.parse(readFileSync(STATE, 'utf8')) : {};
 
 const broken: string[] = [];
 const fixed: string[] = [];
 for (const source of site.health) {
-    const s = state[source.name] ?? { fails: 0, lastChecked: null, alerted: false, note: '' };
-    if (source.checked === s.lastChecked) continue; // no new check since the last look
-    s.lastChecked = source.checked;
-    if (source.ok) {
-        if (s.alerted) fixed.push(source.name);
-        Object.assign(s, { fails: 0, alerted: false, note: '' });
-    } else {
-        s.fails++;
-        s.note = source.note;
-        if (s.fails >= ALERT_AFTER && !s.alerted) {
-            s.alerted = true;
-            broken.push(`${source.name}: ${source.note || 'failing'} (${s.fails} checks in a row)`);
-        }
-    }
-    state[source.name] = s;
+    const { streak, event } = advance(state[source.name], source);
+    state[source.name] = streak;
+    if (event === 'fixed') fixed.push(source.name);
+    if (event === 'broken') broken.push(`${source.name}: ${source.note || 'failing'}${source.stale ? '' : ` (${streak.fails} checks in a row)`}`);
 }
 mkdirSync(dirname(STATE), { recursive: true });
 writeFileSync(STATE, JSON.stringify(state, null, 2) + '\n');

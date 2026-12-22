@@ -77,6 +77,8 @@ export interface SourceHealth {
     checked: string | null;
     ok: boolean;
     note: string;
+    /** No successful check for too long. */
+    stale?: boolean;
 }
 
 export interface Recommendation {
