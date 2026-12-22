@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { diffOffers, dropBlips, foldQuiet, jobName, paginate } from '../src/lib/feed.ts';
+import { BUYERS_JUMP, buyerEvents, diffBuyers, diffOffers, dropBlips, foldQuiet, jobName, paginate } from '../src/lib/feed.ts';
 import type { FeedRun, Offer } from '../src/types.ts';
 
 const offer = (o: Partial<Offer>): Offer => ({
@@ -45,4 +45,30 @@ test('quiet runs fold, pages count runs with changes', () => {
     assert.deepEqual(paginate(entries, 1).map(p => p.length), [1, 2]);
     assert.equal(jobName('chore: update wanted game availability (2026-12-21)'), 'Want to Buy check');
     assert.equal(jobName('Remove a store'), null);
+});
+
+const file = (games: Record<string, string[]>, listed = Object.keys(games)) => ({
+    listings: listed.map(gameId => ({ gameId })),
+    games: Object.fromEntries(Object.entries(games).map(([id, people]) => [id, { people: people.map(u => ({ username: u, lists: u.startsWith('b') ? ['buy'] : ['trade'] })) }])),
+});
+
+test('buyers: reports new and gone buyers, with the list they have it on', () => {
+    const events = diffBuyers(buyerEvents(file({ '1': ['ann', 'cat'] })), buyerEvents(file({ '1': ['ann', 'bob'] })));
+    assert.deepEqual(events.map(e => [e.kind, e.where, e.condition]), [['buyer', 'bob', 'Want to Buy'], ['buyerGone', 'cat', 'Want in Trade']]);
+});
+
+test('buyers: drops the buyers of a game no longer listed quietly', () => {
+    const events = diffBuyers(buyerEvents(file({ '1': ['ann'], '2': ['cat'] })), buyerEvents(file({ '1': ['ann'] }, ['1'])));
+    assert.deepEqual(events, []);
+});
+
+test('buyers: treats a big jump as more of the list read, not news', () => {
+    const many = Array.from({ length: BUYERS_JUMP + 1 }, (_, i) => `u${i}`);
+    assert.deepEqual(diffBuyers(buyerEvents(file({ '1': [] })), buyerEvents(file({ '1': many }))), []);
+});
+
+test('buyers: pairs a buyer gone and back as a blip', () => {
+    const gone = { at: '2026-12-23T00:00:00Z', job: 'Traders', events: diffBuyers(buyerEvents(file({ '1': ['ann'] })), buyerEvents(file({ '1': [] }))) };
+    const back = { at: '2026-12-23T12:00:00Z', job: 'Traders', events: diffBuyers(buyerEvents(file({ '1': [] })), buyerEvents(file({ '1': ['ann'] }))) };
+    assert.equal(dropBlips([gone, back]), 2);
 });

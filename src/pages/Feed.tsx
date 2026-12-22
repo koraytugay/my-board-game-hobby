@@ -14,6 +14,8 @@ const KIND: Record<FeedKind, { label: string; tone: Tone; plural: string }> = {
     outOfStock: { label: 'Out of stock', tone: 'red', plural: 'out of stock' },
     listingGone: { label: 'Listing gone', tone: 'neutral', plural: 'listings gone' },
     traderGone: { label: 'Trader gone', tone: 'red', plural: 'traders gone' },
+    buyer: { label: 'New buyer', tone: 'blue', plural: 'new buyers' },
+    buyerGone: { label: 'Buyer gone', tone: 'red', plural: 'buyers gone' },
 };
 
 /** The filter chips: each shows a group of kinds. Query key k. */
@@ -22,6 +24,7 @@ const GROUPS: { key: string; label: string; kinds: FeedKind[] }[] = [
     { key: 'price', label: 'Prices', kinds: ['priceDown', 'priceUp'] },
     { key: 'listing', label: 'Listings', kinds: ['listed', 'listingGone'] },
     { key: 'trader', label: 'Traders', kinds: ['trader', 'traderGone'] },
+    { key: 'buyer', label: 'Buyers', kinds: ['buyer', 'buyerGone'] },
     { key: 'plays', label: 'Plays', kinds: [] },
 ];
 
@@ -164,7 +167,7 @@ function EventRow({ group, data }: { group: FeedEvent[]; data: SiteData }) {
             <Badge tone={KIND[e.kind].tone}>{group.length > 1 ? `${group.length} × ` : ''}{KIND[e.kind].label}</Badge>
             <span class="feed-event__price">
                 {e.was !== null && <span class="price-was">{money(e.was)}</span>}
-                {priced ? <a href={e.url} target="_blank" rel="noopener" title={isBggListing(e) ? 'Open the listing on BGG' : 'Open at the store'}><strong>{group.length > 1 ? 'from ' : ''}{money(e.price)}</strong> ↗</a> : <span class="muted">trade</span>}
+                {priced ? <a href={e.url} target="_blank" rel="noopener" title={isBggListing(e) ? 'Open the listing on BGG' : 'Open at the store'}><strong>{group.length > 1 ? 'from ' : ''}{money(e.price)}</strong> ↗</a> : <span class="muted">{e.source === 'buyer' ? 'wants it' : 'trade'}</span>}
             </span>
         </div>
     );

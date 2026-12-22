@@ -49,7 +49,7 @@ export function diffOffers(before: Offer[], after: Offer[], skip: (key: string, 
     return events.sort((a, b) => KIND_ORDER.indexOf(a.kind) - KIND_ORDER.indexOf(b.kind));
 }
 
-export const KIND_ORDER: FeedKind[] = ['priceDown', 'inStock', 'listed', 'trader', 'priceUp', 'outOfStock', 'listingGone', 'traderGone'];
+export const KIND_ORDER: FeedKind[] = ['priceDown', 'inStock', 'listed', 'trader', 'buyer', 'priceUp', 'outOfStock', 'listingGone', 'traderGone', 'buyerGone'];
 
 /** Newest first, with runs in a row that changed nothing folded into one quiet line. */
 export function foldQuiet(runs: FeedRun[]): FeedEntry[] {
@@ -95,10 +95,11 @@ export function jobName(subject: string): string | null {
 export function eventKey(e: FeedEvent): string {
     if (e.source === 'seller' || e.source === 'bggMarket') return `listing|${e.url}`;
     if (e.source === 'trader') return `trader|${e.where.toLowerCase()}|${e.gameId}`;
+    if (e.source === 'buyer') return `buyer|${e.where.toLowerCase()}|${e.gameId}`;
     return `stock|${e.where.toLowerCase()}|${e.gameId}`;
 }
 
-const BACK: Partial<Record<FeedKind, FeedKind>> = { outOfStock: 'inStock', listingGone: 'listed', traderGone: 'trader' };
+const BACK: Partial<Record<FeedKind, FeedKind>> = { outOfStock: 'inStock', listingGone: 'listed', traderGone: 'trader', buyerGone: 'buyer' };
 
 /**
  * Drops blips: something that went away and came back within `windowMs` (a store page that failed to
@@ -125,4 +126,31 @@ export function dropBlips(runs: FeedRun[], windowMs = 36 * 3_600_000): number {
         }
     }
     return dropped;
+}
+
+/** More new buyers than this in one run means more of BGG's list was read, not that people just added it. */
+export const BUYERS_JUMP = 60;
+
+/** buyers.json → one event per person and game, keyed like eventKey; plus the games still listed. */
+export function buyerEvents(file: unknown): { events: Map<string, FeedEvent>; listed: Set<string> } {
+    const data = file as { listings?: { gameId: string; price?: number }[]; games?: Record<string, { people?: { username: string; lists?: string[] }[] }> } | undefined;
+    const events = new Map<string, FeedEvent>();
+    for (const [gameId, g] of Object.entries(data?.games ?? {})) {
+        for (const p of g.people ?? []) {
+            events.set(`buyer|${p.username.toLowerCase()}|${gameId}`, {
+                kind: 'buyer', gameId, source: 'buyer', where: p.username, country: 'CA', price: null, was: null,
+                condition: (p.lists ?? []).includes('buy') ? 'Want to Buy' : 'Want in Trade',
+                url: `https://boardgamegeek.com/user/${encodeURIComponent(p.username)}`,
+            });
+        }
+    }
+    return { events, listed: new Set((data?.listings ?? []).map(l => l.gameId)) };
+}
+
+/** New and gone buyers between two buyers.json. A game no longer listed (sold) loses its buyers quietly. */
+export function diffBuyers(before: ReturnType<typeof buyerEvents>, after: ReturnType<typeof buyerEvents>): FeedEvent[] {
+    const added = [...after.events].filter(([key]) => !before.events.has(key)).map(([, e]) => e);
+    if (added.length > BUYERS_JUMP) return [];
+    const gone = [...before.events].filter(([key, e]) => !after.events.has(key) && after.listed.has(e.gameId)).map(([, e]) => ({ ...e, kind: 'buyerGone' as const }));
+    return [...added, ...gone];
 }

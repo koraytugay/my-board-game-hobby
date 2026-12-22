@@ -3,8 +3,8 @@ import type { BuyerGame, Game, Offer, PersonGame } from '../types.ts';
 import { href } from './router.ts';
 
 /** The page of the person behind an offer, or null when it isn't a person (a store, an unnamed listing). */
-export function personHref(o: { source: Offer['source']; where: string }): string | null {
-    const isPerson = o.source === 'trader' || o.source === 'seller' || (o.source === 'bggMarket' && o.where !== 'BGG Market');
+export function personHref(o: { source: Offer['source'] | 'buyer'; where: string }): string | null {
+    const isPerson = o.source === 'trader' || o.source === 'buyer' || o.source === 'seller' || (o.source === 'bggMarket' && o.where !== 'BGG Market');
     return isPerson ? href(`user/${encodeURIComponent(o.where)}`) : null;
 }
 

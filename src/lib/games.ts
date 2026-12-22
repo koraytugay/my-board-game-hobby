@@ -132,7 +132,7 @@ export function money(n: number | null): string {
 }
 
 /** A used copy listed on BGG (a tracked seller or the BGG Market), not a store. */
-export const isBggListing = (o: { source: Offer['source'] }) => o.source === 'seller' || o.source === 'bggMarket';
+export const isBggListing = (o: { source: Offer['source'] | 'buyer' }) => o.source === 'seller' || o.source === 'bggMarket';
 
 export const SOURCE_LABELS: Record<Offer['source'], string> = {
     store: 'Store',

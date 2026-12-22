@@ -17,7 +17,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { FeedEvent, FeedIndex, FeedRun, Offer, ListKey } from '../src/types.ts';
 import { addSellerGames, buildGames, buildOffers, onlyTradeWanted, setRawReader, type Availability } from './build-data.ts';
-import { diffOffers, dropBlips, foldQuiet, jobName, paginate } from '../src/lib/feed.ts';
+import { buyerEvents, diffBuyers, diffOffers, dropBlips, foldQuiet, jobName, paginate } from '../src/lib/feed.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'public', 'data', 'feed');
@@ -26,7 +26,9 @@ const CACHE = join(ROOT, '.cache', 'feed.json');
 const PAGE_SIZE = 20;
 
 // availability-liketohave.json: only in the old repo's history (Like to Have is MeepleTracker-only now).
-const FILES = ['availability.json', 'availability-liketohave.json', 'meepletracker.json', 'sellers.json', 'fortrade.json', 'skipped-sellers.json'];
+const FILES = ['availability.json', 'availability-liketohave.json', 'meepletracker.json', 'sellers.json', 'fortrade.json', 'skipped-sellers.json', 'buyers.json'];
+/** Buyers (people who want a game you're selling) are news from here on: the runs before only found them. */
+const BUYERS_SINCE = '2026-12-22T22:00:00Z';
 /** The files each offer source is built from: a source with a file seen for the first time has nothing to compare with. */
 const SOURCE_FILES: Record<Offer['source'], string[]> = {
     store: ['availability.json', 'availability-liketohave.json'],
@@ -105,6 +107,7 @@ function historyRuns(repo: string, dir: string, cache: Cache | null = null): { r
         }
     }
     const runs: FeedRun[] = [...(cache?.runs ?? [])];
+    let buyersBefore = buyerEvents(snapshot.get('buyers.json'));
     for (const c of commits) {
         const fresh = new Set<string>();
         for (const file of c.files) {
@@ -124,9 +127,13 @@ function historyRuns(repo: string, dir: string, cache: Cache | null = null): { r
                 }
             }
             const events = diffOffers(before, after, (key, o) => failed.has(key) || SOURCE_FILES[o.source].some(f => fresh.has(f)));
+            if (c.files.includes('buyers.json') && !fresh.has('buyers.json') && c.at >= BUYERS_SINCE) {
+                events.push(...diffBuyers(buyersBefore, buyerEvents(snapshot.get('buyers.json'))));
+            }
             runs.push({ at: c.at, job, events });
         }
         before = after;
+        if (c.files.includes('buyers.json')) buyersBefore = buyerEvents(snapshot.get('buyers.json'));
     }
     return { runs, offers: before, commits: commits.length };
 }

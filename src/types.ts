@@ -176,13 +176,14 @@ export interface BuyerGame {
 
 // ---------- feed (public/data/feed/) ----------
 
-export type FeedKind = 'inStock' | 'outOfStock' | 'priceDown' | 'priceUp' | 'listed' | 'listingGone' | 'trader' | 'traderGone';
+export type FeedKind = 'inStock' | 'outOfStock' | 'priceDown' | 'priceUp' | 'listed' | 'listingGone' | 'trader' | 'traderGone' | 'buyer' | 'buyerGone';
 
 /** One change in one run, e.g. "Cascadia in stock at 401 Games, $54.95". */
 export interface FeedEvent {
     kind: FeedKind;
     gameId: string;
-    source: OfferSource;
+    /** buyer: someone who wants a game you're selling (where is their name, condition the list). */
+    source: OfferSource | 'buyer';
     where: string;
     country: string;
     /** CAD; null for traders. For price changes, the new price. */
