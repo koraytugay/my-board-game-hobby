@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "fast-xml-parser": "^5.12.1",
-    "nodemailer": "^9.0.5",
+    "nodemailer": "^11.1.0",
     "sharp": "^0.35.6"
   }
 }
