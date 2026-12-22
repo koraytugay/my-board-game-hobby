@@ -1,0 +1,41 @@
+name: Buyers' lists
+
+# Each buyer's Marketplace listings and their Want to Buy, Want in Trade and For Trade lists, for their
+# page on the site. BGG serves about one collection a minute from its XML API, so this reads for 30
+# minutes four times a day, most useful people first (see pipeline/fetch-people.js), and commits what
+# it read. Times sit between the Collection runs (every 3 hours at :20), which use the same API.
+on:
+  schedule:
+    - cron: "50 1,7,13,19 * * *"   # 8:50 PM, 2:50 AM, 8:50 AM, 2:50 PM Toronto
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+concurrency: { group: people, cancel-in-progress: false }
+
+jobs:
+  people:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/setup
+      - name: Read the buyers' lists
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+          PEOPLE_MINUTES: 30
+        run: node pipeline/fetch-people.js
+      - name: Commit
+        if: success() || failure()
+        run: |
+          .github/scripts/commit-and-push.sh "chore: update buyers' lists ($(date -u +%F))" raw/people.json
+      - name: Email a failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: node pipeline/alert.js "Buyers' lists" --failed

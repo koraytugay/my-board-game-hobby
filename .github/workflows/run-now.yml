@@ -31,10 +31,14 @@ jobs:
     uses: ./.github/workflows/stock.yml
     secrets: inherit
   market:
-    if: inputs.job == 'sellers' || inputs.job == 'traders' || inputs.job == 'people' || inputs.job == 'meepletracker'
+    if: inputs.job == 'sellers' || inputs.job == 'traders' || inputs.job == 'meepletracker'
     uses: ./.github/workflows/market.yml
     with:
       only: ${{ inputs.job }}
+    secrets: inherit
+  people:
+    if: inputs.job == 'people'
+    uses: ./.github/workflows/people.yml
     secrets: inherit
   metadata:
     if: inputs.job == 'metadata'

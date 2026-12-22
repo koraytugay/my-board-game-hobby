@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: [Collection, Metadata, Stock, Market, Run now]
+    workflows: [Collection, Metadata, Stock, Market, "Buyers' lists", Run now]
     types: [completed]
   workflow_dispatch:
   workflow_call:

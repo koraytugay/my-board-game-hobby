@@ -153,8 +153,16 @@ async function main() {
     for (const name of wanted) if (previous[name]) result.users[name] = previous[name];
 
     const stale = p => !p || !p.listsChecked || Date.now() - Date.parse(p.listsChecked) > REFRESH_DAYS * 86400000;
+    // BGG serves about one collection a minute, so read the most useful people first: never read before,
+    // then those who want the most of your listings (Want to Buy counting double), then the stalest.
+    const score = new Map();
+    for (const g of Object.values(buyers.games || {})) {
+        for (const p of g.people || []) score.set(p.username, (score.get(p.username) || 0) + ((p.lists || []).includes('buy') ? 2 : 1));
+    }
     const todo = wanted.filter(n => only ? only.has(n) : (force || stale(previous[n])))
-        .sort((a, b) => (previous[a]?.listsChecked || '').localeCompare(previous[b]?.listsChecked || ''));
+        .sort((a, b) => Number(!!previous[a]?.listsChecked) - Number(!!previous[b]?.listsChecked)
+            || (score.get(b) || 0) - (score.get(a) || 0)
+            || (previous[a]?.listsChecked || '').localeCompare(previous[b]?.listsChecked || ''));
     const deadline = Date.now() + BUDGET_MINUTES * 60000 - STOP_EARLY_MS;
     console.log(`People: ${wanted.length} on the Buyers tab, ${todo.length} to refresh${bggCookie() ? '' : ' (no BGG login: listings only)'}`);
 
@@ -172,8 +180,11 @@ async function main() {
         for (const name of batch) {
             const entry = { ...(previous[name] || {}) };
             try {
-                Object.assign(entry, await profile(name));
-                await sleep(DELAY_MS);
+                // The profile once (it costs a boardgamegeek.com request, as the lists do); then by user id.
+                if (!entry.userid) {
+                    Object.assign(entry, await profile(name));
+                    await sleep(DELAY_MS);
+                }
                 entry.listings = await listings(entry.userid);
                 entry.checked = new Date().toISOString();
                 entries.set(name, entry);
