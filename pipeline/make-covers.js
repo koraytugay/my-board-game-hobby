@@ -1,4 +1,4 @@
-// Makes public/covers/<id>.jpg (longest side 600 px) for every game the site shows that has no cover
+// Makes public/covers/<id>.jpg (longest side 500 px) for every game the site shows that has no cover
 // yet: the collection, the recommendations and the games tracked sellers list. The original image is
 // downloaded, shrunk in memory and thrown away, so the repo only holds the small covers.
 const fs = require('fs');
@@ -6,7 +6,7 @@ const path = require('path');
 const sharp = require('sharp');
 const { data, COVERS_DIR } = require('./lib/paths');
 
-const COVER_SIZE = 600;
+const COVER_SIZE = 500;
 const BATCH = 5;
 const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 
@@ -41,7 +41,7 @@ async function makeCover(url, dest) {
         .rotate()
         .resize(COVER_SIZE, COVER_SIZE, { fit: 'inside', withoutEnlargement: true })
         .flatten({ background: '#ffffff' })
-        .jpeg({ quality: 80, mozjpeg: true })
+        .jpeg({ quality: 76, mozjpeg: true })
         .toFile(dest);
 }
 
