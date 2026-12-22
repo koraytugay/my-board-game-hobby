@@ -82,6 +82,9 @@ Every filter is in the URL, so any view can be bookmarked.
 | Digest | daily, 8 AM Toronto | price drops, new traders, new sellers tracked, and yesterday's plays |
 | Run now | by hand | pick any job above |
 
+A fetched file that lost most of its entries is not committed, and the job fails (`pipeline/validate-raw.js`;
+if the drop is real, run the fetch locally and commit it).
+
 Each data job commits its files to `raw/` with a message the Feed recognises ("chore: update wanted
 game availability" and so on); the Feed is rebuilt from that history on every deploy.
 
