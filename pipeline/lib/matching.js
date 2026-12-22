@@ -51,22 +51,8 @@ function isMatch(bggName, shopifyProduct) {
         return true;
     }
 
-    // 4. If BGG name has a subtitle, ensure shopifyTitle contains key subtitle words
-    if (cleanBgg.includes(':')) {
-        const parts = cleanBgg.split(':');
-        const mainTitle = normalizeTitle(stripDescriptors(parts[0]));
-        const subtitle = parts[1].trim();
-        const subWords = subtitle.toLowerCase().split(/\s+/).filter(w => w.length > 2);
-        const hasSubtitle = subWords.some(w => shopifyTitle.toLowerCase().includes(w));
-        if (!hasSubtitle) {
-            return false;
-        }
-        if (!nShopifyClean.includes(mainTitle)) {
-            return false;
-        }
-    }
-
-    return false;
+    // 4. A title with a subtitle that matches as written (stripping can treat the two sides differently)
+    return cleanBgg.includes(':') && normalizeTitle(cleanBgg) === normalizeTitle(shopifyTitle);
 }
 
 function findBestShopifyMatch(products, gameName) {
