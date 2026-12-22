@@ -19,7 +19,7 @@ const { get, getJson } = require('./lib/bgg-http');
 
 const BUYERS_FILE = data('buyers.json');
 const OUTPUT_FILE = data('people.json');
-const REFRESH_DAYS = 7;
+const REFRESH_DAYS = 30;           // BGG serves ~30 collections a day; lists change slowly
 const BUDGET_MINUTES = Number(process.env.PEOPLE_MINUTES) || 30;   // the rest wait for the next run, stalest first
 const DELAY_MS = 3000;
 const BATCH = 10;                  // people whose collections are asked for together

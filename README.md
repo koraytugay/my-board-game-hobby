@@ -85,7 +85,7 @@ Every filter is in the URL, so any view can be bookmarked.
 | Collection | every 3 hours | BGG collection and plays, covers for new games |
 | Stock | 4× a day | Want to Buy at every store, then a re-check of only what failed |
 | Market | daily | sellers, traders (and buyers) and MeepleTracker as three separate jobs |
-| Buyers' lists | 4× a day, between Collection runs | each buyer's lists for their page: 30 minutes a run, as BGG's XML API allows about one collection a minute; those who want the most of your listings first |
+| Buyers' lists | 4× a day, between Collection runs | each buyer's lists for their page: 30 minutes a run, BGG's XML API allows only ~30 collections a day, so each person is read monthly, those who want the most of your listings first |
 | Metadata | weekly | recommendations, designers, best-at |
 | Deploy | after each of the above, and on push | tests, site data, the Feed, the in-stock email, health alerts, publish to GitHub Pages |
 | Digest | daily, 8 AM Toronto | price drops, new traders, new sellers tracked, and yesterday's plays |
