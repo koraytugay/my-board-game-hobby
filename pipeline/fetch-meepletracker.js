@@ -11,6 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const { data } = require('./lib/paths');
+const { parseItems } = require('./lib/bgg-xml');
 const { buildStoreKeyAliases } = require('./store-registry');
 const SKIPPED_MATCHES = require('./skipped-matches');
 const { isIgnoredStore } = require('./common');
@@ -25,19 +26,12 @@ const MAX_FAILED_SHARE = 0.5;   // fail the run when more than this share of gam
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
-function decodeXmlEntities(text) {
-    return text
-        .replace(/&#(\d+);/g, (m, code) => String.fromCharCode(code))
-        .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&');
-}
-
 // Same list rules as api.js: wanttobuy="1", want="1", wishlist priority 4 for Thinking About and 3 for Like to Have.
 function parseListedGames(xml) {
     const games = new Map();
-    for (const [, attributes, body] of xml.matchAll(/<item\s([^>]*)>([\s\S]*?)<\/item>/g)) {
-        if (!/subtype="boardgame(expansion)?"/.test(attributes)) continue;
-        const status = (/<status\s([^>]*?)\/?>/.exec(body) || [])[1] || '';
-        const has = (name, value = '1') => new RegExp(`(^|\\s)${name}="${value}"`).test(status);
+    for (const item of parseItems(xml)) {
+        if (item.subtype !== 'boardgame' && item.subtype !== 'boardgameexpansion') continue;
+        const has = (name, value = '1') => item.status[name] === value;
         const lists = [];
         if (has('wanttobuy')) lists.push('wanttobuy');
         if (has('wishlist') && has('wishlistpriority', '4')) lists.push('thinkingabout');
@@ -45,9 +39,7 @@ function parseListedGames(xml) {
         // Store offers are for games to buy new: Want in Trade alone is not enough.
         if (lists.length === 0) continue;
         if (has('want')) lists.push('wantintrade');
-        const id = /objectid="(\d+)"/.exec(attributes)[1];
-        const name = decodeXmlEntities(((/<name[^>]*>([^<]*)<\/name>/.exec(body) || [])[1] || `Game #${id}`).trim());
-        games.set(id, { id, name, lists });
+        games.set(item.id, { id: item.id, name: item.name || `Game #${item.id}`, lists });
     }
     return [...games.values()];
 }

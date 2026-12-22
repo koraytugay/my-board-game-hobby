@@ -15,6 +15,7 @@ import { spawnSync } from 'node:child_process';
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { parseItems, parsePlays } from '../pipeline/lib/bgg-xml.js';
 import type { BuyerGame, Game, Person, PersonGame, ListKey, Offer, Play, Recommendation, SiteData, SourceHealth } from '../src/types.ts';
 import { STORES, IGNORED_STORES, CAD_RATES, findStore, normalizeStoreName } from '../src/stores.ts';
 import { MAX_AGE_HOURS, newest, source, tooManyFailed } from '../src/lib/health.ts';
@@ -46,26 +47,6 @@ export function setRawReader(reader: (file: string) => unknown) {
 
 function readJson<T>(file: string, fallback: T): T {
     return (rawReader(file) as T | undefined) ?? fallback;
-}
-
-// ---------- tiny XML helpers (BGG's XML is regular enough for this) ----------
-
-function decode(text: string): string {
-    return text
-        .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-        .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
-        .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
-        .trim();
-}
-
-function attr(xml: string, tag: string, name: string): string {
-    const m = xml.match(new RegExp(`<${tag}\\b[^>]*?\\s${name}="([^"]*)"`));
-    return m ? decode(m[1]) : '';
-}
-
-function text(xml: string, tag: string): string {
-    const m = xml.match(new RegExp(`<${tag}\\b[^>]*>([\\s\\S]*?)</${tag}>`));
-    return m ? decode(m[1]) : '';
 }
 
 function num(value: string | undefined | null): number | null {
@@ -109,15 +90,14 @@ export function buildGames(): Record<string, Game> {
     const covers = new Set(existsSync(COVERS) ? readdirSync(COVERS) : []);
 
     // The collection lists a game once per endpoint; an expansion entry wins over a base game one.
-    const items = new Map<string, string>();
-    for (const item of xml.match(/<item\b[\s\S]*?<\/item>/g) ?? []) {
-        const id = item.match(/objectid="(\d+)"/)![1];
-        if (!items.has(id) || item.includes('subtype="boardgameexpansion"')) items.set(id, item);
+    const items = new Map<string, ReturnType<typeof parseItems>[number]>();
+    for (const item of parseItems(xml)) {
+        if (!items.has(item.id) || item.subtype === 'boardgameexpansion') items.set(item.id, item);
     }
 
     const games: Record<string, Game> = {};
     for (const [id, item] of items) {
-        const status = (name: string) => attr(item, 'status', name);
+        const status = (name: string) => item.status[name] ?? '';
         const lists: ListKey[] = [];
         if (status('own') === '1') lists.push('owned');
         if (status('wanttoplay') === '1') lists.push('wantToPlay');
@@ -135,31 +115,29 @@ export function buildGames(): Record<string, Game> {
         const override = overrides[id] ?? {};
         const best = [...new Set([...(bestAt[id]?.bestAt ?? []), ...(override.addBestAt ?? [])])].map(playerLabelToNumber);
         const recommended = [...new Set([...(bestAt[id]?.recommendedAt ?? []).map(playerLabelToNumber), ...best])];
-        const image = text(item, 'image') || text(item, 'thumbnail');
-        const myRating = num(attr(item, 'rating', 'value'));
-        const rank = item.match(/<rank type="subtype"[^>]*name="boardgame"[^>]*value="(\d+)"/);
+        const image = item.image || item.thumbnail;
 
         games[id] = {
             id,
-            name: text(item, 'name'),
-            year: num(text(item, 'yearpublished')),
-            expansion: item.includes('subtype="boardgameexpansion"'),
+            name: item.name,
+            year: num(item.year),
+            expansion: item.subtype === 'boardgameexpansion',
             cover: covers.has(`${id}.jpg`) ? `covers/${id}.jpg` : image,
             image,
-            minPlayers: override.minPlayers ?? (num(attr(item, 'stats', 'minplayers')) ?? 0),
-            maxPlayers: override.maxPlayers ?? (num(attr(item, 'stats', 'maxplayers')) ?? 0),
-            time: num(attr(item, 'stats', 'playingtime')) ?? 0,
-            bggRating: num(attr(item, 'average', 'value')),
-            bggRank: rank ? Number(rank[1]) : null,
-            myRating,
-            plays: num(text(item, 'numplays')) ?? 0,
+            minPlayers: override.minPlayers ?? (num(item.minPlayers) ?? 0),
+            maxPlayers: override.maxPlayers ?? (num(item.maxPlayers) ?? 0),
+            time: num(item.playingTime) ?? 0,
+            bggRating: num(item.average),
+            bggRank: num(item.rank),
+            myRating: num(item.myRating),
+            plays: num(item.numplays) ?? 0,
             lastPlayed: null,
             designers: (designers[id]?.designers ?? []).filter(d => d !== '(Uncredited)'),
             bestAt: best.sort((a, b) => a - b),
             recommendedAt: recommended.sort((a, b) => a - b),
             lists,
-            comment: text(item, 'comment'),
-            wishlistComment: status('wishlistcomment'),
+            comment: item.comment,
+            wishlistComment: status('wishlistcomment') || item.wishlistComment,
         };
     }
     return games;
@@ -194,15 +172,8 @@ function buildPlays(games: Record<string, Game>): Play[] {
     const plays: Play[] = [];
     for (const file of readdirSync(dir).filter(f => f.endsWith('.xml')).sort()) {
         const xml = readFileSync(join(dir, file), 'utf8');
-        for (const p of xml.match(/<play\b[\s\S]*?<\/play>/g) ?? []) {
-            plays.push({
-                id: attr(p, 'play', 'id'),
-                date: attr(p, 'play', 'date'),
-                gameId: attr(p, 'item', 'objectid'),
-                name: attr(p, 'item', 'name'),
-                quantity: num(attr(p, 'play', 'quantity')) ?? 1,
-                length: num(attr(p, 'play', 'length')) ?? 0,
-            });
+        for (const p of parsePlays(xml)) {
+            plays.push({ id: p.id, date: p.date, gameId: p.gameId, name: p.name, quantity: num(p.quantity) ?? 1, length: num(p.length) ?? 0 });
         }
     }
     plays.sort((a, b) => b.date.localeCompare(a.date));

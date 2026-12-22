@@ -1,0 +1,9 @@
+export interface BggItem {
+    id: string; objecttype: string; subtype: string; name: string; year: string; image: string; thumbnail: string;
+    status: Record<string, string | undefined>;
+    minPlayers?: string; maxPlayers?: string; playingTime?: string; myRating?: string; average?: string; rank?: string;
+    numplays: string; comment: string; wishlistComment: string; condition: string;
+}
+export interface BggPlay { id: string; date: string; quantity?: string; length?: string; gameId: string; name: string }
+export function parseItems(xml: string): BggItem[];
+export function parsePlays(xml: string): BggPlay[];

@@ -2,6 +2,7 @@ const fs = require('fs');
 const https = require('https');
 const path = require('path');
 const { data } = require('./lib/paths');
+const { parseItems } = require('./lib/bgg-xml');
 
 const COLLECTION_FILE = data('collection.xml');
 const RECOMMENDATIONS_FILE = data('recommendations.json');
@@ -66,18 +67,10 @@ function getAllTargetGames() {
     // 1. Games from collection.xml (exclude Wishlist Priority 5 "Don't Buy" rejected games)
     if (fs.existsSync(COLLECTION_FILE)) {
         const xml = fs.readFileSync(COLLECTION_FILE, 'utf8');
-        const items = xml.match(/<item\b[\s\S]*?<\/item>/g) || [];
+        const items = parseItems(xml);
 
-        for (const item of items) {
-            if (item.includes('wishlistpriority="5"')) continue;
-            const idMatch = item.match(/objectid="(\d+)"/);
-            const nameMatch = item.match(/<name[^>]*>([^<]+)<\/name>/);
-            if (idMatch) {
-                gameMap.set(idMatch[1], {
-                    objectId: idMatch[1],
-                    name: nameMatch ? nameMatch[1] : `Game #${idMatch[1]}`
-                });
-            }
+        for (const { id, name, status } of items) {
+            if (status.wishlistpriority !== '5') gameMap.set(id, { objectId: id, name: name || `Game #${id}` });
         }
     }
 

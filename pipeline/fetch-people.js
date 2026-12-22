@@ -13,6 +13,7 @@
 const fs = require('fs');
 const https = require('https');
 const { data } = require('./lib/paths');
+const { parseItems } = require('./lib/bgg-xml');
 const { bggCookie } = require('./lib/bgg-auth');
 const { decodeEntities } = require('./fetch-fortrade');
 
@@ -85,26 +86,17 @@ async function fetchCollections(names, log) {
 
 /** <item> elements of a collection → compact games. */
 function parseCollection(xml) {
-    const games = [];
-    for (const m of xml.matchAll(/<item\b([^>]*)>([\s\S]*?)<\/item>/g)) {
-        const attrs = m[1], body = m[2];
-        const id = (attrs.match(/objectid="(\d+)"/) || [])[1];
-        if (!id) continue;
-        const tag = t => decodeEntities(((body.match(new RegExp(`<${t}\\b[^>]*>([\\s\\S]*?)</${t}>`)) || [])[1] || '').trim());
-        const status = body.match(/<status\b([^>]*)\/>/);
-        games.push({
-            gameId: id,
-            name: tag('name'),
-            year: tag('yearpublished'),
-            image: tag('thumbnail') || tag('image'),
-            flags: Object.fromEntries(['wanttobuy', 'want', 'fortrade'].map(f => [f, !!(status && new RegExp(`\\b${f}="1"`).test(status[1]))])),
-            priority: Number(((status && status[1].match(/wishlistpriority="(\d)"/)) || [])[1]) || null,
-            updated: ((status && status[1].match(/lastmodified="([^"]*)"/)) || [])[1] || '',
-            comment: tag('wishlistcomment') || tag('comment'),
-            condition: tag('conditiontext'),
-        });
-    }
-    return games;
+    return parseItems(xml).map(i => ({
+        gameId: i.id,
+        name: i.name,
+        year: i.year,
+        image: i.thumbnail || i.image,
+        flags: Object.fromEntries(['wanttobuy', 'want', 'fortrade'].map(f => [f, i.status[f] === '1'])),
+        priority: Number(i.status.wishlistpriority) || null,
+        updated: i.status.lastmodified || '',
+        comment: i.wishlistComment || i.status.wishlistcomment || i.comment,
+        condition: i.condition,
+    }));
 }
 
 async function profile(username) {

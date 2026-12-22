@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
 const { data, COVERS_DIR } = require('./lib/paths');
+const { parseItems } = require('./lib/bgg-xml');
 
 const COVER_SIZE = 500;
 const BATCH = 5;
@@ -18,10 +19,9 @@ function readJson(file, fallback) {
 function wantedImages() {
     const images = new Map();
     const xml = fs.existsSync(data('collection.xml')) ? fs.readFileSync(data('collection.xml'), 'utf8') : '';
-    for (const m of xml.matchAll(/<item objecttype="thing" objectid="(\d+)"[^>]*>([\s\S]*?)<\/item>/g)) {
-        if (m[2].includes('wishlistpriority="5"')) continue; // "don't buy": never shown
-        const image = /<image>([^<]+)<\/image>/.exec(m[2])?.[1].trim();
-        if (image) images.set(m[1], image);
+    for (const item of xml ? parseItems(xml) : []) {
+        if (item.status.wishlistpriority === '5') continue; // "don't buy": never shown
+        if (item.image) images.set(item.id, item.image);
     }
     for (const r of readJson('recommendations.json', {}).recommendations ?? []) {
         const image = r.highResUrl || r.coverUrl;

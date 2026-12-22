@@ -19,6 +19,7 @@ const https = require('https');
 const COLLECTION_FILE = data('collection.xml');
 const OUTPUT_FILE = data('fortrade.json');
 const { bggCookie } = require('./lib/bgg-auth');
+const { parseItems } = require('./lib/bgg-xml');
 const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36';
 
 const PAGE_SIZE = 50;
@@ -38,18 +39,9 @@ function decodeEntities(text) {
 // Games marked "Want in Trade" (want="1") or "Want to Buy" (wanttobuy="1") in collection.xml,
 // the same games the For Trade page shows.
 function parseWantInTradeGames(xml) {
-    const games = [];
-    for (const m of xml.matchAll(/<item\b([^>]*)>([\s\S]*?)<\/item>/g)) {
-        const attrs = m[1];
-        const body = m[2];
-        const subtype = (attrs.match(/subtype="([^"]*)"/) || [])[1];
-        const id = (attrs.match(/objectid="(\d+)"/) || [])[1];
-        if (!id || (subtype !== 'boardgame' && subtype !== 'boardgameexpansion')) continue;
-        if (!/<status\b[^>]*\b(want|wanttobuy)="1"/.test(body)) continue;
-        const name = (body.match(/<name\b[^>]*>([^<]*)<\/name>/) || [])[1];
-        games.push({ id, name: name ? decodeEntities(name) : id });
-    }
-    return games;
+    return parseItems(xml)
+        .filter(i => (i.subtype === 'boardgame' || i.subtype === 'boardgameexpansion') && (i.status.want === '1' || i.status.wanttobuy === '1'))
+        .map(i => ({ id: i.id, name: i.name || i.id }));
 }
 
 // One API listing -> the compact record the page needs.

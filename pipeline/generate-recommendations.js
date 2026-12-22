@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const { data } = require('./lib/paths');
+const { parseItems } = require('./lib/bgg-xml');
 const https = require('https');
 
 const COLLECTION_FILE = data('collection.xml');
@@ -76,33 +77,18 @@ function getCollectionData() {
     const excludedNames = new Set();
     const ratedOwnedGames = [];
 
-    const itemBlockRegex = /<item\b([\s\S]*?)<\/item>/g;
-    let match;
+    for (const item of parseItems(xmlContent)) {
+        const flagged = name => item.status[name] === '1';
+        const isOwned = flagged('own');
+        const isExcluded = ['own', 'wanttoplay', 'wanttobuy', 'want', 'wishlist', 'prevowned', 'preordered'].some(flagged)
+            || item.status.wishlistpriority === '5';
 
-    while ((match = itemBlockRegex.exec(xmlContent)) !== null) {
-        const itemBody = match[1];
-        const idMatch = /objectid="(\d+)"/.exec(itemBody);
-        const subtypeMatch = /subtype="([^"]+)"/.exec(itemBody);
-        
-        const isOwned = /<status\b[^>]*own="1"/.test(itemBody);
-        const isWantToPlay = /<status\b[^>]*wanttoplay="1"/.test(itemBody);
-        const isWantToBuy = /<status\b[^>]*wanttobuy="1"/.test(itemBody);
-        const isWantInTrade = /<status\b[^>]*want="1"/.test(itemBody);
-        const isWishlist = /<status\b[^>]*wishlist="1"/.test(itemBody);
-        const isWishlist5 = /<status\b[^>]*wishlistpriority="5"/.test(itemBody);
-        const isPrevOwned = /<status\b[^>]*prevowned="1"/.test(itemBody);
-        const isPreordered = /<status\b[^>]*preordered="1"/.test(itemBody);
-
-        const isExcluded = isOwned || isWantToPlay || isWantToBuy || isWantInTrade || isWishlist || isWishlist5 || isPrevOwned || isPreordered;
-
-        if (idMatch && isExcluded) {
-            const objectId = idMatch[1];
-            const subtype = subtypeMatch ? subtypeMatch[1] : 'boardgame';
+        if (isExcluded) {
+            const objectId = item.id;
             excludedIds.add(objectId);
 
-            const nameMatch = /<name\b[^>]*>([^<]+)<\/name>/.exec(itemBody);
-            if (nameMatch && nameMatch[1]) {
-                const rawName = nameMatch[1];
+            const rawName = item.name;
+            if (rawName) {
                 const normName = normalizeTitle(rawName);
                 if (normName) excludedNames.add(normName);
 
@@ -113,16 +99,10 @@ function getCollectionData() {
                     if (normBase) excludedNames.add(normBase);
                 }
 
-                if (isOwned && subtype === 'boardgame') {
-                    const name = rawName.trim();
-                    const ratingMatch = /<rating\b[^>]*value="([^"]+)"/.exec(itemBody);
-                    let userRating = 0.0;
-                    if (ratingMatch && ratingMatch[1] && ratingMatch[1] !== 'N/A') {
-                        userRating = parseFloat(ratingMatch[1]) || 0.0;
-                    }
-
+                if (isOwned && (item.subtype || 'boardgame') === 'boardgame') {
+                    const userRating = parseFloat(item.myRating) || 0.0;
                     if (userRating >= 5.0) {
-                        ratedOwnedGames.push({ objectId, name, userRating });
+                        ratedOwnedGames.push({ objectId, name: rawName, userRating });
                     }
                 }
             }

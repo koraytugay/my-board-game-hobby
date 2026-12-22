@@ -4,9 +4,10 @@
 const fs = require('fs');
 const path = require('path');
 const { data } = require('./lib/paths');
+const { parseItems } = require('./lib/bgg-xml');
 const { startRunLog } = require('./lib/run-log');
 const { runStats } = require('./lib/run-stats');
-const { sleep, decodeXmlEntities, cleanName, writeFileAtomic } = require('./lib/util');
+const { sleep, cleanName, writeFileAtomic } = require('./lib/util');
 const { fetchJson, fetchHtml } = require('./lib/http');
 const { isMatchSkipped } = require('./lib/skip-rules');
 const { isPriceUnderThreshold, computeDealInfo } = require('./lib/deals');
@@ -70,61 +71,19 @@ async function checkAvailability() {
 
     const wantedGames = [];
 
+    const items = parseItems(fs.readFileSync(COLLECTION_FILE, 'utf8')).filter(i => i.objecttype === 'thing' && i.name);
     if (isLikeToHave) {
-        const content = fs.readFileSync(COLLECTION_FILE, 'utf8');
-        const itemRegex = /<item objecttype="thing" objectid="(\d+)"[^>]*>([\s\S]*?)<\/item>/g;
-        let match;
-
-        while ((match = itemRegex.exec(content)) !== null) {
-            const objectId = match[1];
-            const itemContent = match[2];
-
-            const statusMatch = /<status\s+([^>]+)\/>/.exec(itemContent);
-            if (statusMatch) {
-                const statusStr = statusMatch[1];
-                const isWishlist = /wishlist="1"/.test(statusStr);
-                const isLike = isWishlist && /wishlistpriority="3"/.test(statusStr);
-                if (isLike) {
-                    const nameMatch = /<name[^>]*>([^<]+)<\/name>/.exec(itemContent);
-                    if (nameMatch) {
-                        wantedGames.push({
-                            objectId,
-                            name: decodeXmlEntities(nameMatch[1].trim()),
-                            isWantToBuy: true,
-                            isWantInTrade: false,
-                            isLikeToHave: true
-                        });
-                    }
-                }
+        for (const { id, name, status } of items) {
+            if (status.wishlist === '1' && status.wishlistpriority === '3') {
+                wantedGames.push({ objectId: id, name, isWantToBuy: true, isWantInTrade: false, isLikeToHave: true });
             }
         }
         console.log(`Found ${wantedGames.length} games in Like to Have list.`);
     } else {
-        const content = fs.readFileSync(COLLECTION_FILE, 'utf8');
-        const itemRegex = /<item objecttype="thing" objectid="(\d+)"[^>]*>([\s\S]*?)<\/item>/g;
-        let match;
-
-        while ((match = itemRegex.exec(content)) !== null) {
-            const objectId = match[1];
-            const itemContent = match[2];
-
-            const statusMatch = /<status\s+([^>]+)\/>/.exec(itemContent);
-            if (statusMatch) {
-                const statusStr = statusMatch[1];
-                const isWantToBuy = /wanttobuy="1"/.test(statusStr);
-                const isWantInTrade = /want="1"/.test(statusStr);
-                if (isWantToBuy || isWantInTrade) {
-                    const nameMatch = /<name[^>]*>([^<]+)<\/name>/.exec(itemContent);
-                    if (nameMatch) {
-                        wantedGames.push({
-                            objectId,
-                            name: decodeXmlEntities(nameMatch[1].trim()),
-                            isWantToBuy,
-                            isWantInTrade
-                        });
-                    }
-                }
-            }
+        for (const { id, name, status } of items) {
+            const isWantToBuy = status.wanttobuy === '1';
+            const isWantInTrade = status.want === '1';
+            if (isWantToBuy || isWantInTrade) wantedGames.push({ objectId: id, name, isWantToBuy, isWantInTrade });
         }
 
         const wtbCount = wantedGames.filter(g => g.isWantToBuy).length;

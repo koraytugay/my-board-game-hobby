@@ -2,6 +2,7 @@ const fs = require('fs');
 const https = require('https');
 const path = require('path');
 const { data } = require('./lib/paths');
+const { parseItems } = require('./lib/bgg-xml');
 
 const COLLECTION_FILE = data('collection.xml');
 const RECOMMENDATIONS_FILE = data('recommendations.json');
@@ -68,34 +69,13 @@ function getAllTargetGames() {
     // 1. Games from collection.xml (owned games first, then other collection games, excluding Priority 5)
     if (fs.existsSync(COLLECTION_FILE)) {
         const xml = fs.readFileSync(COLLECTION_FILE, 'utf8');
-        const items = xml.match(/<item\b[\s\S]*?<\/item>/g) || [];
+        const items = parseItems(xml);
 
-        // First pass: owned board games (the ones shown on index.html)
-        for (const item of items) {
-            if (item.includes('wishlistpriority="5"')) continue;
-            if (item.includes('subtype="boardgame"') && item.includes('own="1"')) {
-                const idMatch = item.match(/objectid="(\d+)"/);
-                const nameMatch = item.match(/<name[^>]*>([^<]+)<\/name>/);
-                if (idMatch && !gameMap.has(idMatch[1])) {
-                    gameMap.set(idMatch[1], {
-                        objectId: idMatch[1],
-                        name: nameMatch ? nameMatch[1] : `Game #${idMatch[1]}`
-                    });
-                }
-            }
-        }
-
-        // Second pass: remaining games from collection.xml
-        for (const item of items) {
-            if (item.includes('wishlistpriority="5"')) continue;
-            const idMatch = item.match(/objectid="(\d+)"/);
-            const nameMatch = item.match(/<name[^>]*>([^<]+)<\/name>/);
-            if (idMatch && !gameMap.has(idMatch[1])) {
-                gameMap.set(idMatch[1], {
-                    objectId: idMatch[1],
-                    name: nameMatch ? nameMatch[1] : `Game #${idMatch[1]}`
-                });
-            }
+        const wanted = items.filter(i => i.status.wishlistpriority !== '5');
+        // Owned board games first (the Shelf), then the rest of the collection.
+        const owned = wanted.filter(i => i.subtype === 'boardgame' && i.status.own === '1');
+        for (const { id, name } of [...owned, ...wanted]) {
+            if (!gameMap.has(id)) gameMap.set(id, { objectId: id, name: name || `Game #${id}` });
         }
     }
 
