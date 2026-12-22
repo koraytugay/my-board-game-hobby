@@ -19,14 +19,14 @@ const { decodeEntities } = require('./fetch-fortrade');
 const BUYERS_FILE = data('buyers.json');
 const OUTPUT_FILE = data('people.json');
 const REFRESH_DAYS = 7;
-const BUDGET_MINUTES = Number(process.env.PEOPLE_MINUTES) || 25;   // the rest wait for the next run, stalest first
+const BUDGET_MINUTES = Number(process.env.PEOPLE_MINUTES) || 30;   // the rest wait for the next run, stalest first
 const DELAY_MS = 3000;
 const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36';
-const LISTS = [
-    { name: 'wanttobuy', param: 'wanttobuy=1' },
-    { name: 'want', param: 'want=1' },
-    { name: 'fortrade', param: 'trade=1' },
-];
+const BATCH = 10;                  // people whose collections are asked for together
+const ROUNDS = 5;                  // times to come back for collections BGG was still preparing
+const ROUND_PAUSE_MS = 20000;
+const XML_DELAY_MS = 5000;         // BGG asks for about one XML request every 5 seconds
+const TOO_MANY_PAUSE_MS = 60000;   // after a 429
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
@@ -51,15 +51,36 @@ async function getJson(url) {
     return JSON.parse(res.body);
 }
 
-/** The XML collection API answers 202 while it prepares a list; 401/403 means no (valid) login. */
-async function getCollectionXml(url) {
-    for (let attempt = 1; attempt <= 6; attempt++) {
-        const res = await get(url, { cookie: true, accept: 'application/xml' });
-        if (res.status === 200 && res.body.includes('<items')) return res.body;
-        if (res.status === 401 || res.status === 403) throw Object.assign(new Error(`HTTP ${res.status} (needs the BGG login)`), { login: true });
-        await sleep(res.status === 202 ? 10000 : 5000 * attempt);
+/** One request to the XML collection API: 200 with the list, 202 while BGG prepares it (ask again later),
+ *  429 when asked too often, 401/403 without a valid login. */
+async function requestCollection(username) {
+    const res = await get(`https://boardgamegeek.com/xmlapi2/collection?username=${encodeURIComponent(username)}`, { cookie: true, accept: 'application/xml' });
+    if (res.status === 200 && !res.body.includes('<items')) return { status: res.body.includes('Invalid username') ? 404 : 0 };
+    return { status: res.status, xml: res.status === 200 ? res.body : null };
+}
+
+/** Whole collections for a batch of people. BGG queues a collection (202) and serves it a little later, so
+ *  ask for everyone, then come back for the ones that weren't ready, ROUNDS times. Returns name → xml. */
+async function fetchCollections(names, log) {
+    const done = new Map();
+    let pending = [...names];
+    for (let round = 1; round <= ROUNDS && pending.length; round++) {
+        if (round > 1) await sleep(ROUND_PAUSE_MS);
+        const codes = {};
+        const next = [];
+        for (const name of pending) {
+            const { status, xml } = await requestCollection(name);
+            codes[status] = (codes[status] || 0) + 1;
+            if (xml) done.set(name, xml);
+            else if (status === 401 || status === 403) throw Object.assign(new Error(`HTTP ${status} (needs the BGG login)`), { login: true });
+            else if (status !== 404) next.push(name);
+            if (status === 429) await sleep(TOO_MANY_PAUSE_MS);
+            await sleep(XML_DELAY_MS);
+        }
+        log(`    round ${round}: ${Object.entries(codes).map(([c, n]) => `${n}× ${c}`).join(', ')}`);
+        pending = next;
     }
-    throw new Error(`no answer for ${url}`);
+    return done;
 }
 
 /** <item> elements of a collection → compact games. */
@@ -76,6 +97,7 @@ function parseCollection(xml) {
             name: tag('name'),
             year: tag('yearpublished'),
             image: tag('thumbnail') || tag('image'),
+            flags: Object.fromEntries(['wanttobuy', 'want', 'fortrade'].map(f => [f, !!(status && new RegExp(`\\b${f}="1"`).test(status[1]))])),
             priority: Number(((status && status[1].match(/wishlistpriority="(\d)"/)) || [])[1]) || null,
             updated: ((status && status[1].match(/lastmodified="([^"]*)"/)) || [])[1] || '',
             comment: tag('wishlistcomment') || tag('comment'),
@@ -154,42 +176,59 @@ async function main() {
     const deadline = Date.now() + BUDGET_MINUTES * 60000;
     console.log(`People: ${wanted.length} on the Buyers tab, ${todo.length} to refresh${bggCookie() ? '' : ' (no BGG login: listings only)'}`);
 
-    let failed = 0, noLogin = 0;
-    for (const [index, name] of todo.entries()) {
+    let failed = 0, noLogin = 0, done = 0, reached = 0;
+    const save = () => { result.updated = new Date().toISOString(); writeFileAtomic(OUTPUT_FILE, JSON.stringify(result, null, 2) + '\n'); };
+    for (let start = 0; start < todo.length; start += BATCH) {
         if (Date.now() > deadline) {
-            console.log(`Out of time (${BUDGET_MINUTES} min): ${todo.length - index} people wait for the next run.`);
-            todo.length = index;
+            console.log(`Out of time (${BUDGET_MINUTES} min): ${todo.length - start} people wait for the next run.`);
             break;
         }
-        const entry = { ...(previous[name] || {}) };
-        try {
-            Object.assign(entry, await profile(name));
+        const batch = todo.slice(start, start + BATCH);
+        reached = start + batch.length;
+        // Public first: profile and Marketplace listings.
+        const entries = new Map();
+        for (const name of batch) {
+            const entry = { ...(previous[name] || {}) };
+            try {
+                Object.assign(entry, await profile(name));
+                await sleep(DELAY_MS);
+                entry.listings = await listings(entry.userid);
+                entry.checked = new Date().toISOString();
+                entries.set(name, entry);
+            } catch (error) {
+                failed++;
+                console.log(`  ${name}: FAILED (${error.message}); keeping previous data`);
+            }
             await sleep(DELAY_MS);
-            entry.listings = await listings(entry.userid);
-            entry.checked = new Date().toISOString();
-            if (bggCookie()) {
-                const lists = {};
-                for (const { name: list, param } of LISTS) {
-                    await sleep(DELAY_MS);
-                    lists[list] = parseCollection(await getCollectionXml(`https://boardgamegeek.com/xmlapi2/collection?username=${encodeURIComponent(name)}&${param}`));
-                }
-                entry.wants = mergeWants(lists.wanttobuy, lists.want);
-                entry.forTrade = lists.fortrade.map(({ priority, comment, ...g }) => ({ ...g, comment }));
+        }
+        // Then their lists, from one collection request each.
+        let collections = new Map();
+        if (bggCookie() && entries.size) {
+            try {
+                collections = await fetchCollections([...entries.keys()], m => console.log(m));
+            } catch (error) {
+                if (!error.login) throw error;
+                noLogin += entries.size;
+                console.log(`  ${error.message}: lists not read`);
+            }
+        }
+        for (const [name, entry] of entries) {
+            const xml = collections.get(name);
+            if (xml) {
+                const games = parseCollection(xml);
+                const on = f => games.filter(g => g.flags[f]).map(({ flags, ...g }) => g);
+                entry.wants = mergeWants(on('wanttobuy'), on('want'));
+                entry.forTrade = on('fortrade').map(({ priority, ...g }) => g);
                 entry.listsChecked = new Date().toISOString();
             }
             result.users[name] = entry;
-            console.log(`[${index + 1}/${todo.length}] ${name}: ${entry.listings.length} for sale${entry.wants ? `, wants ${entry.wants.length}, ${entry.forTrade.length} for trade` : ''}`);
-        } catch (error) {
-            if (error.login) noLogin++; else failed++;
-            if (entry.checked) result.users[name] = entry;
-            console.log(`[${index + 1}/${todo.length}] ${name}: FAILED (${error.message}); keeping previous data`);
+            done++;
+            console.log(`[${todo.indexOf(name) + 1}/${todo.length}] ${name}: ${entry.listings.length} for sale${xml ? `, wants ${entry.wants.length}, ${entry.forTrade.length} for trade` : bggCookie() ? ', lists not ready (next run)' : ''}`);
         }
-        result.updated = new Date().toISOString();
-        writeFileAtomic(OUTPUT_FILE, JSON.stringify(result, null, 2) + '\n');
-        await sleep(DELAY_MS);
+        save();
     }
-    console.log(`Done. ${todo.length - failed - noLogin}/${todo.length} people updated.`);
-    if (todo.length > 0 && failed === todo.length) process.exit(1);
+    console.log(`Done. ${done}/${reached} people updated, ${failed} failed.`);
+    if (reached > 0 && failed === reached) process.exit(1);
 }
 
 module.exports = { parseCollection, mergeWants };
