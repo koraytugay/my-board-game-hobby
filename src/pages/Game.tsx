@@ -1,7 +1,7 @@
 import type { Offer, SiteData } from '../types.ts';
 import { Badge, Country, Cover, Empty } from '../components.tsx';
 import { href } from '../lib/router.ts';
-import { personHref, wantingForSale } from '../lib/people.ts';
+import { personHref, wantingMyListings } from '../lib/people.ts';
 import { LIST_LABELS, countLabel, dropPercent, isBggListing, money, playersLabel, shortDate, sortOffers, ago } from '../lib/games.ts';
 
 const GROUPS: { title: string; note: string; test: (o: Offer) => boolean }[] = [
@@ -16,7 +16,7 @@ export function GamePage({ data, id }: { data: SiteData; id: string }) {
 
     const offers = sortOffers(data.offers.filter(o => o.gameId === id));
     const traders = offers.filter(o => o.source === 'trader');
-    const wanting = wantingForSale(data.buyers, data.games);
+    const wanting = wantingMyListings(data.buyers);
     const plays = data.plays.filter(p => p.gameId === id);
     // One chip per day: several logged plays on the same day are added up.
     const playDays = [...plays.reduce((m, p) => m.set(p.date.slice(0, 10), (m.get(p.date.slice(0, 10)) ?? 0) + p.quantity), new Map<string, number>())];
@@ -105,7 +105,7 @@ export function GamePage({ data, id }: { data: SiteData; id: string }) {
                             <div class="offers">
                                 {traders.map(o => (
                                     <a class={`offer-chip${wanting.has(o.where) ? ' is-wanting' : ''}`} href={personHref(o)!}
-                                        title={wanting.has(o.where) ? `Wants from your For Sale list: ${wanting.get(o.where)!.join(', ')}` : undefined}>
+                                        title={wanting.has(o.where) ? `Wants from your listings: ${wanting.get(o.where)!.join(', ')}` : undefined}>
                                         <strong>{o.where}</strong><span class="muted">{o.city || 'Canada'}</span>
                                     </a>
                                 ))}

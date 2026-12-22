@@ -22,12 +22,9 @@ export function fromOffers(offers: Offer[], games: Record<string, Game>, name: s
     };
 }
 
-/** Who wants a game on my For Sale list: username → the names of those games. */
-export function wantingForSale(buyers: BuyerGame[], games: Record<string, Game>): Map<string, string[]> {
+/** Who wants a game I have listed for sale on the BGG Marketplace: username → the names of those games. */
+export function wantingMyListings(buyers: BuyerGame[]): Map<string, string[]> {
     const wanting = new Map<string, string[]>();
-    for (const b of buyers) {
-        if (!games[b.gameId]?.lists.includes('forSale')) continue;
-        for (const p of b.buyers) wanting.set(p.username, [...(wanting.get(p.username) ?? []), b.name]);
-    }
+    for (const b of buyers) for (const p of b.buyers) wanting.set(p.username, [...(wanting.get(p.username) ?? []), b.name]);
     return wanting;
 }
