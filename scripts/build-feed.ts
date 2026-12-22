@@ -60,7 +60,7 @@ interface Cache { key: string; head: string; offers: Offer[]; runs: FeedRun[] }
 /** Anything that changes what an old commit turns into: the rules, and which games get no store offers. */
 function cacheKey(): string {
     const hash = createHash('sha256');
-    for (const file of ['scripts/build-data.ts', 'scripts/build-feed.ts', 'src/stores.ts', 'src/lib/feed.ts', 'src/lib/games.ts']) {
+    for (const file of ['scripts/build-data.ts', 'scripts/build-feed.ts', 'src/stores.ts', 'src/stores.json', 'src/lib/feed.ts', 'src/lib/games.ts']) {
         hash.update(readFileSync(join(ROOT, file)));
     }
     hash.update(Object.values(games).filter(onlyTradeWanted).map(g => g.id).sort().join());

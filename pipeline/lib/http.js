@@ -33,22 +33,8 @@ function getDecompressedStream(res) {
 
 let shopifyGlobalCooldownUntil = 0;
 
-const KNOWN_SHOPIFY_HOSTS = new Set([
-    'www.boardgamebliss.com',
-    'store.401games.ca',
-    'www.lvlupgames.ca',
-    'www.asdesjeux.com',
-    'thegamesteward.com',
-    'www.woodforsheep.ca',
-    'screenfreegames.com',
-    'allsystemsgo.games',
-    'www.tabletopcafe.ca',
-    'boutiquelapioche.com',
-    'alwaysgames.ca',
-    'legendswarehouse.ca',
-    'boardgamebandit.ca',
-    'zatu.com'
-]);
+/** Filled by lib/store-configs.js from the Shopify stores in src/stores.json. */
+const KNOWN_SHOPIFY_HOSTS = new Set();
 
 function isShopifyRequest(url, hostname) {
     if (url && (url.includes('/search/suggest.json') || url.includes('.myshopify.com'))) return true;

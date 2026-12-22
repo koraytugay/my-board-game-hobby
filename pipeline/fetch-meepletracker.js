@@ -5,7 +5,7 @@
 // (BGG Market), so a game that is only on that list is left out; its other lists keep the tag.
 //
 // Prices saved are item prices, without shipping or import costs. French editions are left out, as are the
-// store matches listed in skipped-matches.js and stores in IGNORED_STORES (common.js).
+// store matches listed in skipped-matches.js and the ignored stores in src/stores.json.
 //
 // Usage:  node fetch-meepletracker.js [--limit=N]
 const fs = require('fs');

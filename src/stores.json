@@ -1,0 +1,31 @@
+{
+  "cadRates": {"CAD":1,"USD":1.4,"EUR":1.65,"GBP":1.9},
+  "ignoredStores": ["spieleoffensive"],
+  "stores": [
+    {"key":"boardGameBliss","name":"BoardGameBliss","country":"CA","currency":"CAD","url":"https://www.boardgamebliss.com","platform":"shopify","aliases":["boardgamebliss","bgb","boardgameblisscom"]},
+    {"key":"fourZeroOneGames","name":"401 Games","country":"CA","currency":"CAD","url":"https://store.401games.ca","platform":"shopify","aliases":["401games","401","store401gamesca"]},
+    {"key":"lvlUpGames","name":"LVLUP Games","country":"CA","currency":"CAD","url":"https://www.lvlupgames.ca","platform":"shopify","aliases":["lvlupgames","lvlup","lvlupgamesca"]},
+    {"key":"asDesJeux","name":"As des Jeux","country":"CA","currency":"CAD","url":"https://www.asdesjeux.com","platform":"shopify","aliases":["asdesjeux","asdesjeuxcom"]},
+    {"key":"greatBoardgames","name":"Great Boardgames","country":"CA","currency":"CAD","url":"https://www.greatboardgames.ca","platform":"custom","aliases":["greatboardgames","gbg","greatboardgamesca"]},
+    {"key":"meeplemart","name":"Meeplemart","country":"CA","currency":"CAD","url":"https://www.meeplemart.com","platform":"custom","aliases":["meeplemart","meeplemartcom"]},
+    {"key":"kbHobbies","name":"KB Hobbies","country":"CA","currency":"CAD","url":"https://kbhobbies.com","platform":"custom","aliases":["kbhobbies","kbhobbiesandgames","kbhobbiescom"]},
+    {"key":"cardhaus","name":"Cardhaus Games","country":"US","currency":"USD","url":"https://www.cardhaus.com","platform":"custom","aliases":["cardhausgames","cardhauscom"]},
+    {"key":"elevatedBoardGames","name":"Elevated Board Games","country":"US","currency":"USD","url":"https://elevatedboardgames.com","platform":"custom","aliases":["elevatedboardgames","elevatedboardgamescom"]},
+    {"key":"woodForSheep","name":"Wood for Sheep","country":"CA","currency":"CAD","url":"https://www.woodforsheep.ca","platform":"shopify","aliases":["woodforsheep","woodforsheepca"]},
+    {"key":"jjCards","name":"J&J Cards","country":"CA","currency":"CAD","url":"https://jjcards.com","platform":"custom","aliases":["jjcards","jjcardscollectibles","jjcardscom"]},
+    {"key":"boardgamesCa","name":"Boardgames.ca","country":"CA","currency":"CAD","url":"https://boardgames.ca","platform":"custom","aliases":["boardgamesca","boardgames"]},
+    {"key":"screenFreeGames","name":"Screen Free Games","country":"CA","currency":"CAD","url":"https://screenfreegames.com","platform":"shopify","aliases":["screenfreegames","screenfreegamescom"]},
+    {"key":"allSystemsGo","name":"All Systems Go","country":"CA","currency":"CAD","url":"https://allsystemsgo.games","platform":"shopify","aliases":["allsystemsgo","allsystemsgogames"]},
+    {"key":"tabletopCafe","name":"Tabletop Cafe","country":"CA","currency":"CAD","url":"https://www.tabletopcafe.ca","platform":"shopify","aliases":["tabletopcafe","tabletopcafeca"]},
+    {"key":"laPioche","name":"La Pioche","country":"CA","currency":"CAD","url":"https://boutiquelapioche.com","platform":"shopify","aliases":["lapioche","boutiquelapioche","boutiquelapiochecom"]},
+    {"key":"alwaysGames","name":"Always Games","country":"CA","currency":"CAD","url":"https://alwaysgames.ca","platform":"shopify","aliases":["alwaysgames","alwaysgamesca"]},
+    {"key":"legendsWarehouse","name":"Legends Warehouse","country":"CA","currency":"CAD","url":"https://legendswarehouse.ca","platform":"shopify","aliases":["legendswarehouse","legendswarehouseca"]},
+    {"key":"boardGameBandit","name":"Board Game Bandit","country":"CA","currency":"CAD","url":"https://boardgamebandit.ca","platform":"shopify","aliases":["boardgamebandit","boardgamebanditca"]},
+    {"key":"gameShack","name":"Game Shack","country":"CA","currency":"CAD","url":"https://www.gameshack.ca","city":"Toronto","platform":"shopify","aliases":["gameshack","gameshackca"]},
+    {"key":"dragonsDen","name":"Dragons Den Games","country":"CA","currency":"CAD","url":"https://dragonsdengames.com","city":"Saskatoon","platform":"shopify","aliases":["dragonsdengames","dragonsdengamescom"]},
+    {"key":"laRibouldingue","name":"La Ribouldingue","country":"CA","currency":"CAD","url":"https://www.laribouldingue.ca","city":"Vaudreuil-Dorion","platform":"shopify","aliases":["laribouldingue","ribouldingue","laribouldingueca"]},
+    {"key":"zatu","name":"Zatu Games","country":"GB","currency":"GBP","url":"https://zatu.com","platform":"shopify","aliases":["zatu","zatugames","zatucom"]},
+    {"key":"philibert","name":"Philibert","country":"FR","currency":"EUR","url":"https://www.philibertnet.com","platform":"custom","aliases":["philibert","philibertnet"]},
+    {"key":"bggMarket","name":"BGG Market","currency":"CAD","url":"https://boardgamegeek.com/market","platform":"custom","aliases":["bgg"],"marketplace":true}
+  ]
+}

@@ -1,4 +1,5 @@
 // Helpers shared by the fetchers.
+const { ignoredStores } = require('../src/stores.json');
 
 // One list of BGG's player-count poll ("best" or "recommended": [{ min, max }]) as labels.
 function parsePlayerCounts(ranges) {
@@ -17,10 +18,10 @@ function parsePlayerCounts(ranges) {
 
 // Stores whose offers are never shown or saved (MeepleTracker lists them; our own stock check
 // does not visit them).
-const IGNORED_STORES = ['Spiele-Offensive'];
+const normalize = name => String(name || '').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g, '');
 
 function isIgnoredStore(name) {
-    return IGNORED_STORES.some(store => store.toLowerCase() === String(name || '').trim().toLowerCase());
+    return ignoredStores.includes(normalize(name));
 }
 
 module.exports = { parsePlayerCounts, isIgnoredStore };

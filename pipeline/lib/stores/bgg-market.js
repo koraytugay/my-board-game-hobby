@@ -1,5 +1,6 @@
 // Stock checking for the BGG Market (Geekdo API): Canadian sellers only.
 const { MIN_PRICE_THRESHOLD } = require('../deals');
+const { cadRates } = require('../../../src/stores.json');
 
 function parseBggMarket(res, gameName, targetUrl, existingStoreData, skippedSellers = []) {
     if (res?.products && Array.isArray(res.products) && res.products.length > 0) {
@@ -9,10 +10,7 @@ function parseBggMarket(res, gameName, targetUrl, existingStoreData, skippedSell
         const getMarketCadPrice = (priceStr, currency) => {
             const num = parseFloat(priceStr) || 0;
             const cur = (currency || '').toUpperCase();
-            if (cur === 'USD') return num * 1.40;
-            if (cur === 'EUR') return num * 1.65;
-            if (cur === 'GBP') return num * 1.90;
-            return num;
+            return num * (cadRates[cur] ?? 1);
         };
 
         // Filter out sellers in skippedSellers list (case-insensitive) and listings <= $5.0 CAD
