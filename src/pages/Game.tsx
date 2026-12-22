@@ -1,4 +1,4 @@
-import type { Offer, SiteData } from '../types.ts';
+import type { BuyerGame, Offer, SiteData } from '../types.ts';
 import { Badge, Country, Cover, Empty } from '../components.tsx';
 import { href } from '../lib/router.ts';
 import { personHref, wantingMyListings } from '../lib/people.ts';
@@ -17,6 +17,7 @@ export function GamePage({ data, id }: { data: SiteData; id: string }) {
     const offers = sortOffers(data.offers.filter(o => o.gameId === id));
     const traders = offers.filter(o => o.source === 'trader');
     const wanting = wantingMyListings(data.buyers);
+    const forSale = data.buyers.find(b => b.gameId === id);
     const plays = data.plays.filter(p => p.gameId === id);
     // One chip per day: several logged plays on the same day are added up.
     const playDays = [...plays.reduce((m, p) => m.set(p.date.slice(0, 10), (m.get(p.date.slice(0, 10)) ?? 0) + p.quantity), new Map<string, number>())];
@@ -60,6 +61,8 @@ export function GamePage({ data, id }: { data: SiteData; id: string }) {
                     </div>
                 </div>
             </div>
+
+            {forSale && <Wanted listing={forSale} />}
 
             {(offers.length > 0 || !game.lists.includes('owned')) && (
                 <section class="panel" aria-labelledby="where">
@@ -129,6 +132,29 @@ export function GamePage({ data, id }: { data: SiteData; id: string }) {
                 </section>
             )}
         </main>
+    );
+}
+
+/** For a game I'm selling: the people in Canada who are looking for it. */
+function Wanted({ listing }: { listing: BuyerGame }) {
+    return (
+        <section class="panel" aria-labelledby="wanted">
+            <div class="panel__head">
+                <h2 id="wanted">Who wants it · {listing.buyers.length}</h2>
+                <a class="small link" href={listing.url} target="_blank" rel="noopener">Your listing: {listing.symbol}{listing.price.toFixed(2)} ↗</a>
+            </div>
+            {listing.buyers.length === 0
+                ? <Empty>No one in Canada has it on Want to Buy or Want in Trade yet.</Empty>
+                : <div class="panel__body offers">
+                    {listing.buyers.map(p => (
+                        <a class="offer-chip" href={href(`user/${encodeURIComponent(p.username)}`)} title={p.comment || undefined}>
+                            <Badge tone={p.lists.includes('buy') ? 'green' : 'neutral'}>{p.lists.includes('buy') ? 'Buy' : 'Trade'}</Badge>
+                            <strong>{p.username}</strong><span class="muted">{p.city || 'Canada'}</span>
+                        </a>
+                    ))}
+                </div>}
+            {!listing.complete && <div class="panel__body small muted">Only part of BGG's list could be read, so more people may want it.</div>}
+        </section>
     );
 }
 
