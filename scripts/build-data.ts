@@ -101,7 +101,6 @@ export function buildGames(): Record<string, Game> {
         const lists: ListKey[] = [];
         if (status('own') === '1') lists.push('owned');
         if (status('wanttoplay') === '1') lists.push('wantToPlay');
-        if (status('fortrade') === '1') lists.push('forSale');
         if (status('wanttobuy') === '1') lists.push('wantToBuy');
         if (status('want') === '1') lists.push('wantInTrade');
         if (status('prevowned') === '1') lists.push('prevOwned');
@@ -140,7 +139,25 @@ export function buildGames(): Record<string, Game> {
             wishlistComment: status('wishlistcomment') || item.wishlistComment,
         };
     }
+    markForSale(games, readJson<{ listings?: Listing[] }>('buyers.json', {}).listings ?? []);
     return games;
+}
+
+interface Listing { gameId: string; name: string; image?: string }
+
+/**
+ * For Sale is what I have listed on the BGG Marketplace (pipeline/fetch-buyers.js), not BGG's For Trade
+ * box, which I don't always tick. A listed game that isn't in the collection is added.
+ */
+export function markForSale(games: Record<string, Game>, listings: Listing[]) {
+    for (const l of listings) {
+        const game = (games[l.gameId] ??= {
+            id: l.gameId, name: l.name, year: null, expansion: false, cover: l.image ?? '', image: l.image ?? '', minPlayers: 0,
+            maxPlayers: 0, time: 0, bggRating: null, bggRank: null, myRating: null, plays: 0, lastPlayed: null, designers: [],
+            bestAt: [], recommendedAt: [], lists: [], comment: '', wishlistComment: '',
+        });
+        if (!game.lists.includes('forSale')) game.lists.push('forSale');
+    }
 }
 
 /** Games only BGG Market sellers list (not in the collection), from seller-games.json. */

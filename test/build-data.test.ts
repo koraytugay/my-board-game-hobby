@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { Game, ListKey } from '../src/types.ts';
-import { buildOffers, setRawReader, toCad } from '../scripts/build-data.ts';
+import { buildOffers, markForSale, setRawReader, toCad } from '../scripts/build-data.ts';
 
 const NOW = Date.parse('2026-12-22T12:00:00Z');
 const FRESH = '2026-12-22T00:00:00Z';
@@ -59,4 +59,10 @@ test('skipped sellers are dropped from every source', () => {
     };
     assert.equal(offers(files).length, 2);
     assert.equal(offers({ ...files, 'skipped-sellers.json': ['sam'] }).length, 0);
+});
+
+test('For Sale is what is listed on the Marketplace', () => {
+    const g = games({ 1: ['owned'] });
+    markForSale(g, [{ gameId: '1', name: 'A' }, { gameId: '2', name: 'B' }]);
+    assert.deepEqual([g['1'].lists, g['2'].lists, g['2'].name], [['owned', 'forSale'], ['forSale'], 'B']);
 });
