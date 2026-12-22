@@ -13,6 +13,7 @@ on:
           - want-to-buy
           - sellers
           - traders
+          - people
           - meepletracker
           - metadata
           - digest
@@ -30,7 +31,7 @@ jobs:
     uses: ./.github/workflows/stock.yml
     secrets: inherit
   market:
-    if: inputs.job == 'sellers' || inputs.job == 'traders' || inputs.job == 'meepletracker'
+    if: inputs.job == 'sellers' || inputs.job == 'traders' || inputs.job == 'people' || inputs.job == 'meepletracker'
     uses: ./.github/workflows/market.yml
     with:
       only: ${{ inputs.job }}

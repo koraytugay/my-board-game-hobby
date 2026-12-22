@@ -5,7 +5,7 @@ const { bggCookie } = require('./bgg-auth');
 
 const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36';
 
-/** { status, body }, never rejects: status 0 with an error for a timeout or a network failure.
+/** { status, body, headers }, never rejects: status 0 with an error for a timeout or a network failure.
  *  cookie: send the BGG login. */
 function get(url, { cookie = false, accept = 'application/json', userAgent = USER_AGENT, timeout = 30000 } = {}) {
     return new Promise(resolve => {
@@ -15,7 +15,7 @@ function get(url, { cookie = false, accept = 'application/json', userAgent = USE
             let body = '';
             res.setEncoding('utf8');
             res.on('data', chunk => { body += chunk; });
-            res.on('end', () => resolve({ status: res.statusCode, body }));
+            res.on('end', () => resolve({ status: res.statusCode, body, headers: res.headers }));
             res.on('error', error => resolve({ status: 0, body: '', error }));
         });
         req.on('timeout', () => req.destroy(new Error('timeout')));

@@ -23,40 +23,60 @@ const REFRESH_DAYS = 7;
 const BUDGET_MINUTES = Number(process.env.PEOPLE_MINUTES) || 30;   // the rest wait for the next run, stalest first
 const DELAY_MS = 3000;
 const BATCH = 10;                  // people whose collections are asked for together
-const ROUNDS = 5;                  // times to come back for collections BGG was still preparing
-const ROUND_PAUSE_MS = 20000;
-const XML_DELAY_MS = 5000;         // BGG asks for about one XML request every 5 seconds
-const TOO_MANY_PAUSE_MS = 60000;   // after a 429
+const MAX_TRIES = 8;               // per collection: BGG may answer 202 (preparing) a few times first
+const STOP_EARLY_MS = 60000;       // stop this long before the budget ends, to save and commit
+
+/** How fast to ask the XML API. BGG answers 429 after a burst, so slow down on each 429 (and wait as long
+ *  as Retry-After says, at least BACKOFF), and speed back up a little on each success. */
+const pace = {
+    gap: 5000, minGap: 5000, maxGap: 30000,
+    backoff: 60000, minBackoff: 60000, maxBackoff: 600000,
+    ok() { this.backoff = this.minBackoff; this.gap = Math.max(this.minGap, this.gap * 0.9); },
+    tooMany(retryAfterSeconds) {
+        const wait = Math.max(this.backoff, (Number(retryAfterSeconds) || 0) * 1000);
+        this.backoff = Math.min(this.maxBackoff, this.backoff * 2);
+        this.gap = Math.min(this.maxGap, this.gap * 1.5);
+        return wait;
+    },
+};
+
+/** Sleep, but never past the deadline. */
+const sleepUntil = (ms, deadline) => sleep(Math.max(0, Math.min(ms, deadline - Date.now())));
 
 /** One request to the XML collection API: 200 with the list, 202 while BGG prepares it (ask again later),
  *  429 when asked too often, 401/403 without a valid login. */
 async function requestCollection(username) {
     const res = await get(`https://boardgamegeek.com/xmlapi2/collection?username=${encodeURIComponent(username)}`, { cookie: true, accept: 'application/xml' });
     if (res.status === 200 && !res.body.includes('<items')) return { status: res.body.includes('Invalid username') ? 404 : 0 };
-    return { status: res.status, xml: res.status === 200 ? res.body : null };
+    return { status: res.status, xml: res.status === 200 ? res.body : null, retryAfter: res.headers && res.headers['retry-after'] };
 }
 
 /** Whole collections for a batch of people. BGG queues a collection (202) and serves it a little later, so
- *  ask for everyone, then come back for the ones that weren't ready, ROUNDS times. Returns name → xml. */
-async function fetchCollections(names, log) {
+ *  ask for each in turn and put the ones not ready back in the queue, at the pace above, until all are in,
+ *  MAX_TRIES are used up or the deadline comes. Returns name → xml. */
+async function fetchCollections(names, { deadline, log }) {
     const done = new Map();
-    let pending = [...names];
-    for (let round = 1; round <= ROUNDS && pending.length; round++) {
-        if (round > 1) await sleep(ROUND_PAUSE_MS);
-        const codes = {};
-        const next = [];
-        for (const name of pending) {
-            const { status, xml } = await requestCollection(name);
-            codes[status] = (codes[status] || 0) + 1;
-            if (xml) done.set(name, xml);
-            else if (status === 401 || status === 403) throw Object.assign(new Error(`HTTP ${status} (needs the BGG login)`), { login: true });
-            else if (status !== 404) next.push(name);
-            if (status === 429) await sleep(TOO_MANY_PAUSE_MS);
-            await sleep(XML_DELAY_MS);
+    const tries = new Map();
+    const queue = [...names];
+    const codes = {};
+    while (queue.length && Date.now() < deadline) {
+        const name = queue.shift();
+        const { status, xml, retryAfter } = await requestCollection(name);
+        codes[status] = (codes[status] || 0) + 1;
+        let wait = pace.gap;
+        if (xml) { done.set(name, xml); pace.ok(); }
+        else if (status === 401 || status === 403) throw Object.assign(new Error(`HTTP ${status} (needs the BGG login)`), { login: true });
+        else if (status !== 404) {
+            tries.set(name, (tries.get(name) || 0) + 1);
+            if (tries.get(name) < MAX_TRIES) queue.push(name);
+            if (status === 429) {
+                wait = pace.tooMany(retryAfter);
+                log(`    429: waiting ${Math.round(wait / 1000)}s${retryAfter ? ` (Retry-After ${retryAfter})` : ''}, then one request every ${Math.round(pace.gap / 1000)}s`);
+            }
         }
-        log(`    round ${round}: ${Object.entries(codes).map(([c, n]) => `${n}× ${c}`).join(', ')}`);
-        pending = next;
+        await sleepUntil(wait, deadline);
     }
+    log(`    collections: ${done.size}/${names.length} read (${Object.entries(codes).map(([c, n]) => `${n}× ${c}`).join(', ')})`);
     return done;
 }
 
@@ -135,7 +155,7 @@ async function main() {
     const stale = p => !p || !p.listsChecked || Date.now() - Date.parse(p.listsChecked) > REFRESH_DAYS * 86400000;
     const todo = wanted.filter(n => only ? only.has(n) : (force || stale(previous[n])))
         .sort((a, b) => (previous[a]?.listsChecked || '').localeCompare(previous[b]?.listsChecked || ''));
-    const deadline = Date.now() + BUDGET_MINUTES * 60000;
+    const deadline = Date.now() + BUDGET_MINUTES * 60000 - STOP_EARLY_MS;
     console.log(`People: ${wanted.length} on the Buyers tab, ${todo.length} to refresh${bggCookie() ? '' : ' (no BGG login: listings only)'}`);
 
     let failed = 0, noLogin = 0, done = 0, reached = 0;
@@ -167,7 +187,7 @@ async function main() {
         let collections = new Map();
         if (bggCookie() && entries.size) {
             try {
-                collections = await fetchCollections([...entries.keys()], m => console.log(m));
+                collections = await fetchCollections([...entries.keys()], { deadline, log: m => console.log(m) });
             } catch (error) {
                 if (!error.login) throw error;
                 noLogin += entries.size;

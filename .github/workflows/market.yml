@@ -1,8 +1,9 @@
 name: Market
 
-# Used copies and trades, once a day, as three independent jobs: one failing doesn't stop the others.
+# Used copies and trades, once a day, as independent jobs: one failing doesn't stop the others.
 #   Sellers: the BGG Market listings of the tracked sellers (and covers for the games they list)
-#   Traders: Canadian BGG users with your Want in Trade games up for trade (logs in to BGG)
+#   Traders: Canadian BGG users with your Want in Trade games up for trade, and buyers for your listings
+#   People: the buyers' own lists, for their pages (after Traders)
 #   MeepleTracker: in-stock offers from stores we don't check ourselves
 on:
   schedule:
@@ -12,7 +13,7 @@ on:
       only:
         description: Run one source, or all
         type: choice
-        options: [all, sellers, traders, meepletracker]
+        options: [all, sellers, traders, people, meepletracker]
         default: all
   workflow_call:
     inputs:
@@ -68,17 +69,10 @@ jobs:
           BGG_USER: koraytugay
           BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
         run: node pipeline/fetch-buyers.js
-      # Each buyer's listings and lists, for their page (weekly per person).
-      - name: Read the buyers' lists
-        if: success() || failure()
-        env:
-          BGG_USER: koraytugay
-          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
-        run: node pipeline/fetch-people.js
       - name: Commit
         if: success() || failure()
         run: |
-          .github/scripts/commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" raw/fortrade.json raw/buyers.json raw/people.json
+          .github/scripts/commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" raw/fortrade.json raw/buyers.json
       - name: Email a failure
         if: failure()
         env:
@@ -86,6 +80,38 @@ jobs:
           ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
           NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
         run: node pipeline/alert.js "Traders" --failed
+
+  # Each buyer's listings and lists, for their person page. Its own job after the traders: BGG throttles
+  # its XML API, so this reads as many people as it can in 30 minutes (stalest first, each weekly) and
+  # commits; a slow day never holds up the traders and buyers.
+  people:
+    needs: traders
+    if: ${{ always() && (!inputs.only || inputs.only == 'all' || inputs.only == 'traders' || inputs.only == 'people') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    concurrency: { group: market-people, cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main   # with the buyers the traders job just committed
+      - uses: ./.github/actions/setup
+      - name: Read the buyers' lists
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+          PEOPLE_MINUTES: 30
+        run: node pipeline/fetch-people.js
+      - name: Commit
+        if: success() || failure()
+        run: |
+          .github/scripts/commit-and-push.sh "chore: update buyers' lists ($(date -u +%F))" raw/people.json
+      - name: Email a failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: node pipeline/alert.js "Buyers' lists" --failed
 
   meepletracker:
     if: ${{ !inputs.only || inputs.only == 'all' || inputs.only == 'meepletracker' }}
