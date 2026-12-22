@@ -1,5 +1,5 @@
 // BGG users: which names have a page, and what the page knows about someone people.json doesn't cover.
-import type { Game, Offer, PersonGame } from '../types.ts';
+import type { BuyerGame, Game, Offer, PersonGame } from '../types.ts';
 import { href } from './router.ts';
 
 /** The page of the person behind an offer, or null when it isn't a person (a store, an unnamed listing). */
@@ -20,4 +20,14 @@ export function fromOffers(offers: Offer[], games: Record<string, Game>, name: s
         listings: theirs.filter(o => o.source !== 'trader').map(o => ({ ...game(o), price: o.price ?? 0, symbol: '$', url: o.url })),
         forTrade: theirs.filter(o => o.source === 'trader').map(game),
     };
+}
+
+/** Who wants a game on my For Sale list: username → the names of those games. */
+export function wantingForSale(buyers: BuyerGame[], games: Record<string, Game>): Map<string, string[]> {
+    const wanting = new Map<string, string[]>();
+    for (const b of buyers) {
+        if (!games[b.gameId]?.lists.includes('forSale')) continue;
+        for (const p of b.buyers) wanting.set(p.username, [...(wanting.get(p.username) ?? []), b.name]);
+    }
+    return wanting;
 }

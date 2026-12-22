@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import type { Offer } from '../src/types.ts';
-import { fromOffers, personHref } from '../src/lib/people.ts';
+import type { BuyerGame, Game, Offer } from '../src/types.ts';
+import { fromOffers, personHref, wantingForSale } from '../src/lib/people.ts';
 
 const offer = (source: Offer['source'], where: string, gameId = '1'): Offer => ({
     gameId, source, where, storeKey: null, country: 'CA', city: source === 'trader' ? 'Toronto' : '', price: source === 'trader' ? null : 30,
@@ -20,4 +20,10 @@ test('a person page is filled from their offers', () => {
     assert.equal(found.city, 'Toronto');
     assert.deepEqual(found.forTrade.map(g => g.gameId), ['1']);
     assert.deepEqual(found.listings.map(g => [g.gameId, g.price]), [['2', 30]]);
+});
+
+test('only wants of For Sale games count', () => {
+    const games = { 1: { lists: ['forSale'] }, 2: { lists: ['owned'] } } as unknown as Record<string, Game>;
+    const want = (gameId: string, ...names: string[]) => ({ gameId, name: `G${gameId}`, buyers: names.map(username => ({ username })) }) as BuyerGame;
+    assert.deepEqual([...wantingForSale([want('1', 'sam'), want('2', 'alex')], games)], [['sam', ['G1']]]);
 });
