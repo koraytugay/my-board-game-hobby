@@ -2,7 +2,7 @@
 // only the first page of a game's traders.
 //
 // BGG_PASSWORD is not the BGG password: it is the value of the `bggpassword` cookie BGG sets after you
-// log in (a token like ic6updhg…). BGG can expire it; then every request answers 401 and
+// log in (a long random token). BGG can expire it; then every request answers 401 and
 // bggRefused() leaves an alert for alert.js to email, with the steps to get a new one.
 const fs = require('fs');
 const path = require('path');

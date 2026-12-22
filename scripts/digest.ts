@@ -1,4 +1,4 @@
-// The morning email: what doesn't sell out in an hour, since the last digest: price drops, new traders,
+// The morning email: what doesn't sell out in an hour, since the last digest: price drops, new traders, new buyers,
 // the sellers tracked since then, and the games played. In stock and new used copies go out right after
 // each run instead (alerts.ts). Run after `npm run data` and `npm run feed`.
 //
@@ -54,6 +54,28 @@ function newSellers(): Line[] {
 }
 const sellerLines = newSellers();
 if (sellerLines.length) sections.push({ title: 'New sellers tracked', lines: sellerLines });
+
+// People in Canada who put a game you're selling on their Want to Buy or Want in Trade list since the last
+// digest: buyers.json now, against the version from before the last digest.
+function newBuyers(): Line[] {
+    const file = 'raw/buyers.json';
+    if (!existsSync(join(ROOT, file))) return [];
+    const git = (...args: string[]) => spawnSync('git', ['-C', ROOT, ...args], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+    const rev = git('rev-list', '-1', `--before=${since}`, 'HEAD', '--', file).stdout.trim();
+    if (!rev) return []; // the first digest after buyers started: don't call everyone new
+    type File = { listings: { gameId: string; name: string }[]; games: Record<string, { people: { username: string; city: string; lists: string[] }[] }> };
+    const before: File = JSON.parse(git('show', `${rev}:${file}`).stdout || '{"listings":[],"games":{}}');
+    const now: File = JSON.parse(readFileSync(join(ROOT, file), 'utf8'));
+    return now.listings.flatMap(l => {
+        const had = new Set((before.games[l.gameId]?.people ?? []).map(p => p.username));
+        const fresh = (now.games[l.gameId]?.people ?? []).filter(p => !had.has(p.username));
+        if (!fresh.length) return [];
+        const who = fresh.map(p => `${p.username}${p.city ? ` (${p.city})` : ''}, ${p.lists.includes('buy') ? 'Want to Buy' : 'Want in Trade'}`);
+        return [{ href: siteUrl ? `${siteUrl}#/market/buyers` : '', text: `${l.name}: ${who.join('; ')}` }];
+    });
+}
+const buyerLines = newBuyers();
+if (buyerLines.length) sections.push({ title: 'New buyers for your listings', lines: buyerLines });
 
 // Plays have only a date: the days from the last digest's day up to yesterday. The last digest
 // covered the days before its own, so no day is in two digests.

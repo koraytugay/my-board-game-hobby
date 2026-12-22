@@ -99,8 +99,8 @@ function getJson(url) {
     });
 }
 
-async function fetchPage(id, page) {
-    const url = `https://boardgamegeek.com/api/collections?ajax=1&objectid=${id}&objecttype=thing&status=fortrade&pageid=${page}&showcount=${PAGE_SIZE}`;
+async function fetchPage(id, page, status = 'fortrade') {
+    const url = `https://boardgamegeek.com/api/collections?ajax=1&objectid=${id}&objecttype=thing&status=${status}&pageid=${page}&showcount=${PAGE_SIZE}`;
     for (let attempt = 0; ; attempt++) {
         try {
             const data = await getJson(url);
@@ -113,15 +113,15 @@ async function fetchPage(id, page) {
     }
 }
 
-// Every For Trade listing we can get for a game. Throws if page 1 fails; a later page failing returns what we
-// have, complete=false. total is BGG's own count of listers (config.numitems).
-async function fetchGameListings(id) {
+// Every collection entry we can get for a game with that status (fortrade, want, wanttobuy). Throws if page 1
+// fails; a later page failing returns what we have, complete=false. total is BGG's own count (config.numitems).
+async function fetchGameListings(id, { status = 'fortrade', maxPages = MAX_PAGES } = {}) {
     const items = [];
     let total = 0;
-    for (let page = 1; page <= MAX_PAGES; page++) {
+    for (let page = 1; page <= maxPages; page++) {
         let batch;
         try {
-            batch = await fetchPage(id, page);
+            batch = await fetchPage(id, page, status);
         } catch (error) {
             if (page === 1) throw error;
             console.log(`    page ${page} refused (${error.message}): keeping the first ${items.length}`);
@@ -177,7 +177,7 @@ async function main() {
     if (games.length > 0 && failed === games.length) process.exit(1);
 }
 
-module.exports = { parseWantInTradeGames, summarize, toLister };
+module.exports = { parseWantInTradeGames, summarize, toLister, fetchGameListings, decodeEntities, PAGE_DELAY_MS };
 
 if (require.main === module) {
     main().catch(error => { console.error(error); process.exit(1); });

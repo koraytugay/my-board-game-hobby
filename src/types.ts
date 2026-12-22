@@ -101,6 +101,74 @@ export interface SiteData {
     plays: Play[];
     health: SourceHealth[];
     recommendations: Recommendation[];
+    buyers: BuyerGame[];
+    /** The people on the Buyers tab, by username. */
+    people: Record<string, Person>;
+}
+
+/** A game on someone else's BGG list or Marketplace. */
+export interface PersonGame {
+    gameId: string;
+    name: string;
+    year: string;
+    /** BGG's picture (thumbnail or listing image). */
+    image: string;
+    comment: string;
+    /** On their wants: which of Want to Buy (buy) and Want in Trade (trade). */
+    lists?: ('buy' | 'trade')[];
+    /** On their wants: BGG wishlist priority 1 (must have) to 5. */
+    priority?: number | null;
+    /** On their For Trade list or listing. */
+    condition?: string;
+    /** On their listings. */
+    price?: number;
+    symbol?: string;
+    url?: string;
+}
+
+/** Someone on the Buyers tab: who they are and what they want, trade and sell. */
+export interface Person {
+    username: string;
+    city: string;
+    /** When they joined BGG. */
+    since: string;
+    listings: PersonGame[];
+    /** null when their lists haven't been read (that needs the BGG login). */
+    wants: PersonGame[] | null;
+    forTrade: PersonGame[] | null;
+    /** When the lists were read. */
+    listsChecked: string | null;
+}
+
+/** Someone in Canada with a game you're selling on their Want to Buy or Want in Trade list. */
+export interface Buyer {
+    username: string;
+    /** "Toronto, Ontario". */
+    city: string;
+    /** buy: Want to Buy; trade: Want in Trade. Both when on both. */
+    lists: ('buy' | 'trade')[];
+    /** When they last changed it on their list ("2026-12-21 06:46:22", BGG's time). */
+    updated: string;
+    comment: string;
+}
+
+/** One of your BGG Marketplace listings and the people who want that game. */
+export interface BuyerGame {
+    gameId: string;
+    name: string;
+    /** covers/<id>.jpg when the game is in your collection, else the listing's picture. */
+    cover: string;
+    image: string;
+    price: number;
+    symbol: string;
+    condition: string;
+    /** Your listing. */
+    url: string;
+    /** BGG's counts worldwide, per list. */
+    total: { buy: number; trade: number };
+    /** false when only the first pages could be read. */
+    complete: boolean;
+    buyers: Buyer[];
 }
 
 // ---------- feed (public/data/feed/) ----------

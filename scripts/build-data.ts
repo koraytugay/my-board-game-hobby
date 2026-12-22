@@ -15,7 +15,7 @@ import { spawnSync } from 'node:child_process';
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { Game, ListKey, Offer, Play, SiteData, SourceHealth, Recommendation } from '../src/types.ts';
+import type { BuyerGame, Game, Person, PersonGame, ListKey, Offer, Play, Recommendation, SiteData, SourceHealth } from '../src/types.ts';
 import { STORES, IGNORED_STORES, CAD_RATES, findStore, normalizeStoreName } from '../src/stores.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -396,7 +396,57 @@ function buildHealth(): SourceHealth[] {
     health.push({ name: 'MeepleTracker', checked: mt.checked ?? null, ok: !!mt.checked, note: '' });
     health.push({ name: 'Tracked sellers', checked: sellers.updated ?? null, ok: !!sellers.updated, note: '' });
     health.push({ name: 'Traders in Canada', checked: trade.updated ?? null, ok: !!trade.updated, note: '' });
+    const buyers = readJson<{ updated?: string }>('buyers.json', {});
+    if (buyers.updated) health.push({ name: 'Buyers in Canada', checked: buyers.updated, ok: true, note: '' });
     return health;
+}
+
+// ---------- buyers ----------
+
+/** Your BGG Marketplace listings and the Canadians who want those games (pipeline/fetch-buyers.js). */
+function buildBuyers(games: Record<string, Game>): BuyerGame[] {
+    const covers = new Set(existsSync(COVERS) ? readdirSync(COVERS) : []);
+    const file = readJson<{ listings: any[]; games: Record<string, { total: { buy: number; trade: number }; complete: boolean; people: any[] }> }>('buyers.json', { listings: [], games: {} });
+    return file.listings.map(l => {
+        const found = file.games[l.gameId];
+        const game = games[l.gameId];
+        return {
+            gameId: l.gameId,
+            name: game?.name ?? l.name,
+            cover: covers.has(`${l.gameId}.jpg`) ? `covers/${l.gameId}.jpg` : (game?.cover || l.image || ''),
+            image: l.image || game?.image || '',
+            price: l.price,
+            symbol: l.symbol,
+            condition: l.condition,
+            url: l.url,
+            total: found?.total ?? { buy: 0, trade: 0 },
+            complete: found?.complete ?? false,
+            buyers: (found?.people ?? []).map(p => ({
+                username: p.username, city: [p.city, p.state].filter(Boolean).join(', '),
+                lists: p.lists, updated: p.updated ?? '', comment: p.comment ?? '',
+            })),
+        };
+    });
+}
+
+/** The people on the Buyers tab: profile, listings and lists (pipeline/fetch-people.js). */
+function buildPeople(): Record<string, Person> {
+    const file = readJson<{ users: Record<string, any> }>('people.json', { users: {} });
+    const game = (g: any): PersonGame => ({
+        gameId: String(g.gameId), name: g.name ?? '', year: g.year ?? '', image: g.image ?? '', comment: g.comment ?? '',
+        ...(g.lists ? { lists: g.lists, priority: g.priority ?? null } : {}),
+        ...(g.condition ? { condition: g.condition } : {}),
+        ...(g.price !== undefined ? { price: g.price, symbol: g.symbol ?? '$', url: g.url ?? '' } : {}),
+    });
+    return Object.fromEntries(Object.entries(file.users).map(([name, u]) => [name, {
+        username: u.username ?? name,
+        city: [u.city, u.state].filter(Boolean).join(', '),
+        since: u.since ?? '',
+        listings: (u.listings ?? []).map(game),
+        wants: u.wants ? u.wants.map(game) : null,
+        forTrade: u.forTrade ? u.forTrade.map(game) : null,
+        listsChecked: u.listsChecked ?? null,
+    }]));
 }
 
 // ---------- recommendations ----------
@@ -439,6 +489,8 @@ if (import.meta.main) {
         plays,
         health: buildHealth(),
         recommendations: buildRecommendations(games),
+        buyers: buildBuyers(games),
+        people: buildPeople(),
     };
     mkdirSync(dirname(OUT), { recursive: true });
     writeFileSync(OUT, JSON.stringify(site));
@@ -446,6 +498,6 @@ if (import.meta.main) {
     const count = (l: ListKey) => Object.values(games).filter(g => g.lists.includes(l)).length;
     console.log(`games: ${Object.keys(games).length} (owned ${count('owned')}, want to buy ${count('wantToBuy')}, want in trade ${count('wantInTrade')})`);
     console.log(`offers: ${offers.length} (${['store', 'bggMarket', 'seller', 'trader', 'meepletracker'].map(s => `${s} ${offers.filter(o => o.source === s).length}`).join(', ')})`);
-    console.log(`plays: ${plays.length} · recommendations: ${site.recommendations.length}`);
+    console.log(`plays: ${plays.length} · recommendations: ${site.recommendations.length} · listed for sale: ${site.buyers.length} (${site.buyers.reduce((n, b) => n + b.buyers.length, 0)} buyers)`);
     console.log(`wrote ${OUT} (${Math.round(JSON.stringify(site).length / 1024)} KB)`);
 }

@@ -12,6 +12,7 @@ import { Market } from './pages/Market.tsx';
 import { SmartBuy } from './pages/SmartBuy.tsx';
 import { Discover } from './pages/Discover.tsx';
 import { GamePage } from './pages/Game.tsx';
+import { PersonPage } from './pages/Person.tsx';
 import { Tiers } from './pages/Tiers.tsx';
 
 const NAV = [
@@ -71,6 +72,7 @@ function App() {
     else if (section === 'market') page = <Market data={data} route={route} since={since} />;
     else if (section === 'discover') page = <Discover data={data} route={route} />;
     else if (section === 'game') page = <GamePage data={data} id={route.path[1]} />;
+    else if (section === 'user') page = <PersonPage key={route.path[1]} data={data} name={decodeURIComponent(route.path[1] ?? '')} />;
     // 'today' is the feed's old address.
     else if (section === 'feed' || section === 'today') page = <Feed data={data} since={since} route={route} />;
     else page = <Shelf data={data} route={route} />;

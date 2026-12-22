@@ -1,6 +1,6 @@
 import { useMemo } from 'preact/hooks';
-import type { Offer, SiteData } from '../types.ts';
-import { GalleryItem, ResultLine, plural, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
+import type { BuyerGame, Offer, SiteData } from '../types.ts';
+import { Badge, GalleryItem, ResultLine, plural, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
 import { href, setQuery, type Route } from '../lib/router.ts';
 import { HUNT_LISTS, matchesPlayers, matchesSearch, money, shortDate, playerModes } from '../lib/games.ts';
 
@@ -14,7 +14,7 @@ const SORTS: Record<string, [string, (a: ListedGame, b: ListedGame) => number]> 
 };
 
 export function Market({ data, route, since }: { data: SiteData; route: Route; since: string }) {
-    const tab = route.path[1] === 'traders' ? 'traders' : 'sellers';
+    const tab = route.path[1] === 'traders' || route.path[1] === 'buyers' ? route.path[1] : 'sellers';
     const sellerOffers = data.offers.filter(o => o.source === 'seller' || o.source === 'bggMarket');
     const traderOffers = data.offers.filter(o => o.source === 'trader');
 
@@ -26,13 +26,14 @@ export function Market({ data, route, since }: { data: SiteData; route: Route; s
                     <Tabs current={tab} tabs={[
                         { key: 'sellers', label: 'Sellers', count: new Set(sellerOffers.map(o => o.gameId)).size, to: href('market/sellers') },
                         { key: 'traders', label: 'Traders', count: new Set(traderOffers.map(o => o.gameId)).size, to: href('market/traders') },
+                        { key: 'buyers', label: 'Buyers', count: (data.buyers ?? []).length, to: href('market/buyers') },
                     ]} />
                 </div>
                 <Search route={route} placeholder="Search games" />
             </div>
-            {tab === 'sellers'
-                ? <Sellers data={data} route={route} offers={sellerOffers} since={since} />
-                : <Traders data={data} route={route} offers={traderOffers} since={since} />}
+            {tab === 'sellers' && <Sellers data={data} route={route} offers={sellerOffers} since={since} />}
+            {tab === 'traders' && <Traders data={data} route={route} offers={traderOffers} since={since} />}
+            {tab === 'buyers' && <Buyers data={data} route={route} />}
         </main>
     );
 }
@@ -172,5 +173,84 @@ function Traders({ data, route, offers, since }: { data: SiteData; route: Route;
                 ))}
             </div>
         </>
+    );
+}
+
+/** BGG's "2026-12-21 06:46:22" → "Dec 21, 2026". */
+const listDate = (t: string) => t ? new Date(t.replace(' ', 'T') + 'Z').toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }) : '';
+
+/** The games you have listed on the BGG Marketplace, each with the Canadians who want it. */
+function Buyers({ data, route }: { data: SiteData; route: Route }) {
+    const q = route.query;
+    const all = data.buyers ?? [];
+    const buyOnly = q.get('buy') === '1';
+    const who = q.get('buyer');
+    // Everyone, most of your games wanted first: pick one to see just their games and contact them once.
+    const everyone = useMemo(() => {
+        const n = new Map<string, number>();
+        for (const b of all) for (const p of b.buyers) if (!buyOnly || p.lists.includes('buy')) n.set(p.username, (n.get(p.username) ?? 0) + 1);
+        return [...n].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], undefined, { sensitivity: 'base' }));
+    }, [data, buyOnly]);
+    const shown = useMemo(() => all
+        .map(b => ({ ...b, buyers: buyOnly ? b.buyers.filter(p => p.lists.includes('buy')) : b.buyers }))
+        .filter(b => !who || b.buyers.some(p => p.username === who))
+        .filter(b => !q.get('q') || b.name.toLowerCase().includes(q.get('q')!.toLowerCase()))
+        .sort((a, b) => (q.get('sort') === 'name' ? 0 : b.buyers.length - a.buyers.length) || a.name.localeCompare(b.name)),
+    [data, q.toString()]);
+    const people = new Set(shown.flatMap(b => b.buyers.map(p => p.username))).size;
+
+    return (
+        <>
+            <section class="panel toolbar" aria-label="Filters">
+                <div class="filter">
+                    <Toggle route={route} name="buy" title="Only people with it on Want to Buy">Want to Buy</Toggle>
+                </div>
+                <div class="filter" style="margin-left:auto">
+                    <label class="sr-only" for="buyer">Buyer</label>
+                    <select id="buyer" value={who ?? ''} onChange={e => setQuery(route, { buyer: (e.currentTarget as HTMLSelectElement).value || null })}>
+                        <option value="">All buyers ({everyone.length})</option>
+                        {everyone.map(([name, n]) => <option value={name}>{name} · {plural(n, 'game')}</option>)}
+                    </select>
+                    <label class="sr-only" for="sort">Sort</label>
+                    <select id="sort" value={q.get('sort') ?? 'buyers'} onChange={e => setQuery(route, { sort: (e.currentTarget as HTMLSelectElement).value === 'buyers' ? null : (e.currentTarget as HTMLSelectElement).value })}>
+                        <option value="buyers">Most buyers</option>
+                        <option value="name">Name</option>
+                    </select>
+                </div>
+            </section>
+            {who
+                ? <ResultLine lead={plural(shown.length, 'game')} note={`of yours ${who} wants`}>
+                    <a class="link small" href={href(`user/${encodeURIComponent(who)}`)}>Open {who}'s page to craft one message →</a>
+                </ResultLine>
+                : <ResultLine lead={plural(shown.length, 'game')} note={`you're selling on BGG · wanted by ${plural(people, 'BGG user')} in Canada`} />}
+            {all.length === 0 && <Empty>No BGG Marketplace listings of yours found yet.</Empty>}
+            <div class="gallery gallery--captions">
+                {shown.map(b => <BuyerCard b={b} known={!!data.games[b.gameId]} picked={who} />)}
+            </div>
+        </>
+    );
+}
+
+function BuyerCard({ b, known, picked }: { b: BuyerGame; known: boolean; picked: string | null }) {
+    return (
+        <GalleryItem cover={b} to={known ? href(`game/${b.gameId}`) : b.url} external={!known}>
+            {known ? <GameLink id={b.gameId} class="card__name">{b.name}</GameLink> : <a class="card__name" href={b.url} target="_blank" rel="noopener">{b.name}</a>}
+            <a class="buyer-listing" href={b.url} target="_blank" rel="noopener" title="Your listing on BGG">
+                Your listing: <strong>{b.symbol}{b.price.toFixed(2)}</strong> <span class="muted">{b.condition}</span>
+            </a>
+            {b.buyers.length === 0
+                ? <div class="muted buyer-none">No one in Canada yet</div>
+                : <div class="trader-links buyer-links">
+                    {b.buyers.map(p => (
+                        <a class={p.username === picked ? 'is-picked' : undefined} href={href(`user/${encodeURIComponent(p.username)}`)}
+                            title={[p.lists.includes('buy') ? 'Want to Buy' : '', p.lists.includes('trade') ? 'Want in Trade' : ''].filter(Boolean).join(' and ')
+                                + (p.updated ? ` · on their list since ${listDate(p.updated)}` : '') + (p.comment ? `\n“${p.comment}”` : '')}>
+                            <Badge tone={p.lists.includes('buy') ? 'green' : 'neutral'}>{p.lists.includes('buy') ? 'Buy' : 'Trade'}</Badge>
+                            <strong>{p.username}</strong> <span class="muted">{p.city || 'Canada'}</span>
+                        </a>
+                    ))}
+                </div>}
+            {!b.complete && <div class="muted buyer-none" title="Only the first pages of BGG's list could be read (it needs the BGG login)">More may want it</div>}
+        </GalleryItem>
     );
 }

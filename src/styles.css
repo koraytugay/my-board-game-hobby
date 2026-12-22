@@ -380,3 +380,30 @@ select:hover { border-color: var(--ink); }
 .offer-chip.is-bgg { background: var(--bgg-bg); border-color: var(--bgg-line); }
 tr.is-bgg > * { background: var(--bgg-bg); }
 .feed-event.is-bgg { background: var(--bgg-bg); }
+
+/* Market → Buyers: your listing, then the people who want the game. */
+.buyer-listing { display: block; font-size: 13px; color: var(--ink); text-decoration: none; margin: 2px 0 6px; }
+.buyer-listing:hover strong { text-decoration: underline; }
+.buyer-links a { display: flex; align-items: center; gap: 5px; }
+.buyer-links .badge { font-size: 10.5px; padding: 1px 5px; flex: none; }
+.buyer-none { font-size: 12.5px; }
+
+/* Person page (Market → Buyers → a name). */
+.person-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin: 12px 0 20px; position: relative; }
+.person-facts { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 24px; }
+@media (max-width: 800px) { .person-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.person-section { margin: 28px 0; }
+.person-section__head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+.person-section__head h2 { margin: 0; font-size: 18px; }
+.person-comment { font-size: 12.5px; color: var(--ink-2); font-style: italic; }
+.craft { flex-basis: 100%; display: flex; flex-direction: column; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; }
+.craft__head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.craft textarea { width: 100%; font: inherit; font-size: 14px; line-height: 1.5; padding: 10px; border: 1px solid var(--line-2); border-radius: 8px; resize: vertical; box-sizing: border-box; }
+.craft { order: 10; }
+.person-head .chips { justify-content: flex-end; }
+.person-head .chips:has(.craft) { flex-basis: 100%; }
+#buyer { min-width: 210px; }
+.buyer-links a.is-picked { background: var(--blue-bg); border-radius: 5px; margin: 0 -4px; padding: 1px 4px; }
+.craft__label { font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: -4px; }
+.craft__row { display: flex; gap: 8px; align-items: center; }
+.craft__row input { flex: 1; font: inherit; font-size: 14px; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 8px; min-width: 0; }

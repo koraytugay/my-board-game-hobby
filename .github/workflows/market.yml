@@ -61,9 +61,24 @@ jobs:
           BGG_USER: koraytugay
           BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
         run: node pipeline/fetch-fortrade.js
+      # The other way round: Canadians who want the games you have listed for sale on BGG.
+      - name: Find buyers for your listings
+        if: success() || failure()
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+        run: node pipeline/fetch-buyers.js
+      # Each buyer's listings and lists, for their page (weekly per person).
+      - name: Read the buyers' lists
+        if: success() || failure()
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+        run: node pipeline/fetch-people.js
       - name: Commit
+        if: success() || failure()
         run: |
-          .github/scripts/commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" raw/fortrade.json
+          .github/scripts/commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" raw/fortrade.json raw/buyers.json raw/people.json
       - name: Email a failure
         if: failure()
         env:

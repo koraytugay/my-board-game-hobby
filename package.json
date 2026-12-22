@@ -17,7 +17,8 @@
     "fetch:want-to-buy": "node pipeline/check-availability.js && node pipeline/check-availability.js",
     "fetch:sellers": "node pipeline/fetch-sellers.js && node pipeline/make-covers.js",
     "fetch:traders": "node pipeline/fetch-fortrade.js",
-    "fetch:meepletracker": "node pipeline/fetch-meepletracker.js"
+    "fetch:meepletracker": "node pipeline/fetch-meepletracker.js",
+    "fetch:buyers": "node pipeline/fetch-buyers.js && node pipeline/fetch-people.js"
   },
   "dependencies": {
     "preact": "^11.3.0"
