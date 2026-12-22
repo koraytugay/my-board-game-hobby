@@ -57,6 +57,9 @@ jobs:
       - uses: actions/checkout@v5
       - uses: ./.github/actions/setup
       - name: Find the traders
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
         run: node pipeline/fetch-fortrade.js
       - name: Commit
         run: |

@@ -5,9 +5,10 @@
 // Uses BGG's public collections endpoint (no login). It rate-limits hard, so requests are slow and
 // retried; a game whose fetch fails keeps its previous data instead of being overwritten.
 //
-// BGG only serves the first 50 listers (newest first): page 2+ answers HTTP 401, and this server
-// (api.geekdo.com) does not take the bggpassword login cookie, so a game with more than 50 listers is
-// saved as incomplete ("50+"). That 401 says nothing about the login: Collection checks that.
+// BGG only serves the first 50 listers (newest first) without a login: page 2+ answers HTTP 401. So it
+// asks boardgamegeek.com (where the login cookie belongs, as the website does) with BGG_PASSWORD, the
+// bggpassword login cookie (see lib/bgg-auth.js). If page 2 is still refused, the game is saved as
+// incomplete ("50+"). An expired login is reported by Collection, not here.
 //
 // Usage:  node fetch-fortrade.js [--country=CA] [--ids=448740,228452]
 const fs = require('fs');
@@ -17,6 +18,7 @@ const https = require('https');
 
 const COLLECTION_FILE = data('collection.xml');
 const OUTPUT_FILE = data('fortrade.json');
+const { bggCookie } = require('./lib/bgg-auth');
 const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36';
 
 const PAGE_SIZE = 50;
@@ -78,6 +80,7 @@ function summarize(items, countryCode, complete, reportedTotal) {
 function getJson(url) {
     return new Promise((resolve, reject) => {
         const headers = { 'User-Agent': USER_AGENT, 'Accept': 'application/json' };
+        if (bggCookie()) headers['Cookie'] = bggCookie();
         const req = https.get(url, { headers, timeout: 30000 }, res => {
             let data = '';
             res.on('data', chunk => { data += chunk; });
@@ -97,7 +100,7 @@ function getJson(url) {
 }
 
 async function fetchPage(id, page) {
-    const url = `https://api.geekdo.com/api/collections?ajax=1&objectid=${id}&objecttype=thing&status=fortrade&pageid=${page}&showcount=${PAGE_SIZE}`;
+    const url = `https://boardgamegeek.com/api/collections?ajax=1&objectid=${id}&objecttype=thing&status=fortrade&pageid=${page}&showcount=${PAGE_SIZE}`;
     for (let attempt = 0; ; attempt++) {
         try {
             const data = await getJson(url);
@@ -121,6 +124,7 @@ async function fetchGameListings(id) {
             batch = await fetchPage(id, page);
         } catch (error) {
             if (page === 1) throw error;
+            console.log(`    page ${page} refused (${error.message}): keeping the first ${items.length}`);
             return { items, total, complete: false };
         }
         total = batch.total || total;
