@@ -1,0 +1,39 @@
+name: Activity
+
+# When BGG last saw each user in the data; those away for 3 months are removed and left out until
+# they're back. Before the Market run, between the Collection and Buyers' lists runs (same XML API).
+on:
+  schedule:
+    - cron: "50 4 * * *"   # 11:50 PM Toronto
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+concurrency: { group: activity, cancel-in-progress: false }
+
+jobs:
+  activity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/setup
+      - name: Check when users were last seen
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+        run: node pipeline/fetch-last-seen.js
+      - name: Commit
+        if: success() || failure()
+        run: |
+          shopt -s nullglob
+          .github/scripts/commit-and-push.sh "chore: update user activity ($(date -u +%F))" raw/last-see[n].json raw/fortrade.json raw/buyers.json raw/sellers.json raw/people.json raw/availability.json
+      - name: Email a failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: node pipeline/alert.js "User activity" --failed

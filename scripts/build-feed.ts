@@ -18,6 +18,7 @@ import { fileURLToPath } from 'node:url';
 import type { FeedEvent, FeedIndex, FeedRun, Offer, ListKey } from '../src/types.ts';
 import { addSellerGames, buildGames, buildOffers, onlyTradeWanted, setRawReader, type Availability } from './build-data.ts';
 import { buyerEvents, diffBuyers, diffOffers, dropBlips, foldQuiet, jobName, paginate } from '../src/lib/feed.ts';
+import { ignoredUsers } from '../pipeline/lib/ignored-users.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'public', 'data', 'feed');
@@ -108,7 +109,7 @@ function historyRuns(repo: string, dir: string, cache: Cache | null = null): { r
     }
     const runs: FeedRun[] = [...(cache?.runs ?? [])];
     // Today's ignore list, so ignoring someone never shows as "buyer gone".
-    const ignored = new Set((JSON.parse(readFileSync(join(ROOT, 'raw', 'skipped-sellers.json'), 'utf8')) as string[]).map(s => s.toLowerCase()));
+    const ignored = ignoredUsers();
     let buyersBefore = buyerEvents(snapshot.get('buyers.json'), ignored);
     for (const c of commits) {
         const fresh = new Set<string>();
@@ -150,7 +151,7 @@ const filterNews = (runs: FeedRun[]) => runs.map(r => ({ ...r, events: r.events.
 
 /** Without the users ignored today: old commits are replayed with the ignore list they had then. */
 function withoutIgnored(runs: FeedRun[]): FeedRun[] {
-    const ignored = new Set((JSON.parse(readFileSync(join(ROOT, 'raw', 'skipped-sellers.json'), 'utf8')) as string[]).map(s => s.toLowerCase()));
+    const ignored = ignoredUsers();
     const theirs = (e: FeedEvent) => e.source !== 'store' && e.source !== 'meepletracker' && ignored.has(e.where.toLowerCase());
     return runs.map(r => ({ ...r, events: r.events.filter(e => !theirs(e)) }));
 }

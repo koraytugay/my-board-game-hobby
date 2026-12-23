@@ -16,9 +16,10 @@ const { BGG_USER } = require('./lib/bgg-auth');
 const { fetchGameListings, PAGE_DELAY_MS } = require('./fetch-fortrade');
 const { sleep, decodeEntities, writeFileAtomic } = require('./lib/util');
 const { getJson } = require('./lib/bgg-http');
+const { ignoredUsers } = require('./lib/ignored-users');
 
-// BGG users you ignore everywhere (their listings, trades and wants): skipped-sellers.json.
-const IGNORED = new Set((() => { try { return JSON.parse(fs.readFileSync(data('skipped-sellers.json'), 'utf8')); } catch { return []; } })().map(u => u.toLowerCase()));
+// Ignored and inactive BGG users.
+const IGNORED = ignoredUsers();
 
 const OUTPUT_FILE = data('buyers.json');
 const MAX_PAGES = 20;   // 1000 people per list: popular games have that many worldwide, few in Canada

@@ -1,6 +1,7 @@
 // Checks every wanted game against every store in store-registry.js and writes the results to
 // availability.json.
 // The store checkers, matching, HTTP and deal logic live in lib/.
+const { ignoredUsers } = require('./lib/ignored-users');
 const fs = require('fs');
 const path = require('path');
 const { data } = require('./lib/paths');
@@ -42,16 +43,8 @@ async function checkAvailability() {
         }
     }
 
-    // Load skipped sellers list
-    let skippedSellers = [];
-    if (fs.existsSync(data('skipped-sellers.json'))) {
-        try {
-            skippedSellers = JSON.parse(fs.readFileSync(data('skipped-sellers.json'), 'utf8'));
-        } catch (e) {
-            console.error('Error reading skipped-sellers.json:', e);
-        }
-    }
-    if (!Array.isArray(skippedSellers)) skippedSellers = [];
+    // Ignored and inactive sellers
+    const skippedSellers = [...ignoredUsers()];
     console.log(`Loaded ${skippedSellers.length} skipped seller(s).`);
 
     // Load skipped store matches list

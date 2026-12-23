@@ -14,6 +14,7 @@ on:
           - sellers
           - traders
           - people
+          - activity
           - meepletracker
           - metadata
           - digest
@@ -39,6 +40,10 @@ jobs:
   people:
     if: inputs.job == 'people'
     uses: ./.github/workflows/people.yml
+    secrets: inherit
+  activity:
+    if: inputs.job == 'activity'
+    uses: ./.github/workflows/activity.yml
     secrets: inherit
   metadata:
     if: inputs.job == 'metadata'

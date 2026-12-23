@@ -20,6 +20,7 @@ import type { BuyerGame, Game, Person, PersonGame, ListKey, Offer, Play, Recomme
 import { STORES, IGNORED_STORES, CAD_RATES, findStore, normalizeStoreName } from '../src/stores.ts';
 import { MAX_AGE_HOURS, newest, source, tooManyFailed } from '../src/lib/health.ts';
 import { isBggListing } from '../src/lib/games.ts';
+import { isInactive } from '../pipeline/lib/ignored-users.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = join(ROOT, 'raw');
@@ -145,6 +146,14 @@ export function buildGames(): Record<string, Game> {
 
 interface Listing { gameId: string; name: string; image?: string }
 
+/** Lower-cased names of the BGG users to leave out: ignored by hand, or inactive (fetch-last-seen.js). */
+export function leftOut(): Set<string> {
+    const skipped = readJson<string[]>('skipped-sellers.json', []);
+    const seen = readJson<{ users?: Record<string, { lastSeen?: string }> }>('last-seen.json', {}).users ?? {};
+    const inactive = Object.keys(seen).filter(name => isInactive(seen[name].lastSeen));
+    return new Set([...skipped, ...inactive].map(s => s.toLowerCase()));
+}
+
 /**
  * For Sale is what I have listed on the BGG Marketplace (pipeline/fetch-buyers.js), not BGG's For Trade
  * box, which I don't always tick. A listed game that isn't in the collection is added.
@@ -223,7 +232,7 @@ export function onlyTradeWanted(game: Game | undefined): boolean {
 
 /** Every current offer for the games. `now` decides which store checks are stale (a replay passes the run's time). */
 export function buildOffers(games: Record<string, Game>, now = Date.now()): Offer[] {
-    const skipped = new Set(readJson<string[]>('skipped-sellers.json', []).map(s => s.toLowerCase()));
+    const skipped = leftOut();
     // Our own store checker covers Want to Buy (and Want in Trade, for its BGG Market listings). Like to
     // Have and Thinking About get their store prices from MeepleTracker only.
     const availability = readJson<Availability>('availability.json', {});
@@ -421,7 +430,7 @@ function buildHealth(): SourceHealth[] {
 function buildBuyers(games: Record<string, Game>): BuyerGame[] {
     const covers = new Set(existsSync(COVERS) ? readdirSync(COVERS) : []);
     const file = readJson<{ listings: any[]; games: Record<string, { total: { buy: number; trade: number }; complete: boolean; people: any[] }> }>('buyers.json', { listings: [], games: {} });
-    const ignored = new Set(readJson<string[]>('skipped-sellers.json', []).map(s => s.toLowerCase()));
+    const ignored = leftOut();
     return file.listings.map(l => {
         const found = file.games[l.gameId];
         const game = games[l.gameId];
@@ -447,7 +456,7 @@ function buildBuyers(games: Record<string, Game>): BuyerGame[] {
 /** The people on the Buyers tab: profile, listings and lists (pipeline/fetch-people.js). */
 function buildPeople(): Record<string, Person> {
     const file = readJson<{ users: Record<string, any> }>('people.json', { users: {} });
-    const ignored = new Set(readJson<string[]>('skipped-sellers.json', []).map(s => s.toLowerCase()));
+    const ignored = leftOut();
     for (const name of Object.keys(file.users)) if (ignored.has(name.toLowerCase())) delete file.users[name];
     const game = (g: any): PersonGame => ({
         gameId: String(g.gameId), name: g.name ?? '', year: g.year ?? '', image: g.image ?? '', comment: g.comment ?? '',

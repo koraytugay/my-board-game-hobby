@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const { purge } = require('../lib/ignored-users');
+const { purge, isInactive } = require('../lib/ignored-users');
 
 const ignored = new Set(['sam']);
 
@@ -21,4 +21,17 @@ test('purge reprices a BGG Market entry from the listings left', () => {
 test('purge keeps a store that shares a name with an ignored user', () => {
     const runs = [{ events: [{ source: 'store', where: 'Sam' }, { source: 'trader', where: 'Sam' }] }];
     assert.deepStrictEqual(purge('feed-archive.json', runs, ignored)[0].events, [{ source: 'store', where: 'Sam' }]);
+});
+
+test('inactive means not seen for more than 3 months; unknown is not inactive', () => {
+    const now = Date.parse('2026-12-22T12:00:00Z');
+    assert.strictEqual(isInactive('2026-09-21', now), true);
+    assert.strictEqual(isInactive('2026-09-22', now), false);
+    assert.strictEqual(isInactive(undefined, now), false);
+});
+
+test('the last-seen date is read from BGG\'s user XML', () => {
+    const { parseLastSeen } = require('../fetch-last-seen');
+    assert.strictEqual(parseLastSeen('<user id="1"><lastlogin value="2024-01-14" /></user>'), '2024-01-14');
+    assert.strictEqual(parseLastSeen('<user id=""></user>'), null);
 });

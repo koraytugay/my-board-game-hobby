@@ -35,9 +35,18 @@ jobs:
           sleep 30
           node pipeline/check-availability.js
 
+      # Before committing: whoever BGG hasn't seen for 3 months is left out. A failure here doesn't hold back the data.
+      - name: Drop inactive users
+        if: success() || failure()
+        continue-on-error: true
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+          LAST_SEEN_MINUTES: 10
+        run: node pipeline/fetch-last-seen.js
       - name: Commit
         run: |
-          .github/scripts/commit-and-push.sh "chore: update wanted game availability ($(date -u +%F))" raw/availability.json
+          .github/scripts/commit-and-push.sh "chore: update wanted game availability ($(date -u +%F))" raw/availability.json raw/last-seen.json
 
       - name: Keep the run log
         if: always()

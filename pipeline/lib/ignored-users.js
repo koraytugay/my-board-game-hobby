@@ -1,15 +1,35 @@
-// The BGG users you ignore (raw/skipped-sellers.json): the fetchers skip them, and purge() takes
-// whatever is already saved about them out of a data file.
+// The BGG users left out everywhere: the ones you ignore (raw/skipped-sellers.json) and the inactive ones,
+// not seen on BGG for INACTIVE_MONTHS (raw/last-seen.json, from fetch-last-seen.js). The fetchers skip
+// them, and purge() takes whatever is already saved about them out of a data file.
 const fs = require('fs');
 const { data } = require('./paths');
 
-function ignoredUsers() {
+const INACTIVE_MONTHS = 3;
+
+function readList(name, fallback) {
     try {
-        return new Set(JSON.parse(fs.readFileSync(data('skipped-sellers.json'), 'utf8')).map(u => u.toLowerCase()));
+        return JSON.parse(fs.readFileSync(data(name), 'utf8'));
     } catch (error) {
-        if (error.code === 'ENOENT') return new Set();
+        if (error.code === 'ENOENT') return fallback;
         throw error;    // a typo in the list must not bring everyone back
     }
+}
+
+/** The names you ignore, whatever their activity. */
+const skippedUsers = () => new Set(readList('skipped-sellers.json', []).map(u => u.toLowerCase()));
+
+/** Whether a last-seen date (YYYY-MM-DD) is too long ago. Someone with no known date is not inactive. */
+function isInactive(lastSeen, now = Date.now()) {
+    if (!lastSeen) return false;
+    const limit = new Date(now);
+    limit.setUTCMonth(limit.getUTCMonth() - INACTIVE_MONTHS);
+    return lastSeen < limit.toISOString().slice(0, 10);
+}
+
+/** Everyone to leave out: ignored or inactive. Lower case. */
+function ignoredUsers() {
+    const seen = Object.entries(readList('last-seen.json', {}).users || {});
+    return new Set([...skippedUsers(), ...seen.filter(([, u]) => isInactive(u.lastSeen)).map(([name]) => name.toLowerCase())]);
 }
 
 const each = object => Object.values(object || {});
@@ -60,4 +80,4 @@ function purge(name, value, ignored) {
     return PURGE[name] ? PURGE[name](value, gone) : value;
 }
 
-module.exports = { ignoredUsers, purge, PURGED_FILES: Object.keys(PURGE) };
+module.exports = { ignoredUsers, skippedUsers, isInactive, purge, PURGED_FILES: Object.keys(PURGE) };

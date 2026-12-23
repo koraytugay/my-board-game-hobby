@@ -11,6 +11,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import type { FeedEvent, FeedKind } from '../src/types.ts';
 import { ROOT, byCanadaThenPrice, gameName, gameUrl, message, offerText, runsSince, site, siteUrl, type Line, type Section } from './email.ts';
+import { ignoredUsers } from '../pipeline/lib/ignored-users.js';
 
 const STATE = join(ROOT, 'state', 'digest.json');
 const out = process.argv[2];
@@ -47,7 +48,8 @@ function newSellers(): Line[] {
     const before = names(JSON.parse(git('show', `${rev}:${file}`).stdout || '[]'));
     const current: { username: string }[] = JSON.parse(readFileSync(join(ROOT, file), 'utf8'));
     const listings = JSON.parse(readFileSync(join(ROOT, 'raw', 'sellers.json'), 'utf8')).sellers ?? {};
-    return current.filter(s => !before.has(s.username.toLowerCase())).map(s => {
+    const skip = ignoredUsers();
+    return current.filter(s => !before.has(s.username.toLowerCase()) && !skip.has(s.username.toLowerCase())).map(s => {
         const n = listings[s.username]?.listings?.length ?? 0;
         return { href: siteUrl ? `${siteUrl}#/market/sellers?seller=${encodeURIComponent(s.username)}` : '', text: `${s.username}: ${n} listing${n === 1 ? '' : 's'}` };
     });
@@ -66,7 +68,7 @@ function newBuyers(): Line[] {
     type File = { listings: { gameId: string; name: string }[]; games: Record<string, { people: { username: string; city: string; lists: string[] }[] }> };
     const before: File = JSON.parse(git('show', `${rev}:${file}`).stdout || '{"listings":[],"games":{}}');
     const now: File = JSON.parse(readFileSync(join(ROOT, file), 'utf8'));
-    const ignored = new Set((JSON.parse(readFileSync(join(ROOT, 'raw', 'skipped-sellers.json'), 'utf8')) as string[]).map(s => s.toLowerCase()));
+    const ignored = ignoredUsers();
     return now.listings.flatMap(l => {
         const had = new Set((before.games[l.gameId]?.people ?? []).map(p => p.username));
         const fresh = (now.games[l.gameId]?.people ?? []).filter(p => !had.has(p.username) && !ignored.has(p.username.toLowerCase()));

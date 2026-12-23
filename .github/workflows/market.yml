@@ -34,11 +34,20 @@ jobs:
       - uses: ./.github/actions/setup
       - name: Fetch the listings
         run: node pipeline/fetch-sellers.js
+      # Before committing: whoever BGG hasn't seen for 3 months is left out. A failure here doesn't hold back the data.
+      - name: Drop inactive users
+        if: success() || failure()
+        continue-on-error: true
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+          LAST_SEEN_MINUTES: 10
+        run: node pipeline/fetch-last-seen.js
       - name: Make covers for listed games
         run: node pipeline/make-covers.js
       - name: Commit
         run: |
-          .github/scripts/commit-and-push.sh "chore: update seller listings ($(date -u +%F))" raw/sellers.json raw/seller-games.json raw/tracked-sellers.json public/covers
+          .github/scripts/commit-and-push.sh "chore: update seller listings ($(date -u +%F))" raw/sellers.json raw/seller-games.json raw/tracked-sellers.json raw/last-seen.json public/covers
       - name: Email the failure
         if: failure()
         env:
@@ -68,10 +77,19 @@ jobs:
           BGG_USER: koraytugay
           BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
         run: node pipeline/fetch-buyers.js
+      # Before committing: whoever BGG hasn't seen for 3 months is left out. A failure here doesn't hold back the data.
+      - name: Drop inactive users
+        if: success() || failure()
+        continue-on-error: true
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+          LAST_SEEN_MINUTES: 10
+        run: node pipeline/fetch-last-seen.js
       - name: Commit
         if: success() || failure()
         run: |
-          .github/scripts/commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" raw/fortrade.json raw/buyers.json
+          .github/scripts/commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" raw/fortrade.json raw/buyers.json raw/last-seen.json
       - name: Email a failure
         if: failure()
         env:
