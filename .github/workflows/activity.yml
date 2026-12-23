@@ -1,6 +1,6 @@
 name: Activity
 
-# When BGG last saw each user in the data; those away for 3 months are removed and left out until
+# When BGG last saw each user in the data; those away for 3 months are left out until
 # they're back. Before the Market run, between the Collection and Buyers' lists runs (same XML API).
 on:
   schedule:
@@ -25,11 +25,12 @@ jobs:
           BGG_USER: koraytugay
           BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
         run: node pipeline/fetch-last-seen.js
+      # Only the dates: the site hides inactive users when it's built, and each fetch job cleans its own files.
+      # Committing those here could put old data over a job that ran meanwhile (Stock overlaps this one).
       - name: Commit
         if: success() || failure()
         run: |
-          shopt -s nullglob
-          .github/scripts/commit-and-push.sh "chore: update user activity ($(date -u +%F))" raw/last-see[n].json raw/fortrade.json raw/buyers.json raw/sellers.json raw/people.json raw/availability.json
+          .github/scripts/commit-and-push.sh "chore: update user activity ($(date -u +%F))" raw/last-seen.json
       - name: Email a failure
         if: failure()
         env:

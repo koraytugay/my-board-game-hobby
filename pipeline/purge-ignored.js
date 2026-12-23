@@ -28,8 +28,10 @@ function main(args) {
         let value;
         try { value = JSON.parse(fs.readFileSync(file, 'utf8')); } catch { continue; }   // validate-raw.js reports it
         const before = JSON.stringify(value);
-        // An inactive seller stays tracked (and isn't fetched), so they return when they're active again.
-        const after = purge(name, value, name === 'tracked-sellers.json' ? skipped : ignored);
+        // Inactive users may return: they stay tracked (but aren't fetched) and keep their past Feed events
+        // (hidden by build-feed.ts), which couldn't be fetched again.
+        const keepsInactive = name === 'tracked-sellers.json' || name === 'feed-archive.json';
+        const after = purge(name, value, keepsInactive ? skipped : ignored);
         if (JSON.stringify(after) === before) continue;
         writeFileAtomic(file, format(name, after));
         console.log(`Removed ignored users from ${name}`);
