@@ -72,7 +72,7 @@ export function SmartBuy({ data, route }: { data: SiteData; route: Route }) {
                 <div class="filter"><Toggle route={route} name="ca">Canada only</Toggle></div>
                 <PlayerFilter route={route} />
                 <TimeFilter route={route} />
-                <div class="filter" style="margin-left:auto">
+                <div class="filter">
                     <label class="sr-only" for="min">Stores with at least</label>
                     <select id="min" value={q.get('min') ?? '1'} onChange={e => setQuery(route, { min: (e.currentTarget as HTMLSelectElement).value === '1' ? null : (e.currentTarget as HTMLSelectElement).value })}>
                         {[1, 2, 3, 4].map(n => <option value={n}>{n === 1 ? 'All stores' : `Stores with ${n}+ games`}</option>)}

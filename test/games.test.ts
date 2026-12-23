@@ -34,12 +34,6 @@ test('player count modes', () => {
     assert.equal(matchesPlayers(g, 2, 'exactly'), false);
 });
 
-test('5 means five or more', () => {
-    assert.equal(matchesPlayers(game({ maxPlayers: 6 }), 5, 'plays'), true);
-    assert.equal(matchesPlayers(game({ maxPlayers: 4 }), 5, 'plays'), false);
-    assert.equal(matchesPlayers(game({ bestAt: [6] }), 5, 'best'), true);
-});
-
 test('time buckets', () => {
     assert.equal(matchesTime(game({ time: 30 }), ['30']), true);
     assert.equal(matchesTime(game({ time: 45 }), ['30']), false);
@@ -74,6 +68,7 @@ test('Canadian offers first, then cheapest', () => {
 test('price drop percent', () => {
     assert.equal(dropPercent(offer({ price: 75, previousPrice: 100 })), 25);
     assert.equal(dropPercent(offer({ price: 100, previousPrice: 90 })), null);
+    assert.equal(dropPercent(offer({ price: 28.82, previousPrice: 28.9 })), null);
 });
 
 test('month key uses the local date', () => {

@@ -252,7 +252,7 @@ export function Feed({ data, since, route }: { data: SiteData; since: string; ro
                                 ))}
                             </div>
                         </div>
-                        {feed.index && <span class="small muted" style="margin-left:auto">{feed.index.runs} runs since {shortDate(feed.index.since ?? '')} · built {ago(feed.index.generatedAt)}</span>}
+                        {feed.index && <span class="small muted">{feed.index.runs} runs since {shortDate(feed.index.since ?? '')} · built {ago(feed.index.generatedAt)}</span>}
                     </section>
 
                     {feed.error && <Empty>Could not load the feed: {feed.error}</Empty>}

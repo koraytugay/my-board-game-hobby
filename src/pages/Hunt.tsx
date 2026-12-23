@@ -46,11 +46,13 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
             .map((game): HuntRow => {
                 let offers = offersByGame.get(game.id) ?? [];
                 if (q.get('ca') === '1') offers = offers.filter(o => o.country === 'CA');
+                // Sorting by price and price drops go by the prices on the card.
+                const priced = q.get('sellers') === '1' ? offers : offers.filter(o => !isBggListing(o));
                 return {
                     game, offers: sortOffers(offers),
-                    bestNew: cheapest(offers, isNew),
-                    bestUsed: cheapest(offers, isUsed),
-                    drop: Math.max(0, ...offers.map(o => dropPercent(o) ?? 0)),
+                    bestNew: cheapest(priced, isNew),
+                    bestUsed: cheapest(priced, isUsed),
+                    drop: Math.max(0, ...priced.map(o => dropPercent(o) ?? 0)),
                     fresh: offers.some(o => o.firstSeen && o.firstSeen > since),
                 };
             })
@@ -58,11 +60,12 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
             .sort((a, b) => SORTS[sort]?.[1](a, b) || a.game.name.localeCompare(b.game.name));
     }, [data, tab, q.toString()]);
 
-    // Traders are only fetched for Want to Buy and Want in Trade.
+    // Traders and sellers are only fetched for Want to Buy and Want in Trade.
     const hasTraders = tab.list === 'wantToBuy' || tab.list === 'wantInTrade';
     // On by default on Want in Trade, off on Want to Buy; the URL only says when it differs.
     const tradersByDefault = tab.list === 'wantInTrade';
     const showTraders = hasTraders && (q.get('traders') ?? (tradersByDefault ? '1' : '0')) === '1';
+    const showSellers = hasTraders && q.get('sellers') === '1';
     const wanting = useMemo(() => wantingMyListings(data.buyers), [data]);
 
     const withOffers = rows.filter(r => r.offers.length).length;
@@ -86,9 +89,10 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
                         <Chip pressed={showTraders} title="Name everyone in Canada who has the game for trade"
                             onClick={() => setQuery(route, { traders: !showTraders === tradersByDefault ? null : showTraders ? '0' : '1' })}>Show traders</Chip>
                     )}
+                    {hasTraders && <Toggle route={route} name="sellers" title="Used copies for sale on the BGG Market in Canada">Show sellers</Toggle>}
                 </div>
                 <PlayerFilter route={route} />
-                <div class="filter" style="margin-left:auto">
+                <div class="filter">
                     <label class="sr-only" for="sort">Sort</label>
                     <select id="sort" value={sort} onChange={e => setQuery(route, { sort: (e.currentTarget as HTMLSelectElement).value })}>
                         {Object.entries(SORTS).map(([k, [label]]) => <option value={k}>{label}</option>)}
@@ -101,14 +105,14 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
             </ResultLine>
 
             {rows.length === 0 && <Empty>No games match these filters.</Empty>}
-            <div class="gallery gallery--captions">{rows.map(r => <HuntCard row={r} traders={showTraders} wanting={wanting} />)}</div>
+            <div class="gallery gallery--captions">{rows.map(r => <HuntCard row={r} traders={showTraders} sellers={showSellers} wanting={wanting} />)}</div>
         </main>
     );
 }
 
-function HuntCard({ row, traders, wanting }: { row: HuntRow; traders: boolean; wanting: Map<string, string[]> }) {
+function HuntCard({ row, traders, sellers, wanting }: { row: HuntRow; traders: boolean; sellers: boolean; wanting: Map<string, string[]> }) {
     const { game, offers } = row;
-    const stores = offers.filter(o => o.source !== 'trader');
+    const stores = offers.filter(o => o.source !== 'trader' && (sellers || !isBggListing(o)));
     const shown = stores.slice(0, 3);
     const trading = traders ? offers.filter(o => o.source === 'trader') : [];
     return (

@@ -41,7 +41,7 @@ export function Discover({ route }: { route: Route }) {
             <section class="panel toolbar" aria-label="Filters">
                 <PlayerFilter route={route} modes={false} />
                 <TimeFilter route={route} />
-                <div class="filter" style="margin-left:auto">
+                <div class="filter">
                     <label class="sr-only" for="sort">Sort</label>
                     <select id="sort" value={sort} onChange={e => setQuery(route, { sort: (e.currentTarget as HTMLSelectElement).value === 'match' ? null : (e.currentTarget as HTMLSelectElement).value })}>
                         {Object.entries(SORTS).map(([k, [label]]) => <option value={k}>{label}</option>)}

@@ -28,17 +28,15 @@ export function isHunted(game: Game): boolean {
  *   best        BGG's poll says that count is best
  *   recommended recommended at that count, but not best, so Best + Recommended = "plays well at it"
  *   exactly     the game is for exactly that many players
- * count 5 means "5 or more".
  */
 export function matchesPlayers(game: Game, count: number, modes: PlayerMode | PlayerMode[]): boolean {
     const list = (Array.isArray(modes) ? modes : [modes]).filter(m => m !== 'plays');
-    const fits = (n: number) => (count >= 5 ? n >= 5 : n === count);
-    if (!list.length) return count >= 5 ? game.maxPlayers >= 5 : game.minPlayers <= count && count <= game.maxPlayers;
-    const best = game.bestAt.some(fits);
+    if (!list.length) return game.minPlayers <= count && count <= game.maxPlayers;
+    const best = game.bestAt.includes(count);
     return list.some(mode => {
         switch (mode) {
             case 'best': return best;
-            case 'recommended': return !best && game.recommendedAt.some(fits);
+            case 'recommended': return !best && game.recommendedAt.includes(count);
             case 'exactly': return game.minPlayers === count && game.maxPlayers === count;
         }
         return false;
@@ -124,7 +122,7 @@ export function cheapest(offers: Offer[], filter: (o: Offer) => boolean): Offer 
 /** Percent the price dropped, e.g. 25, or null. */
 export function dropPercent(o: Offer): number | null {
     if (o.previousPrice === null || o.price === null || o.previousPrice <= o.price) return null;
-    return Math.round((1 - o.price / o.previousPrice) * 100);
+    return Math.round((1 - o.price / o.previousPrice) * 100) || null;   // under half a percent is no drop
 }
 
 export function money(n: number | null): string {

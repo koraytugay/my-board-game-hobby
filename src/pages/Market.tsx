@@ -54,10 +54,8 @@ function LocalToggle({ route, pick, isNear }: { route: Route; pick: string; isNe
     const on = isLocal(route);
     const picked = route.query.get(pick);
     return (
-        <div class="filter">
-            <Chip pressed={on} title="Only people in Toronto and around it: Mississauga, Vaughan, Markham, Oakville, Oshawa…"
-                onClick={() => setQuery(route, { local: on ? null : '1', ...(!on && picked && !isNear(picked) ? { [pick]: null } : {}) })}>Toronto area</Chip>
-        </div>
+        <Chip pressed={on} title="Only people in Toronto and around it: Mississauga, Vaughan, Markham, Oakville, Oshawa…"
+            onClick={() => setQuery(route, { local: on ? null : '1', ...(!on && picked && !isNear(picked) ? { [pick]: null } : {}) })}>Toronto area</Chip>
     );
 }
 
@@ -93,9 +91,11 @@ function Sellers({ data, route, offers }: { data: SiteData; route: Route; offers
     return (
         <>
             <section class="panel toolbar" aria-label="Filters">
-                <LocalToggle route={route} pick="seller" isNear={name => offers.some(o => o.where === name && nearToronto(o.city))} />
+                <div class="filter">
+                    <LocalToggle route={route} pick="seller" isNear={name => offers.some(o => o.where === name && nearToronto(o.city))} />
+                </div>
                 <PlayerFilter route={route} />
-                <div class="filter" style="margin-left:auto">
+                <div class="filter">
                     <label class="sr-only" for="seller">Seller</label>
                     <select id="seller" value={q.get('seller') ?? ''} onChange={e => setQuery(route, { seller: (e.currentTarget as HTMLSelectElement).value })}>
                         <option value="">All sellers</option>
@@ -166,9 +166,11 @@ function Traders({ data, route, offers }: { data: SiteData; route: Route; offers
     return (
         <>
             <section class="panel toolbar" aria-label="Filters">
-                <LocalToggle route={route} pick="trader" isNear={name => offers.some(o => o.where === name && nearToronto(o.city))} />
+                <div class="filter">
+                    <LocalToggle route={route} pick="trader" isNear={name => offers.some(o => o.where === name && nearToronto(o.city))} />
+                </div>
                 <PlayerFilter route={route} />
-                <div class="filter" style="margin-left:auto">
+                <div class="filter">
                     <label class="sr-only" for="trader">Trader</label>
                     <select id="trader" value={q.get('trader') ?? ''} onChange={e => setQuery(route, { trader: (e.currentTarget as HTMLSelectElement).value })}>
                         <option value="">All traders</option>
@@ -226,11 +228,11 @@ function Buyers({ data, route, all }: { data: SiteData; route: Route; all: Buyer
     return (
         <>
             <section class="panel toolbar" aria-label="Filters">
-                <LocalToggle route={route} pick="buyer" isNear={name => data.buyers.some(b => b.buyers.some(p => p.username === name && nearToronto(p.city)))} />
                 <div class="filter">
+                    <LocalToggle route={route} pick="buyer" isNear={name => data.buyers.some(b => b.buyers.some(p => p.username === name && nearToronto(p.city)))} />
                     <Toggle route={route} name="buy" title="Only people with it on Want to Buy">Buyers only</Toggle>
                 </div>
-                <div class="filter" style="margin-left:auto">
+                <div class="filter">
                     <label class="sr-only" for="buyer">Buyer</label>
                     <select id="buyer" value={who ?? ''} onChange={e => setQuery(route, { buyer: (e.currentTarget as HTMLSelectElement).value || null })}>
                         <option value="">All buyers ({everyone.length})</option>

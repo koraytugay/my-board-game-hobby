@@ -66,7 +66,7 @@ MeepleTracker only, and our own store check wins over MeepleTracker for the same
 
 | Page | What it's for |
 |---|---|
-| Shelf (home) | Owned / Want to Play / For Sale (my BGG Marketplace listings); filters, quick views (save your own), "Pick for me"; sorted by name by default |
+| Shelf (home) | Owned / Want to Play / For Sale (my BGG Marketplace listings); filters, "Pick for me"; sorted by name by default |
 | Feed | Every data run, newest first: in stock, out of stock, price changes, listings, traders. Filters, a "your last visit" marker, and "Load more" for older pages. Beside it: this month's plays, a game to play next, data health |
 | Tier List | Owned games I rated, S (10) to F (1–2), by my BGG rating |
 | Plays | Calendar tab: month calendar with covers, most played, first plays, last 12 months. History tab: when I last played each game (this month, earlier this year, last year) |

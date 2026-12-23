@@ -24,8 +24,8 @@ export function Badge({ tone = 'neutral', children, title }: { tone?: Tone; chil
     return <span class={`badge badge--${tone}`} title={title}>{children}</span>;
 }
 
-export function Chip({ pressed, onClick, children, dashed, title }: { pressed?: boolean; onClick: () => void; children: ComponentChildren; dashed?: boolean; title?: string }) {
-    return <button type="button" class={`chip${dashed ? ' chip--dashed' : ''}`} aria-pressed={pressed} onClick={onClick} title={title}>{children}</button>;
+export function Chip({ pressed, onClick, children, title }: { pressed?: boolean; onClick: () => void; children: ComponentChildren; title?: string }) {
+    return <button type="button" class="chip" aria-pressed={pressed} onClick={onClick} title={title}>{children}</button>;
 }
 
 export function Segmented<T extends string>({ label, value, options, onChange }: {
@@ -52,7 +52,7 @@ export function Tabs({ tabs, current }: { tabs: { key: string; label: string; co
     );
 }
 
-/** Players 1 2 3 4 5+ and what the count means. Query keys: p, pm (comma list; Best and Recommended combine). */
+/** Players 1 2 3 4 and what the count means. Query keys: p, pm (comma list; Best and Recommended combine). */
 export function PlayerFilter({ route, modes = true }: { route: Route; modes?: boolean }) {
     const p = route.query.get('p');
     const picked = playerModes(route.query);
@@ -61,8 +61,8 @@ export function PlayerFilter({ route, modes = true }: { route: Route; modes?: bo
         <div class="filter">
             <span class="filter__label">Players</span>
             <div class="chips">
-                {['1', '2', '3', '4', '5'].map(n => (
-                    <Chip pressed={p === n} onClick={() => setQuery(route, { p: p === n ? null : n })}>{n === '5' ? '5+' : n}</Chip>
+                {['1', '2', '3', '4'].map(n => (
+                    <Chip pressed={p === n} onClick={() => setQuery(route, { p: p === n ? null : n })}>{n}</Chip>
                 ))}
             </div>
             {modes && (
