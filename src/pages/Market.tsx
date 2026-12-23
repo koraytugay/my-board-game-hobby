@@ -15,7 +15,7 @@ const SORTS: Record<string, [string, (a: ListedGame, b: ListedGame) => number]> 
     dear: ['Price: high to low', (a, b) => b.lowest - a.lowest],
 };
 
-export function Market({ data, route, since }: { data: SiteData; route: Route; since: string }) {
+export function Market({ data, route }: { data: SiteData; route: Route }) {
     const tab = route.path[1] === 'traders' || route.path[1] === 'buyers' ? route.path[1] : 'sellers';
     const sellerOffers = data.offers.filter(o => o.source === 'seller' || o.source === 'bggMarket');
     const traderOffers = data.offers.filter(o => o.source === 'trader');
@@ -33,14 +33,14 @@ export function Market({ data, route, since }: { data: SiteData; route: Route; s
                 </div>
                 <Search route={route} placeholder="Search games" />
             </div>
-            {tab === 'sellers' && <Sellers data={data} route={route} offers={sellerOffers} since={since} />}
-            {tab === 'traders' && <Traders data={data} route={route} offers={traderOffers} since={since} />}
+            {tab === 'sellers' && <Sellers data={data} route={route} offers={sellerOffers} />}
+            {tab === 'traders' && <Traders data={data} route={route} offers={traderOffers} />}
             {tab === 'buyers' && <Buyers data={data} route={route} />}
         </main>
     );
 }
 
-function Sellers({ data, route, offers, since }: { data: SiteData; route: Route; offers: Offer[]; since: string }) {
+function Sellers({ data, route, offers }: { data: SiteData; route: Route; offers: Offer[] }) {
     const q = route.query;
     const sort = q.get('sort') ?? 'name';
     // Sellers with the most listings first.
@@ -57,7 +57,6 @@ function Sellers({ data, route, offers, since }: { data: SiteData; route: Route;
             return (q.get('mine') !== '1' || g.lists.some(l => HUNT_LISTS.includes(l) || l === 'wantToPlay'))
                 && (!q.get('seller') || o.where === q.get('seller'))
                 && (!q.get('cond') || o.condition === q.get('cond'))
-                && (q.get('new') !== '1' || (o.firstSeen ?? '') > since)
                 && (!p || matchesPlayers(g, Number(p), mode))
                 && matchesSearch(g, q.get('q') ?? '');
         });
@@ -68,7 +67,7 @@ function Sellers({ data, route, offers, since }: { data: SiteData; route: Route;
             const listings = list.sort((a, b) => (a.price ?? 0) - (b.price ?? 0) || a.where.localeCompare(b.where));
             return { gameId, listings, lowest: listings[0].price ?? 0, newest: listings.map(o => o.firstSeen ?? '').sort().at(-1) ?? '' };
         }).sort((a, b) => (SORTS[sort]?.[1] ?? SORTS.name[1])(a, b) || data.games[a.gameId].name.localeCompare(data.games[b.gameId].name));
-    }, [data, q.toString(), since]);
+    }, [data, q.toString()]);
     const listingCount = shown.reduce((n, s) => n + s.listings.length, 0);
 
     return (
@@ -76,7 +75,6 @@ function Sellers({ data, route, offers, since }: { data: SiteData; route: Route;
             <section class="panel toolbar" aria-label="Filters">
                 <div class="filter">
                     <Toggle route={route} name="mine">On my lists</Toggle>
-                    <Toggle route={route} name="new" title="New since your last visit">New</Toggle>
                 </div>
                 <PlayerFilter route={route} />
                 <div class="filter" style="margin-left:auto">
@@ -127,7 +125,7 @@ export function ListingLine({ offer: o, label = o.where }: { offer: Offer; label
     );
 }
 
-function Traders({ data, route, offers, since }: { data: SiteData; route: Route; offers: Offer[]; since: string }) {
+function Traders({ data, route, offers }: { data: SiteData; route: Route; offers: Offer[] }) {
     const q = route.query;
     // Traders with the most games first.
     const counts = offers.reduce((m, o) => m.set(o.where, (m.get(o.where) ?? 0) + 1), new Map<string, number>());
@@ -142,18 +140,14 @@ function Traders({ data, route, offers, since }: { data: SiteData; route: Route;
             .map(([id, list]) => ({ game: data.games[id], list }))
             .filter(({ game, list }) => game && !game.lists.includes('owned')
                 && (!q.get('trader') || list.some(o => o.where === q.get('trader')))
-                && (q.get('new') !== '1' || list.some(o => (o.firstSeen ?? '') > since))
                 && (!p || matchesPlayers(game, Number(p), mode))
                 && matchesSearch(game, q.get('q') ?? ''))
             .sort((a, b) => (q.get('sort') === 'name' ? 0 : b.list.length - a.list.length) || a.game.name.localeCompare(b.game.name));
-    }, [data, q.toString(), since]);
+    }, [data, q.toString()]);
 
     return (
         <>
             <section class="panel toolbar" aria-label="Filters">
-                <div class="filter">
-                    <Toggle route={route} name="new" title="New since your last visit">New</Toggle>
-                </div>
                 <PlayerFilter route={route} />
                 <div class="filter" style="margin-left:auto">
                     <label class="sr-only" for="trader">Trader</label>
@@ -215,7 +209,7 @@ function Buyers({ data, route }: { data: SiteData; route: Route }) {
         <>
             <section class="panel toolbar" aria-label="Filters">
                 <div class="filter">
-                    <Toggle route={route} name="buy" title="Only people with it on Want to Buy">Want to Buy</Toggle>
+                    <Toggle route={route} name="buy" title="Only people with it on Want to Buy">Buyers only</Toggle>
                 </div>
                 <div class="filter" style="margin-left:auto">
                     <label class="sr-only" for="buyer">Buyer</label>

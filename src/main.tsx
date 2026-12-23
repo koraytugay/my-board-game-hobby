@@ -69,7 +69,7 @@ function App() {
     else if (section === 'plays') page = <Plays data={data} route={route} />;
     else if (section === 'hunt') page = <Hunt data={data} route={route} since={since} />;
     else if (section === 'smartbuy') page = <SmartBuy data={data} route={route} />;
-    else if (section === 'market') page = <Market data={data} route={route} since={since} />;
+    else if (section === 'market') page = <Market data={data} route={route} />;
     else if (section === 'discover') page = <Discover route={route} />;
     else if (section === 'game') page = <GamePage data={data} id={route.path[1]} />;
     else if (section === 'user') page = <PersonPage key={route.path[1]} data={data} name={decodeURIComponent(route.path[1] ?? '')} />;
