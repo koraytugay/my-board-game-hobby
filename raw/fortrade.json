@@ -1004,15 +1004,6 @@
           "updated": "2023-03-01 13:08:05"
         },
         {
-          "username": "emspace",
-          "city": "",
-          "state": "",
-          "country": "Canada",
-          "condition": "Very good",
-          "comment": "",
-          "updated": "2022-11-04 19:03:59"
-        },
-        {
           "username": "getdafunkout",
           "city": "Vancouver",
           "state": "BC",
@@ -2336,15 +2327,6 @@
           "condition": "",
           "comment": "",
           "updated": "2026-03-21 23:03:54"
-        },
-        {
-          "username": "Timeac",
-          "city": "Ancaster",
-          "state": "ON",
-          "country": "Canada",
-          "condition": "New in Wrap",
-          "comment": "",
-          "updated": "2025-01-04 13:14:48"
         }
       ],
       "checked": "2026-12-22T18:42:46.580Z"

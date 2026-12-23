@@ -1,6 +1,6 @@
 import { useMemo } from 'preact/hooks';
 import type { Game, ListKey, Offer, SiteData } from '../types.ts';
-import { Country, ResultLine, plural, Cover, GalleryItem, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
+import { Chip, Country, ResultLine, plural, Cover, GalleryItem, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
 import { href, setQuery, type Route } from '../lib/router.ts';
 import { personHref, wantingMyListings } from '../lib/people.ts';
 import { ListingLine } from './Market.tsx';
@@ -60,7 +60,9 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
 
     // Traders are only fetched for Want to Buy and Want in Trade.
     const hasTraders = tab.list === 'wantToBuy' || tab.list === 'wantInTrade';
-    const showTraders = hasTraders && q.get('traders') === '1';
+    // On by default on Want in Trade, off on Want to Buy; the URL only says when it differs.
+    const tradersByDefault = tab.list === 'wantInTrade';
+    const showTraders = hasTraders && (q.get('traders') ?? (tradersByDefault ? '1' : '0')) === '1';
     const wanting = useMemo(() => wantingMyListings(data.buyers), [data]);
 
     const withOffers = rows.filter(r => r.offers.length).length;
@@ -80,7 +82,10 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
                     <Toggle route={route} name="avail" title="Has any offer: a store, a used listing or a trader">In Stock</Toggle>
                     <Toggle route={route} name="ca">Canada only</Toggle>
                     <Toggle route={route} name="drop">Price dropped</Toggle>
-                    {hasTraders && <Toggle route={route} name="traders" title="Name everyone in Canada who has the game for trade">Show traders</Toggle>}
+                    {hasTraders && (
+                        <Chip pressed={showTraders} title="Name everyone in Canada who has the game for trade"
+                            onClick={() => setQuery(route, { traders: !showTraders === tradersByDefault ? null : showTraders ? '0' : '1' })}>Show traders</Chip>
+                    )}
                 </div>
                 <PlayerFilter route={route} />
                 <div class="filter" style="margin-left:auto">
@@ -134,8 +139,8 @@ function HuntCard({ row, traders, wanting }: { row: HuntRow; traders: boolean; w
                     {trading.map(o => (
                         <a class={wanting.has(o.where) ? 'is-wanting' : 'is-bgg'} href={personHref(o)!}
                             title={wanting.has(o.where) ? `Wants from your listings: ${wanting.get(o.where)!.join(', ')}` : o.condition || undefined}>
-                            <span class="offer-lines__where">{o.where}</span>
-                            <span class="muted">{o.city || 'Canada'}</span>
+                            <span class="offer-lines__where offer-lines__trader">{o.where}</span>
+                            <span class="offer-lines__city" title={o.city}>{o.city || 'Canada'}</span>
                         </a>
                     ))}
                 </div>

@@ -13,6 +13,9 @@ branch="${GITHUB_REF_NAME:-$(git rev-parse --abbrev-ref HEAD)}"
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+# Nothing about ignored users gets committed, including what a failed fetch carried over.
+node "$(dirname "$0")/../../pipeline/purge-ignored.js" "$@"
+
 # A file that lost most of its entries is a broken fetch: put it back, commit the rest, then fail.
 status=0
 if ! suspect=$(node "$(dirname "$0")/../../pipeline/validate-raw.js" "$@"); then

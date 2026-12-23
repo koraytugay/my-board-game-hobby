@@ -16,6 +16,7 @@ const fs = require('fs');
 const { data } = require('./lib/paths');
 const { parsePlayerCounts } = require('./common');
 const { discoverSellers } = require('./lib/seller-discovery');
+const { ignoredUsers } = require('./lib/ignored-users');
 const { sleep, writeFileAtomic } = require('./lib/util');
 const { getJson } = require('./lib/bgg-http');
 
@@ -156,7 +157,8 @@ function trackNewSellers() {
 }
 
 async function main() {
-    const sellers = trackNewSellers();
+    const ignored = ignoredUsers();
+    const sellers = trackNewSellers().filter(s => !ignored.has(s.username.toLowerCase()));
     let previous = {};
     try { previous = JSON.parse(fs.readFileSync(OUTPUT_FILE, 'utf8')).sellers || {}; } catch (e) { /* first run */ }
 

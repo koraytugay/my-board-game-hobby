@@ -9,6 +9,7 @@ import { HUNT_LISTS, matchesPlayers, matchesSearch, money, shortDate, playerMode
 interface ListedGame { gameId: string; listings: Offer[]; lowest: number; newest: string }
 
 const SORTS: Record<string, [string, (a: ListedGame, b: ListedGame) => number]> = {
+    name: ['Name', () => 0], // ties are broken by name, so this sorts by name alone
     newest: ['Newest', (a, b) => b.newest.localeCompare(a.newest)],
     cheap: ['Price: low to high', (a, b) => a.lowest - b.lowest],
     dear: ['Price: high to low', (a, b) => b.lowest - a.lowest],
@@ -41,8 +42,10 @@ export function Market({ data, route, since }: { data: SiteData; route: Route; s
 
 function Sellers({ data, route, offers, since }: { data: SiteData; route: Route; offers: Offer[]; since: string }) {
     const q = route.query;
-    const sort = q.get('sort') ?? 'newest';
-    const sellers = [...new Set(offers.map(o => o.where))].sort((a, b) => a.localeCompare(b));
+    const sort = q.get('sort') ?? 'name';
+    // Sellers with the most listings first.
+    const counts = offers.reduce((m, o) => m.set(o.where, (m.get(o.where) ?? 0) + 1), new Map<string, number>());
+    const sellers = [...counts.keys()].sort((a, b) => counts.get(b)! - counts.get(a)! || a.localeCompare(b));
     const conditions = [...new Set(offers.map(o => o.condition).filter(Boolean))].sort();
 
     const shown = useMemo(() => {
@@ -64,7 +67,7 @@ function Sellers({ data, route, offers, since }: { data: SiteData; route: Route;
         return [...byGame].map(([gameId, list]): ListedGame => {
             const listings = list.sort((a, b) => (a.price ?? 0) - (b.price ?? 0) || a.where.localeCompare(b.where));
             return { gameId, listings, lowest: listings[0].price ?? 0, newest: listings.map(o => o.firstSeen ?? '').sort().at(-1) ?? '' };
-        }).sort((a, b) => (SORTS[sort]?.[1] ?? SORTS.newest[1])(a, b) || data.games[a.gameId].name.localeCompare(data.games[b.gameId].name));
+        }).sort((a, b) => (SORTS[sort]?.[1] ?? SORTS.name[1])(a, b) || data.games[a.gameId].name.localeCompare(data.games[b.gameId].name));
     }, [data, q.toString(), since]);
     const listingCount = shown.reduce((n, s) => n + s.listings.length, 0);
 
@@ -80,7 +83,7 @@ function Sellers({ data, route, offers, since }: { data: SiteData; route: Route;
                     <label class="sr-only" for="seller">Seller</label>
                     <select id="seller" value={q.get('seller') ?? ''} onChange={e => setQuery(route, { seller: (e.currentTarget as HTMLSelectElement).value })}>
                         <option value="">All sellers</option>
-                        {sellers.map(s => <option value={s}>{s} ({offers.filter(o => o.where === s).length})</option>)}
+                        {sellers.map(s => <option value={s}>{s} ({counts.get(s)})</option>)}
                     </select>
                     <label class="sr-only" for="cond">Condition</label>
                     <select id="cond" value={q.get('cond') ?? ''} onChange={e => setQuery(route, { cond: (e.currentTarget as HTMLSelectElement).value })}>
@@ -126,7 +129,9 @@ export function ListingLine({ offer: o, label = o.where }: { offer: Offer; label
 
 function Traders({ data, route, offers, since }: { data: SiteData; route: Route; offers: Offer[]; since: string }) {
     const q = route.query;
-    const traders = [...new Set(offers.map(o => o.where))].sort((a, b) => a.localeCompare(b));
+    // Traders with the most games first.
+    const counts = offers.reduce((m, o) => m.set(o.where, (m.get(o.where) ?? 0) + 1), new Map<string, number>());
+    const traders = [...counts.keys()].sort((a, b) => counts.get(b)! - counts.get(a)! || a.localeCompare(b));
 
     const shown = useMemo(() => {
         const p = q.get('p');
@@ -154,7 +159,7 @@ function Traders({ data, route, offers, since }: { data: SiteData; route: Route;
                     <label class="sr-only" for="trader">Trader</label>
                     <select id="trader" value={q.get('trader') ?? ''} onChange={e => setQuery(route, { trader: (e.currentTarget as HTMLSelectElement).value })}>
                         <option value="">All traders</option>
-                        {traders.map(t => <option value={t}>{t} ({offers.filter(o => o.where === t).length})</option>)}
+                        {traders.map(t => <option value={t}>{t} ({counts.get(t)})</option>)}
                     </select>
                     <label class="sr-only" for="sort">Sort</label>
                     <select id="sort" value={q.get('sort') ?? 'traders'} onChange={e => setQuery(route, { sort: (e.currentTarget as HTMLSelectElement).value === 'traders' ? null : (e.currentTarget as HTMLSelectElement).value })}>

@@ -44,7 +44,7 @@ raw/                     what the fetchers write
   fortrade.json          Canadian BGG users with my wanted games for trade
   buyers.json            my BGG listings and the Canadians who want those games
   people.json            those people's profiles, listings and lists
-  skipped-sellers.json   BGG users to ignore everywhere: their listings, trades, wants and pages (add a name by hand)
+  skipped-sellers.json   BGG users to ignore everywhere: their listings, trades, wants and pages (add a name by hand, then run `node pipeline/purge-ignored.js`)
 src/stores.json          the stores, ignored stores and exchange rates
 scripts/build-data.ts    every rule about what to show; writes site.json, recommendations.json and people.json
 scripts/build-feed.ts    the Feed: state/feed-archive.json (the old repo's runs) + this repo's history of raw/

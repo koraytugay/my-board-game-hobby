@@ -148,6 +148,13 @@ function isNews(e: FeedEvent): boolean {
 }
 const filterNews = (runs: FeedRun[]) => runs.map(r => ({ ...r, events: r.events.filter(isNews) }));
 
+/** Without the users ignored today: old commits are replayed with the ignore list they had then. */
+function withoutIgnored(runs: FeedRun[]): FeedRun[] {
+    const ignored = new Set((JSON.parse(readFileSync(join(ROOT, 'raw', 'skipped-sellers.json'), 'utf8')) as string[]).map(s => s.toLowerCase()));
+    const theirs = (e: FeedEvent) => e.source !== 'store' && e.source !== 'meepletracker' && ignored.has(e.where.toLowerCase());
+    return runs.map(r => ({ ...r, events: r.events.filter(e => !theirs(e)) }));
+}
+
 const started = Date.now();
 const archiveAt = process.argv.indexOf('--archive');
 if (archiveAt !== -1) {
@@ -175,7 +182,7 @@ if (isRepo) {
 }
 // The archive ends where this repo's history starts.
 const archiveEnd = archive.at(-1)?.at ?? '';
-const runs = [...archive, ...own.filter(r => r.at > archiveEnd)];
+const runs = withoutIgnored([...archive, ...own.filter(r => r.at > archiveEnd)]);
 const commitsSeen = `${archive.length} archived runs + ${own.length} runs here (${replayed} commits replayed)`;
 
 const blips = dropBlips(runs);

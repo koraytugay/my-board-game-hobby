@@ -19,6 +19,7 @@ const OUTPUT_FILE = data('fortrade.json');
 const { parseItems } = require('./lib/bgg-xml');
 const { sleep, writeFileAtomic } = require('./lib/util');
 const { getJson } = require('./lib/bgg-http');
+const { ignoredUsers } = require('./lib/ignored-users');
 
 const PAGE_SIZE = 50;
 const MAX_PAGES = 10;           // 500 listers per game is plenty
@@ -48,8 +49,9 @@ function toLister(item) {
     };
 }
 
-function summarize(items, countryCode, complete, reportedTotal) {
-    const listers = items.filter(i => i.status && i.status.fortrade !== false && i.user && i.user.username);
+function summarize(items, countryCode, complete, reportedTotal, ignored = ignoredUsers()) {
+    const listers = items.filter(i => i.status && i.status.fortrade !== false && i.user && i.user.username
+        && !ignored.has(i.user.username.toLowerCase()));
     return {
         total: Math.max(listers.length, Number(reportedTotal) || 0),
         noCountry: listers.filter(i => !i.user.isocountry).length,
