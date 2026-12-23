@@ -1,6 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="45" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="46" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
 <play id="122420286" date="2026-12-22" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
 			<item name="On Tour" objecttype="thing" objectid="251412">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+<play id="122421849" date="2026-12-22" quantity="1" length="45" incomplete="0" nowinstats="0" location="">
+			<item name="Resist!" objecttype="thing" objectid="352697">
 				<subtypes>
 										<subtype value="boardgame" />
 									</subtypes>
