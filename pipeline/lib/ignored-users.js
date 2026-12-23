@@ -47,11 +47,6 @@ const PURGE = {
         }
         return file;
     },
-    'sellers.json': (file, gone) => {
-        for (const name of Object.keys(file.sellers || {})) if (gone(name)) delete file.sellers[name];
-        return file;
-    },
-    'tracked-sellers.json': (file, gone) => file.filter(s => !gone(s.username)),
     'fortrade.json': (file, gone) => {
         for (const game of each(file.games)) game.listers = game.listers.filter(l => !gone(l.username));
         return file;

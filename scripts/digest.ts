@@ -1,5 +1,5 @@
-// The morning email: what doesn't sell out in an hour, since the last digest: price drops, new traders, new buyers,
-// the sellers tracked since then, and the games played. In stock and new used copies go out right after
+// The morning email: what doesn't sell out in an hour, since the last digest: price drops, new traders, new buyers
+// and the games played. In stock and new used copies go out right after
 // each run instead (alerts.ts). Run after `npm run data` and `npm run feed`.
 //
 //   node scripts/digest.ts <out.json>
@@ -36,26 +36,6 @@ function lines(kind: FeedKind): Line[] {
         .sort((a, b) => a.text.localeCompare(b.text));
 }
 const sections: Section[] = KINDS.map(k => ({ title: k.title, lines: lines(k.kind) })).filter(s => s.lines.length);
-
-// Sellers the sellers job started tracking since the last digest (local pickup sellers it found listing
-// a wanted game): tracked-sellers.json now, against the version from before the last digest.
-function newSellers(): Line[] {
-    const file = 'raw/tracked-sellers.json';
-    const git = (...args: string[]) => spawnSync('git', ['-C', ROOT, ...args], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
-    const rev = git('rev-list', '-1', `--before=${since}`, 'HEAD', '--', file).stdout.trim();
-    if (!rev) return []; // no history to compare with: don't call every seller new
-    const names = (list: { username: string }[]) => new Set(list.map(s => s.username.toLowerCase()));
-    const before = names(JSON.parse(git('show', `${rev}:${file}`).stdout || '[]'));
-    const current: { username: string }[] = JSON.parse(readFileSync(join(ROOT, file), 'utf8'));
-    const listings = JSON.parse(readFileSync(join(ROOT, 'raw', 'sellers.json'), 'utf8')).sellers ?? {};
-    const skip = ignoredUsers();
-    return current.filter(s => !before.has(s.username.toLowerCase()) && !skip.has(s.username.toLowerCase())).map(s => {
-        const n = listings[s.username]?.listings?.length ?? 0;
-        return { href: siteUrl ? `${siteUrl}#/market/sellers?seller=${encodeURIComponent(s.username)}` : '', text: `${s.username}: ${n} listing${n === 1 ? '' : 's'}` };
-    });
-}
-const sellerLines = newSellers();
-if (sellerLines.length) sections.push({ title: 'New sellers tracked', lines: sellerLines });
 
 // People in Canada who put a game you're selling on their Want to Buy or Want in Trade list since the last
 // digest: buyers.json now, against the version from before the last digest.

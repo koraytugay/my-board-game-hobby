@@ -1,4 +1,4 @@
-// Alerts when a source stays broken: a store, MeepleTracker, the sellers or the traders failing 3 checks
+// Alerts when a source stays broken: a store, MeepleTracker or the traders failing 3 checks
 // in a row or not succeeding for too long, and again once it works. Run after `npm run data`; reads the
 // health in site.json. The rules are in src/lib/health.ts.
 //

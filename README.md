@@ -21,7 +21,6 @@ Fetch fresh data by hand (they write to `raw/` and `public/covers/`):
 ```sh
 npm run fetch:collection     # BGG collection and plays, covers (BGG_USER, BGG_PASSWORD)
 npm run fetch:want-to-buy    # our own store checks: Want to Buy (+ BGG Market listings for Want in Trade)
-npm run fetch:sellers        # tracked BGG Market sellers
 npm run fetch:traders        # Canadian traders (BGG_USER, BGG_PASSWORD)
 npm run fetch:meepletracker
 npm run fetch:metadata       # recommendations, designers, best-at
@@ -41,7 +40,6 @@ raw/                     what the fetchers write
   best-at.json, designers.json, game-overrides.json, recommendations.json
   availability.json      our own store checks for Want to Buy (+ BGG Market listings)
   meepletracker.json     extra stores; the only store prices for Like to Have and Thinking About
-  sellers.json           tracked BGG Market sellers
   fortrade.json          Canadian BGG users with my wanted games for trade
   buyers.json            my BGG listings and the Canadians who want those games
   people.json            those people's profiles, listings and lists
@@ -74,7 +72,7 @@ MeepleTracker only, and our own store check wins over MeepleTracker for the same
 | Plays | Calendar tab: month calendar with covers, most played, first plays, last 12 months. History tab: when I last played each game (this month, earlier this year, last year) |
 | Hunt | Want to Buy / Want in Trade / Like to Have / Thinking About, each its own tab, as cards; Want in Trade shows used prices only |
 | Smart Buy | In-stock Want to Buy and Like to Have games by store, basket total (no Want in Trade: used price only) |
-| Market | BGG Market listings from sellers; Canadian traders; buyers for your listings |
+| Market | BGG Market listings, from anyone in Canada, of games on Want to Buy and Want in Trade; Canadian traders; buyers for your listings |
 | Person | A buyer, trader or seller (click any name): what you could offer them, and what of theirs you want |
 | Discover | Recommendations based on the games I rate highest |
 | Game | Everything about one game: facts, every offer by source, traders, plays |
@@ -87,11 +85,11 @@ Every filter is in the URL, so any view can be bookmarked.
 |---|---|---|
 | Collection | every 3 hours | BGG collection and plays, covers for new games |
 | Stock | 4× a day | Want to Buy at every store, then a re-check of only what failed |
-| Market | daily | sellers, traders (and buyers) and MeepleTracker as three separate jobs |
+| Market | daily | traders (and buyers) and MeepleTracker as two separate jobs |
 | Buyers' lists | 4× a day, between Collection runs | each buyer's lists for their page: 30 minutes a run, BGG's XML API allows only ~30 collections a day, so each person is read monthly, those who want the most of your listings first |
 | Metadata | weekly | recommendations, designers, best-at |
 | Deploy | after each of the above, and on push | tests, site data, the Feed, the in-stock email, health alerts, publish to GitHub Pages |
-| Digest | daily, 8 AM Toronto | price drops, new traders, new sellers tracked, and yesterday's plays |
+| Digest | daily, 8 AM Toronto | price drops, new traders, new buyers, and yesterday's plays |
 | CI | on pull requests | tests, typecheck and a build |
 | Run now | by hand | pick any job above |
 

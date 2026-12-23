@@ -9,7 +9,7 @@ test('a file that lost most of its entries is refused', () => {
     assert.strictEqual(problem('recommendations.json', recs(100), recs(80)), null);
     assert.strictEqual(problem('recommendations.json', recs(5), recs(0)), null);
     assert.match(problem('recommendations.json', recs(100), '{"recomm'), /cannot be read/);
-    assert.strictEqual(problem('tracked-sellers.json', '[]', 'nonsense'), null);
+    assert.strictEqual(problem('skipped-sellers.json', '[]', 'nonsense'), null);
 });
 
 test('a drop that stays for 3 days is accepted', () => {

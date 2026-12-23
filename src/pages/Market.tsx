@@ -1,9 +1,10 @@
 import { useMemo } from 'preact/hooks';
 import type { BuyerGame, Offer, SiteData } from '../types.ts';
-import { Badge, GalleryItem, ResultLine, plural, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
+import { Badge, Chip, GalleryItem, ResultLine, plural, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
 import { href, setQuery, type Route } from '../lib/router.ts';
 import { personHref } from '../lib/people.ts';
-import { HUNT_LISTS, matchesPlayers, matchesSearch, money, shortDate, playerModes } from '../lib/games.ts';
+import { nearToronto } from '../lib/places.ts';
+import { matchesPlayers, matchesSearch, money, shortDate, playerModes } from '../lib/games.ts';
 
 /** A game's listings on the Sellers tab, cheapest first. */
 interface ListedGame { gameId: string; listings: Offer[]; lowest: number; newest: string }
@@ -17,8 +18,13 @@ const SORTS: Record<string, [string, (a: ListedGame, b: ListedGame) => number]> 
 
 export function Market({ data, route }: { data: SiteData; route: Route }) {
     const tab = route.path[1] === 'traders' || route.path[1] === 'buyers' ? route.path[1] : 'sellers';
-    const sellerOffers = data.offers.filter(o => o.source === 'seller' || o.source === 'bggMarket');
-    const traderOffers = data.offers.filter(o => o.source === 'trader');
+    // "Toronto area" applies to every tab, and to the lists of people to pick from.
+    const local = isLocal(route);
+    const near = (p: { city: string }) => !local || nearToronto(p.city);
+    const sellerOffers = data.offers.filter(o => (o.source === 'seller' || o.source === 'bggMarket') && near(o));
+    const traderOffers = data.offers.filter(o => o.source === 'trader' && near(o));
+    const buyers = (data.buyers ?? []).map(b => ({ ...b, buyers: b.buyers.filter(near) })).filter(b => !local || b.buyers.length);
+    const to = (key: string) => href(`market/${key}`) + (local ? '?local=1' : '');
 
     return (
         <main class="page">
@@ -26,17 +32,32 @@ export function Market({ data, route }: { data: SiteData; route: Route }) {
                 <div class="page-head__title">
                     <h1>Market</h1>
                     <Tabs current={tab} tabs={[
-                        { key: 'sellers', label: 'Sellers', count: new Set(sellerOffers.map(o => o.gameId)).size, to: href('market/sellers') },
-                        { key: 'traders', label: 'Traders', count: new Set(traderOffers.map(o => o.gameId)).size, to: href('market/traders') },
-                        { key: 'buyers', label: 'Buyers', count: (data.buyers ?? []).length, to: href('market/buyers') },
+                        { key: 'sellers', label: 'Sellers', count: new Set(sellerOffers.map(o => o.gameId)).size, to: to('sellers') },
+                        { key: 'traders', label: 'Traders', count: new Set(traderOffers.map(o => o.gameId)).size, to: to('traders') },
+                        { key: 'buyers', label: 'Buyers', count: buyers.length, to: to('buyers') },
                     ]} />
                 </div>
                 <Search route={route} placeholder="Search games" />
             </div>
             {tab === 'sellers' && <Sellers data={data} route={route} offers={sellerOffers} />}
             {tab === 'traders' && <Traders data={data} route={route} offers={traderOffers} />}
-            {tab === 'buyers' && <Buyers data={data} route={route} />}
+            {tab === 'buyers' && <Buyers data={data} route={route} all={buyers} />}
         </main>
+    );
+}
+
+const isLocal = (route: Route) => route.query.get('local') === '1';
+const area = (route: Route) => isLocal(route) ? 'in the Toronto area' : 'in Canada';
+
+/** Only people in and around Toronto. Someone picked in the dropdown (`pick`) who isn't is unpicked. */
+function LocalToggle({ route, pick, isNear }: { route: Route; pick: string; isNear: (name: string) => boolean }) {
+    const on = isLocal(route);
+    const picked = route.query.get(pick);
+    return (
+        <div class="filter">
+            <Chip pressed={on} title="Only people in Toronto and around it: Mississauga, Vaughan, Markham, Oakville, Oshawa…"
+                onClick={() => setQuery(route, { local: on ? null : '1', ...(!on && picked && !isNear(picked) ? { [pick]: null } : {}) })}>Toronto area</Chip>
+        </div>
     );
 }
 
@@ -54,8 +75,7 @@ function Sellers({ data, route, offers }: { data: SiteData; route: Route; offers
         const kept = offers.filter(o => {
             const g = data.games[o.gameId];
             if (!g || g.lists.includes('owned') || g.lists.includes('dontBuy')) return false;
-            return (q.get('mine') !== '1' || g.lists.some(l => HUNT_LISTS.includes(l) || l === 'wantToPlay'))
-                && (!q.get('seller') || o.where === q.get('seller'))
+            return (!q.get('seller') || o.where === q.get('seller'))
                 && (!q.get('cond') || o.condition === q.get('cond'))
                 && (!p || matchesPlayers(g, Number(p), mode))
                 && matchesSearch(g, q.get('q') ?? '');
@@ -73,9 +93,7 @@ function Sellers({ data, route, offers }: { data: SiteData; route: Route; offers
     return (
         <>
             <section class="panel toolbar" aria-label="Filters">
-                <div class="filter">
-                    <Toggle route={route} name="mine">On my lists</Toggle>
-                </div>
+                <LocalToggle route={route} pick="seller" isNear={name => offers.some(o => o.where === name && nearToronto(o.city))} />
                 <PlayerFilter route={route} />
                 <div class="filter" style="margin-left:auto">
                     <label class="sr-only" for="seller">Seller</label>
@@ -94,7 +112,7 @@ function Sellers({ data, route, offers }: { data: SiteData; route: Route; offers
                     </select>
                 </div>
             </section>
-            <ResultLine lead={plural(shown.length, 'game')} note={`${plural(listingCount, 'listing')} from ${sellers.length} BGG Market sellers · games you own or marked “don't buy” are hidden`} />
+            <ResultLine lead={plural(shown.length, 'game')} note={`${plural(listingCount, 'listing')} from ${sellers.length} BGG Market sellers ${area(route)} · games on Want to Buy or Want in Trade`} />
             {shown.length === 0 && <Empty>No listings match these filters.</Empty>}
             <div class="gallery gallery--captions">
                 {shown.map(({ gameId, listings }) => {
@@ -148,6 +166,7 @@ function Traders({ data, route, offers }: { data: SiteData; route: Route; offers
     return (
         <>
             <section class="panel toolbar" aria-label="Filters">
+                <LocalToggle route={route} pick="trader" isNear={name => offers.some(o => o.where === name && nearToronto(o.city))} />
                 <PlayerFilter route={route} />
                 <div class="filter" style="margin-left:auto">
                     <label class="sr-only" for="trader">Trader</label>
@@ -162,7 +181,7 @@ function Traders({ data, route, offers }: { data: SiteData; route: Route; offers
                     </select>
                 </div>
             </section>
-            <ResultLine lead={plural(shown.length, 'game')} note={`marked for trade by ${traders.length} BGG users in Canada · games you own are hidden`} />
+            <ResultLine lead={plural(shown.length, 'game')} note={`marked for trade by ${traders.length} BGG users ${area(route)} · games you own are hidden`} />
             {shown.length === 0 && <Empty>No traders match these filters.</Empty>}
             <div class="gallery gallery--captions">
                 {shown.map(({ game: g, list }) => (
@@ -186,9 +205,8 @@ function Traders({ data, route, offers }: { data: SiteData; route: Route; offers
 const listDate = (t: string) => t ? new Date(t.replace(' ', 'T') + 'Z').toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }) : '';
 
 /** The games you have listed on the BGG Marketplace, each with the Canadians who want it. */
-function Buyers({ data, route }: { data: SiteData; route: Route }) {
+function Buyers({ data, route, all }: { data: SiteData; route: Route; all: BuyerGame[] }) {
     const q = route.query;
-    const all = data.buyers ?? [];
     const buyOnly = q.get('buy') === '1';
     const who = q.get('buyer');
     // Everyone, most of your games wanted first: pick one to see just their games and contact them once.
@@ -196,18 +214,19 @@ function Buyers({ data, route }: { data: SiteData; route: Route }) {
         const n = new Map<string, number>();
         for (const b of all) for (const p of b.buyers) if (!buyOnly || p.lists.includes('buy')) n.set(p.username, (n.get(p.username) ?? 0) + 1);
         return [...n].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], undefined, { sensitivity: 'base' }));
-    }, [data, buyOnly]);
+    }, [data, buyOnly, isLocal(route)]);
     const shown = useMemo(() => all
         .map(b => ({ ...b, buyers: buyOnly ? b.buyers.filter(p => p.lists.includes('buy')) : b.buyers }))
         .filter(b => !who || b.buyers.some(p => p.username === who))
         .filter(b => !q.get('q') || b.name.toLowerCase().includes(q.get('q')!.toLowerCase()))
-        .sort((a, b) => (q.get('sort') === 'name' ? 0 : b.buyers.length - a.buyers.length) || a.name.localeCompare(b.name)),
+        .sort((a, b) => (q.get('sort') === 'buyers' ? b.buyers.length - a.buyers.length : 0) || a.name.localeCompare(b.name)),
     [data, q.toString()]);
     const people = new Set(shown.flatMap(b => b.buyers.map(p => p.username))).size;
 
     return (
         <>
             <section class="panel toolbar" aria-label="Filters">
+                <LocalToggle route={route} pick="buyer" isNear={name => data.buyers.some(b => b.buyers.some(p => p.username === name && nearToronto(p.city)))} />
                 <div class="filter">
                     <Toggle route={route} name="buy" title="Only people with it on Want to Buy">Buyers only</Toggle>
                 </div>
@@ -218,9 +237,9 @@ function Buyers({ data, route }: { data: SiteData; route: Route }) {
                         {everyone.map(([name, n]) => <option value={name}>{name} · {plural(n, 'game')}</option>)}
                     </select>
                     <label class="sr-only" for="sort">Sort</label>
-                    <select id="sort" value={q.get('sort') ?? 'buyers'} onChange={e => setQuery(route, { sort: (e.currentTarget as HTMLSelectElement).value === 'buyers' ? null : (e.currentTarget as HTMLSelectElement).value })}>
-                        <option value="buyers">Most buyers</option>
+                    <select id="sort" value={q.get('sort') ?? 'name'} onChange={e => setQuery(route, { sort: (e.currentTarget as HTMLSelectElement).value === 'name' ? null : (e.currentTarget as HTMLSelectElement).value })}>
                         <option value="name">Name</option>
+                        <option value="buyers">Most buyers</option>
                     </select>
                 </div>
             </section>
@@ -228,8 +247,8 @@ function Buyers({ data, route }: { data: SiteData; route: Route }) {
                 ? <ResultLine lead={plural(shown.length, 'game')} note={`of yours ${who} wants`}>
                     <a class="link small" href={href(`user/${encodeURIComponent(who)}`)}>Open {who}'s page to craft one message →</a>
                 </ResultLine>
-                : <ResultLine lead={plural(shown.length, 'game')} note={`you're selling on BGG · wanted by ${plural(people, 'BGG user')} in Canada`} />}
-            {all.length === 0 && <Empty>No BGG Marketplace listings of yours found yet.</Empty>}
+                : <ResultLine lead={plural(shown.length, 'game')} note={`you're selling on BGG · wanted by ${plural(people, 'BGG user')} ${area(route)}`} />}
+            {all.length === 0 && <Empty>{isLocal(route) ? 'No one in the Toronto area wants your listings yet.' : 'No BGG Marketplace listings of yours found yet.'}</Empty>}
             <div class="gallery gallery--captions">
                 {shown.map(b => <BuyerCard b={b} known={!!data.games[b.gameId]} picked={who} />)}
             </div>

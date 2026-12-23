@@ -16,7 +16,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { FeedEvent, FeedIndex, FeedRun, Offer, ListKey } from '../src/types.ts';
-import { addSellerGames, buildGames, buildOffers, onlyTradeWanted, setRawReader, type Availability } from './build-data.ts';
+import { buildGames, buildOffers, onlyTradeWanted, setRawReader, type Availability } from './build-data.ts';
 import { buyerEvents, diffBuyers, diffOffers, dropBlips, foldQuiet, jobName, paginate } from '../src/lib/feed.ts';
 import { ignoredUsers } from '../pipeline/lib/ignored-users.js';
 
@@ -27,18 +27,18 @@ const CACHE = join(ROOT, '.cache', 'feed.json');
 const PAGE_SIZE = 20;
 
 // availability-liketohave.json: only in the old repo's history (Like to Have is MeepleTracker-only now).
-const FILES = ['availability.json', 'availability-liketohave.json', 'meepletracker.json', 'sellers.json', 'fortrade.json', 'skipped-sellers.json', 'buyers.json'];
+const FILES = ['availability.json', 'availability-liketohave.json', 'meepletracker.json', 'fortrade.json', 'skipped-sellers.json', 'buyers.json'];
 /** Buyers (people who want a game you're selling) are news from here on: the runs before only found them. */
 const BUYERS_SINCE = '2026-12-22T22:00:00Z';
 /** The files each offer source is built from: a source with a file seen for the first time has nothing to compare with. */
 const SOURCE_FILES: Record<Offer['source'], string[]> = {
     store: ['availability.json', 'availability-liketohave.json'],
     bggMarket: ['availability.json', 'availability-liketohave.json'],
-    seller: ['sellers.json'],
+    seller: [],     // only in the archive: sellers whose every listing used to be fetched
     trader: ['fortrade.json'],
     meepletracker: ['meepletracker.json'],
 };
-/** Lists a seller's listing has to be on to be news. Tracked sellers sell lots of games I don't want. */
+/** Lists a game has to be on for a used listing of it to be news. */
 const LISTING_LISTS: ListKey[] = ['wantToBuy', 'wantInTrade', 'likeToHave', 'thinkingAbout', 'wantToPlay'];
 
 function git(repo: string, ...args: string[]): string {
@@ -49,7 +49,6 @@ function git(repo: string, ...args: string[]): string {
 
 // Today's games, from raw/ as it is now.
 const games = buildGames();
-addSellerGames(games);
 const snapshot = new Map<string, unknown>();
 setRawReader(file => snapshot.get(file));
 

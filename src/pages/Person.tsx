@@ -12,7 +12,7 @@ const WANT_LABEL: Record<(typeof MY_WANTS)[number], string> = {
     wantToBuy: 'You: Want to Buy', wantInTrade: 'You: Want in Trade', likeToHave: 'You: Like to Have', thinkingAbout: 'You: Thinking About',
 };
 
-/** A BGG user: what of yours they want, what of theirs you want, then all their lists. Buyers have their
+/** A BGG user: what of yours they want, what of theirs you want, then what they sell and trade. Buyers have their
  *  profile and lists (people.json); for other traders and sellers it's what their offers say. */
 export function PersonPage({ data, name }: { data: SiteData; name: string }) {
     const { data: people, error } = useJson<People>('data/people.json');
@@ -61,10 +61,10 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
 
             <div class="person-facts">
                 <Fact label="Wants of your listings" value={yourListings.length} />
-                <Fact label="Has that you want" value={wants || forTrade || listings.length ? theirsYouWant.length : '—'} />
+                <Fact label="Has that you want" value={wants !== null || forTrade || listings.length ? theirsYouWant.length : '—'} />
                 <Fact label="For sale" value={person || listings.length ? listings.length : '—'} />
                 <Fact label="For trade" value={forTrade ? forTrade.length : '—'} />
-                <Fact label="Wants" value={wants ? wants.length : '—'} />
+                <Fact label="Wants" value={wants ?? '—'} />
             </div>
 
             {yourListings.length > 0 && (
@@ -98,7 +98,7 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
                 </Section>
             )}
 
-            {!wants && (
+            {wants === null && (
                 <div class="note">
                     {yourListings.length
                         ? "Their Want to Buy, Want in Trade and For Trade lists haven't been read yet: BGG shows them only with your login, so they fill in after the next daily run on GitHub."
@@ -121,11 +121,6 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
             {forTrade && forTrade.length > 0 && (person?.forTrade || !forTrade.every(wantedFrom)) && (
                 <Section title={`For trade · ${forTrade.length}`} note={person?.forTrade ? (person.listsChecked ? `read ${ago(person.listsChecked)}` : '') : 'games the site tracks'}>
                     <Games games={forTrade} data={data} />
-                </Section>
-            )}
-            {wants && wants.length > 0 && (
-                <Section title={`Wants · ${wants.length}`} note="their Want to Buy and Want in Trade lists">
-                    <Games games={[...wants].sort((a, b) => (a.priority ?? 9) - (b.priority ?? 9) || a.name.localeCompare(b.name))} data={data} />
                 </Section>
             )}
         </main>
@@ -171,7 +166,6 @@ function Games({ games, data }: { games: PersonGame[]; data: SiteData }) {
         <div class="gallery gallery--captions">
             {games.map(g => (
                 <GameCard g={g} data={data}>
-                    {g.lists && <ListsBadge lists={g.lists} />}
                     {g.condition && <div class="small muted">{g.condition}</div>}
                     {g.comment && <div class="person-comment">“{g.comment}”</div>}
                 </GameCard>

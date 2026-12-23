@@ -388,7 +388,7 @@ select:hover { border-color: var(--ink); }
 .gallery__caption .card__name { min-height: 0; }
 @media (max-width: 600px) { .gallery--captions { grid-template-columns: repeat(2, 1fr); column-gap: 10px; } }
 
-/* Used copies listed on BGG (tracked sellers, BGG Market) get a light brown background, so they
+/* Used copies listed on the BGG Market get a light brown background, so they
    never look like a store. */
 :root { --bgg-bg: #F3E8D9; --bgg-line: #E4D3BC; }
 .offer-lines .is-bgg { background: var(--bgg-bg); margin: 0 -6px; padding: 2px 6px; border-radius: 6px; }

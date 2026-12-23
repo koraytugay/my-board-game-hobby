@@ -1,7 +1,6 @@
 name: Market
 
-# Used copies and trades, once a day, as independent jobs: one failing doesn't stop the others.
-#   Sellers: the BGG Market listings of the tracked sellers (and covers for the games they list)
+# Trades, buyers and extra stores, once a day, as independent jobs: one failing doesn't stop the others.
 #   Traders: Canadian BGG users with your Want in Trade games up for trade, and buyers for your listings
 #   MeepleTracker: in-stock offers from stores we don't check ourselves
 on:
@@ -12,7 +11,7 @@ on:
       only:
         description: Run one source, or all
         type: choice
-        options: [all, sellers, traders, meepletracker]
+        options: [all, traders, meepletracker]
         default: all
   workflow_call:
     inputs:
@@ -24,39 +23,6 @@ permissions:
   contents: write
 
 jobs:
-  sellers:
-    if: ${{ !inputs.only || inputs.only == 'all' || inputs.only == 'sellers' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    concurrency: { group: market-sellers, cancel-in-progress: false }
-    steps:
-      - uses: actions/checkout@v5
-      - uses: ./.github/actions/setup
-      - name: Fetch the listings
-        run: node pipeline/fetch-sellers.js
-      # Before committing: whoever BGG hasn't seen for 3 months is left out. A failure here doesn't hold back the data.
-      - name: Drop inactive users
-        if: success() || failure()
-        continue-on-error: true
-        env:
-          BGG_USER: koraytugay
-          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
-          LAST_SEEN_MINUTES: 10
-        run: node pipeline/fetch-last-seen.js
-      - name: Make covers for listed games
-        run: node pipeline/make-covers.js
-      - name: Commit
-        run: |
-          .github/scripts/commit-and-push.sh "chore: update seller listings ($(date -u +%F))" raw/sellers.json raw/seller-games.json raw/tracked-sellers.json raw/last-seen.json public/covers
-      - name: Email the failure
-        if: failure()
-        env:
-          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
-          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
-          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
-        run: |
-          node pipeline/alert.js "Sellers" --failed
-
   traders:
     if: ${{ !inputs.only || inputs.only == 'all' || inputs.only == 'traders' }}
     runs-on: ubuntu-latest

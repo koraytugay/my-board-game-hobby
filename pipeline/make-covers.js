@@ -1,5 +1,5 @@
 // Makes public/covers/<id>.jpg (longest side 500 px) for every game the site shows that has no cover
-// yet: the collection, the recommendations and the games tracked sellers list. The original image is
+// yet: the collection and the recommendations. The original image is
 // downloaded, shrunk in memory and thrown away, so the repo only holds the small covers.
 const fs = require('fs');
 const path = require('path');
@@ -26,9 +26,6 @@ function wantedImages() {
     for (const r of readJson('recommendations.json', {}).recommendations ?? []) {
         const image = r.highResUrl || r.coverUrl;
         if (r.objectId && image && !images.has(String(r.objectId))) images.set(String(r.objectId), image);
-    }
-    for (const [id, g] of Object.entries(readJson('seller-games.json', {}))) {
-        if (g.image && !images.has(id)) images.set(id, g.image);
     }
     return images;
 }

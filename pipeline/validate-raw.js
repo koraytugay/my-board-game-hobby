@@ -22,7 +22,6 @@ const json = count => text => count(JSON.parse(text));
 const COUNTS = {
     'collection.xml': text => parseItems(text).length,
     'availability.json': json(d => sum(d, stores => sum(stores, s => (s.available ? 1 : 0)))),
-    'sellers.json': json(d => sum(d.sellers, s => s.listings.length)),
     'fortrade.json': json(d => sum(d.games, g => g.listers.length)),
     'meepletracker.json': json(d => sum(d.games, g => g.offers.length)),
     'buyers.json': json(d => sum(d.games, g => g.people.length)),

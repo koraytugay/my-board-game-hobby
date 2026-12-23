@@ -52,9 +52,8 @@ test('MeepleTracker: our own check wins, ignored stores are dropped', () => {
 });
 
 test('skipped sellers are dropped from every source', () => {
-    const listing = { objectId: '1', price: 30, currency: 'CAD', url: 'l' };
     const files = {
-        'sellers.json': { sellers: { Sam: { listings: [listing] } } },
+        'availability.json': { 1: { bggMarket: { ...inStock('C$30.00 CAD'), listings: [{ price: 'C$30.00 CAD', seller: 'Sam', url: 'l' }] } } },
         'fortrade.json': { games: { 1: { listers: [{ username: 'Sam' }] } } },
     };
     assert.equal(offers(files).length, 2);

@@ -29,7 +29,6 @@ function usernames() {
     const names = [
         ...Object.values(read('fortrade.json', {}).games || {}).flatMap(g => g.listers.map(l => l.username)),
         ...Object.values(read('buyers.json', {}).games || {}).flatMap(g => g.people.map(p => p.username)),
-        ...read('tracked-sellers.json', []).map(s => s.username),
         ...Object.values(read('availability.json', {})).flatMap(stores => (stores.bggMarket?.listings || []).map(l => l.seller)),
     ];
     return new Map(names.filter(Boolean).map(n => [n.toLowerCase(), n]));

@@ -317,7 +317,7 @@ export function Feed({ data, since, route }: { data: SiteData; since: string; ro
                         {data.health.filter(h => !h.ok).map(h => (
                             <div style="display:flex;justify-content:space-between;gap:12px"><span>{h.name}</span><span style="color:var(--red);font-weight:600;text-align:right">{h.note || 'failing'}</span></div>
                         ))}
-                        {['BGG collection & plays', 'MeepleTracker', 'Tracked sellers', 'Traders in Canada'].map(name => {
+                        {['BGG collection & plays', 'MeepleTracker', 'Traders in Canada'].map(name => {
                             const h = data.health.find(x => x.name === name);
                             return h && <div style="display:flex;justify-content:space-between;gap:12px"><span>{name}</span><span class="muted">{ago(h.checked)}</span></div>;
                         })}

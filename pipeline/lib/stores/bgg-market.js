@@ -38,8 +38,7 @@ function parseBggMarket(res, gameName, targetUrl, existingStoreData, skippedSell
                 return {
                     price: `${symbol}${match.price} ${match.currency}`,
                     seller: seller,
-                    // Where the seller is, for finding local sellers to track (lib/seller-discovery.js).
-                    sellerId: match.linkeduser?.userid || null,
+                    // Where the seller is, for the "Toronto area" filter on Market.
                     sellerCity: match.linkeduser?.city || '',
                     sellerState: match.linkeduser?.state || '',
                     condition: match.prettycondition || '',

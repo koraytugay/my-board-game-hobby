@@ -1,4 +1,4 @@
-// Reads everything in raw/ (BGG collection and plays, store checks, MeepleTracker, sellers, traders)
+// Reads everything in raw/ (BGG collection and plays, store checks, MeepleTracker, traders)
 // and writes what the site reads: public/data/site.json, and recommendations.json and people.json.
 //
 // All the rules about what to show live here, not in the browser:
@@ -169,28 +169,6 @@ export function markForSale(games: Record<string, Game>, listings: Listing[]) {
     }
 }
 
-/** Games only BGG Market sellers list (not in the collection), from seller-games.json. */
-export function addSellerGames(games: Record<string, Game>) {
-    const sellerGames = readJson<Record<string, { image?: string; minPlayers?: number; maxPlayers?: number; playingTime?: number; rating?: number; bestAt?: string[] }>>('seller-games.json', {});
-    const sellers = readJson<{ sellers: Record<string, { listings: { objectId: string; name: string; year?: string; image?: string }[] }> }>('sellers.json', { sellers: {} });
-    const covers = new Set(existsSync(COVERS) ? readdirSync(COVERS) : []);
-    for (const data of Object.values(sellers.sellers)) {
-        for (const l of data.listings) {
-            if (games[l.objectId]) continue;
-            const g = sellerGames[l.objectId] ?? {};
-            const image = g.image || l.image || '';
-            games[l.objectId] = {
-                id: l.objectId, name: l.name, year: num(l.year), expansion: false,
-                cover: covers.has(`${l.objectId}.jpg`) ? `covers/${l.objectId}.jpg` : image, image,
-                minPlayers: g.minPlayers ?? 0, maxPlayers: g.maxPlayers ?? 0, time: g.playingTime ?? 0,
-                bggRating: g.rating ?? null, bggRank: null, myRating: null, plays: 0, lastPlayed: null, designers: [],
-                bestAt: (g.bestAt ?? []).map(playerLabelToNumber), recommendedAt: (g.bestAt ?? []).map(playerLabelToNumber),
-                lists: [], comment: '', wishlistComment: '',
-            };
-        }
-    }
-}
-
 // ---------- plays ----------
 
 function buildPlays(games: Record<string, Game>): Play[] {
@@ -219,7 +197,7 @@ export interface AvailabilityEntry {
     lastChecked?: string;
     lastCheckSuccess?: boolean;
     deal?: { discountPercent?: number; previousPrice?: string } | null;
-    listings?: { price: string; seller?: string; condition?: string; url: string; firstSeen?: string; ignored?: boolean }[];
+    listings?: { price: string; seller?: string; sellerCity?: string; sellerState?: string; condition?: string; url: string; firstSeen?: string; ignored?: boolean }[];
 }
 export type Availability = Record<string, Record<string, AvailabilityEntry>>;
 
@@ -259,22 +237,6 @@ export function buildOffers(games: Record<string, Game>, now = Date.now()): Offe
         }
     }
 
-    // Tracked BGG Market sellers.
-    const sellers = readJson<{ sellers: Record<string, { checked?: string; listings: { objectId: string; price: number; currency: string; symbol?: string; condition?: string; listed?: string; url: string }[] }> }>('sellers.json', { sellers: {} });
-    for (const [seller, data] of Object.entries(sellers.sellers)) {
-        if (skipped.has(seller.toLowerCase())) continue;
-        for (const l of data.listings) {
-            const price = toCad(l.price, l.currency);
-            if (price === null || price <= MIN_PRICE || seenUrls.has(l.url)) continue;
-            seenUrls.add(l.url);
-            offers.push({
-                ...blank, gameId: l.objectId, source: 'seller', where: seller, storeKey: null, country: 'CA',
-                price, original: `${l.symbol ?? ''}${l.price} ${l.currency}`, condition: l.condition ?? '', url: l.url,
-                firstSeen: l.listed ?? null, checked: data.checked ?? null,
-            });
-        }
-    }
-
     // Any BGG Market listing our store check found.
     for (const [gameId, stores] of Object.entries(availability)) {
         const market = stores.bggMarket;
@@ -285,6 +247,7 @@ export function buildOffers(games: Record<string, Game>, now = Date.now()): Offe
             seenUrls.add(l.url);
             offers.push({
                 ...blank, gameId, source: 'bggMarket', where: l.seller ?? 'BGG Market', storeKey: 'bggMarket', country: 'CA',
+                city: [l.sellerCity, l.sellerState].map(s => s?.trim()).filter(Boolean).join(', '),
                 price, original: l.price, condition: l.condition ?? '', url: l.url,
                 firstSeen: l.firstSeen ?? null, checked: market?.lastChecked ?? null,
             });
@@ -409,15 +372,13 @@ function buildHealth(): SourceHealth[] {
         health.push(source(store.name, m.checked, MAX_AGE_HOURS.store, at, tooManyFailed(m.failed, m.ok + m.failed), note));
     }
 
-    // The newest check of any one game or seller: a run that failed everywhere may still move the file's
+    // The newest check of any one game: a run that failed everywhere may still move the file's
     // own "updated" time.
     type Checked = { checked?: string | null };
     const mt = readJson<{ checked?: string }>('meepletracker.json', {});
-    const sellers = readJson<{ sellers?: Record<string, Checked> }>('sellers.json', {});
     const trade = readJson<{ games?: Record<string, Checked> }>('fortrade.json', {});
     const latest = (entries: Record<string, Checked> | undefined) => newest(Object.values(entries ?? {}).map(e => e.checked));
     health.push(source('MeepleTracker', mt.checked ?? null, MAX_AGE_HOURS.daily, at));
-    health.push(source('Tracked sellers', latest(sellers.sellers), MAX_AGE_HOURS.daily, at));
     health.push(source('Traders in Canada', latest(trade.games), MAX_AGE_HOURS.daily, at));
     const buyers = readJson<{ games?: Record<string, Checked> }>('buyers.json', {});
     if (buyers.games) health.push(source('Buyers in Canada', latest(buyers.games), MAX_AGE_HOURS.daily, at));
@@ -460,7 +421,6 @@ function buildPeople(): Record<string, Person> {
     for (const name of Object.keys(file.users)) if (ignored.has(name.toLowerCase())) delete file.users[name];
     const game = (g: any): PersonGame => ({
         gameId: String(g.gameId), name: g.name ?? '', year: g.year ?? '', image: g.image ?? '', comment: g.comment ?? '',
-        ...(g.lists ? { lists: g.lists, priority: g.priority ?? null } : {}),
         ...(g.condition ? { condition: g.condition } : {}),
         ...(g.price !== undefined ? { price: g.price, symbol: g.symbol ?? '$', url: g.url ?? '' } : {}),
     });
@@ -469,7 +429,7 @@ function buildPeople(): Record<string, Person> {
         city: [u.city, u.state].filter(Boolean).join(', '),
         since: u.since ?? '',
         listings: (u.listings ?? []).map(game),
-        wants: u.wants ? u.wants.map(game) : null,
+        wants: u.wants ? u.wants.length : null,
         forTrade: u.forTrade ? u.forTrade.map(game) : null,
         listsChecked: u.listsChecked ?? null,
     }]));
@@ -503,7 +463,6 @@ function buildRecommendations(games: Record<string, Game>): Recommendation[] {
 // Only when run directly: build-feed.ts imports the functions above.
 if (import.meta.main) {
     const games = buildGames();
-    addSellerGames(games);
     const plays = buildPlays(games);
     const offers = buildOffers(games);
     applyHistory(offers);
@@ -524,7 +483,7 @@ if (import.meta.main) {
 
     const count = (l: ListKey) => Object.values(games).filter(g => g.lists.includes(l)).length;
     console.log(`games: ${Object.keys(games).length} (owned ${count('owned')}, want to buy ${count('wantToBuy')}, want in trade ${count('wantInTrade')})`);
-    console.log(`offers: ${offers.length} (${['store', 'bggMarket', 'seller', 'trader', 'meepletracker'].map(s => `${s} ${offers.filter(o => o.source === s).length}`).join(', ')})`);
+    console.log(`offers: ${offers.length} (${['store', 'bggMarket', 'trader', 'meepletracker'].map(s => `${s} ${offers.filter(o => o.source === s).length}`).join(', ')})`);
     console.log(`plays: ${plays.length} · recommendations: ${recommendations.length} · listed for sale: ${site.buyers.length} (${site.buyers.reduce((n, b) => n + b.buyers.length, 0)} buyers)`);
     console.log(`wrote ${OUT} (${Math.round(JSON.stringify(site).length / 1024)} KB)`);
 }

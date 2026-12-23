@@ -7,7 +7,7 @@ import { LIST_LABELS, countLabel, dropPercent, isBggListing, money, playersLabel
 const GROUPS: { title: string; note: string; test: (o: Offer) => boolean }[] = [
     { title: 'Stores we check', note: 'Our own checkers', test: o => o.source === 'store' },
     { title: 'More stores', note: 'From MeepleTracker; not checked by us', test: o => o.source === 'meepletracker' },
-    { title: 'Used on BGG Market', note: 'Tracked sellers and BGG Market listings', test: o => o.source === 'seller' || o.source === 'bggMarket' },
+    { title: 'Used on BGG Market', note: 'Sellers in Canada', test: o => o.source === 'seller' || o.source === 'bggMarket' },
 ];
 
 export function GamePage({ data, id }: { data: SiteData; id: string }) {

@@ -6,7 +6,7 @@ import type { SourceHealth } from '../types.ts';
 export const MAX_AGE_HOURS = {
     collection: 48,     // every 3 hours, but only committed when something changed
     store: 24,          // 4 times a day
-    daily: 72,          // MeepleTracker, sellers, traders, buyers
+    daily: 72,          // MeepleTracker, traders, buyers
 } as const;
 
 /** The newest of some ISO times, or null. */

@@ -38,6 +38,7 @@ export interface Game {
 }
 
 /** Where an offer comes from. 'store' = our own store checkers. */
+/** 'seller' is only in old Feed events: sellers whose every listing used to be fetched. */
 export type OfferSource = 'store' | 'bggMarket' | 'seller' | 'trader' | 'meepletracker';
 
 export interface Offer {
@@ -117,10 +118,6 @@ export interface PersonGame {
     /** BGG's picture (thumbnail or listing image). */
     image: string;
     comment: string;
-    /** On their wants: which of Want to Buy (buy) and Want in Trade (trade). */
-    lists?: ('buy' | 'trade')[];
-    /** On their wants: BGG wishlist priority 1 (must have) to 5. */
-    priority?: number | null;
     /** On their For Trade list or listing. */
     condition?: string;
     /** On their listings. */
@@ -136,8 +133,9 @@ export interface Person {
     /** When they joined BGG. */
     since: string;
     listings: PersonGame[];
-    /** null when their lists haven't been read (that needs the BGG login). */
-    wants: PersonGame[] | null;
+    /** How many games they want (some want thousands, so not which); null when their lists haven't been read
+     *  (that needs the BGG login). */
+    wants: number | null;
     forTrade: PersonGame[] | null;
     /** When the lists were read. */
     listsChecked: string | null;

@@ -70,8 +70,8 @@ test('bggMarket: Ubongo lists Canadian sellers cheapest first', async () => {
     assert.equal(result.available, true);
     assert.equal(result.price, 'C$20.00 CAD');
     assert.deepEqual(result.listings.map(({ firstSeen, ...listing }) => listing), [
-        { price: 'C$20.00 CAD', seller: 'haustor', sellerId: 367548, sellerCity: 'GTA', sellerState: 'Ontario', condition: 'Like New', url: 'https://boardgamegeek.com/market/product/4116336', ignored: false },
-        { price: 'C$39.00 CAD', seller: 'JamesJakeJones', sellerId: 4469898, sellerCity: 'Toronto', sellerState: 'Ontario', condition: 'Very Good', url: 'https://boardgamegeek.com/market/product/3934656', ignored: false }
+        { price: 'C$20.00 CAD', seller: 'haustor', sellerCity: 'GTA', sellerState: 'Ontario', condition: 'Like New', url: 'https://boardgamegeek.com/market/product/4116336', ignored: false },
+        { price: 'C$39.00 CAD', seller: 'JamesJakeJones', sellerCity: 'Toronto', sellerState: 'Ontario', condition: 'Very Good', url: 'https://boardgamegeek.com/market/product/3934656', ignored: false }
     ]);
 });
 

@@ -5,9 +5,7 @@ const { purge, isInactive } = require('../lib/ignored-users');
 const ignored = new Set(['sam']);
 
 test('purge removes ignored users from every data file, ignoring case', () => {
-    assert.deepStrictEqual(purge('sellers.json', { sellers: { Sam: {}, Kim: {} } }, ignored), { sellers: { Kim: {} } });
     assert.deepStrictEqual(purge('people.json', { users: { SAM: {} } }, ignored), { users: {} });
-    assert.deepStrictEqual(purge('tracked-sellers.json', [{ username: 'Sam' }], ignored), []);
     assert.deepStrictEqual(purge('fortrade.json', { games: { 1: { listers: [{ username: 'Sam' }] } } }, ignored).games[1].listers, []);
     assert.deepStrictEqual(purge('buyers.json', { games: { 1: { people: [{ username: 'sam' }] } } }, ignored).games[1].people, []);
 });

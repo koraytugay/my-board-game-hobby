@@ -1,7 +1,7 @@
 {
   "name": "my-board-game-hobby-pipeline",
   "private": true,
-  "description": "Fetches the site's data into ../raw: BGG collection and plays, store stock, MeepleTracker, sellers, traders.",
+  "description": "Fetches the site's data into ../raw: BGG collection and plays, store stock, MeepleTracker, traders.",
   "type": "commonjs",
   "scripts": {
     "test": "node --test \"test/*.test.js\""
