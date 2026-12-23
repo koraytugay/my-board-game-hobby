@@ -3996,7 +3996,7 @@
 																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="939" bayesaverage="6.17391" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="1" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-19 21:54:32" />
-	<numplays>4</numplays>							</item>
+	<numplays>5</numplays>							</item>
 <item objecttype="thing" objectid="309113" subtype="boardgame" collid="137662636">
 	<name sortindex="1">Ticket to Ride: Amsterdam</name>
 		<yearpublished>2020</yearpublished>			<image>https://cf.geekdo-images.com/ySS22WYTUX0SikxAsMnx4w__original/img/iD18seMVMataQ5MVUT1fE71C7-A=/0x0/filters:format(png)/pic5399450.png</image>
@@ -5398,7 +5398,7 @@ Overall, this is my favorite version of Next Station. The extra puzzle element a
 																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="485" bayesaverage="6.5005" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-19 21:49:19" />
-	<numplays>9</numplays>							</item>
+	<numplays>10</numplays>							</item>
 <item objecttype="thing" objectid="473799" subtype="boardgame" collid="151294483">
 	<name sortindex="1">One Page Quest</name>
 		<yearpublished>2026</yearpublished>			<image>https://cf.geekdo-images.com/Ez17-A5NCgzPB6rdxbvcgA__original/img/eo29b0YtBKVsIgpzqQCSe38fz0M=/0x0/filters:format(jpeg)/pic9860445.jpg</image>
