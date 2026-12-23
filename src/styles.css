@@ -385,6 +385,7 @@ select:hover { border-color: var(--ink); }
    never look like a store. */
 :root { --bgg-bg: #F3E8D9; --bgg-line: #E4D3BC; }
 .offer-lines .is-bgg { background: var(--bgg-bg); margin: 0 -6px; padding: 2px 6px; border-radius: 6px; }
+.offer-lines .is-wanting { background: var(--green-bg); margin: 0 -6px; padding: 2px 6px; border-radius: 6px; }
 .offer-chip.is-bgg { background: var(--bgg-bg); border-color: var(--bgg-line); }
 tr.is-bgg > * { background: var(--bgg-bg); }
 .feed-event.is-bgg { background: var(--bgg-bg); }

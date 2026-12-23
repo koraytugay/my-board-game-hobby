@@ -2,6 +2,7 @@ import { useMemo } from 'preact/hooks';
 import type { Game, ListKey, Offer, SiteData } from '../types.ts';
 import { Country, ResultLine, plural, Cover, GalleryItem, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
 import { href, setQuery, type Route } from '../lib/router.ts';
+import { personHref, wantingMyListings } from '../lib/people.ts';
 import { ListingLine } from './Market.tsx';
 import { cheapest, dropPercent, groupOffers, isNew, isUsed, LIST_LABELS, matchesPlayers, matchesSearch, isBggListing, money, sortOffers, playerModes } from '../lib/games.ts';
 
@@ -13,7 +14,7 @@ const TABS: { key: string; list: ListKey }[] = [
     { key: 'think', list: 'thinkingAbout' },
 ];
 
-interface HuntRow { game: Game; offers: Offer[]; bestNew: Offer | null; bestUsed: Offer | null; traders: number; drop: number; fresh: boolean }
+interface HuntRow { game: Game; offers: Offer[]; bestNew: Offer | null; bestUsed: Offer | null; drop: number; fresh: boolean }
 
 const SORTS: Record<string, [string, (a: HuntRow, b: HuntRow) => number]> = {
     name: ['Name', (a, b) => a.game.name.localeCompare(b.game.name)],
@@ -49,7 +50,6 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
                     game, offers: sortOffers(offers),
                     bestNew: cheapest(offers, isNew),
                     bestUsed: cheapest(offers, isUsed),
-                    traders: offers.filter(o => o.source === 'trader').length,
                     drop: Math.max(0, ...offers.map(o => dropPercent(o) ?? 0)),
                     fresh: offers.some(o => o.firstSeen && o.firstSeen > since),
                 };
@@ -57,6 +57,11 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
             .filter(r => (q.get('avail') !== '1' || r.offers.length > 0) && (q.get('drop') !== '1' || r.drop > 0))
             .sort((a, b) => SORTS[sort]?.[1](a, b) || a.game.name.localeCompare(b.game.name));
     }, [data, tab, q.toString()]);
+
+    // Traders are only fetched for Want to Buy and Want in Trade.
+    const hasTraders = tab.list === 'wantToBuy' || tab.list === 'wantInTrade';
+    const showTraders = hasTraders && q.get('traders') === '1';
+    const wanting = useMemo(() => wantingMyListings(data.buyers), [data]);
 
     const withOffers = rows.filter(r => r.offers.length).length;
 
@@ -75,6 +80,7 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
                     <Toggle route={route} name="avail" title="Has any offer: a store, a used listing or a trader">In Stock</Toggle>
                     <Toggle route={route} name="ca">Canada only</Toggle>
                     <Toggle route={route} name="drop">Price dropped</Toggle>
+                    {hasTraders && <Toggle route={route} name="traders" title="Name everyone in Canada who has the game for trade">Show traders</Toggle>}
                 </div>
                 <PlayerFilter route={route} />
                 <div class="filter" style="margin-left:auto">
@@ -90,15 +96,16 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
             </ResultLine>
 
             {rows.length === 0 && <Empty>No games match these filters.</Empty>}
-            <div class="gallery gallery--captions">{rows.map(r => <HuntCard row={r} list={tab.list} />)}</div>
+            <div class="gallery gallery--captions">{rows.map(r => <HuntCard row={r} traders={showTraders} wanting={wanting} />)}</div>
         </main>
     );
 }
 
-function HuntCard({ row, list }: { row: HuntRow; list: ListKey }) {
+function HuntCard({ row, traders, wanting }: { row: HuntRow; traders: boolean; wanting: Map<string, string[]> }) {
     const { game, offers } = row;
     const stores = offers.filter(o => o.source !== 'trader');
     const shown = stores.slice(0, 3);
+    const trading = traders ? offers.filter(o => o.source === 'trader') : [];
     return (
         <GalleryItem cover={game} to={href(`game/${game.id}`)}>
             <GameLink id={game.id} class="card__name">{game.name}</GameLink>
@@ -119,6 +126,18 @@ function HuntCard({ row, list }: { row: HuntRow; list: ListKey }) {
                         );
                     })}
                     {stores.length > shown.length && <GameLink id={game.id} class="small link">+{stores.length - shown.length} more</GameLink>}
+                </div>
+            )}
+            {trading.length > 0 && (
+                <div class="offer-lines">
+                    <span class="eyebrow">For trade · {trading.length}</span>
+                    {trading.map(o => (
+                        <a class={wanting.has(o.where) ? 'is-wanting' : 'is-bgg'} href={personHref(o)!}
+                            title={wanting.has(o.where) ? `Wants from your listings: ${wanting.get(o.where)!.join(', ')}` : o.condition || undefined}>
+                            <span class="offer-lines__where">{o.where}</span>
+                            <span class="muted">{o.city || 'Canada'}</span>
+                        </a>
+                    ))}
                 </div>
             )}
             {game.wishlistComment && <span class="small" style="font-style:italic">“{game.wishlistComment}”</span>}
