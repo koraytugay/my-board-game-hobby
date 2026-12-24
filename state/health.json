@@ -7,151 +7,151 @@
   },
   "BoardGameBliss": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:50.772Z",
+    "lastChecked": "2026-12-24T03:01:04.978Z",
     "alerted": false,
     "note": ""
   },
   "401 Games": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:51.231Z",
+    "lastChecked": "2026-12-24T03:01:05.439Z",
     "alerted": false,
     "note": ""
   },
   "LVLUP Games": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:51.721Z",
+    "lastChecked": "2026-12-24T03:01:05.937Z",
     "alerted": false,
     "note": ""
   },
   "As des Jeux": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:52.182Z",
+    "lastChecked": "2026-12-24T03:01:06.403Z",
     "alerted": false,
     "note": ""
   },
   "Great Boardgames": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:51.011Z",
+    "lastChecked": "2026-12-24T03:01:05.228Z",
     "alerted": false,
     "note": ""
   },
   "Meeplemart": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:37:00.814Z",
+    "lastChecked": "2026-12-24T03:01:06.079Z",
     "alerted": false,
     "note": ""
   },
   "KB Hobbies": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:51.168Z",
+    "lastChecked": "2026-12-24T03:01:05.625Z",
     "alerted": false,
     "note": ""
   },
   "Cardhaus Games": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:51.301Z",
+    "lastChecked": "2026-12-24T03:01:05.524Z",
     "alerted": false,
     "note": ""
   },
   "Elevated Board Games": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:50.565Z",
+    "lastChecked": "2026-12-24T03:01:04.789Z",
     "alerted": false,
     "note": ""
   },
   "Wood for Sheep": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:52.688Z",
+    "lastChecked": "2026-12-24T03:01:06.967Z",
     "alerted": false,
     "note": ""
   },
   "J&J Cards": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:50.565Z",
+    "lastChecked": "2026-12-24T03:01:04.789Z",
     "alerted": false,
     "note": ""
   },
   "Boardgames.ca": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:51.520Z",
+    "lastChecked": "2026-12-24T03:01:05.831Z",
     "alerted": false,
     "note": ""
   },
   "Screen Free Games": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:53.153Z",
+    "lastChecked": "2026-12-24T03:01:07.502Z",
     "alerted": false,
     "note": ""
   },
   "All Systems Go": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:53.636Z",
+    "lastChecked": "2026-12-24T03:01:07.988Z",
     "alerted": false,
     "note": ""
   },
   "Tabletop Cafe": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:54.123Z",
+    "lastChecked": "2026-12-24T03:01:08.498Z",
     "alerted": false,
     "note": ""
   },
   "La Pioche": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:38:21.283Z",
+    "lastChecked": "2026-12-24T03:02:33.229Z",
     "alerted": false,
     "note": ""
   },
   "Always Games": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:55.183Z",
+    "lastChecked": "2026-12-24T03:01:09.535Z",
     "alerted": false,
     "note": ""
   },
   "Legends Warehouse": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:55.666Z",
+    "lastChecked": "2026-12-24T03:01:10.092Z",
     "alerted": false,
     "note": ""
   },
   "Board Game Bandit": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:56.144Z",
+    "lastChecked": "2026-12-24T03:01:10.603Z",
     "alerted": false,
     "note": ""
   },
   "Game Shack": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:56.622Z",
+    "lastChecked": "2026-12-24T03:01:11.107Z",
     "alerted": false,
     "note": ""
   },
   "Dragons Den Games": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:57.165Z",
+    "lastChecked": "2026-12-24T03:01:11.703Z",
     "alerted": false,
     "note": ""
   },
   "La Ribouldingue": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:57.698Z",
+    "lastChecked": "2026-12-24T03:01:12.211Z",
     "alerted": false,
     "note": ""
   },
   "Zatu Games": {
-    "fails": 0,
+    "fails": 3,
     "lastChecked": "2026-12-23T03:00:11.524Z",
-    "alerted": false,
-    "note": ""
+    "alerted": true,
+    "note": "no successful check in 1 day, every check failed"
   },
   "Philibert": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:51.775Z",
+    "lastChecked": "2026-12-24T03:01:06.297Z",
     "alerted": false,
     "note": ""
   },
   "BGG Market": {
     "fails": 0,
-    "lastChecked": "2026-12-23T21:36:50.634Z",
+    "lastChecked": "2026-12-24T03:01:04.885Z",
     "alerted": false,
     "note": ""
   },
