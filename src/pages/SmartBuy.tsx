@@ -6,6 +6,7 @@ import type { Game, ListKey, SiteData } from '../types.ts';
 import { Badge, Country, ResultLine, plural, Cover, Empty, GameLink, PlayerFilter, Search, TimeFilter, Toggle } from '../components.tsx';
 import { getList, setQuery, type Route } from '../lib/router.ts';
 import { countLabel, dropPercent, matchesPlayers, matchesSearch, matchesTime, money, playersLabel, playerModes } from '../lib/games.ts';
+import { BuyPlan } from './BuyPlan.tsx';
 import { groupByStore, sum, diffPercent, type Row, type StoreGroup } from '../lib/smartbuy.ts';
 
 /** Lists worth paying a store price for. */
@@ -35,12 +36,8 @@ export function SmartBuy({ data, route }: { data: SiteData; route: Route }) {
             && matchesSearch(g, q.get('q') ?? ''));
     }, [data, q.toString()]);
 
-    const groups = useMemo(() => {
-        const offers = q.get('ca') === '1' ? data.offers.filter(o => o.country === 'CA') : data.offers;
-        const min = Number(q.get('min') ?? 1);
-        return groupByStore(games, offers).filter(g => g.rows.length >= min);
-    }, [games, q.toString()]);
-
+    const every = useMemo(() => groupByStore(games, q.get('ca') === '1' ? data.offers.filter(o => o.country === 'CA') : data.offers), [games, q.toString()]);
+    const groups = every.filter(g => g.rows.length >= Number(q.get('min') ?? 1));
 
     function save(next: Set<string>) {
         localStorage.setItem(OFF_KEY, JSON.stringify([...next]));
@@ -83,6 +80,8 @@ export function SmartBuy({ data, route }: { data: SiteData; route: Route }) {
             <ResultLine lead={plural(new Set(groups.flatMap(g => g.rows.map(r => r.game.id))).size, 'game')}
                 note={`in stock at ${plural(groups.length, 'store')} · Want to Buy and Like to Have · CAD, without shipping`} />
             {groups.length === 0 && <Empty>No store has these games in stock right now.</Empty>}
+
+            <BuyPlan groups={every} />
 
             {groups.length > 1 && (
                 <div class="result-line">

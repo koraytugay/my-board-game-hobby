@@ -72,7 +72,7 @@ MeepleTracker only, and our own store check wins over MeepleTracker for the same
 | Tier List | Owned games I rated, S (10) to F (1–2), by my BGG rating |
 | Plays | Calendar tab: month calendar with covers, most played, first plays, last 12 months. History tab: when I last played each game (this month, earlier this year, last year) |
 | Hunt | Want to Buy / Want in Trade / Like to Have / Thinking About, each its own tab, as cards; Want in Trade shows used prices only |
-| Smart Buy | In-stock Want to Buy and Like to Have games by store, basket total (no Want in Trade: used price only) |
+| Smart Buy | "Best way to buy": the cheapest whole order for the games you pick, with shipping (rules in `src/stores.json`, looked up by hand). Below it, in-stock Want to Buy and Like to Have games by store, basket total (no Want in Trade: used price only) |
 | Market | BGG Market listings, from anyone in Canada, of games on Want to Buy and Want in Trade; Canadian traders; buyers for your listings |
 | Person | A buyer, trader or seller (click any name): what you could offer them, and what of theirs you want |
 | Discover | Recommendations based on the games I rate highest |

@@ -12,7 +12,24 @@ export interface Store {
     city?: string;
     /** Lowercase letters/digits; extra names MeepleTracker uses for this store. */
     aliases: string[];
+    /** What an order costs to get to Toronto. Missing = we don't know. */
+    shipping?: Shipping;
 }
+
+export interface Shipping {
+    /** I pick up there: no shipping. */
+    pickup?: boolean;
+    /** [order subtotal from, shipping], in the store's currency, lowest first. */
+    tiers?: number[][];
+    /** The store publishes no fixed price: our guess. */
+    est?: boolean;
+    note?: string;
+}
+
+/** When the shipping rules in stores.json were last looked up, by hand. */
+export const SHIPPING_CHECKED: string = config.shippingChecked;
+/** A guess at what the carrier charges to clear a parcel from abroad, in CAD. */
+export const IMPORT_HANDLING: number = config.importHandling;
 
 /** The stores themselves: the BGG Market is checked like one, but isn't one. */
 export const STORES = config.stores.filter(s => !s.marketplace) as Store[];

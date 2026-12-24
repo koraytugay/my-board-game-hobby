@@ -423,3 +423,16 @@ tr.is-bgg > * { background: var(--bgg-bg); }
 .craft__label { font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: -4px; }
 .craft__row { display: flex; gap: 8px; align-items: center; }
 .craft__row input { flex: 1; font: inherit; font-size: 14px; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 8px; min-width: 0; }
+
+/* ---------- best way to buy (pages/BuyPlan.tsx) ---------- */
+.buyplan { display: flex; flex-direction: column; gap: 16px; }
+.buyplan__note { margin: 0; }
+.buyplan__options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; align-items: start; }
+.buyplan__card { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.buyplan__sums { margin: 0; display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 12px; }
+.buyplan__sums dt { font-size: 12px; font-weight: 600; color: var(--muted); }
+.buyplan__sums dd { margin: 0; font-family: var(--display); font-size: 18px; font-weight: 700; }
+.buyplan__order { border-top: 1px solid var(--line); padding-top: 10px; display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.buyplan__store, .buyplan__line { display: flex; justify-content: space-between; gap: 12px; }
+.buyplan__line a:last-child { white-space: nowrap; }
+.buyplan__hint { color: var(--green); font-weight: 600; }
