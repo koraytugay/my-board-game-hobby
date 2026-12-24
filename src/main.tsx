@@ -18,10 +18,10 @@ import { PersonPage } from './pages/Person.tsx';
 import { Tiers } from './pages/Tiers.tsx';
 
 const NAV = [
+    ['feed', 'Feed'],
     ['shelf', 'Shelf'],
     ['buy', 'Buy'],
     ['sell', 'Sell'],
-    ['feed', 'Feed'],
     ['tiers', 'Tier List'],
     ['plays', 'Plays'],
     ['discover', 'Discover'],
@@ -58,7 +58,7 @@ function App() {
 
     useEffect(() => scrollTo(0, 0), [route.path.join('/')]);
 
-    const [section = 'shelf', tab] = route.path;
+    const [section = 'feed', tab] = route.path;
     const failing = data?.health.filter(h => !h.ok) ?? [];
     // Newest stock check; the build time says nothing about how fresh the data is.
     const checked = data?.health.filter(h => h.name !== 'BGG collection & plays').map(h => h.checked ?? '').sort().pop() || null;
@@ -77,14 +77,14 @@ function App() {
     else if (section === 'discover') page = <Discover route={route} />;
     else if (section === 'game') page = <GamePage data={data} id={route.path[1]} />;
     else if (section === 'user') page = <PersonPage key={route.path[1]} data={data} name={decodeURIComponent(route.path[1] ?? '')} />;
-    else if (section === 'feed') page = <Feed data={data} since={since} route={route} />;
-    else page = <Shelf data={data} route={route} />;
+    else if (section === 'shelf') page = <Shelf data={data} route={route} />;
+    else page = <Feed data={data} since={since} route={route} />;
 
     return (
         <>
             <header class="topbar">
                 <div class="topbar__inner">
-                    <a class="brand" href={href('shelf')}>
+                    <a class="brand" href={href('feed')}>
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                             <rect x="3" y="3" width="18" height="18" rx="4" />
                             <circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" /><circle cx="12" cy="12" r="1.3" fill="currentColor" /><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" />

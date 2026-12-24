@@ -67,10 +67,10 @@ MeepleTracker only, and our own store check wins over MeepleTracker for the same
 
 | Page | What it's for |
 |---|---|
-| Shelf (home) | Owned / Want to Play / For Sale (my BGG Marketplace listings); filters, "Pick for me"; sorted by name by default |
+| Feed (home) | Every data run, newest first: in stock, out of stock, price changes, listings, traders. Filters, a "your last visit" marker, and "Load more" for older pages. Beside it: this month's plays, a game to play next, data health |
+| Shelf | Owned / Want to Play / For Sale (my BGG Marketplace listings); filters, "Pick for me"; sorted by name by default |
 | Buy | **Best deals**: every wanted game that can be bought, new or used, easiest to get first; hidden ones come back when the deal changes. **By store**: "Best way to buy", the cheapest whole order for the games you pick, with shipping (rules in `src/stores.json`, looked up by hand), then in-stock Want to Buy and Like to Have games by store, with a basket total. **By list**: Want to Buy / Want in Trade / Like to Have / Thinking About as cards; Want in Trade shows used prices only. **Used**: BGG Market listings from anyone in Canada. **For trade**: Canadian traders |
 | Sell | **People**: who to message about my listings, around Toronto first, then others who have a game I want. **My listings**: each one with everyone in Canada who wants it |
-| Feed | Every data run, newest first: in stock, out of stock, price changes, listings, traders. Filters, a "your last visit" marker, and "Load more" for older pages. Beside it: this month's plays, a game to play next, data health |
 | Tier List | Owned games I rated, S (10) to F (1–2), by my BGG rating |
 | Plays | Calendar tab: month calendar with covers, most played, first plays, last 12 months. History tab: when I last played each game (this month, earlier this year, last year) |
 | Person | A buyer, trader or seller (click any name): what you could offer them, and what of theirs you want |
