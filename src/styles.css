@@ -436,3 +436,12 @@ tr.is-bgg > * { background: var(--bgg-bg); }
 .buyplan__store, .buyplan__line { display: flex; justify-content: space-between; gap: 12px; }
 .buyplan__line a:last-child { white-space: nowrap; }
 .buyplan__hint { color: var(--green); font-weight: 600; }
+
+/* ---------- actions (pages/Actions.tsx) ---------- */
+.action { display: flex; gap: 14px; align-items: center; padding: 12px 20px; border-top: 1px solid var(--line); }
+.panel__head + .action { border-top: 0; }
+.action.is-off { opacity: .5; }
+.action__main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; font-size: 14px; }
+.action__title { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 15px; }
+.action__line { display: flex; flex-wrap: wrap; gap: 0 8px; }
+@media (max-width: 600px) { .action { flex-wrap: wrap; padding: 12px 14px; } .action__main { flex-basis: 70%; } }

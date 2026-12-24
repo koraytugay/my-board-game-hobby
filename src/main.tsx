@@ -4,6 +4,7 @@ import './styles.css';
 import type { SiteData } from './types.ts';
 import { useRoute, href } from './lib/router.ts';
 import { ago } from './lib/games.ts';
+import { Actions } from './pages/Actions.tsx';
 import { Feed } from './pages/Feed.tsx';
 import { Shelf } from './pages/Shelf.tsx';
 import { Plays } from './pages/Plays.tsx';
@@ -17,6 +18,7 @@ import { Tiers } from './pages/Tiers.tsx';
 
 const NAV = [
     ['shelf', 'Shelf'],
+    ['actions', 'Actions'],
     ['feed', 'Feed'],
     ['tiers', 'Tier List'],
     ['plays', 'Plays'],
@@ -65,6 +67,7 @@ function App() {
     let page;
     if (error) page = <div class="page"><div class="panel panel__body">Could not load the data: {error}. Run <code>npm run data</code>.</div></div>;
     else if (!data) page = <div class="loading">Loading…</div>;
+    else if (section === 'actions') page = <Actions data={data} since={since} />;
     else if (section === 'tiers') page = <Tiers data={data} />;
     else if (section === 'plays') page = <Plays data={data} route={route} />;
     else if (section === 'hunt') page = <Hunt data={data} route={route} since={since} />;
