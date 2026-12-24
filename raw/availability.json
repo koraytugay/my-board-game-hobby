@@ -17,7 +17,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T11:57:11.022Z",
+      "lastChecked": "2026-12-24T13:50:00.465Z",
       "lastCheckSuccess": true
     }
   },
@@ -27,7 +27,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:39.643Z",
+      "lastChecked": "2026-12-24T13:51:14.891Z",
       "lastCheckSuccess": true
     }
   },
@@ -37,7 +37,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:43.727Z",
+      "lastChecked": "2026-12-24T13:49:36.509Z",
       "lastCheckSuccess": true
     }
   },
@@ -69,7 +69,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T11:54:11.813Z",
+      "lastChecked": "2026-12-24T13:47:22.048Z",
       "lastCheckSuccess": true
     }
   },
@@ -91,7 +91,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T11:54:39.165Z",
+      "lastChecked": "2026-12-24T13:47:46.988Z",
       "lastCheckSuccess": true
     }
   },
@@ -100,8 +100,8 @@
       "available": false,
       "price": "$45.95",
       "baselinePrice": "$45.95",
-      "url": "https://www.boardgamebliss.com/products/coffee-roaster?_pos=1&_psq=Coffee+Roaster&_psid=46689dfcf&_ss=e",
-      "lastChecked": "2026-12-24T12:00:47.630Z",
+      "url": "https://www.boardgamebliss.com/products/coffee-roaster?_pos=1&_psq=Coffee+Roaster&_psid=76cce0d68&_ss=e",
+      "lastChecked": "2026-12-24T13:53:11.799Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -109,15 +109,15 @@
       "price": null,
       "baselinePrice": "$42.95",
       "url": null,
-      "lastChecked": "2026-12-24T12:00:48.186Z",
+      "lastChecked": "2026-12-24T13:53:12.375Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
       "available": false,
       "price": "$42.95",
       "baselinePrice": "$42.95",
-      "url": "https://www.lvlupgames.ca/products/coffee-roaster?_pos=4&_psq=Coffee+Roaster&_psid=ae2ebb69d&_ss=e",
-      "lastChecked": "2026-12-24T12:00:48.759Z",
+      "url": "https://www.lvlupgames.ca/products/coffee-roaster?_pos=4&_psq=Coffee+Roaster&_psid=b8cb57e01&_ss=e",
+      "lastChecked": "2026-12-24T13:53:12.923Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -125,7 +125,15 @@
       "price": null,
       "baselinePrice": "$44.99",
       "url": null,
-      "lastChecked": "2026-12-24T12:00:49.305Z",
+      "lastChecked": "2026-12-24T13:53:13.503Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:53:11.797Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -133,7 +141,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:48.506Z",
+      "lastChecked": "2026-12-24T13:53:12.978Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -141,7 +149,7 @@
       "price": "$52.99",
       "baselinePrice": "$52.99",
       "url": "https://www.kbhobbies.com/product/coffee-roaster/143",
-      "lastChecked": "2026-12-24T12:00:47.704Z",
+      "lastChecked": "2026-12-24T13:53:11.831Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -149,7 +157,7 @@
       "price": "$34.49",
       "baselinePrice": "$34.49",
       "url": "https://www.cardhaus.com/coffee-roaster/",
-      "lastChecked": "2026-12-24T12:00:48.445Z",
+      "lastChecked": "2026-12-24T13:53:12.160Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -157,7 +165,7 @@
       "price": "$39.99",
       "baselinePrice": "$39.99",
       "url": "https://www.elevatedboardgames.com/product-page/coffee-roaster",
-      "lastChecked": "2026-12-24T12:00:49.546Z",
+      "lastChecked": "2026-12-24T13:53:13.741Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -165,7 +173,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:49.817Z",
+      "lastChecked": "2026-12-24T13:53:14.018Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -173,7 +181,7 @@
       "price": "$46.99",
       "baselinePrice": "$46.99",
       "url": "https://shop.jjcards.com/Coffee-Roaster_p_7304.html",
-      "lastChecked": "2026-12-24T12:00:47.609Z",
+      "lastChecked": "2026-12-24T13:53:11.679Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -181,7 +189,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:48.325Z",
+      "lastChecked": "2026-12-24T13:53:12.143Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -189,7 +197,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:50.390Z",
+      "lastChecked": "2026-12-24T13:53:14.563Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -197,7 +205,7 @@
       "price": "$29.99",
       "baselinePrice": "$29.99",
       "url": "https://allsystemsgo.games/products/coffee-roaster?_pos=1&_psq=Coffee+Roaster&_psid=ba7eaeedf&_ss=e",
-      "lastChecked": "2026-12-24T12:00:50.934Z",
+      "lastChecked": "2026-12-24T13:53:15.102Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -205,15 +213,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:51.484Z",
+      "lastChecked": "2026-12-24T13:53:15.656Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
       "available": false,
       "price": "$46.99",
       "baselinePrice": "$46.99",
-      "url": "https://boutiquelapioche.com/products/coffee-roaster-anglais?_pos=2&_psq=Coffee+Roaster&_psid=1f9864a28&_ss=e",
-      "lastChecked": "2026-12-24T12:00:52.035Z",
+      "url": "https://boutiquelapioche.com/products/coffee-roaster-anglais?_pos=2&_psq=Coffee+Roaster&_psid=cab6b34b5&_ss=e",
+      "lastChecked": "2026-12-24T13:53:16.217Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -221,7 +229,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:52.578Z",
+      "lastChecked": "2026-12-24T13:53:16.760Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -229,7 +237,7 @@
       "price": null,
       "baselinePrice": "$39.95",
       "url": null,
-      "lastChecked": "2026-12-24T12:00:53.095Z",
+      "lastChecked": "2026-12-24T13:53:17.275Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -237,7 +245,7 @@
       "price": "$19.16",
       "baselinePrice": "$19.16",
       "url": "https://boardgamebandit.ca/products/coffee-roaster-board-game-canada?_pos=1&_psq=Coffee+Roaster&_psid=7a92c9206&_ss=e",
-      "lastChecked": "2026-12-24T12:00:53.655Z",
+      "lastChecked": "2026-12-24T13:53:17.823Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -245,15 +253,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:54.199Z",
+      "lastChecked": "2026-12-24T13:53:18.372Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
       "available": false,
       "price": "$55.99",
       "baselinePrice": "$55.99",
-      "url": "https://dragonsdengames.com/products/coffee-roaster?_pos=4&_psq=Coffee+Roaster&_psid=418cc1d83&_ss=e",
-      "lastChecked": "2026-12-24T12:00:54.759Z",
+      "url": "https://dragonsdengames.com/products/coffee-roaster?_pos=4&_psq=Coffee+Roaster&_psid=840a4eaa8&_ss=e",
+      "lastChecked": "2026-12-24T13:53:18.947Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -261,7 +269,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:55.306Z",
+      "lastChecked": "2026-12-24T13:53:19.505Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -269,7 +277,7 @@
       "price": "€38.95",
       "baselinePrice": "€38.95",
       "url": "https://www.philibertnet.com/en/dlp-games/80555-coffee-roaster-4260184330348.html",
-      "lastChecked": "2026-12-24T12:00:49.129Z",
+      "lastChecked": "2026-12-24T13:53:13.284Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -289,7 +297,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T12:00:47.525Z",
+      "lastChecked": "2026-12-24T13:53:11.680Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -299,14 +307,6 @@
       "url": "https://zatu.com/products/coffee-roaster?_pos=1&_psq=Coffee+Roaster&_psid=568845646&_ss=e",
       "lastChecked": "2026-12-23T02:58:46.701Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:59:59.996Z",
-      "lastCheckSuccess": false
     }
   },
   "204175": {
@@ -315,7 +315,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:54.426Z",
+      "lastChecked": "2026-12-24T13:48:02.250Z",
       "lastCheckSuccess": true
     }
   },
@@ -325,7 +325,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:06.705Z",
+      "lastChecked": "2026-12-24T13:47:16.956Z",
       "lastCheckSuccess": true
     }
   },
@@ -367,7 +367,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T11:54:59.525Z",
+      "lastChecked": "2026-12-24T13:48:07.345Z",
       "lastCheckSuccess": true
     }
   },
@@ -377,7 +377,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:15.058Z",
+      "lastChecked": "2026-12-24T13:52:43.015Z",
       "lastCheckSuccess": true
     }
   },
@@ -386,8 +386,8 @@
       "available": false,
       "price": "$13.95",
       "baselinePrice": "$13.95",
-      "url": "https://www.boardgamebliss.com/products/illusion?_pos=1&_psq=Illusion&_psid=0a51192d3&_ss=e",
-      "lastChecked": "2026-12-24T12:01:38.839Z",
+      "url": "https://www.boardgamebliss.com/products/illusion?_pos=1&_psq=Illusion&_psid=0c36cf8bf&_ss=e",
+      "lastChecked": "2026-12-24T13:53:52.393Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -395,23 +395,31 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:39.415Z",
+      "lastChecked": "2026-12-24T13:53:53.032Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
       "available": false,
       "price": "$13.95",
       "baselinePrice": "$11.00",
-      "url": "https://www.lvlupgames.ca/products/illusion?_pos=3&_psq=Illusion&_psid=d1b3bcd8c&_ss=e",
-      "lastChecked": "2026-12-24T12:01:39.968Z",
+      "url": "https://www.lvlupgames.ca/products/illusion?_pos=3&_psq=Illusion&_psid=12a19ba10&_ss=e",
+      "lastChecked": "2026-12-24T13:53:53.616Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
       "available": true,
       "price": "$22.99",
       "baselinePrice": "$22.99",
-      "url": "https://www.asdesjeux.com/products/illusion-vf?_pos=1&_psq=Illusion&_psid=16a16c4f2&_ss=e",
-      "lastChecked": "2026-12-24T12:01:40.527Z",
+      "url": "https://www.asdesjeux.com/products/illusion-vf?_pos=1&_psq=Illusion&_psid=82adb5605&_ss=e",
+      "lastChecked": "2026-12-24T13:53:54.221Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:53:52.635Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -419,7 +427,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:39.253Z",
+      "lastChecked": "2026-12-24T13:53:52.781Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -427,7 +435,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:38.811Z",
+      "lastChecked": "2026-12-24T13:53:52.306Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -435,7 +443,7 @@
       "price": "$11.59",
       "baselinePrice": "$11.59",
       "url": "https://www.cardhaus.com/illusion/",
-      "lastChecked": "2026-12-24T12:01:39.675Z",
+      "lastChecked": "2026-12-24T13:53:52.871Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -443,7 +451,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:38.659Z",
+      "lastChecked": "2026-12-24T13:53:52.140Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -451,7 +459,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:41.113Z",
+      "lastChecked": "2026-12-24T13:53:54.890Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -459,7 +467,7 @@
       "price": "$14.99",
       "baselinePrice": "$14.99",
       "url": "https://shop.jjcards.com/Illusion_p_6028.html",
-      "lastChecked": "2026-12-24T12:01:39.735Z",
+      "lastChecked": "2026-12-24T13:53:52.248Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -467,7 +475,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:39.272Z",
+      "lastChecked": "2026-12-24T13:53:52.569Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -475,7 +483,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:41.692Z",
+      "lastChecked": "2026-12-24T13:53:55.450Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -483,7 +491,7 @@
       "price": "$7.99",
       "baselinePrice": "$7.99",
       "url": "https://allsystemsgo.games/products/illusion?_pos=3&_psq=Illusion&_psid=ebb468863&_ss=e",
-      "lastChecked": "2026-12-24T12:01:42.276Z",
+      "lastChecked": "2026-12-24T13:53:56.030Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -491,7 +499,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:42.828Z",
+      "lastChecked": "2026-12-24T13:53:56.606Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -499,7 +507,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:43.409Z",
+      "lastChecked": "2026-12-24T13:53:57.208Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -507,7 +515,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:43.969Z",
+      "lastChecked": "2026-12-24T13:53:57.759Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -515,7 +523,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:44.502Z",
+      "lastChecked": "2026-12-24T13:53:58.351Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -523,7 +531,7 @@
       "price": "$5.96",
       "baselinePrice": "$5.96",
       "url": "https://boardgamebandit.ca/products/illusion-board-game-canada?_pos=1&_psq=Illusion&_psid=718abe5dc&_ss=e",
-      "lastChecked": "2026-12-24T12:01:45.081Z",
+      "lastChecked": "2026-12-24T13:53:58.953Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -531,7 +539,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:45.636Z",
+      "lastChecked": "2026-12-24T13:53:59.527Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -539,15 +547,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:46.209Z",
+      "lastChecked": "2026-12-24T13:54:00.154Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
       "available": true,
       "price": "$22.99",
       "baselinePrice": "$22.99",
-      "url": "https://www.laribouldingue.ca/products/oya-illusion-001-illusion?_pos=1&_psq=Illusion&_psid=9bbdd6352&_ss=e",
-      "lastChecked": "2026-12-24T12:01:46.758Z",
+      "url": "https://www.laribouldingue.ca/products/oya-illusion-001-illusion?_pos=1&_psq=Illusion&_psid=90708f796&_ss=e",
+      "lastChecked": "2026-12-24T13:54:00.758Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -555,7 +563,7 @@
       "price": "€13.50",
       "baselinePrice": "€13.50",
       "url": "https://www.philibertnet.com/en/oya/65688-illusion-3760207030336.html",
-      "lastChecked": "2026-12-24T12:01:40.335Z",
+      "lastChecked": "2026-12-24T13:53:53.773Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -563,7 +571,7 @@
       "price": null,
       "baselinePrice": "C$21.00 CAD",
       "url": null,
-      "lastChecked": "2026-12-24T12:01:38.742Z",
+      "lastChecked": "2026-12-24T13:53:52.238Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -572,14 +580,6 @@
       "baselinePrice": "£11.79",
       "url": "https://zatu.com/products/illusion?_pos=4&_psq=Illusion&_psid=0e3ba096c&_ss=e",
       "lastChecked": "2026-12-23T02:59:38.112Z",
-      "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T03:00:39.392Z",
       "lastCheckSuccess": false
     }
   },
@@ -621,7 +621,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T12:00:04.875Z",
+      "lastChecked": "2026-12-24T13:52:32.697Z",
       "lastCheckSuccess": true
     }
   },
@@ -631,7 +631,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:09.969Z",
+      "lastChecked": "2026-12-24T13:52:37.853Z",
       "lastCheckSuccess": true
     }
   },
@@ -641,7 +641,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:44.722Z",
+      "lastChecked": "2026-12-24T13:51:19.971Z",
       "lastCheckSuccess": true
     }
   },
@@ -663,7 +663,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T11:59:44.514Z",
+      "lastChecked": "2026-12-24T13:52:12.246Z",
       "lastCheckSuccess": true
     }
   },
@@ -673,7 +673,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:38.608Z",
+      "lastChecked": "2026-12-24T13:49:31.429Z",
       "lastCheckSuccess": true
     }
   },
@@ -682,8 +682,8 @@
       "available": false,
       "price": "$23.95",
       "baselinePrice": "$23.95",
-      "url": "https://www.boardgamebliss.com/products/destinies-myth-folklore?_pos=1&_psq=Destinies%3A+Myth+%26+Folklore&_psid=e5d37bd0d&_ss=e",
-      "lastChecked": "2026-12-24T11:55:42.299Z",
+      "url": "https://www.boardgamebliss.com/products/destinies-myth-folklore?_pos=1&_psq=Destinies%3A+Myth+%26+Folklore&_psid=0305359cd&_ss=e",
+      "lastChecked": "2026-12-24T13:48:46.432Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -691,7 +691,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:42.845Z",
+      "lastChecked": "2026-12-24T13:48:46.992Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -699,7 +699,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:43.395Z",
+      "lastChecked": "2026-12-24T13:48:47.526Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -707,7 +707,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:43.937Z",
+      "lastChecked": "2026-12-24T13:48:48.092Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:48:46.537Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -715,7 +723,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:42.959Z",
+      "lastChecked": "2026-12-24T13:48:48.180Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -723,7 +731,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:42.362Z",
+      "lastChecked": "2026-12-24T13:48:46.394Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -731,7 +739,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:43.170Z",
+      "lastChecked": "2026-12-24T13:48:46.766Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -739,7 +747,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:42.106Z",
+      "lastChecked": "2026-12-24T13:48:46.196Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -747,7 +755,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:44.471Z",
+      "lastChecked": "2026-12-24T13:48:48.647Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -755,7 +763,7 @@
       "price": "$24.99",
       "baselinePrice": "$24.99",
       "url": "https://shop.jjcards.com/Destinies-Myth-and-Folklore_p_38651.html",
-      "lastChecked": "2026-12-24T11:55:43.046Z",
+      "lastChecked": "2026-12-24T13:48:46.282Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -763,7 +771,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:43.091Z",
+      "lastChecked": "2026-12-24T13:48:46.904Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -771,7 +779,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:45.018Z",
+      "lastChecked": "2026-12-24T13:48:49.151Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -779,7 +787,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:45.622Z",
+      "lastChecked": "2026-12-24T13:48:49.695Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -787,7 +795,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:46.176Z",
+      "lastChecked": "2026-12-24T13:48:50.230Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -795,7 +803,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:46.730Z",
+      "lastChecked": "2026-12-24T13:48:50.829Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -803,7 +811,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:47.293Z",
+      "lastChecked": "2026-12-24T13:48:51.360Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -811,7 +819,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:47.831Z",
+      "lastChecked": "2026-12-24T13:48:51.907Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -819,7 +827,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:48.380Z",
+      "lastChecked": "2026-12-24T13:48:52.451Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -827,7 +835,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:48.910Z",
+      "lastChecked": "2026-12-24T13:48:52.979Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -835,7 +843,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:49.451Z",
+      "lastChecked": "2026-12-24T13:48:53.532Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -843,7 +851,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:49.977Z",
+      "lastChecked": "2026-12-24T13:48:54.048Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -851,7 +859,7 @@
       "price": "€24.95",
       "baselinePrice": "€24.95",
       "url": "https://www.philibertnet.com/en/lucky-duck-games/141219-destinies-myth-folklore-752830298583.html",
-      "lastChecked": "2026-12-24T11:55:43.790Z",
+      "lastChecked": "2026-12-24T13:48:47.836Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -871,7 +879,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T11:55:42.258Z",
+      "lastChecked": "2026-12-24T13:48:46.296Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -881,14 +889,6 @@
       "url": "https://zatu.com/products/destinies-myth-folklore?_pos=1&_psq=Destinies%3A+Myth+%26+Folklore&_psid=b7fa593a8&_ss=e",
       "lastChecked": "2026-12-23T02:53:31.682Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:55:42.911Z",
-      "lastCheckSuccess": false
     }
   },
   "304783": {
@@ -896,8 +896,8 @@
       "available": false,
       "price": "$59.95",
       "baselinePrice": "$59.95",
-      "url": "https://www.boardgamebliss.com/products/hadrians-wall?_pos=1&_psq=Hadrian%27s+Wall&_psid=7f827b2a1&_ss=e",
-      "lastChecked": "2026-12-24T11:58:12.557Z",
+      "url": "https://www.boardgamebliss.com/products/hadrians-wall?_pos=1&_psq=Hadrian%27s+Wall&_psid=1fdb19bca&_ss=e",
+      "lastChecked": "2026-12-24T13:50:52.057Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -905,15 +905,15 @@
       "price": null,
       "baselinePrice": "$59.95",
       "url": null,
-      "lastChecked": "2026-12-24T11:58:13.133Z",
+      "lastChecked": "2026-12-24T13:50:52.657Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
       "available": false,
       "price": "$61.95",
       "baselinePrice": "$61.95",
-      "url": "https://www.lvlupgames.ca/products/hadrians-wall?_pos=1&_psq=Hadrian%27s+Wall&_psid=bacd541c0&_ss=e",
-      "lastChecked": "2026-12-24T11:58:13.680Z",
+      "url": "https://www.lvlupgames.ca/products/hadrians-wall?_pos=1&_psq=Hadrian%27s+Wall&_psid=400b73ad5&_ss=e",
+      "lastChecked": "2026-12-24T13:50:53.195Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -921,7 +921,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:14.219Z",
+      "lastChecked": "2026-12-24T13:50:53.731Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": "$55.95",
+      "baselinePrice": "$55.95",
+      "url": "https://www.greatboardgames.ca/games/hadrians-wall",
+      "lastChecked": "2026-12-24T13:50:52.184Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -929,7 +937,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:13.336Z",
+      "lastChecked": "2026-12-24T13:50:52.703Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -937,7 +945,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:12.648Z",
+      "lastChecked": "2026-12-24T13:50:52.033Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -945,7 +953,7 @@
       "price": "$60.00",
       "baselinePrice": "$60.00",
       "url": "https://www.cardhaus.com/hadrians-wall/",
-      "lastChecked": "2026-12-24T11:58:13.132Z",
+      "lastChecked": "2026-12-24T13:50:52.390Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -953,7 +961,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:12.363Z",
+      "lastChecked": "2026-12-24T13:50:51.862Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -961,7 +969,7 @@
       "price": "$58.49",
       "baselinePrice": "$58.49",
       "url": "https://www.woodforsheep.ca/products/hadrians-wall?_pos=2&_psq=Hadrian%27s+Wall&_psid=e6b7eb005&_ss=e",
-      "lastChecked": "2026-12-24T11:58:14.761Z",
+      "lastChecked": "2026-12-24T13:50:54.305Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -969,7 +977,7 @@
       "price": "$61.99",
       "baselinePrice": "$61.99",
       "url": "https://shop.jjcards.com/Hadrians-Wall_p_21063.html",
-      "lastChecked": "2026-12-24T11:58:13.276Z",
+      "lastChecked": "2026-12-24T13:50:51.949Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -977,15 +985,15 @@
       "price": "$72.95",
       "baselinePrice": "$72.95",
       "url": "https://boardgames.ca/products/hadrians-wall",
-      "lastChecked": "2026-12-24T11:58:13.282Z",
+      "lastChecked": "2026-12-24T13:50:52.855Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
       "available": false,
       "price": "$59.99",
       "baselinePrice": "$59.99",
-      "url": "https://screenfreegames.com/products/hadrians-wall-pre-order?_pos=2&_psq=Hadrian%27s+Wall&_psid=fa1161d3c&_ss=e",
-      "lastChecked": "2026-12-24T11:58:15.315Z",
+      "url": "https://screenfreegames.com/products/hadrians-wall-pre-order?_pos=2&_psq=Hadrian%27s+Wall&_psid=4e6e2e600&_ss=e",
+      "lastChecked": "2026-12-24T13:50:54.845Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -993,7 +1001,7 @@
       "price": "$27.99",
       "baselinePrice": "$27.99",
       "url": "https://allsystemsgo.games/products/hadrians-wall?_pos=2&_psq=Hadrian%27s+Wall&_psid=6813d146a&_ss=e",
-      "lastChecked": "2026-12-24T11:58:15.852Z",
+      "lastChecked": "2026-12-24T13:50:55.384Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -1001,7 +1009,7 @@
       "price": "$79.99",
       "baselinePrice": "$79.99",
       "url": "https://www.tabletopcafe.ca/products/hadrians-wall?_pos=1&_psq=Hadrian%27s+Wall&_psid=8e88b196f&_ss=e",
-      "lastChecked": "2026-12-24T11:58:16.399Z",
+      "lastChecked": "2026-12-24T13:50:55.949Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -1009,7 +1017,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:05:33.082Z",
+      "lastChecked": "2026-12-24T13:55:50.032Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -1017,7 +1025,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:16.933Z",
+      "lastChecked": "2026-12-24T13:50:56.475Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -1025,7 +1033,7 @@
       "price": null,
       "baselinePrice": "$49.95",
       "url": null,
-      "lastChecked": "2026-12-24T11:58:17.459Z",
+      "lastChecked": "2026-12-24T13:50:57.048Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -1033,23 +1041,23 @@
       "price": "$23.96",
       "baselinePrice": "$23.96",
       "url": "https://boardgamebandit.ca/products/hadrians-wall-board-game-canada?_pos=1&_psq=Hadrian%27s+Wall&_psid=d14e8b8c6&_ss=e",
-      "lastChecked": "2026-12-24T11:58:18.021Z",
+      "lastChecked": "2026-12-24T13:50:57.606Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
       "available": false,
       "price": "$59.99",
       "baselinePrice": "$59.99",
-      "url": "https://www.gameshack.ca/products/hadrian-s-wall-board-game?_pos=1&_psq=Hadrian%27s+Wall&_psid=ff3c8660f&_ss=e",
-      "lastChecked": "2026-12-24T11:58:18.557Z",
+      "url": "https://www.gameshack.ca/products/hadrian-s-wall-board-game?_pos=1&_psq=Hadrian%27s+Wall&_psid=fecf183ce&_ss=e",
+      "lastChecked": "2026-12-24T13:50:58.144Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
       "available": false,
       "price": "$74.99",
       "baselinePrice": "$74.99",
-      "url": "https://dragonsdengames.com/products/hadrians-wall-1?_pos=1&_psq=Hadrian%27s+Wall&_psid=ef66a84c5&_ss=e",
-      "lastChecked": "2026-12-24T11:58:19.099Z",
+      "url": "https://dragonsdengames.com/products/hadrians-wall-1?_pos=1&_psq=Hadrian%27s+Wall&_psid=721b60210&_ss=e",
+      "lastChecked": "2026-12-24T13:50:58.720Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -1057,7 +1065,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:19.631Z",
+      "lastChecked": "2026-12-24T13:50:59.246Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -1065,7 +1073,7 @@
       "price": "€65.99",
       "baselinePrice": "€65.99",
       "url": "https://www.philibertnet.com/en/renegade-game-studios/170107-hadrian-s-wall-0810011722002.html",
-      "lastChecked": "2026-12-24T11:58:14.040Z",
+      "lastChecked": "2026-12-24T13:50:53.531Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -1085,7 +1093,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T11:58:12.512Z",
+      "lastChecked": "2026-12-24T13:50:51.947Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -1095,14 +1103,6 @@
       "url": "https://zatu.com/products/hadrians-wall?_pos=1&_psq=Hadrian%27s+Wall&_psid=edd265286&_ss=e",
       "lastChecked": "2026-12-23T02:56:06.194Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": "$55.95",
-      "baselinePrice": "$55.95",
-      "url": "https://www.greatboardgames.ca/games/hadrians-wall",
-      "lastChecked": "2026-12-24T02:57:43.499Z",
-      "lastCheckSuccess": false
     }
   },
   "329873": {
@@ -1111,7 +1111,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:55.529Z",
+      "lastChecked": "2026-12-24T13:50:38.671Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -1119,7 +1119,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:56.078Z",
+      "lastChecked": "2026-12-24T13:50:39.209Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -1127,7 +1127,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:56.629Z",
+      "lastChecked": "2026-12-24T13:50:39.802Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -1135,7 +1135,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:57.166Z",
+      "lastChecked": "2026-12-24T13:50:40.354Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:50:38.697Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -1143,7 +1151,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:00.748Z",
+      "lastChecked": "2026-12-24T13:50:43.033Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -1151,7 +1159,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:57.521Z",
+      "lastChecked": "2026-12-24T13:50:39.484Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -1159,7 +1167,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:56.272Z",
+      "lastChecked": "2026-12-24T13:50:39.615Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -1167,7 +1175,7 @@
       "price": "$16",
       "baselinePrice": "$16",
       "url": "https://www.elevatedboardgames.com/product-page/grove-9-card-solitaire-game",
-      "lastChecked": "2026-12-24T11:57:57.392Z",
+      "lastChecked": "2026-12-24T13:50:40.903Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -1175,7 +1183,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:57.703Z",
+      "lastChecked": "2026-12-24T13:50:40.897Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -1183,7 +1191,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:55.349Z",
+      "lastChecked": "2026-12-24T13:50:38.477Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -1191,7 +1199,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:56.171Z",
+      "lastChecked": "2026-12-24T13:50:39.431Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -1199,7 +1207,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:58.238Z",
+      "lastChecked": "2026-12-24T13:50:41.428Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -1207,7 +1215,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:58.778Z",
+      "lastChecked": "2026-12-24T13:50:41.973Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -1215,7 +1223,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:59.309Z",
+      "lastChecked": "2026-12-24T13:50:42.503Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -1223,7 +1231,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:59.843Z",
+      "lastChecked": "2026-12-24T13:50:43.101Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -1231,7 +1239,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:00.386Z",
+      "lastChecked": "2026-12-24T13:50:43.650Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -1239,7 +1247,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:00.917Z",
+      "lastChecked": "2026-12-24T13:50:44.167Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -1247,7 +1255,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:01.464Z",
+      "lastChecked": "2026-12-24T13:50:44.789Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -1255,15 +1263,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:01.997Z",
+      "lastChecked": "2026-12-24T13:50:45.343Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
       "available": false,
       "price": "$31.99",
       "baselinePrice": "$31.99",
-      "url": "https://dragonsdengames.com/products/grove-9-card-solitaire-game?_pos=1&_psq=Grove%3A+9+card+solitaire+game&_psid=0aa4c5273&_ss=e",
-      "lastChecked": "2026-12-24T11:58:02.535Z",
+      "url": "https://dragonsdengames.com/products/grove-9-card-solitaire-game?_pos=1&_psq=Grove%3A+9+card+solitaire+game&_psid=4f3a55178&_ss=e",
+      "lastChecked": "2026-12-24T13:50:45.898Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -1271,7 +1279,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:03.093Z",
+      "lastChecked": "2026-12-24T13:50:46.455Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -1279,7 +1287,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:56.468Z",
+      "lastChecked": "2026-12-24T13:50:39.628Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -1299,7 +1307,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T11:57:55.428Z",
+      "lastChecked": "2026-12-24T13:50:38.558Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -1309,14 +1317,6 @@
       "url": null,
       "lastChecked": "2026-12-23T02:55:49.275Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:57:30.486Z",
-      "lastCheckSuccess": false
     }
   },
   "334011": {
@@ -1324,32 +1324,40 @@
       "available": false,
       "price": "$25.95",
       "baselinePrice": "$19.99",
-      "url": "https://www.boardgamebliss.com/products/a-gentle-rain?_pos=1&_psq=A+Gentle+Rain&_psid=1b11930cd&_ss=e",
-      "lastChecked": "2026-12-24T11:57:16.247Z",
+      "url": "https://www.boardgamebliss.com/products/a-gentle-rain?_pos=1&_psq=A+Gentle+Rain&_psid=ac87937d9&_ss=e",
+      "lastChecked": "2026-12-24T13:50:05.688Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
       "available": true,
       "price": "$20.95",
       "baselinePrice": "$20.95",
-      "url": "https://store.401games.ca/products/a-gentle-rain?_pos=1&_psq=A+Gentle+Rain&_psid=af5da51ae&_ss=e",
-      "lastChecked": "2026-12-24T11:57:16.819Z",
+      "url": "https://store.401games.ca/products/a-gentle-rain?_pos=1&_psq=A+Gentle+Rain&_psid=19bdb40ee&_ss=e",
+      "lastChecked": "2026-12-24T13:50:06.272Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
       "available": false,
       "price": "$19.95",
       "baselinePrice": "$19.95",
-      "url": "https://www.lvlupgames.ca/products/a-gentle-rain-hobby-edition?_pos=1&_psq=A+Gentle+Rain&_psid=22fcf1aa3&_ss=e",
-      "lastChecked": "2026-12-24T11:57:17.384Z",
+      "url": "https://www.lvlupgames.ca/products/a-gentle-rain-hobby-edition?_pos=1&_psq=A+Gentle+Rain&_psid=eeaaa17c3&_ss=e",
+      "lastChecked": "2026-12-24T13:50:06.841Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
       "available": false,
-      "price": "$22.99",
+      "price": null,
       "baselinePrice": "$22.99",
-      "url": "https://www.asdesjeux.com/products/a-gentle-rain-hobby-edition-en?_pos=1&_psq=A+Gentle+Rain&_psid=db9a3e1d1&_ss=e",
-      "lastChecked": "2026-12-24T11:57:17.960Z",
+      "url": null,
+      "lastChecked": "2026-12-24T13:50:08.228Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": true,
+      "price": "$22.95",
+      "baselinePrice": "$22.95",
+      "url": "https://www.greatboardgames.ca/games/a-gentle-rain",
+      "lastChecked": "2026-12-24T13:50:05.991Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -1357,7 +1365,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:17.021Z",
+      "lastChecked": "2026-12-24T13:50:06.249Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -1365,7 +1373,7 @@
       "price": "$21.99",
       "baselinePrice": "$21.99",
       "url": "https://www.kbhobbies.com/product/a-gentle-rain-hobby-edition/997",
-      "lastChecked": "2026-12-24T11:57:16.386Z",
+      "lastChecked": "2026-12-24T13:50:05.709Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -1373,7 +1381,7 @@
       "price": "$19.99",
       "baselinePrice": "$19.99",
       "url": "https://www.cardhaus.com/a-gentle-rain-hobby-edition/",
-      "lastChecked": "2026-12-24T11:57:17.127Z",
+      "lastChecked": "2026-12-24T13:50:06.424Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -1381,7 +1389,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:16.032Z",
+      "lastChecked": "2026-12-24T13:50:05.487Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -1389,7 +1397,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:18.496Z",
+      "lastChecked": "2026-12-24T13:50:08.778Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -1397,7 +1405,7 @@
       "price": "$19.99",
       "baselinePrice": "$19.99",
       "url": "https://shop.jjcards.com/A-Gentle-Rain_p_37780.html",
-      "lastChecked": "2026-12-24T11:57:16.925Z",
+      "lastChecked": "2026-12-24T13:50:05.577Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -1405,7 +1413,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:16.911Z",
+      "lastChecked": "2026-12-24T13:50:06.180Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -1413,7 +1421,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:19.016Z",
+      "lastChecked": "2026-12-24T13:50:09.304Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -1421,7 +1429,7 @@
       "price": "$79.99",
       "baselinePrice": "$79.99",
       "url": "https://allsystemsgo.games/products/a-gentle-rain?_pos=1&_psq=A+Gentle+Rain&_psid=5e5386e04&_ss=e",
-      "lastChecked": "2026-12-24T11:57:19.558Z",
+      "lastChecked": "2026-12-24T13:50:09.848Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -1429,15 +1437,15 @@
       "price": "$24.99",
       "baselinePrice": "$24.99",
       "url": "https://www.tabletopcafe.ca/products/a-gentle-rain-hobby-edition?_pos=1&_psq=A+Gentle+Rain&_psid=1567ab3c3&_ss=e",
-      "lastChecked": "2026-12-24T11:57:20.095Z",
+      "lastChecked": "2026-12-24T13:50:10.411Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
       "available": false,
       "price": "$21.99",
       "baselinePrice": "$21.99",
-      "url": "https://boutiquelapioche.com/products/a-gentle-rain-hobby-edition-anglais?_pos=2&_psq=A+Gentle+Rain&_psid=46e16c402&_ss=e",
-      "lastChecked": "2026-12-24T11:57:20.651Z",
+      "url": "https://boutiquelapioche.com/products/a-gentle-rain-hobby-edition-anglais?_pos=2&_psq=A+Gentle+Rain&_psid=95fcaa3f5&_ss=e",
+      "lastChecked": "2026-12-24T13:50:10.979Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -1445,7 +1453,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:21.184Z",
+      "lastChecked": "2026-12-24T13:50:11.504Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -1453,7 +1461,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:21.706Z",
+      "lastChecked": "2026-12-24T13:50:12.019Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -1461,31 +1469,31 @@
       "price": "$9.96",
       "baselinePrice": "$9.96",
       "url": "https://boardgamebandit.ca/products/a-gentle-rain-board-game-canada?_pos=1&_psq=A+Gentle+Rain&_psid=8c6e45999&_ss=e",
-      "lastChecked": "2026-12-24T11:57:22.248Z",
+      "lastChecked": "2026-12-24T13:50:12.539Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
       "available": false,
       "price": "$20.99",
       "baselinePrice": "$20.99",
-      "url": "https://www.gameshack.ca/products/a-gentle-rain-hobby-edition-board-game?_pos=2&_psq=A+Gentle+Rain&_psid=4dc4cba43&_ss=e",
-      "lastChecked": "2026-12-24T11:57:22.788Z",
+      "url": "https://www.gameshack.ca/products/a-gentle-rain-hobby-edition-board-game?_pos=2&_psq=A+Gentle+Rain&_psid=4e6a317ef&_ss=e",
+      "lastChecked": "2026-12-24T13:50:13.068Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
       "available": false,
       "price": "$23.99",
       "baselinePrice": "$23.99",
-      "url": "https://dragonsdengames.com/products/a-gentle-rain-hobby-edition?_pos=1&_psq=A+Gentle+Rain&_psid=1a283ddf7&_ss=e",
-      "lastChecked": "2026-12-24T11:57:23.312Z",
+      "url": "https://dragonsdengames.com/products/a-gentle-rain-hobby-edition?_pos=1&_psq=A+Gentle+Rain&_psid=cf3e9ba10&_ss=e",
+      "lastChecked": "2026-12-24T13:50:13.606Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
       "available": false,
       "price": "$24.99",
       "baselinePrice": "$24.99",
-      "url": "https://www.laribouldingue.ca/products/a-gentle-rain-hobby-edition-ang?_pos=2&_psq=A+Gentle+Rain&_psid=135e3f50e&_ss=e",
-      "lastChecked": "2026-12-24T11:57:23.878Z",
+      "url": "https://www.laribouldingue.ca/products/a-gentle-rain-hobby-edition-ang?_pos=2&_psq=A+Gentle+Rain&_psid=3390a127b&_ss=e",
+      "lastChecked": "2026-12-24T13:50:14.156Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -1493,7 +1501,7 @@
       "price": "€24.95",
       "baselinePrice": "€24.95",
       "url": "https://www.philibertnet.com/en/incredible-dream-studios/139816-a-gentle-rain-850052382032.html",
-      "lastChecked": "2026-12-24T11:57:17.758Z",
+      "lastChecked": "2026-12-24T13:50:07.167Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -1501,7 +1509,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:16.119Z",
+      "lastChecked": "2026-12-24T13:50:05.569Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -1510,14 +1518,6 @@
       "baselinePrice": "£21.99",
       "url": "https://zatu.com/products/a-gentle-rain?_pos=1&_psq=A+Gentle+Rain&_psid=f468eb853&_ss=e",
       "lastChecked": "2026-12-23T02:55:10.374Z",
-      "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": true,
-      "price": "$22.95",
-      "baselinePrice": "$22.95",
-      "url": "https://www.greatboardgames.ca/games/a-gentle-rain",
-      "lastChecked": "2026-12-24T02:56:59.961Z",
       "lastCheckSuccess": false
     }
   },
@@ -1539,7 +1539,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T12:00:20.147Z",
+      "lastChecked": "2026-12-24T13:52:48.100Z",
       "lastCheckSuccess": true
     }
   },
@@ -1549,7 +1549,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:49.342Z",
+      "lastChecked": "2026-12-24T13:47:57.160Z",
       "lastCheckSuccess": true
     }
   },
@@ -1559,7 +1559,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:54.690Z",
+      "lastChecked": "2026-12-24T13:52:22.511Z",
       "lastCheckSuccess": true
     }
   },
@@ -1581,7 +1581,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T11:54:01.622Z",
+      "lastChecked": "2026-12-24T13:47:11.882Z",
       "lastCheckSuccess": true
     }
   },
@@ -1591,7 +1591,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:44.256Z",
+      "lastChecked": "2026-12-24T13:47:52.077Z",
       "lastCheckSuccess": true
     }
   },
@@ -1600,8 +1600,16 @@
       "available": false,
       "price": "$42.95",
       "baselinePrice": "$42.95",
-      "url": "https://www.boardgamebliss.com/products/fliptown?_pos=1&_psq=Fliptown&_psid=83d06f555&_ss=e",
-      "lastChecked": "2026-12-24T12:01:21.844Z",
+      "url": "https://www.boardgamebliss.com/products/fliptown?_pos=1&_psq=Fliptown&_psid=8db768124&_ss=e",
+      "lastChecked": "2026-12-24T13:53:38.906Z",
+      "lastCheckSuccess": true
+    },
+    "fourZeroOneGames": {
+      "available": false,
+      "price": "$39.95",
+      "baselinePrice": "$39.95",
+      "url": "https://store.401games.ca/products/fliptown?_pos=6&_psq=Fliptown&_psid=996d18572&_ss=e",
+      "lastChecked": "2026-12-24T13:53:39.467Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -1609,7 +1617,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:22.983Z",
+      "lastChecked": "2026-12-24T13:53:40.016Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -1617,7 +1625,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:23.554Z",
+      "lastChecked": "2026-12-24T13:53:40.591Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:53:38.941Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -1625,7 +1641,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:22.397Z",
+      "lastChecked": "2026-12-24T13:53:39.262Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -1633,7 +1649,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:21.916Z",
+      "lastChecked": "2026-12-24T13:53:38.875Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -1641,7 +1657,7 @@
       "price": "$34.99",
       "baselinePrice": "$34.99",
       "url": "https://www.cardhaus.com/fliptown/",
-      "lastChecked": "2026-12-24T12:01:22.766Z",
+      "lastChecked": "2026-12-24T13:53:39.353Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -1649,7 +1665,7 @@
       "price": "$29.99",
       "baselinePrice": "$29.99",
       "url": "https://www.elevatedboardgames.com/product-page/fliptown",
-      "lastChecked": "2026-12-24T12:01:23.691Z",
+      "lastChecked": "2026-12-24T13:53:41.270Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -1657,7 +1673,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:24.118Z",
+      "lastChecked": "2026-12-24T13:53:41.162Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -1665,7 +1681,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:21.647Z",
+      "lastChecked": "2026-12-24T13:53:38.704Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -1673,7 +1689,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:22.005Z",
+      "lastChecked": "2026-12-24T13:53:38.799Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -1681,7 +1697,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:24.660Z",
+      "lastChecked": "2026-12-24T13:53:41.686Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -1689,7 +1705,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:25.197Z",
+      "lastChecked": "2026-12-24T13:53:42.222Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -1697,15 +1713,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:25.764Z",
+      "lastChecked": "2026-12-24T13:53:42.831Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
       "available": false,
       "price": "$39.99",
       "baselinePrice": "$39.99",
-      "url": "https://boutiquelapioche.com/products/fliptown-anglais?_pos=4&_psq=Fliptown&_psid=9c312e7ab&_ss=e",
-      "lastChecked": "2026-12-24T12:01:26.322Z",
+      "url": "https://boutiquelapioche.com/products/fliptown-anglais?_pos=4&_psq=Fliptown&_psid=0bbc868d1&_ss=e",
+      "lastChecked": "2026-12-24T13:53:43.395Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -1713,7 +1729,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:26.885Z",
+      "lastChecked": "2026-12-24T13:53:43.986Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -1721,7 +1737,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:27.407Z",
+      "lastChecked": "2026-12-24T13:53:44.516Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -1729,7 +1745,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:27.930Z",
+      "lastChecked": "2026-12-24T13:53:45.049Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -1737,7 +1753,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:28.505Z",
+      "lastChecked": "2026-12-24T13:53:45.586Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -1745,7 +1761,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:29.078Z",
+      "lastChecked": "2026-12-24T13:53:46.193Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -1753,7 +1769,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:29.607Z",
+      "lastChecked": "2026-12-24T13:53:46.732Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -1761,7 +1777,7 @@
       "price": "€27.95",
       "baselinePrice": "€31.95",
       "url": "https://www.philibertnet.com/en/bad-boom-games/129646-fliptown-196852987825.html",
-      "lastChecked": "2026-12-24T12:01:23.411Z",
+      "lastChecked": "2026-12-24T13:53:40.343Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -1769,15 +1785,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:21.727Z",
-      "lastCheckSuccess": true
-    },
-    "fourZeroOneGames": {
-      "available": false,
-      "price": "$39.95",
-      "baselinePrice": "$39.95",
-      "url": "https://store.401games.ca/products/fliptown?_pos=6&_psq=Fliptown&_psid=d4f811f29&_ss=e",
-      "lastChecked": "2026-12-24T12:07:15.448Z",
+      "lastChecked": "2026-12-24T13:53:38.785Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -1787,14 +1795,6 @@
       "url": "https://zatu.com/products/fliptown?_pos=1&_psq=Fliptown&_psid=3e29745b0&_ss=e",
       "lastChecked": "2026-12-23T02:59:20.804Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T03:00:26.082Z",
-      "lastCheckSuccess": false
     }
   },
   "354934": {
@@ -1802,8 +1802,8 @@
       "available": false,
       "price": "$59.95",
       "baselinePrice": "$44.85",
-      "url": "https://www.boardgamebliss.com/products/legacy-of-yu?_pos=1&_psq=Legacy+of+Yu&_psid=6408258ce&_ss=e",
-      "lastChecked": "2026-12-24T12:01:55.852Z",
+      "url": "https://www.boardgamebliss.com/products/legacy-of-yu?_pos=1&_psq=Legacy+of+Yu&_psid=bbab3f8b5&_ss=e",
+      "lastChecked": "2026-12-24T13:54:06.423Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -1811,7 +1811,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:56.419Z",
+      "lastChecked": "2026-12-24T13:54:07.000Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -1819,7 +1819,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:56.983Z",
+      "lastChecked": "2026-12-24T13:54:07.567Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -1827,7 +1827,15 @@
       "price": null,
       "baselinePrice": "$72.99",
       "url": null,
-      "lastChecked": "2026-12-24T12:01:57.529Z",
+      "lastChecked": "2026-12-24T13:54:09.175Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": "$55.95",
+      "baselinePrice": "$55.95",
+      "url": "https://www.greatboardgames.ca/games/legacy-of-yu",
+      "lastChecked": "2026-12-24T13:54:06.534Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -1835,7 +1843,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:56.498Z",
+      "lastChecked": "2026-12-24T13:54:06.858Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -1843,7 +1851,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:56.864Z",
+      "lastChecked": "2026-12-24T13:54:06.742Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -1851,7 +1859,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:56.367Z",
+      "lastChecked": "2026-12-24T13:54:06.961Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -1859,7 +1867,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:55.671Z",
+      "lastChecked": "2026-12-24T13:54:06.167Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -1867,7 +1875,7 @@
       "price": "$58.49",
       "baselinePrice": "$58.49",
       "url": "https://www.woodforsheep.ca/products/legacy-of-yu?_pos=3&_psq=Legacy+of+Yu&_psid=0a96bd2d2&_ss=e",
-      "lastChecked": "2026-12-24T12:01:58.075Z",
+      "lastChecked": "2026-12-24T13:54:09.743Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -1875,7 +1883,7 @@
       "price": "$59.99",
       "baselinePrice": "$59.99",
       "url": "https://shop.jjcards.com/Legacy-of-Yu_p_31199.html",
-      "lastChecked": "2026-12-24T12:01:55.809Z",
+      "lastChecked": "2026-12-24T13:54:06.241Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -1883,7 +1891,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:57.045Z",
+      "lastChecked": "2026-12-24T13:54:06.976Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -1891,15 +1899,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:58.621Z",
+      "lastChecked": "2026-12-24T13:54:10.285Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
       "available": false,
       "price": "$60.00",
       "baselinePrice": "$60.00",
-      "url": "https://allsystemsgo.games/products/legacy-of-yu?_pos=2&_psq=Legacy+of+Yu&_psid=d7112c0be&_ss=e",
-      "lastChecked": "2026-12-24T12:01:59.158Z",
+      "url": "https://allsystemsgo.games/products/legacy-of-yu?_pos=2&_psq=Legacy+of+Yu&_psid=d02a2e2d7&_ss=e",
+      "lastChecked": "2026-12-24T13:54:10.953Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -1907,15 +1915,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:59.707Z",
+      "lastChecked": "2026-12-24T13:54:11.516Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
       "available": false,
       "price": "$85.99",
       "baselinePrice": "$68.79",
-      "url": "https://boutiquelapioche.com/products/legacy-of-yu-francais?_pos=2&_psq=Legacy+of+Yu&_psid=85fcd7781&_ss=e",
-      "lastChecked": "2026-12-24T12:02:00.251Z",
+      "url": "https://boutiquelapioche.com/products/legacy-of-yu-francais?_pos=2&_psq=Legacy+of+Yu&_psid=50f0b0b6b&_ss=e",
+      "lastChecked": "2026-12-24T13:54:12.058Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -1923,7 +1931,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:00.811Z",
+      "lastChecked": "2026-12-24T13:54:12.585Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -1931,7 +1939,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:01.357Z",
+      "lastChecked": "2026-12-24T13:54:13.164Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -1939,7 +1947,7 @@
       "price": "$23.16",
       "baselinePrice": "$23.16",
       "url": "https://boardgamebandit.ca/products/legacy-of-yu-solitaire-board-game?_pos=1&_psq=Legacy+of+Yu&_psid=de5af5f01&_ss=e",
-      "lastChecked": "2026-12-24T12:02:01.987Z",
+      "lastChecked": "2026-12-24T13:54:13.811Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -1947,7 +1955,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:02.585Z",
+      "lastChecked": "2026-12-24T13:54:14.382Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -1955,7 +1963,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:03.155Z",
+      "lastChecked": "2026-12-24T13:54:14.949Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -1963,7 +1971,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:03.726Z",
+      "lastChecked": "2026-12-24T13:54:15.518Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -1971,7 +1979,7 @@
       "price": "€65.99",
       "baselinePrice": "€40.50",
       "url": "https://www.philibertnet.com/en/renegade-game-studios/170109-legacy-of-yu-0810011725102.html",
-      "lastChecked": "2026-12-24T12:01:57.351Z",
+      "lastChecked": "2026-12-24T13:54:07.823Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -1991,7 +1999,7 @@
           "ignored": false
         }
       ],
-      "lastChecked": "2026-12-24T12:01:55.756Z",
+      "lastChecked": "2026-12-24T13:54:06.246Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -2001,14 +2009,6 @@
       "url": "https://zatu.com/products/legacy-of-yu?_pos=1&_psq=Legacy+of+Yu&_psid=7ae505e78&_ss=e",
       "lastChecked": "2026-12-23T02:59:55.027Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": "$55.95",
-      "baselinePrice": "$55.95",
-      "url": "https://www.greatboardgames.ca/games/legacy-of-yu",
-      "lastChecked": "2026-12-24T03:00:52.320Z",
-      "lastCheckSuccess": false
     }
   },
   "368113": {
@@ -2017,7 +2017,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:04.606Z",
+      "lastChecked": "2026-12-24T13:48:12.421Z",
       "lastCheckSuccess": true
     }
   },
@@ -2026,16 +2026,16 @@
       "available": false,
       "price": "$54.95",
       "baselinePrice": "$54.95",
-      "url": "https://www.boardgamebliss.com/products/diatoms?_pos=1&_psq=Diatoms&_psid=81076cab1&_ss=e",
-      "lastChecked": "2026-12-24T11:56:16.533Z",
+      "url": "https://www.boardgamebliss.com/products/diatoms?_pos=1&_psq=Diatoms&_psid=5ef3a0cf5&_ss=e",
+      "lastChecked": "2026-12-24T13:49:13.348Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
       "available": true,
       "price": "$59.95",
       "baselinePrice": "$59.95",
-      "url": "https://store.401games.ca/products/diatoms?_pos=1&_psq=Diatoms&_psid=3dea83b49&_ss=e",
-      "lastChecked": "2026-12-24T11:56:17.082Z",
+      "url": "https://store.401games.ca/products/diatoms?_pos=1&_psq=Diatoms&_psid=cbd42d753&_ss=e",
+      "lastChecked": "2026-12-24T13:49:13.878Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -2043,7 +2043,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:17.602Z",
+      "lastChecked": "2026-12-24T13:49:14.411Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -2051,7 +2051,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:18.123Z",
+      "lastChecked": "2026-12-24T13:49:14.923Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:49:13.411Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -2059,7 +2067,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:17.016Z",
+      "lastChecked": "2026-12-24T13:49:13.734Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -2067,7 +2075,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:16.500Z",
+      "lastChecked": "2026-12-24T13:49:13.321Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -2075,7 +2083,7 @@
       "price": "$42.99",
       "baselinePrice": "$42.99",
       "url": "https://www.cardhaus.com/diatoms/",
-      "lastChecked": "2026-12-24T11:56:16.987Z",
+      "lastChecked": "2026-12-24T13:49:13.706Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -2083,7 +2091,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:16.357Z",
+      "lastChecked": "2026-12-24T13:49:13.155Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -2091,7 +2099,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:18.635Z",
+      "lastChecked": "2026-12-24T13:49:15.446Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -2099,7 +2107,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:16.357Z",
+      "lastChecked": "2026-12-24T13:49:13.155Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -2107,7 +2115,7 @@
       "price": "$69.95",
       "baselinePrice": "$69.95",
       "url": "https://boardgames.ca/products/diatoms",
-      "lastChecked": "2026-12-24T11:56:16.563Z",
+      "lastChecked": "2026-12-24T13:49:13.300Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -2115,7 +2123,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:19.180Z",
+      "lastChecked": "2026-12-24T13:49:15.962Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -2123,7 +2131,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:19.710Z",
+      "lastChecked": "2026-12-24T13:49:16.503Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -2131,15 +2139,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:20.245Z",
+      "lastChecked": "2026-12-24T13:49:17.060Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
       "available": false,
       "price": "$58.99",
       "baselinePrice": "$58.99",
-      "url": "https://boutiquelapioche.com/products/diatoms-anglais?_pos=1&_psq=Diatoms&_psid=3454e0878&_ss=e",
-      "lastChecked": "2026-12-24T11:56:20.793Z",
+      "url": "https://boutiquelapioche.com/products/diatoms-anglais?_pos=1&_psq=Diatoms&_psid=f78d0caa5&_ss=e",
+      "lastChecked": "2026-12-24T13:49:17.665Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -2147,7 +2155,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:21.323Z",
+      "lastChecked": "2026-12-24T13:49:18.179Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -2155,7 +2163,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:21.842Z",
+      "lastChecked": "2026-12-24T13:49:18.687Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -2163,7 +2171,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:22.407Z",
+      "lastChecked": "2026-12-24T13:49:19.295Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -2171,15 +2179,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:22.936Z",
+      "lastChecked": "2026-12-24T13:49:19.798Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
       "available": false,
       "price": "$70.99",
       "baselinePrice": "$70.99",
-      "url": "https://dragonsdengames.com/products/diatoms-a-game-of-microscopic-proportions?_pos=3&_psq=Diatoms&_psid=6b3766fd8&_ss=e",
-      "lastChecked": "2026-12-24T11:56:23.494Z",
+      "url": "https://dragonsdengames.com/products/diatoms-a-game-of-microscopic-proportions?_pos=3&_psq=Diatoms&_psid=abae3d6ad&_ss=e",
+      "lastChecked": "2026-12-24T13:49:20.356Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -2187,7 +2195,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:24.022Z",
+      "lastChecked": "2026-12-24T13:49:20.875Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -2195,7 +2203,7 @@
       "price": "€58.95",
       "baselinePrice": "€58.95",
       "url": "https://www.philibertnet.com/en/25th-century-games/152235-diatoms-850037822454.html",
-      "lastChecked": "2026-12-24T11:56:18.036Z",
+      "lastChecked": "2026-12-24T13:49:14.819Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -2203,7 +2211,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:16.474Z",
+      "lastChecked": "2026-12-24T13:49:13.234Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -2213,14 +2221,6 @@
       "url": "https://zatu.com/products/diatoms?_pos=1&_psq=Diatoms&_psid=b1953c662&_ss=e",
       "lastChecked": "2026-12-23T02:54:05.576Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:56:08.663Z",
-      "lastCheckSuccess": false
     }
   },
   "370597": {
@@ -2229,7 +2229,7 @@
       "price": null,
       "baselinePrice": "C$40.00 CAD",
       "url": null,
-      "lastChecked": "2026-12-24T11:57:05.934Z",
+      "lastChecked": "2026-12-24T13:49:55.382Z",
       "lastCheckSuccess": true
     }
   },
@@ -2238,8 +2238,8 @@
       "available": false,
       "price": "$14.95",
       "baselinePrice": "$14.95",
-      "url": "https://www.boardgamebliss.com/products/destinies-witchwood-all-that-glitters-scenario-pack?_pos=1&_psq=Destinies%3A+Witchwood+-+All+That+Glitters+Scenario+Pack&_psid=c54021820&_ss=e",
-      "lastChecked": "2026-12-24T11:55:59.453Z",
+      "url": "https://www.boardgamebliss.com/products/destinies-witchwood-all-that-glitters-scenario-pack?_pos=1&_psq=Destinies%3A+Witchwood+-+All+That+Glitters+Scenario+Pack&_psid=42676f480&_ss=e",
+      "lastChecked": "2026-12-24T13:48:59.802Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -2247,7 +2247,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:59.970Z",
+      "lastChecked": "2026-12-24T13:49:00.358Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -2255,7 +2255,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:00.524Z",
+      "lastChecked": "2026-12-24T13:49:00.926Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -2263,7 +2263,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:01.042Z",
+      "lastChecked": "2026-12-24T13:49:01.447Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:48:59.891Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -2271,7 +2279,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:01.302Z",
+      "lastChecked": "2026-12-24T13:49:00.691Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -2279,7 +2287,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:01.659Z",
+      "lastChecked": "2026-12-24T13:49:01.305Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -2287,7 +2295,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:00.088Z",
+      "lastChecked": "2026-12-24T13:49:00.173Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -2295,7 +2303,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:59.259Z",
+      "lastChecked": "2026-12-24T13:48:59.577Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -2303,7 +2311,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:01.631Z",
+      "lastChecked": "2026-12-24T13:49:02.056Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -2311,7 +2319,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:59.259Z",
+      "lastChecked": "2026-12-24T13:48:59.577Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -2319,7 +2327,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:00.350Z",
+      "lastChecked": "2026-12-24T13:49:00.387Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -2327,7 +2335,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:02.201Z",
+      "lastChecked": "2026-12-24T13:49:02.589Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -2335,7 +2343,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:02.765Z",
+      "lastChecked": "2026-12-24T13:49:03.185Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -2343,7 +2351,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:03.338Z",
+      "lastChecked": "2026-12-24T13:49:03.776Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -2351,7 +2359,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:03.885Z",
+      "lastChecked": "2026-12-24T13:49:04.328Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -2359,7 +2367,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:04.426Z",
+      "lastChecked": "2026-12-24T13:49:04.869Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -2367,7 +2375,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:04.964Z",
+      "lastChecked": "2026-12-24T13:49:05.397Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -2375,7 +2383,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:05.543Z",
+      "lastChecked": "2026-12-24T13:49:05.957Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -2383,7 +2391,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:06.111Z",
+      "lastChecked": "2026-12-24T13:49:06.509Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -2391,7 +2399,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:06.667Z",
+      "lastChecked": "2026-12-24T13:49:07.155Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -2399,7 +2407,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:07.199Z",
+      "lastChecked": "2026-12-24T13:49:07.697Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -2407,7 +2415,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:00.364Z",
+      "lastChecked": "2026-12-24T13:49:01.005Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -2415,7 +2423,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:59.381Z",
+      "lastChecked": "2026-12-24T13:48:59.668Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -2425,14 +2433,6 @@
       "url": null,
       "lastChecked": "2026-12-23T02:53:48.168Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:55:55.615Z",
-      "lastCheckSuccess": false
     }
   },
   "373577": {
@@ -2440,16 +2440,16 @@
       "available": false,
       "price": "$23.95",
       "baselinePrice": "$23.95",
-      "url": "https://www.boardgamebliss.com/products/forage-a-9-card-solitaire-game?_pos=1&_psq=Forage%3A+A+9+card+solitaire+game&_psid=449dbff07&_ss=e",
-      "lastChecked": "2026-12-24T11:56:49.073Z",
+      "url": "https://www.boardgamebliss.com/products/forage-a-9-card-solitaire-game?_pos=1&_psq=Forage%3A+A+9+card+solitaire+game&_psid=a782611de&_ss=e",
+      "lastChecked": "2026-12-24T13:49:41.834Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
       "available": true,
       "price": "$23.95",
       "baselinePrice": "$23.95",
-      "url": "https://store.401games.ca/products/forage?_pos=1&_psq=Forage%3A+A+9+card+solitaire+game&_psid=041e6f8c6&_ss=e",
-      "lastChecked": "2026-12-24T11:56:49.643Z",
+      "url": "https://store.401games.ca/products/forage?_pos=1&_psq=Forage%3A+A+9+card+solitaire+game&_psid=fdf21c884&_ss=e",
+      "lastChecked": "2026-12-24T13:49:42.434Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -2457,7 +2457,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:50.216Z",
+      "lastChecked": "2026-12-24T13:49:43.004Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -2465,7 +2465,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:50.778Z",
+      "lastChecked": "2026-12-24T13:49:43.581Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:49:41.893Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -2473,7 +2481,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:55.176Z",
+      "lastChecked": "2026-12-24T13:49:45.629Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -2481,7 +2489,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:50.821Z",
+      "lastChecked": "2026-12-24T13:49:42.697Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -2489,7 +2497,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:49.912Z",
+      "lastChecked": "2026-12-24T13:49:42.265Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -2497,7 +2505,7 @@
       "price": "$16",
       "baselinePrice": "$16",
       "url": "https://www.elevatedboardgames.com/product-page/forage-a-9-card-solitaire-game",
-      "lastChecked": "2026-12-24T11:56:51.045Z",
+      "lastChecked": "2026-12-24T13:49:43.566Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -2505,7 +2513,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:51.355Z",
+      "lastChecked": "2026-12-24T13:49:44.137Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -2513,7 +2521,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:48.848Z",
+      "lastChecked": "2026-12-24T13:49:41.634Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -2521,7 +2529,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:49.987Z",
+      "lastChecked": "2026-12-24T13:49:42.748Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -2529,7 +2537,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:51.915Z",
+      "lastChecked": "2026-12-24T13:49:44.683Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -2537,7 +2545,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:52.479Z",
+      "lastChecked": "2026-12-24T13:49:45.271Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -2545,7 +2553,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:53.018Z",
+      "lastChecked": "2026-12-24T13:49:45.824Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -2553,7 +2561,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:53.566Z",
+      "lastChecked": "2026-12-24T13:49:46.455Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -2561,7 +2569,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:54.114Z",
+      "lastChecked": "2026-12-24T13:49:47.015Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -2569,7 +2577,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:54.653Z",
+      "lastChecked": "2026-12-24T13:49:47.567Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -2577,7 +2585,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:55.216Z",
+      "lastChecked": "2026-12-24T13:49:48.162Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -2585,7 +2593,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:55.764Z",
+      "lastChecked": "2026-12-24T13:49:48.712Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -2593,7 +2601,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:56.319Z",
+      "lastChecked": "2026-12-24T13:49:49.308Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -2601,7 +2609,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:56.869Z",
+      "lastChecked": "2026-12-24T13:49:49.895Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -2609,7 +2617,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:50.079Z",
+      "lastChecked": "2026-12-24T13:49:43.061Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -2617,7 +2625,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:48.922Z",
+      "lastChecked": "2026-12-24T13:49:41.731Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -2627,14 +2635,6 @@
       "url": "https://zatu.com/products/forage-a-9-card-solitaire-game?_pos=1&_psq=Forage%3A+A+9+card+solitaire+game&_psid=bc24c5ba3&_ss=e",
       "lastChecked": "2026-12-23T02:54:43.450Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:56:36.433Z",
-      "lastCheckSuccess": false
     }
   },
   "389593": {
@@ -2643,7 +2643,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:37.009Z",
+      "lastChecked": "2026-12-24T13:48:41.098Z",
       "lastCheckSuccess": true
     }
   },
@@ -2652,8 +2652,8 @@
       "available": true,
       "price": "$56.00",
       "baselinePrice": "$56.00",
-      "url": "https://www.boardgamebliss.com/products/corps-of-discovery-a-game-set-in-the-world-of-manifest-destiny?_pos=1&_psq=Corps+of+Discovery%3A+A+Game+Set+in+the+World+of+Manifest+Destiny&_psid=0f1edd63e&_ss=e",
-      "lastChecked": "2026-12-24T11:55:20.133Z",
+      "url": "https://www.boardgamebliss.com/products/corps-of-discovery-a-game-set-in-the-world-of-manifest-destiny?_pos=1&_psq=Corps+of+Discovery%3A+A+Game+Set+in+the+World+of+Manifest+Destiny&_psid=83b0e5f24&_ss=e",
+      "lastChecked": "2026-12-24T13:48:27.894Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -2661,7 +2661,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:20.677Z",
+      "lastChecked": "2026-12-24T13:48:28.409Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -2669,7 +2669,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:21.237Z",
+      "lastChecked": "2026-12-24T13:48:28.998Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -2677,7 +2677,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:21.779Z",
+      "lastChecked": "2026-12-24T13:48:29.550Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:48:28.013Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -2685,7 +2693,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:22.776Z",
+      "lastChecked": "2026-12-24T13:48:30.264Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -2693,7 +2701,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:22.078Z",
+      "lastChecked": "2026-12-24T13:48:28.648Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -2701,7 +2709,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:20.976Z",
+      "lastChecked": "2026-12-24T13:48:28.394Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -2709,7 +2717,7 @@
       "price": "$35",
       "baselinePrice": "$35",
       "url": "https://www.elevatedboardgames.com/product-page/corps-of-discovery-a-game-set-in-the-world-of-manifest-destiny",
-      "lastChecked": "2026-12-24T11:55:21.916Z",
+      "lastChecked": "2026-12-24T13:48:29.630Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -2717,7 +2725,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:22.346Z",
+      "lastChecked": "2026-12-24T13:48:30.140Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -2725,7 +2733,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:19.920Z",
+      "lastChecked": "2026-12-24T13:48:27.715Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -2733,7 +2741,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:21.007Z",
+      "lastChecked": "2026-12-24T13:48:28.636Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -2741,7 +2749,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:22.899Z",
+      "lastChecked": "2026-12-24T13:48:30.672Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -2749,7 +2757,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:23.441Z",
+      "lastChecked": "2026-12-24T13:48:31.240Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -2757,7 +2765,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:23.977Z",
+      "lastChecked": "2026-12-24T13:48:31.773Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -2765,7 +2773,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:24.492Z",
+      "lastChecked": "2026-12-24T13:48:32.301Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -2773,7 +2781,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:25.039Z",
+      "lastChecked": "2026-12-24T13:48:32.825Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -2781,7 +2789,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:25.559Z",
+      "lastChecked": "2026-12-24T13:48:33.344Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -2789,7 +2797,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:26.113Z",
+      "lastChecked": "2026-12-24T13:48:33.907Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -2797,7 +2805,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:26.661Z",
+      "lastChecked": "2026-12-24T13:48:34.466Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -2805,7 +2813,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:27.237Z",
+      "lastChecked": "2026-12-24T13:48:35.055Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -2813,7 +2821,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:27.792Z",
+      "lastChecked": "2026-12-24T13:48:35.629Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -2821,7 +2829,7 @@
       "price": "€50.95",
       "baselinePrice": "€50.95",
       "url": "https://www.philibertnet.com/en/off-the-page-games/162209-corps-of-discovery-a-game-set-in-the-world-of-manifest-destiny-628719641064.html",
-      "lastChecked": "2026-12-24T11:55:21.666Z",
+      "lastChecked": "2026-12-24T13:48:29.353Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -2829,7 +2837,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:19.997Z",
+      "lastChecked": "2026-12-24T13:48:27.789Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -2839,14 +2847,6 @@
       "url": null,
       "lastChecked": "2026-12-23T02:53:09.116Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:55:24.744Z",
-      "lastCheckSuccess": false
     }
   },
   "398996": {
@@ -2855,7 +2855,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:06.944Z",
+      "lastChecked": "2026-12-24T13:51:38.579Z",
       "lastCheckSuccess": true
     }
   },
@@ -2865,7 +2865,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:14.775Z",
+      "lastChecked": "2026-12-24T13:48:22.581Z",
       "lastCheckSuccess": true
     }
   },
@@ -2875,7 +2875,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:16.898Z",
+      "lastChecked": "2026-12-24T13:47:27.123Z",
       "lastCheckSuccess": true
     }
   },
@@ -2885,7 +2885,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:22.469Z",
+      "lastChecked": "2026-12-24T13:47:32.714Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -2893,7 +2893,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:23.006Z",
+      "lastChecked": "2026-12-24T13:47:33.386Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -2901,7 +2901,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:23.594Z",
+      "lastChecked": "2026-12-24T13:47:34.013Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -2909,7 +2909,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:24.181Z",
+      "lastChecked": "2026-12-24T13:47:34.644Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:47:32.595Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -2917,7 +2925,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:23.054Z",
+      "lastChecked": "2026-12-24T13:47:33.348Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -2925,7 +2933,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:23.351Z",
+      "lastChecked": "2026-12-24T13:47:32.876Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -2933,7 +2941,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:23.189Z",
+      "lastChecked": "2026-12-24T13:47:33.229Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -2941,7 +2949,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:27.830Z",
+      "lastChecked": "2026-12-24T13:47:38.018Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -2949,7 +2957,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:24.785Z",
+      "lastChecked": "2026-12-24T13:47:35.268Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -2957,7 +2965,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:22.284Z",
+      "lastChecked": "2026-12-24T13:47:32.528Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -2965,7 +2973,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:23.304Z",
+      "lastChecked": "2026-12-24T13:47:33.381Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -2973,7 +2981,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:25.394Z",
+      "lastChecked": "2026-12-24T13:47:35.863Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -2981,7 +2989,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:26.008Z",
+      "lastChecked": "2026-12-24T13:47:36.521Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -2989,7 +2997,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:26.624Z",
+      "lastChecked": "2026-12-24T13:47:37.179Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -2997,7 +3005,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:27.201Z",
+      "lastChecked": "2026-12-24T13:47:37.755Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -3005,7 +3013,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:27.805Z",
+      "lastChecked": "2026-12-24T13:47:38.387Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -3013,7 +3021,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:28.383Z",
+      "lastChecked": "2026-12-24T13:47:38.971Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -3021,7 +3029,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:29.022Z",
+      "lastChecked": "2026-12-24T13:47:39.609Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -3029,7 +3037,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:29.593Z",
+      "lastChecked": "2026-12-24T13:47:40.199Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -3037,7 +3045,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:30.209Z",
+      "lastChecked": "2026-12-24T13:47:40.891Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -3045,7 +3053,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:30.790Z",
+      "lastChecked": "2026-12-24T13:47:41.471Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -3053,7 +3061,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:23.434Z",
+      "lastChecked": "2026-12-24T13:47:33.680Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -3061,7 +3069,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:54:22.287Z",
+      "lastChecked": "2026-12-24T13:47:32.560Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -3071,14 +3079,6 @@
       "url": null,
       "lastChecked": "2026-12-23T02:52:11.810Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:54:29.961Z",
-      "lastCheckSuccess": false
     }
   },
   "412963": {
@@ -3087,7 +3087,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:34.220Z",
+      "lastChecked": "2026-12-24T13:52:01.973Z",
       "lastCheckSuccess": true
     }
   },
@@ -3097,7 +3097,7 @@
       "price": null,
       "baselinePrice": "C$60.00 CAD",
       "url": null,
-      "lastChecked": "2026-12-24T11:59:39.304Z",
+      "lastChecked": "2026-12-24T13:52:07.115Z",
       "lastCheckSuccess": true
     }
   },
@@ -3107,175 +3107,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:25.587Z",
-      "lastCheckSuccess": true
-    },
-    "lvlUpGames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:26.871Z",
-      "lastCheckSuccess": true
-    },
-    "asDesJeux": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:27.478Z",
-      "lastCheckSuccess": true
-    },
-    "meeplemart": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:26.166Z",
-      "lastCheckSuccess": true
-    },
-    "kbHobbies": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:29.710Z",
-      "lastCheckSuccess": true
-    },
-    "cardhaus": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:26.257Z",
-      "lastCheckSuccess": true
-    },
-    "elevatedBoardGames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:25.277Z",
-      "lastCheckSuccess": true
-    },
-    "woodForSheep": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:28.078Z",
-      "lastCheckSuccess": true
-    },
-    "jjCards": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:25.277Z",
-      "lastCheckSuccess": true
-    },
-    "boardgamesCa": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:26.678Z",
-      "lastCheckSuccess": true
-    },
-    "screenFreeGames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:28.698Z",
-      "lastCheckSuccess": true
-    },
-    "allSystemsGo": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:29.306Z",
-      "lastCheckSuccess": true
-    },
-    "tabletopCafe": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:29.888Z",
-      "lastCheckSuccess": true
-    },
-    "laPioche": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:30.473Z",
-      "lastCheckSuccess": true
-    },
-    "alwaysGames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:31.099Z",
-      "lastCheckSuccess": true
-    },
-    "legendsWarehouse": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:31.632Z",
-      "lastCheckSuccess": true
-    },
-    "boardGameBandit": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:32.218Z",
-      "lastCheckSuccess": true
-    },
-    "gameShack": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:32.792Z",
-      "lastCheckSuccess": true
-    },
-    "dragonsDen": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:33.386Z",
-      "lastCheckSuccess": true
-    },
-    "laRibouldingue": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:33.949Z",
-      "lastCheckSuccess": true
-    },
-    "philibert": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:26.463Z",
-      "lastCheckSuccess": true
-    },
-    "bggMarket": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T12:00:25.434Z",
+      "lastChecked": "2026-12-24T13:52:53.414Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -3283,7 +3115,183 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:06:24.402Z",
+      "lastChecked": "2026-12-24T13:52:53.940Z",
+      "lastCheckSuccess": true
+    },
+    "lvlUpGames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:54.500Z",
+      "lastCheckSuccess": true
+    },
+    "asDesJeux": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:55.031Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:53.437Z",
+      "lastCheckSuccess": true
+    },
+    "meeplemart": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:54.042Z",
+      "lastCheckSuccess": true
+    },
+    "kbHobbies": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:55.055Z",
+      "lastCheckSuccess": true
+    },
+    "cardhaus": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:53.822Z",
+      "lastCheckSuccess": true
+    },
+    "elevatedBoardGames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:53.208Z",
+      "lastCheckSuccess": true
+    },
+    "woodForSheep": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:55.638Z",
+      "lastCheckSuccess": true
+    },
+    "jjCards": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:53.208Z",
+      "lastCheckSuccess": true
+    },
+    "boardgamesCa": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:54.022Z",
+      "lastCheckSuccess": true
+    },
+    "screenFreeGames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:56.168Z",
+      "lastCheckSuccess": true
+    },
+    "allSystemsGo": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:56.708Z",
+      "lastCheckSuccess": true
+    },
+    "tabletopCafe": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:57.282Z",
+      "lastCheckSuccess": true
+    },
+    "laPioche": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:57.883Z",
+      "lastCheckSuccess": true
+    },
+    "alwaysGames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:58.396Z",
+      "lastCheckSuccess": true
+    },
+    "legendsWarehouse": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:58.906Z",
+      "lastCheckSuccess": true
+    },
+    "boardGameBandit": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:59.419Z",
+      "lastCheckSuccess": true
+    },
+    "gameShack": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:59.944Z",
+      "lastCheckSuccess": true
+    },
+    "dragonsDen": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:53:00.589Z",
+      "lastCheckSuccess": true
+    },
+    "laRibouldingue": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:53:01.127Z",
+      "lastCheckSuccess": true
+    },
+    "philibert": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:55.450Z",
+      "lastCheckSuccess": true
+    },
+    "bggMarket": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:52:53.301Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -3293,14 +3301,6 @@
       "url": "https://zatu.com/products/a-wayfarer-s-tale-the-journey-begins?_pos=1&_psq=A+Wayfarer%27s+Tale%3A+The+Journey+Begins&_psid=ff6131060&_ss=e",
       "lastChecked": "2026-12-23T02:58:25.272Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:59:42.106Z",
-      "lastCheckSuccess": false
     }
   },
   "420539": {
@@ -3309,7 +3309,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:34.561Z",
+      "lastChecked": "2026-12-24T13:51:09.799Z",
       "lastCheckSuccess": true
     }
   },
@@ -3319,7 +3319,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:55:09.689Z",
+      "lastChecked": "2026-12-24T13:48:17.501Z",
       "lastCheckSuccess": true
     }
   },
@@ -3328,8 +3328,8 @@
       "available": false,
       "price": "$20.95",
       "baselinePrice": "$20.95",
-      "url": "https://www.boardgamebliss.com/products/otter?_pos=2&_psq=Otter&_psid=d82802066&_ss=e",
-      "lastChecked": "2026-12-24T11:58:50.009Z",
+      "url": "https://www.boardgamebliss.com/products/otter?_pos=2&_psq=Otter&_psid=673d1611b&_ss=e",
+      "lastChecked": "2026-12-24T13:51:25.229Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -3337,7 +3337,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:50.599Z",
+      "lastChecked": "2026-12-24T13:51:25.836Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -3345,7 +3345,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:51.149Z",
+      "lastChecked": "2026-12-24T13:51:26.394Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -3353,7 +3353,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:51.707Z",
+      "lastChecked": "2026-12-24T13:51:26.945Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:51:25.479Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -3361,7 +3369,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:50.733Z",
+      "lastChecked": "2026-12-24T13:51:25.637Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -3369,7 +3377,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:50.028Z",
+      "lastChecked": "2026-12-24T13:51:25.208Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -3377,7 +3385,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:50.418Z",
+      "lastChecked": "2026-12-24T13:51:25.627Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -3385,7 +3393,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:49.814Z",
+      "lastChecked": "2026-12-24T13:51:25.038Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -3393,7 +3401,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:52.251Z",
+      "lastChecked": "2026-12-24T13:51:27.509Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -3401,7 +3409,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:49.814Z",
+      "lastChecked": "2026-12-24T13:51:25.038Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -3409,7 +3417,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:50.421Z",
+      "lastChecked": "2026-12-24T13:51:25.302Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -3417,7 +3425,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:52.811Z",
+      "lastChecked": "2026-12-24T13:51:28.036Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -3425,7 +3433,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:53.336Z",
+      "lastChecked": "2026-12-24T13:51:28.596Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -3433,7 +3441,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:53.883Z",
+      "lastChecked": "2026-12-24T13:51:29.163Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -3441,7 +3449,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:54.459Z",
+      "lastChecked": "2026-12-24T13:51:29.792Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -3449,7 +3457,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:55.034Z",
+      "lastChecked": "2026-12-24T13:51:30.328Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -3457,7 +3465,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:55.569Z",
+      "lastChecked": "2026-12-24T13:51:30.868Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -3465,7 +3473,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:56.112Z",
+      "lastChecked": "2026-12-24T13:51:31.415Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -3473,7 +3481,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:56.653Z",
+      "lastChecked": "2026-12-24T13:51:31.948Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -3481,7 +3489,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:57.208Z",
+      "lastChecked": "2026-12-24T13:51:32.534Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -3489,7 +3497,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:57.764Z",
+      "lastChecked": "2026-12-24T13:51:33.099Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -3497,7 +3505,7 @@
       "price": "€19.95",
       "baselinePrice": "€19.95",
       "url": "https://www.philibertnet.com/en/charming-games-collective/186735-otter-second-edition-850075256129.html",
-      "lastChecked": "2026-12-24T11:58:51.511Z",
+      "lastChecked": "2026-12-24T13:51:26.683Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -3505,7 +3513,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:49.937Z",
+      "lastChecked": "2026-12-24T13:51:25.114Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -3515,14 +3523,6 @@
       "url": "https://zatu.com/products/otter?_pos=1&_psq=Otter&_psid=2999384ec&_ss=e",
       "lastChecked": "2026-12-23T02:56:49.297Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:58:15.990Z",
-      "lastCheckSuccess": false
     }
   },
   "428280": {
@@ -3530,16 +3530,16 @@
       "available": false,
       "price": "$53.95",
       "baselinePrice": "$53.95",
-      "url": "https://www.boardgamebliss.com/products/final-titan?_pos=1&_psq=Final+Titan&_psid=09eeefd0f&_ss=e",
-      "lastChecked": "2026-12-24T12:01:04.766Z",
+      "url": "https://www.boardgamebliss.com/products/final-titan?_pos=1&_psq=Final+Titan&_psid=8794d9e14&_ss=e",
+      "lastChecked": "2026-12-24T13:53:25.197Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
       "available": true,
       "price": "$56.95",
       "baselinePrice": "$56.95",
-      "url": "https://store.401games.ca/products/final-titan?_pos=1&_psq=Final+Titan&_psid=c9c63ec28&_ss=e",
-      "lastChecked": "2026-12-24T12:01:05.340Z",
+      "url": "https://store.401games.ca/products/final-titan?_pos=1&_psq=Final+Titan&_psid=006cc93f4&_ss=e",
+      "lastChecked": "2026-12-24T13:53:25.774Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -3547,15 +3547,23 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:05.903Z",
+      "lastChecked": "2026-12-24T13:53:26.330Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
       "available": true,
       "price": "$59.99",
       "baselinePrice": "$59.99",
-      "url": "https://www.asdesjeux.com/products/final-titan-en?_pos=1&_psq=Final+Titan&_psid=6e59521ab&_ss=e",
-      "lastChecked": "2026-12-24T12:01:06.464Z",
+      "url": "https://www.asdesjeux.com/products/final-titan-en?_pos=1&_psq=Final+Titan&_psid=a87846615&_ss=e",
+      "lastChecked": "2026-12-24T13:53:26.963Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": "$52.95",
+      "baselinePrice": "$52.95",
+      "url": "https://www.greatboardgames.ca/games/final-titan",
+      "lastChecked": "2026-12-24T13:53:25.341Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -3563,7 +3571,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:05.547Z",
+      "lastChecked": "2026-12-24T13:53:27.365Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -3571,7 +3579,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:05.155Z",
+      "lastChecked": "2026-12-24T13:53:25.249Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -3579,7 +3587,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:05.772Z",
+      "lastChecked": "2026-12-24T13:53:25.608Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -3587,7 +3595,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:04.551Z",
+      "lastChecked": "2026-12-24T13:53:25.001Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -3595,7 +3603,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:07.004Z",
+      "lastChecked": "2026-12-24T13:53:27.570Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -3603,7 +3611,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:04.551Z",
+      "lastChecked": "2026-12-24T13:53:25.001Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -3611,15 +3619,15 @@
       "price": "$58.46",
       "baselinePrice": "$58.46",
       "url": "https://boardgames.ca/products/pre-order-final-titan",
-      "lastChecked": "2026-12-24T12:01:05.709Z",
+      "lastChecked": "2026-12-24T13:53:25.737Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
       "available": true,
       "price": "$53.94",
       "baselinePrice": "$53.94",
-      "url": "https://screenfreegames.com/products/final-titan-pre-order?_pos=1&_psq=Final+Titan&_psid=e8da2e66e&_ss=e",
-      "lastChecked": "2026-12-24T12:01:07.557Z",
+      "url": "https://screenfreegames.com/products/final-titan-pre-order?_pos=1&_psq=Final+Titan&_psid=dbc80fa65&_ss=e",
+      "lastChecked": "2026-12-24T13:53:28.116Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -3627,7 +3635,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:08.104Z",
+      "lastChecked": "2026-12-24T13:53:28.668Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -3635,7 +3643,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:08.780Z",
+      "lastChecked": "2026-12-24T13:53:29.212Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -3643,7 +3651,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:09.360Z",
+      "lastChecked": "2026-12-24T13:53:29.850Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -3651,7 +3659,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:09.909Z",
+      "lastChecked": "2026-12-24T13:53:30.410Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -3659,7 +3667,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:10.453Z",
+      "lastChecked": "2026-12-24T13:53:30.952Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -3667,15 +3675,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:10.989Z",
+      "lastChecked": "2026-12-24T13:53:31.502Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
       "available": true,
       "price": "$52.99",
       "baselinePrice": "$52.99",
-      "url": "https://www.gameshack.ca/products/bg-final-titan-114253?_pos=1&_psq=Final+Titan&_psid=1632aed00&_ss=e",
-      "lastChecked": "2026-12-24T12:01:11.556Z",
+      "url": "https://www.gameshack.ca/products/bg-final-titan-114253?_pos=1&_psq=Final+Titan&_psid=c6558de72&_ss=e",
+      "lastChecked": "2026-12-24T13:53:32.045Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -3683,7 +3691,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:12.101Z",
+      "lastChecked": "2026-12-24T13:53:32.651Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -3691,7 +3699,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:12.658Z",
+      "lastChecked": "2026-12-24T13:53:33.209Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -3699,7 +3707,7 @@
       "price": "€35.90",
       "baselinePrice": "€35.90",
       "url": "https://www.philibertnet.com/en/iello/182065-final-titan-3701551706881.html",
-      "lastChecked": "2026-12-24T12:01:06.295Z",
+      "lastChecked": "2026-12-24T13:53:26.765Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -3707,7 +3715,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:01:04.638Z",
+      "lastChecked": "2026-12-24T13:53:25.085Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -3717,14 +3725,6 @@
       "url": null,
       "lastChecked": "2026-12-23T02:59:03.524Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": "$52.95",
-      "baselinePrice": "$52.95",
-      "url": "https://www.greatboardgames.ca/games/final-titan",
-      "lastChecked": "2026-12-24T03:00:13.254Z",
-      "lastCheckSuccess": false
     }
   },
   "438732": {
@@ -3733,7 +3733,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:12.260Z",
+      "lastChecked": "2026-12-24T13:51:43.890Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -3741,7 +3741,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:12.819Z",
+      "lastChecked": "2026-12-24T13:51:44.428Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -3749,7 +3749,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:13.349Z",
+      "lastChecked": "2026-12-24T13:51:44.940Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -3757,7 +3757,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:13.888Z",
+      "lastChecked": "2026-12-24T13:51:45.454Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:51:43.884Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -3765,7 +3773,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:12.877Z",
+      "lastChecked": "2026-12-24T13:51:44.539Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -3773,7 +3781,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:15.969Z",
+      "lastChecked": "2026-12-24T13:51:46.024Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -3781,7 +3789,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:12.675Z",
+      "lastChecked": "2026-12-24T13:51:44.454Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -3789,7 +3797,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:12.046Z",
+      "lastChecked": "2026-12-24T13:51:43.675Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -3797,7 +3805,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:14.410Z",
+      "lastChecked": "2026-12-24T13:51:45.982Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -3805,7 +3813,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:12.046Z",
+      "lastChecked": "2026-12-24T13:51:43.675Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -3813,7 +3821,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:13.169Z",
+      "lastChecked": "2026-12-24T13:51:44.609Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -3821,7 +3829,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:14.920Z",
+      "lastChecked": "2026-12-24T13:51:46.500Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -3829,7 +3837,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:15.457Z",
+      "lastChecked": "2026-12-24T13:51:47.073Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -3837,7 +3845,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:15.976Z",
+      "lastChecked": "2026-12-24T13:51:47.602Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -3845,7 +3853,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:16.548Z",
+      "lastChecked": "2026-12-24T13:51:48.183Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -3853,7 +3861,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:17.080Z",
+      "lastChecked": "2026-12-24T13:51:48.734Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -3861,7 +3869,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:17.612Z",
+      "lastChecked": "2026-12-24T13:51:49.252Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -3869,7 +3877,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:18.167Z",
+      "lastChecked": "2026-12-24T13:51:49.789Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -3877,7 +3885,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:18.707Z",
+      "lastChecked": "2026-12-24T13:51:50.320Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -3885,7 +3893,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:19.262Z",
+      "lastChecked": "2026-12-24T13:51:50.885Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -3893,7 +3901,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:19.804Z",
+      "lastChecked": "2026-12-24T13:51:51.421Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -3901,7 +3909,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:13.478Z",
+      "lastChecked": "2026-12-24T13:51:44.886Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -3909,7 +3917,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:12.124Z",
+      "lastChecked": "2026-12-24T13:51:43.752Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -3919,14 +3927,6 @@
       "url": null,
       "lastChecked": "2026-12-23T02:57:11.038Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:58:33.541Z",
-      "lastCheckSuccess": false
     }
   },
   "440926": {
@@ -3935,7 +3935,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:38.406Z",
+      "lastChecked": "2026-12-24T13:50:24.945Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -3943,7 +3943,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:38.924Z",
+      "lastChecked": "2026-12-24T13:50:25.487Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -3951,7 +3951,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:39.475Z",
+      "lastChecked": "2026-12-24T13:50:26.081Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -3959,7 +3959,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:40.040Z",
+      "lastChecked": "2026-12-24T13:50:26.671Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:50:25.132Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -3967,7 +3975,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:40.280Z",
+      "lastChecked": "2026-12-24T13:50:26.361Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -3975,7 +3983,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:40.290Z",
+      "lastChecked": "2026-12-24T13:50:25.637Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -3983,7 +3991,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:39.209Z",
+      "lastChecked": "2026-12-24T13:50:25.496Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -3991,7 +3999,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:38.222Z",
+      "lastChecked": "2026-12-24T13:50:24.733Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -3999,7 +4007,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:40.601Z",
+      "lastChecked": "2026-12-24T13:50:27.245Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -4007,7 +4015,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:38.222Z",
+      "lastChecked": "2026-12-24T13:50:24.733Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -4015,7 +4023,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:39.300Z",
+      "lastChecked": "2026-12-24T13:50:25.449Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -4023,7 +4031,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:41.150Z",
+      "lastChecked": "2026-12-24T13:50:27.830Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -4031,7 +4039,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:41.719Z",
+      "lastChecked": "2026-12-24T13:50:28.427Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -4039,7 +4047,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:42.311Z",
+      "lastChecked": "2026-12-24T13:50:29.006Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -4047,7 +4055,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:42.842Z",
+      "lastChecked": "2026-12-24T13:50:29.552Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -4055,7 +4063,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:43.381Z",
+      "lastChecked": "2026-12-24T13:50:30.075Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -4063,7 +4071,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:43.919Z",
+      "lastChecked": "2026-12-24T13:50:30.669Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -4071,7 +4079,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:44.470Z",
+      "lastChecked": "2026-12-24T13:50:31.212Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -4079,7 +4087,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:45.029Z",
+      "lastChecked": "2026-12-24T13:50:31.756Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -4087,7 +4095,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:45.605Z",
+      "lastChecked": "2026-12-24T13:50:32.410Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -4095,7 +4103,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:46.142Z",
+      "lastChecked": "2026-12-24T13:50:32.983Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -4103,7 +4111,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:39.378Z",
+      "lastChecked": "2026-12-24T13:50:26.410Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -4111,7 +4119,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:38.308Z",
+      "lastChecked": "2026-12-24T13:50:24.807Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -4121,14 +4129,6 @@
       "url": null,
       "lastChecked": "2026-12-23T02:55:32.337Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T02:57:17.820Z",
-      "lastCheckSuccess": false
     }
   },
   "444226": {
@@ -4137,7 +4137,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:56:33.524Z",
+      "lastChecked": "2026-12-24T13:49:26.344Z",
       "lastCheckSuccess": true
     }
   },
@@ -4147,7 +4147,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:58:29.455Z",
+      "lastChecked": "2026-12-24T13:51:04.720Z",
       "lastCheckSuccess": true
     }
   },
@@ -4157,7 +4157,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:49.603Z",
+      "lastChecked": "2026-12-24T13:52:17.349Z",
       "lastCheckSuccess": true
     }
   },
@@ -4167,7 +4167,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:53:56.536Z",
+      "lastChecked": "2026-12-24T13:47:06.798Z",
       "lastCheckSuccess": true
     }
   },
@@ -4177,7 +4177,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:12.997Z",
+      "lastChecked": "2026-12-24T13:54:21.210Z",
       "lastCheckSuccess": true
     },
     "fourZeroOneGames": {
@@ -4185,7 +4185,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:13.530Z",
+      "lastChecked": "2026-12-24T13:54:21.733Z",
       "lastCheckSuccess": true
     },
     "lvlUpGames": {
@@ -4193,7 +4193,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:14.064Z",
+      "lastChecked": "2026-12-24T13:54:22.292Z",
       "lastCheckSuccess": true
     },
     "asDesJeux": {
@@ -4201,7 +4201,15 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:14.587Z",
+      "lastChecked": "2026-12-24T13:54:22.811Z",
+      "lastCheckSuccess": true
+    },
+    "greatBoardgames": {
+      "available": false,
+      "price": null,
+      "baselinePrice": null,
+      "url": null,
+      "lastChecked": "2026-12-24T13:54:21.325Z",
       "lastCheckSuccess": true
     },
     "meeplemart": {
@@ -4209,7 +4217,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:14.082Z",
+      "lastChecked": "2026-12-24T13:54:22.154Z",
       "lastCheckSuccess": true
     },
     "kbHobbies": {
@@ -4217,7 +4225,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:13.420Z",
+      "lastChecked": "2026-12-24T13:54:21.335Z",
       "lastCheckSuccess": true
     },
     "cardhaus": {
@@ -4225,7 +4233,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:13.423Z",
+      "lastChecked": "2026-12-24T13:54:21.612Z",
       "lastCheckSuccess": true
     },
     "elevatedBoardGames": {
@@ -4233,7 +4241,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:12.795Z",
+      "lastChecked": "2026-12-24T13:54:21.006Z",
       "lastCheckSuccess": true
     },
     "woodForSheep": {
@@ -4241,7 +4249,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:15.129Z",
+      "lastChecked": "2026-12-24T13:54:23.368Z",
       "lastCheckSuccess": true
     },
     "jjCards": {
@@ -4249,7 +4257,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:12.795Z",
+      "lastChecked": "2026-12-24T13:54:21.006Z",
       "lastCheckSuccess": true
     },
     "boardgamesCa": {
@@ -4257,7 +4265,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:14.334Z",
+      "lastChecked": "2026-12-24T13:54:21.812Z",
       "lastCheckSuccess": true
     },
     "screenFreeGames": {
@@ -4265,7 +4273,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:15.672Z",
+      "lastChecked": "2026-12-24T13:54:23.905Z",
       "lastCheckSuccess": true
     },
     "allSystemsGo": {
@@ -4273,7 +4281,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:16.208Z",
+      "lastChecked": "2026-12-24T13:54:24.478Z",
       "lastCheckSuccess": true
     },
     "tabletopCafe": {
@@ -4281,7 +4289,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:16.755Z",
+      "lastChecked": "2026-12-24T13:54:24.996Z",
       "lastCheckSuccess": true
     },
     "laPioche": {
@@ -4289,7 +4297,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:17.316Z",
+      "lastChecked": "2026-12-24T13:54:25.526Z",
       "lastCheckSuccess": true
     },
     "alwaysGames": {
@@ -4297,7 +4305,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:17.840Z",
+      "lastChecked": "2026-12-24T13:54:26.039Z",
       "lastCheckSuccess": true
     },
     "legendsWarehouse": {
@@ -4305,7 +4313,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:18.364Z",
+      "lastChecked": "2026-12-24T13:54:26.558Z",
       "lastCheckSuccess": true
     },
     "boardGameBandit": {
@@ -4313,7 +4321,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:18.899Z",
+      "lastChecked": "2026-12-24T13:54:27.146Z",
       "lastCheckSuccess": true
     },
     "gameShack": {
@@ -4321,7 +4329,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:19.440Z",
+      "lastChecked": "2026-12-24T13:54:27.677Z",
       "lastCheckSuccess": true
     },
     "dragonsDen": {
@@ -4329,7 +4337,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:20.015Z",
+      "lastChecked": "2026-12-24T13:54:28.325Z",
       "lastCheckSuccess": true
     },
     "laRibouldingue": {
@@ -4337,7 +4345,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:20.580Z",
+      "lastChecked": "2026-12-24T13:54:28.894Z",
       "lastCheckSuccess": true
     },
     "philibert": {
@@ -4345,7 +4353,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:14.034Z",
+      "lastChecked": "2026-12-24T13:54:22.248Z",
       "lastCheckSuccess": true
     },
     "bggMarket": {
@@ -4353,7 +4361,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:02:12.877Z",
+      "lastChecked": "2026-12-24T13:54:21.084Z",
       "lastCheckSuccess": true
     },
     "zatu": {
@@ -4363,14 +4371,6 @@
       "url": null,
       "lastChecked": "2026-12-23T03:00:11.524Z",
       "lastCheckSuccess": false
-    },
-    "greatBoardgames": {
-      "available": false,
-      "price": null,
-      "baselinePrice": null,
-      "url": null,
-      "lastChecked": "2026-12-24T03:01:05.228Z",
-      "lastCheckSuccess": false
     }
   },
   "450539": {
@@ -4379,7 +4379,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:57:33.121Z",
+      "lastChecked": "2026-12-24T13:50:19.641Z",
       "lastCheckSuccess": true
     }
   },
@@ -4389,7 +4389,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:29.135Z",
+      "lastChecked": "2026-12-24T13:51:56.893Z",
       "lastCheckSuccess": true
     }
   },
@@ -4399,7 +4399,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T12:00:42.440Z",
+      "lastChecked": "2026-12-24T13:53:06.590Z",
       "lastCheckSuccess": true
     }
   },
@@ -4409,7 +4409,7 @@
       "price": null,
       "baselinePrice": null,
       "url": null,
-      "lastChecked": "2026-12-24T11:59:59.776Z",
+      "lastChecked": "2026-12-24T13:52:27.609Z",
       "lastCheckSuccess": true
     }
   }
