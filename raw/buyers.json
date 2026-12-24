@@ -1,7 +1,7 @@
 {
   "user": "koraytugay",
   "country": "CA",
-  "updated": "2026-12-23T17:37:27.267Z",
+  "updated": "2026-12-24T14:09:15.059Z",
   "listings": [
     {
       "gameId": "440022",
@@ -205,7 +205,7 @@
   "games": {
     "372": {
       "total": {
-        "buy": 651,
+        "buy": 652,
         "trade": 287
       },
       "complete": true,
@@ -705,7 +705,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:34:22.613Z"
+      "checked": "2026-12-24T14:06:03.394Z"
     },
     "17053": {
       "total": {
@@ -796,7 +796,7 @@
           "comment": "for kids"
         }
       ],
-      "checked": "2026-12-23T17:34:41.087Z"
+      "checked": "2026-12-24T14:06:21.937Z"
     },
     "103649": {
       "total": {
@@ -888,7 +888,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:35:37.980Z"
+      "checked": "2026-12-24T14:07:21.807Z"
     },
     "125921": {
       "total": {
@@ -968,11 +968,11 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:25:13.215Z"
+      "checked": "2026-12-24T13:56:41.286Z"
     },
     "191925": {
       "total": {
-        "buy": 255,
+        "buy": 254,
         "trade": 60
       },
       "complete": true,
@@ -1078,7 +1078,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:24:47.366Z"
+      "checked": "2026-12-24T13:56:13.960Z"
     },
     "195314": {
       "total": {
@@ -1413,7 +1413,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:28:19.070Z"
+      "checked": "2026-12-24T13:59:48.429Z"
     },
     "219430": {
       "total": {
@@ -1455,11 +1455,11 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:29:28.019Z"
+      "checked": "2026-12-24T14:01:02.167Z"
     },
     "226605": {
       "total": {
-        "buy": 497,
+        "buy": 498,
         "trade": 87
       },
       "complete": true,
@@ -1727,7 +1727,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:27:22.078Z"
+      "checked": "2026-12-24T13:58:50.370Z"
     },
     "251412": {
       "total": {
@@ -2069,11 +2069,11 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:30:44.155Z"
+      "checked": "2026-12-24T14:02:17.139Z"
     },
     "260180": {
       "total": {
-        "buy": 962,
+        "buy": 961,
         "trade": 334
       },
       "complete": true,
@@ -2677,7 +2677,7 @@
           "comment": "Age 8-8\nSolo\nSimple enough that all family members could likely play (with M benefiting from one or two house rules). Have 3 actions each turn: take a level 1 piece, upgrade a piece by 1 level, trade a piece for another of the same level, take a shape card to fill, or play a piece on a shape card you own. Benefit from completing cards with new pieces and points, so some satisfying engine building"
         }
       ],
-      "checked": "2026-12-23T17:32:52.648Z"
+      "checked": "2026-12-24T14:04:29.910Z"
     },
     "299571": {
       "total": {
@@ -2748,7 +2748,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:24:11.916Z"
+      "checked": "2026-12-24T13:55:36.322Z"
     },
     "302463": {
       "total": {
@@ -2768,7 +2768,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:35:20.465Z"
+      "checked": "2026-12-24T14:07:03.106Z"
     },
     "309113": {
       "total": {
@@ -2849,7 +2849,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:35:55.054Z"
+      "checked": "2026-12-24T14:07:40.003Z"
     },
     "365084": {
       "total": {
@@ -2869,12 +2869,12 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:25:21.967Z"
+      "checked": "2026-12-24T13:56:49.802Z"
     },
     "365258": {
       "total": {
         "buy": 656,
-        "trade": 328
+        "trade": 327
       },
       "complete": true,
       "people": [
@@ -3455,7 +3455,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:37:27.267Z"
+      "checked": "2026-12-24T14:09:15.058Z"
     },
     "396749": {
       "total": {
@@ -3545,12 +3545,12 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:29:14.883Z"
+      "checked": "2026-12-24T14:00:48.012Z"
     },
     "400498": {
       "total": {
-        "buy": 244,
-        "trade": 129
+        "buy": 242,
+        "trade": 130
       },
       "complete": true,
       "people": [
@@ -3679,11 +3679,11 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:28:53.372Z"
+      "checked": "2026-12-24T14:00:25.192Z"
     },
     "401636": {
       "total": {
-        "buy": 242,
+        "buy": 243,
         "trade": 54
       },
       "complete": true,
@@ -3850,15 +3850,25 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:35:11.733Z"
+      "checked": "2026-12-24T14:06:54.218Z"
     },
     "413252": {
       "total": {
-        "buy": 129,
+        "buy": 130,
         "trade": 94
       },
       "complete": true,
       "people": [
+        {
+          "username": "manonG04",
+          "city": "Boucherville",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-12-24 07:28:41",
+          "comment": ""
+        },
         {
           "username": "Aggressor_",
           "city": "Courtice",
@@ -3940,7 +3950,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:29:49.842Z"
+      "checked": "2026-12-24T14:01:23.866Z"
     },
     "414864": {
       "total": {
@@ -3949,7 +3959,7 @@
       },
       "complete": true,
       "people": [],
-      "checked": "2026-12-23T17:30:52.896Z"
+      "checked": "2026-12-24T14:02:25.960Z"
     },
     "440022": {
       "total": {
@@ -3958,7 +3968,7 @@
       },
       "complete": true,
       "people": [],
-      "checked": "2026-12-23T17:23:57.767Z"
+      "checked": "2026-12-24T13:55:23.084Z"
     },
     "447243": {
       "total": {
@@ -4055,16 +4065,6 @@
             "buy"
           ],
           "updated": "2026-03-17 19:12:25",
-          "comment": ""
-        },
-        {
-          "username": "Dolfin",
-          "city": "Surrey",
-          "state": "BC",
-          "lists": [
-            "buy"
-          ],
-          "updated": "2025-12-15 13:52:36",
           "comment": ""
         },
         {
@@ -4189,7 +4189,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-23T17:26:29.303Z"
+      "checked": "2026-12-24T13:57:56.212Z"
     }
   }
 }
