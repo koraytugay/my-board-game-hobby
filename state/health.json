@@ -163,13 +163,13 @@
   },
   "Traders in Canada": {
     "fails": 0,
-    "lastChecked": "2026-12-23T17:23:45.003Z",
+    "lastChecked": "2026-12-24T13:55:10.129Z",
     "alerted": false,
     "note": ""
   },
   "Buyers in Canada": {
     "fails": 0,
-    "lastChecked": "2026-12-23T17:37:27.267Z",
+    "lastChecked": "2026-12-24T14:09:15.058Z",
     "alerted": false,
     "note": ""
   }
