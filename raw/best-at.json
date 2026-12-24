@@ -833,16 +833,6 @@
     ],
     "lastUpdated": "2026-12-21T03:14:31.847Z"
   },
-  "36235": {
-    "name": "The Duke",
-    "bestAt": [
-      "2"
-    ],
-    "recommendedAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-12-21T03:14:52.950Z"
-  },
   "36553": {
     "name": "Time's Up! Title Recall!",
     "bestAt": [
@@ -3073,20 +3063,6 @@
     ],
     "lastUpdated": "2026-12-21T03:16:57.652Z"
   },
-  "271324": {
-    "name": "It's a Wonderful World",
-    "bestAt": [
-      "4"
-    ],
-    "recommendedAt": [
-      "Solo",
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
-    "lastUpdated": "2026-12-21T03:17:01.538Z"
-  },
   "271460": {
     "name": "UNO Flip!",
     "bestAt": [
@@ -3276,25 +3252,6 @@
       "4"
     ],
     "lastUpdated": "2026-12-21T03:13:59.931Z"
-  },
-  "283864": {
-    "name": "Trails of Tucana",
-    "bestAt": [
-      "3",
-      "4",
-      "5"
-    ],
-    "recommendedAt": [
-      "Solo",
-      "2",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8"
-    ],
-    "lastUpdated": "2026-12-21T03:15:04.423Z"
   },
   "284083": {
     "name": "The Crew: The Quest for Planet Nine",
@@ -3889,20 +3846,6 @@
       "5"
     ],
     "lastUpdated": "2026-12-21T03:14:41.417Z"
-  },
-  "319793": {
-    "name": "Happy City",
-    "bestAt": [
-      "3",
-      "4"
-    ],
-    "recommendedAt": [
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
-    "lastUpdated": "2026-12-21T03:14:57.597Z"
   },
   "319910": {
     "name": "Pagan: Fate of Roanoke",
@@ -4552,19 +4495,6 @@
     ],
     "lastUpdated": "2026-12-21T03:15:20.981Z"
   },
-  "350948": {
-    "name": "Familiar Tales",
-    "bestAt": [
-      "4"
-    ],
-    "recommendedAt": [
-      "Solo",
-      "2",
-      "3",
-      "4"
-    ],
-    "lastUpdated": "2026-12-21T03:14:54.191Z"
-  },
   "351476": {
     "name": "My City: Roll & Build",
     "bestAt": [
@@ -4923,21 +4853,6 @@
     ],
     "lastUpdated": "2026-12-21T03:15:46.251Z"
   },
-  "359970": {
-    "name": "Challengers!",
-    "bestAt": [
-      "4",
-      "6",
-      "8"
-    ],
-    "recommendedAt": [
-      "2",
-      "4",
-      "6",
-      "8"
-    ],
-    "lastUpdated": "2026-12-21T03:16:37.797Z"
-  },
   "360503": {
     "name": "Downtown Farmers Market",
     "bestAt": [
@@ -5269,18 +5184,6 @@
       "2"
     ],
     "lastUpdated": "2026-12-21T03:14:29.886Z"
-  },
-  "373547": {
-    "name": "Destinies: Adversity Module",
-    "bestAt": [],
-    "recommendedAt": [],
-    "lastUpdated": "2026-12-21T03:14:50.831Z"
-  },
-  "373548": {
-    "name": "Destinies: Character Traits Module",
-    "bestAt": [],
-    "recommendedAt": [],
-    "lastUpdated": "2026-12-21T03:14:51.156Z"
   },
   "373553": {
     "name": "Destinies: Witchwood – All That Glitters Scenario Pack",
@@ -7050,6 +6953,18 @@
       "5"
     ],
     "lastUpdated": "2026-12-21T03:14:23.584Z"
+  },
+  "432229": {
+    "name": "Dwarves of Aquilon",
+    "bestAt": [
+      "5"
+    ],
+    "recommendedAt": [
+      "3",
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-24T13:47:08.514Z"
   },
   "432250": {
     "name": "52 Realms: Adventures",

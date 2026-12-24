@@ -459,14 +459,6 @@
     ],
     "lastUpdated": "2026-08-22T17:01:36.695Z"
   },
-  "36235": {
-    "name": "The Duke",
-    "designers": [
-      "Jeremy Holcomb",
-      "Stephen McLaughlin"
-    ],
-    "lastUpdated": "2026-08-15T13:36:04.382Z"
-  },
   "36553": {
     "name": "Time's Up! Title Recall!",
     "designers": [
@@ -1744,13 +1736,6 @@
     ],
     "lastUpdated": "2026-08-22T17:55:14.510Z"
   },
-  "271324": {
-    "name": "It's a Wonderful World",
-    "designers": [
-      "Frédéric Guérard"
-    ],
-    "lastUpdated": "2026-08-22T17:54:42.486Z"
-  },
   "271460": {
     "name": "UNO Flip!",
     "designers": [
@@ -1860,14 +1845,6 @@
       "Kevin Russ"
     ],
     "lastUpdated": "2026-08-22T17:00:44.376Z"
-  },
-  "283864": {
-    "name": "Trails of Tucana",
-    "designers": [
-      "Kristian Amundsen Østby",
-      "Eilif Svensson"
-    ],
-    "lastUpdated": "2026-11-24T18:57:37.305Z"
   },
   "284083": {
     "name": "The Crew: The Quest for Planet Nine",
@@ -2220,14 +2197,6 @@
       "Justin Faulkner"
     ],
     "lastUpdated": "2026-08-15T13:35:46.371Z"
-  },
-  "319793": {
-    "name": "Happy City",
-    "designers": [
-      "Toshiki Sato",
-      "Airu Sato"
-    ],
-    "lastUpdated": "2026-08-15T13:36:09.936Z"
   },
   "319910": {
     "name": "Pagan: Fate of Roanoke",
@@ -2607,13 +2576,6 @@
     ],
     "lastUpdated": "2026-08-22T17:01:50.737Z"
   },
-  "350948": {
-    "name": "Familiar Tales",
-    "designers": [
-      "Jerry Hawthorne"
-    ],
-    "lastUpdated": "2026-12-15T03:44:29.841Z"
-  },
   "351476": {
     "name": "My City: Roll & Build",
     "designers": [
@@ -2820,14 +2782,6 @@
     ],
     "lastUpdated": "2026-08-22T17:55:39.303Z"
   },
-  "359970": {
-    "name": "Challengers!",
-    "designers": [
-      "Johannes Krenner",
-      "Markus Slawitscheck"
-    ],
-    "lastUpdated": "2026-08-22T17:55:32.871Z"
-  },
   "360503": {
     "name": "Downtown Farmers Market",
     "designers": [
@@ -3030,20 +2984,6 @@
       "Luc Rémond"
     ],
     "lastUpdated": "2026-08-22T17:01:33.462Z"
-  },
-  "373547": {
-    "name": "Destinies: Adversity Module",
-    "designers": [
-      "(Uncredited)"
-    ],
-    "lastUpdated": "2026-12-03T00:32:22.132Z"
-  },
-  "373548": {
-    "name": "Destinies: Character Traits Module",
-    "designers": [
-      "(Uncredited)"
-    ],
-    "lastUpdated": "2026-12-03T00:32:23.124Z"
   },
   "373553": {
     "name": "Destinies: Witchwood – All That Glitters Scenario Pack",
@@ -4126,6 +4066,13 @@
       "Shawn Stankewich"
     ],
     "lastUpdated": "2026-08-22T17:01:24.804Z"
+  },
+  "432229": {
+    "name": "Dwarves of Aquilon",
+    "designers": [
+      "Serge Laget"
+    ],
+    "lastUpdated": "2026-12-24T13:47:07.901Z"
   },
   "432250": {
     "name": "52 Realms: Adventures",
