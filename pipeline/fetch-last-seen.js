@@ -2,15 +2,16 @@
 // For every BGG user in the data (sellers, traders, buyers), saves when BGG last saw them, then removes
 // those not seen for 3 months (lib/ignored-users.js). Output: last-seen.json.
 //
-// The date is <lastlogin> in the XML user API, which needs the BGG login (BGG_PASSWORD, see
-// lib/bgg-auth.js). The jobs that fetch users run this before committing, new users first; each user is
+// The date is <lastlogin> in the XML user API, which answers 401 to the login cookie (BGG_PASSWORD) and
+// probably needs an XML API token. Until we have one the jobs don't run this (see activity.yml).
+// The jobs that fetch users run this before committing, new users first; each user is
 // asked again after RECHECK_DAYS, so someone who comes back reappears with the next fetch.
 // A user whose date couldn't be read is kept.
 //
 // Usage:  node fetch-last-seen.js
 const fs = require('fs');
 const { data } = require('./lib/paths');
-const { bggCookie, bggRefused } = require('./lib/bgg-auth');
+const { bggCookie } = require('./lib/bgg-auth');
 const { get } = require('./lib/bgg-http');
 const { sleep, writeFileAtomic } = require('./lib/util');
 const { skippedUsers, isInactive } = require('./lib/ignored-users');
@@ -72,7 +73,7 @@ async function main() {
             console.log(`[${done + failed}/${todo.length}] ${name}: ${seen || 'unknown'}${isInactive(seen) ? ' (inactive)' : ''}`);
             writeFileAtomic(OUTPUT_FILE, JSON.stringify({ users }, null, 2) + '\n');
         } catch (error) {
-            if (error.login) { bggRefused('the last-seen dates'); throw error; }
+            if (error.login) throw new Error(`BGG refused the user API (${error.message}). It doesn't take the login cookie; it probably needs an XML API token.`);
             failed++;
             console.log(`  ${name}: FAILED (${error.message})`);
         }

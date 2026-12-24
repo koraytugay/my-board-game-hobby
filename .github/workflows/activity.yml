@@ -2,9 +2,13 @@ name: Activity
 
 # When BGG last saw each user in the data; those away for 3 months are left out until
 # they're back. Before the Market run, between the Collection and Buyers' lists runs (same XML API).
+#
+# Schedule off until we have a BGG XML API token: BGG answers 401 to the user API with the login cookie.
+# To turn it back on: send the token in fetch-last-seen.js, restore the schedule here, and remove
+# the "if: false" from "Drop inactive users" in stock.yml and market.yml.
 on:
-  schedule:
-    - cron: "50 4 * * *"   # 11:50 PM Toronto
+  # schedule:
+  #   - cron: "50 4 * * *"   # 11:50 PM Toronto
   workflow_dispatch:
   workflow_call:
 
