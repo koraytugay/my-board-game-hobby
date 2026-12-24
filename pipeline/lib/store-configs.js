@@ -3,7 +3,6 @@ const { STORE_REGISTRY } = require('../store-registry');
 const { KNOWN_SHOPIFY_HOSTS } = require('./http');
 const { parseGreatBoardgames } = require('./stores/great-boardgames');
 const { parseCardhaus } = require('./stores/cardhaus');
-const { parseMeeplemart } = require('./stores/meeplemart');
 const { checkPhilibertStock } = require('./stores/philibert');
 const { fetchKbHobbies } = require('./stores/kb-hobbies');
 const { getJJCardsProductUrl, parseJJCardsProduct } = require('./stores/jj-cards');
@@ -19,21 +18,6 @@ function getCustomStoreConfigs(skippedSellers = []) {
             url: (game, query) => `https://www.greatboardgames.ca/search?q=${encodeURIComponent(query)}`,
             parser: (html, gameName) => {
                 const match = parseGreatBoardgames(html, gameName);
-                if (match) {
-                    return {
-                        available: match.available,
-                        price: match.price,
-                        url: match.url
-                    };
-                }
-                return null;
-            }
-        },
-        meeplemart: {
-            type: 'html',
-            url: (game, query) => `https://www.meeplemart.com/store/Search.aspx?SearchTerms=${encodeURIComponent(query)}`,
-            parser: (html, gameName) => {
-                const match = parseMeeplemart(html, gameName);
                 if (match) {
                     return {
                         available: match.available,

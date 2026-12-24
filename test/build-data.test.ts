@@ -30,7 +30,7 @@ test('store offers: cheap matches and stale checks are dropped', () => {
         'availability.json': { 1: {
             boardGameBliss: inStock('$50'),
             fourZeroOneGames: inStock('$5.00'),
-            meeplemart: inStock('$50', '2026-12-18T00:00:00Z'),
+            greatBoardgames: inStock('$50', '2026-12-18T00:00:00Z'),
         } },
     });
     assert.deepEqual(found.map(o => o.where), ['BoardGameBliss']);
