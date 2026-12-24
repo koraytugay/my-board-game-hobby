@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T17:15:53.867Z",
+  "checked": "2026-12-24T21:19:17.365Z",
   "country": "CA",
   "currency": "CAD",
   "games": {
@@ -8,7 +8,7 @@
       "lists": [
         "wanttobuy"
       ],
-      "checked": "2026-12-24T17:15:48.171Z",
+      "checked": "2026-12-24T21:19:09.510Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/coffee-roaster",
       "moreOffers": 0,
       "offers": [
@@ -30,7 +30,7 @@
       "lists": [
         "liketohave"
       ],
-      "checked": "2026-12-24T17:15:20.746Z",
+      "checked": "2026-12-24T21:18:41.172Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/fantastic-factories",
       "moreOffers": 0,
       "offers": []
@@ -40,7 +40,7 @@
       "lists": [
         "wanttobuy"
       ],
-      "checked": "2026-12-24T17:15:51.593Z",
+      "checked": "2026-12-24T21:19:12.876Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/illusion",
       "moreOffers": 0,
       "offers": [
@@ -52,7 +52,29 @@
           "languages": [],
           "url": "https://meepletracker.com/go/_I04TCjZb5s?from=mcp&price=71.90&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-23T05:37:16.94078Z",
+          "lastSeen": "2026-12-24T17:35:02.830665Z",
+          "stale": false
+        }
+      ]
+    },
+    "245487": {
+      "name": "Orchard: 9 card solitaire game",
+      "lists": [
+        "wanttobuy"
+      ],
+      "checked": "2026-12-24T21:19:15.120Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/orchard-9-card-solitaire-game",
+      "moreOffers": 0,
+      "offers": [
+        {
+          "store": "Noble Knight Games",
+          "country": "US",
+          "price": 107.86,
+          "title": "Orchard - 9 Card Solitaire Game",
+          "languages": [],
+          "url": "https://meepletracker.com/go/nfcltmOTUHQ?from=mcp&price=107.86&currency=CAD",
+          "affiliate": false,
+          "lastSeen": "2026-12-23T21:58:20.70717Z",
           "stale": false
         }
       ]
@@ -63,7 +85,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:35.614Z",
+      "checked": "2026-12-24T21:18:56.019Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/destinies-myth-and-folklore",
       "moreOffers": 0,
       "offers": []
@@ -74,7 +96,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:43.611Z",
+      "checked": "2026-12-24T21:19:03.906Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/hadrians-wall",
       "moreOffers": 3,
       "offers": [
@@ -86,8 +108,8 @@
           "languages": [],
           "url": "https://meepletracker.com/go/VN5E89J9YAk?from=mcp&price=61.99&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-21T08:39:16.718281Z",
-          "stale": true
+          "lastSeen": "2026-12-24T17:04:28.293739Z",
+          "stale": false
         },
         {
           "store": "Across The Board Game Cafe",
@@ -97,7 +119,7 @@
           "languages": [],
           "url": "https://meepletracker.com/go/lkUTyNcezN0?from=mcp&price=75.99&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-24T11:08:23.947837Z",
+          "lastSeen": "2026-12-24T17:21:52.626986Z",
           "stale": false
         },
         {
@@ -108,7 +130,7 @@
           "languages": [],
           "url": "https://meepletracker.com/go/kxKnwMUQIKM?from=mcp&price=79.99&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-24T10:39:07.026181Z",
+          "lastSeen": "2026-12-24T18:06:17.149408Z",
           "stale": false
         }
       ]
@@ -118,7 +140,7 @@
       "lists": [
         "liketohave"
       ],
-      "checked": "2026-12-24T17:15:21.885Z",
+      "checked": "2026-12-24T21:18:42.322Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/fantastic-factories-manufactions",
       "moreOffers": 0,
       "offers": []
@@ -128,7 +150,7 @@
       "lists": [
         "liketohave"
       ],
-      "checked": "2026-12-24T17:15:23.037Z",
+      "checked": "2026-12-24T21:18:43.462Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/fantastic-factories-subterfuge",
       "moreOffers": 0,
       "offers": [
@@ -140,7 +162,7 @@
           "languages": [],
           "url": "https://meepletracker.com/go/dVqrQ9E10uw?from=mcp&price=7.99&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-24T12:19:39.540388Z",
+          "lastSeen": "2026-12-24T18:29:31.75468Z",
           "stale": false
         },
         {
@@ -162,7 +184,7 @@
           "languages": [],
           "url": "https://meepletracker.com/go/FoHJkPxbPNM?from=mcp&price=16.99&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-24T11:49:40.190212Z",
+          "lastSeen": "2026-12-24T18:00:26.534473Z",
           "stale": false
         }
       ]
@@ -173,7 +195,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:42.468Z",
+      "checked": "2026-12-24T21:19:02.781Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/grove-9-card-solitaire-game",
       "moreOffers": 0,
       "offers": []
@@ -184,7 +206,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:40.183Z",
+      "checked": "2026-12-24T21:19:00.542Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/a-gentle-rain",
       "moreOffers": 7,
       "offers": [
@@ -196,7 +218,7 @@
           "languages": [],
           "url": "https://meepletracker.com/go/9S5RIqCkQ_k?from=mcp&price=28.76&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-24T14:14:17.61726Z",
+          "lastSeen": "2026-12-24T21:15:37.338211Z",
           "stale": false
         }
       ]
@@ -206,7 +228,7 @@
       "lists": [
         "wanttobuy"
       ],
-      "checked": "2026-12-24T17:15:50.450Z",
+      "checked": "2026-12-24T21:19:11.754Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/fliptown",
       "moreOffers": 0,
       "offers": [
@@ -228,7 +250,7 @@
       "lists": [
         "wanttobuy"
       ],
-      "checked": "2026-12-24T17:15:52.731Z",
+      "checked": "2026-12-24T21:19:14.001Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/legacy-of-yu",
       "moreOffers": 0,
       "offers": []
@@ -239,7 +261,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:37.896Z",
+      "checked": "2026-12-24T21:18:58.263Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/diatoms",
       "moreOffers": 0,
       "offers": [
@@ -262,7 +284,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:36.760Z",
+      "checked": "2026-12-24T21:18:57.141Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/destinies-witchwood-all-that-glitters-scenario-pack",
       "moreOffers": 0,
       "offers": []
@@ -273,7 +295,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:39.035Z",
+      "checked": "2026-12-24T21:18:59.387Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/forage-a-9-card-solitaire-game",
       "moreOffers": 0,
       "offers": []
@@ -284,7 +306,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:34.477Z",
+      "checked": "2026-12-24T21:18:54.896Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/corps-of-discovery-a-game-set-in-the-world-of-manifest-destiny",
       "moreOffers": 0,
       "offers": [
@@ -318,8 +340,19 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:33.329Z",
+      "checked": "2026-12-24T21:18:53.752Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/aqua-rove-results-oriented-versatile-explorer",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "412963": {
+      "name": "Regicide Legacy",
+      "lists": [
+        "wanttobuy",
+        "wantintrade"
+      ],
+      "checked": "2026-12-24T21:19:07.269Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/regicide-legacy",
       "moreOffers": 0,
       "offers": []
     },
@@ -329,7 +362,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:47.031Z",
+      "checked": "2026-12-24T21:19:08.388Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/a-wayfarers-tale-the-journey-begins",
       "moreOffers": 0,
       "offers": []
@@ -340,7 +373,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:44.757Z",
+      "checked": "2026-12-24T21:19:05.028Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/otter",
       "moreOffers": 0,
       "offers": []
@@ -350,7 +383,7 @@
       "lists": [
         "wanttobuy"
       ],
-      "checked": "2026-12-24T17:15:49.310Z",
+      "checked": "2026-12-24T21:19:10.633Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/final-titan",
       "moreOffers": 0,
       "offers": [
@@ -362,7 +395,7 @@
           "languages": [],
           "url": "https://meepletracker.com/go/FSkoFHfj6MA?from=mcp&price=52.99&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-24T09:01:11.265109Z",
+          "lastSeen": "2026-12-24T17:15:32.831192Z",
           "stale": false
         },
         {
@@ -386,7 +419,7 @@
           ],
           "url": "https://meepletracker.com/go/XaI4LpyVjuE?from=mcp&price=59.99&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-24T11:35:43.274241Z",
+          "lastSeen": "2026-12-24T18:17:09.989478Z",
           "stale": false
         },
         {
@@ -397,7 +430,7 @@
           "languages": [],
           "url": "https://meepletracker.com/go/ppj7rsPtMIc?from=mcp&price=61.99&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-24T10:01:52.833729Z",
+          "lastSeen": "2026-12-24T18:29:31.75468Z",
           "stale": false
         }
       ]
@@ -408,7 +441,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:45.894Z",
+      "checked": "2026-12-24T21:19:06.147Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/the-path-of-the-priest",
       "moreOffers": 0,
       "offers": []
@@ -418,8 +451,18 @@
       "lists": [
         "thinkingabout"
       ],
-      "checked": "2026-12-24T17:15:31.042Z",
+      "checked": "2026-12-24T21:18:51.477Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/sail-legacy",
+      "moreOffers": 0,
+      "offers": []
+    },
+    "440146": {
+      "name": "This War of Mine: The Board Game – Second Edition",
+      "lists": [
+        "wanttobuy"
+      ],
+      "checked": "2026-12-24T21:19:17.365Z",
+      "pageUrl": "https://meepletracker.com/ca/boardgame/this-war-of-mine-the-board-game-second-edition",
       "moreOffers": 0,
       "offers": []
     },
@@ -429,7 +472,7 @@
         "wanttobuy",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:41.319Z",
+      "checked": "2026-12-24T21:19:01.660Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/go-poo-the-game",
       "moreOffers": 0,
       "offers": []
@@ -440,7 +483,7 @@
         "liketohave",
         "wantintrade"
       ],
-      "checked": "2026-12-24T17:15:27.626Z",
+      "checked": "2026-12-24T21:18:48.092Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/orapa-space",
       "moreOffers": 0,
       "offers": []
@@ -450,7 +493,7 @@
       "lists": [
         "wanttobuy"
       ],
-      "checked": "2026-12-24T17:15:53.866Z",
+      "checked": "2026-12-24T21:19:16.241Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/table-fables-big-bad-wolf",
       "moreOffers": 0,
       "offers": []
@@ -460,7 +503,7 @@
       "lists": [
         "liketohave"
       ],
-      "checked": "2026-12-24T17:15:29.904Z",
+      "checked": "2026-12-24T21:18:50.333Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/queen-of-spies",
       "moreOffers": 0,
       "offers": [
@@ -472,7 +515,7 @@
           "languages": [],
           "url": "https://meepletracker.com/go/2lA5FP5Ow7c?from=mcp&price=48.37&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-24T10:33:45.955942Z",
+          "lastSeen": "2026-12-24T17:25:06.80955Z",
           "stale": false
         }
       ]
@@ -482,7 +525,7 @@
       "lists": [
         "thinkingabout"
       ],
-      "checked": "2026-12-24T17:15:32.193Z",
+      "checked": "2026-12-24T21:18:52.609Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/tippi-toppi-hoch-hinaus",
       "moreOffers": 0,
       "offers": []
@@ -492,7 +535,7 @@
       "lists": [
         "thinkingabout"
       ],
-      "checked": "2026-12-24T17:15:25.320Z",
+      "checked": "2026-12-24T21:18:45.850Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/king-of-tokyo-duel-tokyo-bay",
       "moreOffers": 0,
       "offers": [
@@ -526,7 +569,7 @@
           "languages": [],
           "url": "https://meepletracker.com/go/6AoQZxT1lQk?from=mcp&price=38.99&currency=CAD",
           "affiliate": false,
-          "lastSeen": "2026-12-24T06:12:20.24327Z",
+          "lastSeen": "2026-12-24T18:00:26.534473Z",
           "stale": false
         }
       ]
@@ -536,7 +579,7 @@
       "lists": [
         "thinkingabout"
       ],
-      "checked": "2026-12-24T17:15:26.473Z",
+      "checked": "2026-12-24T21:18:46.970Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/menu-of-the-day",
       "moreOffers": 0,
       "offers": []
@@ -546,7 +589,7 @@
       "lists": [
         "thinkingabout"
       ],
-      "checked": "2026-12-24T17:15:28.759Z",
+      "checked": "2026-12-24T21:18:49.211Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/pizza-otter-double-bingo",
       "moreOffers": 0,
       "offers": []
@@ -556,7 +599,7 @@
       "lists": [
         "thinkingabout"
       ],
-      "checked": "2026-12-24T17:15:19.593Z",
+      "checked": "2026-12-24T21:18:40.032Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/dice-tea",
       "moreOffers": 0,
       "offers": []
@@ -566,7 +609,7 @@
       "lists": [
         "thinkingabout"
       ],
-      "checked": "2026-12-24T17:15:24.175Z",
+      "checked": "2026-12-24T21:18:44.596Z",
       "pageUrl": "https://meepletracker.com/ca/boardgame/got-five-ghost",
       "moreOffers": 0,
       "offers": []
