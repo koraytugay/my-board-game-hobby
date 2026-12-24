@@ -167,6 +167,7 @@ async function checkAvailability() {
                     baselinePrice: baselinePrice ?? null,
                     ...(deal ? { deal } : {}),
                     url: existingStoreData.url ?? null,
+                    ...(existingStoreData.french ? { french: true } : {}),
                     ...(listings ? { listings } : {}),
                     lastChecked: existingStoreData.lastChecked,
                     lastCheckSuccess: existingStoreData.lastCheckSuccess ?? true
@@ -251,6 +252,7 @@ async function checkAvailability() {
                         baselinePrice: baselinePrice ?? null,
                         ...(deal ? { deal } : {}),
                         url,
+                        ...(resultObj.french ? { french: true } : {}),
                         ...(listings ? { listings } : {}),
                         lastChecked: new Date().toISOString(),
                         lastCheckSuccess: true
@@ -277,6 +279,7 @@ async function checkAvailability() {
                     baselinePrice: existingStoreData?.baselinePrice ?? null,
                     ...(existingStoreData?.deal ? { deal: existingStoreData.deal } : {}),
                     url: existingStoreData?.url ?? null,
+                    ...(existingStoreData?.french ? { french: true } : {}),
                     ...(existingStoreData?.listings ? { listings: existingStoreData.listings } : {}),
                     lastChecked: existingStoreData?.lastChecked ?? null,
                     lastCheckSuccess: false

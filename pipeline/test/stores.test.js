@@ -23,7 +23,7 @@ const CASES = [
     ['philibert', '1197', 'Blink', NOT_FOUND],
     ['bggMarket', '1197', 'Blink', null],
     // Shopify stores
-    ['boardGameBliss', '16986', 'Ubongo', { available: false, price: '$39.95', url: 'https://www.boardgamebliss.com/products/ubongo-french?_pos=1&_psq=Ubongo&_psid=f9b48adfd&_ss=e' }],
+    ['boardGameBliss', '16986', 'Ubongo', { available: false, price: '$38.95', url: 'https://www.boardgamebliss.com/products/ubongo?_pos=2&_psq=Ubongo&_psid=f9b48adfd&_ss=e' }],
     ['boardGameBliss', '1197', 'Blink', { available: false, price: '$7.95', url: 'https://www.boardgamebliss.com/products/blink-1?_pos=1&_psq=Blink&_psid=4c23e4ec7&_ss=e' }],
     ['zatu', '16986', 'Ubongo', { available: true, price: '£23.95', url: 'https://zatu.com/products/ubongo?_pos=1&_psq=Ubongo&_psid=54a0c849a&_ss=e' }],
     ['zatu', '304783', "Hadrian's Wall", { available: false, price: '£49.20', url: 'https://zatu.com/products/hadrians-wall?_pos=2&_psq=Hadrian%27s+Wall&_psid=c1f21ccb1&_ss=e' }],
@@ -40,6 +40,11 @@ for (const [store, objectId, name, expected] of CASES) {
         }
     });
 }
+
+test('shopify: a store with only the French edition says so', async () => {
+    assert.equal((await checkStore('asDesJeux', { objectId: '244995', name: 'Illusion' })).french, true);
+    assert.equal((await checkStore('boardGameBliss', { objectId: '16986', name: 'Ubongo' })).french, undefined);
+});
 
 test('philibert: if the stock check fails, the check fails instead of reporting out of stock', async () => {
     // the Coffee Roaster search page is saved, but its stock API response deliberately is not

@@ -18,6 +18,9 @@ export const LIST_LABELS: Record<ListKey, string> = {
 /** Lists whose games we are looking to get. */
 export const HUNT_LISTS: ListKey[] = ['wantToBuy', 'wantInTrade', 'likeToHave', 'thinkingAbout'];
 
+/** The condition of a store offer when the store only has the French edition. */
+export const FRENCH = 'French edition';
+
 export function isHunted(game: Game): boolean {
     return !game.lists.includes('owned') && game.lists.some(l => HUNT_LISTS.includes(l));
 }

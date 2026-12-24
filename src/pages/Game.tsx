@@ -57,6 +57,7 @@ export function GamePage({ data, id }: { data: SiteData; id: string }) {
                     <div class="chips">
                         <a class="btn" href={`https://boardgamegeek.com/boardgame/${game.id}`} target="_blank" rel="noopener">Open on BGG</a>
                         <a class="btn" href={`https://meepletracker.com/ca/search?q=${encodeURIComponent(game.name)}`} target="_blank" rel="noopener">Search MeepleTracker</a>
+                        <a class="btn" href={`https://www.boardgameoracle.com/en-CA/boardgame/search?q=${encodeURIComponent(game.name)}`} target="_blank" rel="noopener">Search Board Game Oracle</a>
                         {game.lastPlayed && <span class="small muted">Last played {shortDate(game.lastPlayed)}</span>}
                     </div>
                 </div>

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { BuyerGame, Game, ListKey, Offer, People } from '../src/types.ts';
-import { buyActions, peopleActions } from '../src/lib/actions.ts';
+import { buyActions, peopleActions, worth } from '../src/lib/actions.ts';
 
 const games = (lists: Record<string, ListKey[]>) => Object.fromEntries(Object.entries(lists).map(([id, l]) => [id, { id, name: `Game ${id}`, lists: l }])) as unknown as Record<string, Game>;
 const offer = (gameId: string, over: Partial<Offer>) => ({ gameId, source: 'store', where: over.storeKey ?? 'X', storeKey: null, country: 'CA', city: '', price: 50, original: '', condition: '', url: 'u', firstSeen: null, ...over }) as Offer;
@@ -40,11 +40,21 @@ test('buy: the key changes with the price, so a hidden game comes back', () => {
     assert.notEqual(key(20), key(19));
 });
 
-test('people: only those who want mine and have what I want, Toronto first', () => {
-    const buyer = (username: string, city: string) => ({ username, city, lists: ['buy'], updated: '', comment: '' });
-    const listing = { gameId: '9', name: 'Mine', price: 25, symbol: '$', buyers: [buyer('far', 'Regina, Saskatchewan'), buyer('near', 'Toronto, ON'), buyer('nothing', 'Toronto, ON')] } as unknown as BuyerGame;
+const buyer = (username: string, city: string, lists: string[] = ['buy']) => ({ username, city, lists, updated: '', comment: '' });
+const listing = (gameId: string, price: number, buyers: ReturnType<typeof buyer>[]) => ({ gameId, name: `Mine ${gameId}`, price, symbol: 'C$', buyers }) as unknown as BuyerGame;
+
+test('people: everyone near Toronto, others only when they have what I want', () => {
+    const mine = [listing('9', 25, [buyer('far', 'Regina, Saskatchewan'), buyer('farNothing', 'Regina, Saskatchewan'), buyer('near', 'Toronto, ON'), buyer('nearNothing', 'Toronto, ON')])];
     const g = games({ 1: ['wantInTrade'], 2: ['wantToBuy', 'owned'] });
     const people = { near: { username: 'near', city: 'Toronto, ON', listings: [], forTrade: [{ gameId: '1', name: 'Game 1' }, { gameId: '2', name: 'Game 2' }] } } as unknown as People;
-    const found = peopleActions(g, [offer('1', { source: 'trader', where: 'far', price: null })], [listing], people);
-    assert.deepEqual(found.map(p => [p.name, p.near, p.wants.length, p.has.map(h => h.gameId)]), [['near', true, 1, ['1']], ['far', false, 1, ['1']]]);
+    const found = peopleActions(g, [offer('1', { source: 'trader', where: 'far', price: null })], mine, people);
+    assert.deepEqual(found.map(p => [p.name, p.near, p.has.map(h => h.gameId)]), [['near', true, ['1']], ['nearNothing', true, []], ['far', false, ['1']]]);
+});
+
+test('people: the most to sell first, and trades apart from buys', () => {
+    const t = 'Toronto, ON';
+    const mine = [listing('1', 25, [buyer('one', t), buyer('two', t), buyer('trader', t, ['trade'])]), listing('2', 40, [buyer('two', t), buyer('trader', t, ['trade'])]), listing('3', 90, [buyer('trader', t, ['trade'])])];
+    const found = peopleActions({}, [], mine, {});
+    assert.deepEqual(found.map(p => [p.name, worth(p.buys), worth(p.trades)]), [['two', 65, 0], ['one', 25, 0], ['trader', 0, 155]]);
+    assert.deepEqual(found[0].buys.map(l => l.gameId), ['2', '1']);
 });

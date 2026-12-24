@@ -1,7 +1,7 @@
 // Stock checking for shopify.
 const { sleep } = require('../util');
 const { fetchJson } = require('../http');
-const { findBestShopifyMatch } = require('../matching');
+const { findBestShopifyMatch, isFrenchTitle } = require('../matching');
 
 async function fetchShopifyStore(baseUrl, query, gameName, currencySymbol = '$', country = 'CA', currency = 'CAD') {
     let hadSuccessfulResponse = false;
@@ -34,7 +34,8 @@ async function fetchShopifyStore(baseUrl, query, gameName, currencySymbol = '$',
                 return {
                     available,
                     price,
-                    url: `${baseUrl}${match.url}`
+                    url: `${baseUrl}${match.url}`,
+                    ...(isFrenchTitle(match.title) ? { french: true } : {})
                 };
             }
         }

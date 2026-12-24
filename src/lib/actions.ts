@@ -1,4 +1,4 @@
-// What's worth doing now: games to buy, and people to message. Pure functions, tested in test/actions.test.ts.
+// What's worth doing now: games to buy, and people to sell to. Pure functions, tested in test/actions.test.ts.
 import type { BuyerGame, Game, ListKey, Offer, People } from '../types.ts';
 import { STORES, type Store } from '../stores.ts';
 import { delivery } from './buyplan.ts';
@@ -57,30 +57,38 @@ export interface PersonAction {
     name: string;
     city: string;
     near: boolean;
-    /** My listings they want. */
-    wants: BuyerGame[];
+    /** My listings on their Want to Buy list, dearest first. */
+    buys: BuyerGame[];
+    /** My listings only on their Want in Trade list. */
+    trades: BuyerGame[];
     /** Games of theirs on my lists, for sale or trade. */
     has: { gameId: string; name: string; price: number | null }[];
 }
 
-/** People in Canada who want something I'm selling and have something I want. Around Toronto first. */
+export const worth = (listings: BuyerGame[]) => listings.reduce((n, l) => n + l.price, 0);
+
+/**
+ * Who to sell to: everyone around Toronto who wants something I'm selling (one meetup, no shipping), and
+ * people elsewhere in Canada who also have a game I want. The most to sell in one go first.
+ */
 export function peopleActions(games: Record<string, Game>, offers: Offer[], buyers: BuyerGame[], people: People): PersonAction[] {
     const names = [...new Set(buyers.flatMap(b => b.buyers.map(p => p.username)))];
     const wanted = (id: string) => !!games[id] && !games[id].lists.includes('owned') && TAKE_LISTS.some(l => games[id].lists.includes(l));
     return names.flatMap((name): PersonAction[] => {
+        const entries = buyers.flatMap(listing => listing.buyers.filter(p => p.username === name).map(p => ({ listing, p })));
         const offered = fromOffers(offers, games, name);
         const person = people[name];
+        const city = person?.city || entries.find(e => e.p.city)?.p.city || offered.city;
+        const near = nearToronto(city);
         const has = new Map<string, PersonAction['has'][number]>();
         // Their own lists when we've read them; a listing (with a price) before the same game for trade.
         for (const g of [...(person?.listings ?? offered.listings), ...(person?.forTrade ?? offered.forTrade)]) {
             if (wanted(g.gameId) && !has.has(g.gameId)) has.set(g.gameId, { gameId: g.gameId, name: g.name, price: g.price ?? null });
         }
-        if (!has.size) return [];
-        const wants = buyers.filter(b => b.buyers.some(p => p.username === name)).sort((a, b) => b.price - a.price);
-        const city = person?.city || wants[0].buyers.find(p => p.username === name)!.city || offered.city;
+        if (!near && !has.size) return [];
+        const on = (buy: boolean) => entries.filter(e => e.p.lists.includes('buy') === buy).map(e => e.listing).sort((a, b) => b.price - a.price);
         const ids = (l: { gameId: string }[]) => l.map(g => g.gameId).sort().join();
-        return [{ key: `person|${name}|${ids(wants)}|${ids([...has.values()])}`, name, city, near: nearToronto(city), wants, has: [...has.values()] }];
-    }).sort((a, b) => Number(b.near) - Number(a.near)
-        || Math.min(b.wants.length, b.has.length) - Math.min(a.wants.length, a.has.length)
-        || b.wants.length + b.has.length - a.wants.length - a.has.length || a.name.localeCompare(b.name));
+        return [{ key: `person|${name}|${ids(entries.map(e => e.listing))}|${ids([...has.values()])}`, name, city, near, buys: on(true), trades: on(false), has: [...has.values()] }];
+    }).sort((a, b) => Number(b.near) - Number(a.near) || worth(b.buys) - worth(a.buys) || worth(b.trades) - worth(a.trades)
+        || b.has.length - a.has.length || a.name.localeCompare(b.name));
 }

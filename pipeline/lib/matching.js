@@ -55,8 +55,21 @@ function isMatch(bggName, shopifyProduct) {
     return cleanBgg.includes(':') && normalizeTitle(cleanBgg) === normalizeTitle(shopifyTitle);
 }
 
+/** A French edition, going by its title. Titles that also say English (or bilingual) aren't. */
+function isFrenchTitle(title) {
+    const text = decodeEntities(title || '');
+    if (/\b(en|eng|english|ang|anglais)\s*[/&+-]\s*(fr|french|fran[cç]ais)\b|\b(fr|french|fran[cç]ais)\s*[/&+-]\s*(en|eng|english|ang|anglais)\b|bilingu|multilingu/i.test(text)) return false;
+    return /\bfrench\b|\bfran[cç]aise?\b|[([](fr|vf)[)\]]|[-–|]\s*(FR|VF)\s*$|\b(VF|FR)$/i.test(text);
+}
+
+/** The product that is this game: an English edition when there is one, else a French one. */
 function findBestShopifyMatch(products, gameName) {
     if (!products || !Array.isArray(products) || products.length === 0) return null;
+    const french = products.filter(p => isFrenchTitle(p.title));
+    return bestMatch(products.filter(p => !french.includes(p)), gameName) || bestMatch(french, gameName);
+}
+
+function bestMatch(products, gameName) {
     const cleanBgg = cleanName(gameName);
     const nBgg = normalizeTitle(cleanBgg);
     
@@ -68,4 +81,4 @@ function findBestShopifyMatch(products, gameName) {
     return products.find(p => isMatch(gameName, p)) || null;
 }
 
-module.exports = { stripDescriptors, normalizeTitle, isMatch, findBestShopifyMatch };
+module.exports = { stripDescriptors, normalizeTitle, isMatch, isFrenchTitle, findBestShopifyMatch };

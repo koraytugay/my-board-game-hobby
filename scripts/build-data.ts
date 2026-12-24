@@ -19,7 +19,7 @@ import { parseItems, parsePlays } from '../pipeline/lib/bgg-xml.js';
 import type { BuyerGame, Game, Person, PersonGame, ListKey, Offer, Play, Recommendation, SiteData, SourceHealth } from '../src/types.ts';
 import { STORES, IGNORED_STORES, CAD_RATES, findStore, normalizeStoreName } from '../src/stores.ts';
 import { MAX_AGE_HOURS, newest, source, tooManyFailed } from '../src/lib/health.ts';
-import { isBggListing } from '../src/lib/games.ts';
+import { FRENCH, isBggListing } from '../src/lib/games.ts';
 import { isInactive } from '../pipeline/lib/ignored-users.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -196,6 +196,8 @@ export interface AvailabilityEntry {
     url?: string | null;
     lastChecked?: string;
     lastCheckSuccess?: boolean;
+    /** Only a French edition was found. */
+    french?: boolean;
     deal?: { discountPercent?: number; previousPrice?: string } | null;
     listings?: { price: string; seller?: string; sellerCity?: string; sellerState?: string; condition?: string; url: string; firstSeen?: string; ignored?: boolean }[];
 }
@@ -232,6 +234,7 @@ export function buildOffers(games: Record<string, Game>, now = Date.now()): Offe
             offers.push({
                 ...blank, gameId, source: 'store', where: store.name, storeKey: store.key, country: store.country,
                 city: store.city ?? '', price, original: String(entry.price), url: entry.url,
+                condition: entry.french ? FRENCH : '',
                 checked: entry.lastChecked ?? null, previousPrice: was && was > price ? was : null,
             });
         }

@@ -1,7 +1,7 @@
 // Title matching: is this store product the BGG game we want?
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { isMatch, findBestShopifyMatch } = require('../lib/matching');
+const { isMatch, isFrenchTitle, findBestShopifyMatch } = require('../lib/matching');
 
 const product = (title, type = '') => ({ title, type });
 
@@ -101,4 +101,15 @@ test('findBestShopifyMatch prefers the exact title over near misses', () => {
 test('findBestShopifyMatch returns null when nothing matches', () => {
     assert.equal(findBestShopifyMatch([product('Silver Bolt'), product('Silver Erne')], 'Silver'), null);
     assert.equal(findBestShopifyMatch([], 'Silver'), null);
+});
+
+test('findBestShopifyMatch takes the English edition, and a French one only when there is no other', () => {
+    const pick = (game, titles) => findBestShopifyMatch(titles.map(t => product(t)), game)?.title ?? null;
+    assert.equal(pick('Catan', ['Catan (French)', 'Catan (English)']), 'Catan (English)');
+    assert.equal(pick('Illusion', ['Illusion (VF)', 'Illusion Junior']), 'Illusion (VF)');
+});
+
+test('isFrenchTitle: French editions, not bilingual ones or other words', () => {
+    for (const t of ['Catan (French)', 'Illusion (VF)', 'Legacy of Yu (Français)', 'Skull - FR', 'Ubongo [FR]']) assert.equal(isFrenchTitle(t), true, t);
+    for (const t of ['Catan (English)', 'Azul (Multilingual)', 'Skull (EN/FR)', 'Skull (FR/EN)', 'Rivages (Bilingual, French)', 'Frogs', 'Fraser']) assert.equal(isFrenchTitle(t), false, t);
 });

@@ -16,6 +16,7 @@ const { buildStoreKeyAliases } = require('./store-registry');
 const SKIPPED_MATCHES = require('./skipped-matches');
 const { isIgnoredStore } = require('./common');
 const { sleep } = require('./lib/util');
+const { isFrenchTitle } = require('./lib/matching');
 
 const COLLECTION_FILE = data('collection.xml');
 const OUTPUT_FILE = data('meepletracker.json');
@@ -49,9 +50,7 @@ function isFrenchOffer(offer) {
     const languages = offer.languages || [];
     if (languages.includes('en')) return false;
     if (languages.includes('fr')) return true;
-    const title = offer.title || '';
-    if (/\b(en|eng|english)\s*[/&+-]\s*(fr|french)\b|\b(fr|french)\s*[/&+-]\s*(en|eng|english)\b|bilingu|multilingu/i.test(title)) return false;
-    if (/\bfrench\b|\bfran[cç]aise?\b|[([](fr|vf)[)\]]|[-–|]\s*(FR|VF)\s*$|\b(VF|FR)$/i.test(title)) return true;
+    if (isFrenchTitle(offer.title)) return true;
     return offer.storeCountry === 'FR' && languages.length === 0;
 }
 
