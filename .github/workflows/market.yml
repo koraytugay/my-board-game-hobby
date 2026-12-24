@@ -1,11 +1,12 @@
 name: Market
 
-# Trades, buyers and extra stores, once a day, as independent jobs: one failing doesn't stop the others.
+# Trades and buyers once a day, extra stores 4 times a day, as independent jobs: one failing doesn't stop the others.
 #   Traders: Canadian BGG users with your Want in Trade games up for trade, and buyers for your listings
 #   MeepleTracker: in-stock offers from stores we don't check ourselves
 on:
   schedule:
-    - cron: "15 10 * * *"   # 5:15 AM Toronto
+    - cron: "15 10 * * *"        # 5:15 AM Toronto: everything
+    - cron: "15 4,16,22 * * *"   # 11:15 PM, 11:15 AM, 5:15 PM Toronto: MeepleTracker only
   workflow_dispatch:
     inputs:
       only:
@@ -24,7 +25,8 @@ permissions:
 
 jobs:
   traders:
-    if: ${{ !inputs.only || inputs.only == 'all' || inputs.only == 'traders' }}
+    # The first cron only (a run by hand has no schedule).
+    if: ${{ (!inputs.only || inputs.only == 'all' || inputs.only == 'traders') && (!github.event.schedule || github.event.schedule == '15 10 * * *') }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     concurrency: { group: market-traders, cancel-in-progress: false }

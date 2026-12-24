@@ -346,8 +346,9 @@ function applyHistory(offers: Offer[]) {
 
 function buildHealth(): SourceHealth[] {
     const health: SourceHealth[] = [];
-    // When the collection was last fetched: its last commit (a checkout makes every file new), or the
-    // file's own time outside git or when it has changes not committed yet.
+    // When BGG was last read, changed or not (pipeline/fetch-bgg.js). Before the first such fetch: the
+    // collection's last commit (a checkout makes every file new), or the file's own time outside git or
+    // when it has changes not committed yet.
     const file = join(RAW, 'collection.xml');
     const committed = spawnSync('git', ['-C', ROOT, 'log', '-1', '--format=%cI', '--', 'raw/collection.xml'], { encoding: 'utf8' });
     const dirty = spawnSync('git', ['-C', ROOT, 'status', '--porcelain', '--', 'raw/collection.xml'], { encoding: 'utf8' }).stdout.trim();
@@ -355,7 +356,8 @@ function buildHealth(): SourceHealth[] {
         ? new Date(committed.stdout.trim()).toISOString()
         : statSync(file).mtime.toISOString();
     const at = Date.parse(NOW);
-    health.push(source('BGG collection & plays', collectionTime, MAX_AGE_HOURS.collection, at));
+    const collectionChecked = readJson<{ checked?: string }>('collection-checked.json', {}).checked ?? collectionTime;
+    health.push(source('BGG collection & plays', collectionChecked, MAX_AGE_HOURS.collection, at));
 
     const merged: Record<string, { checked: string | null; ok: number; failed: number }> = {};
     for (const stores of Object.values(readJson<Availability>('availability.json', {}))) {

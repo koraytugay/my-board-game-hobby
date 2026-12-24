@@ -7,6 +7,7 @@ const { sleep, writeFileAtomic } = require('./lib/util');
 const { get } = require('./lib/bgg-http');
 const COLLECTION_FILE = data('collection.xml');
 const PLAYS_DIR = data('plays');
+const CHECKED_FILE = data('collection-checked.json');   // when BGG was last read in full, changed or not
 
 function fetchXmlWithRetry(url, name, maxRetries = 15, delayMs = 20000) {
     return new Promise(async (resolve) => {
@@ -125,6 +126,7 @@ async function run() {
     const curRange = getMonthRange(curYear, curMonth);
 
     const monthsToFetch = [prevRange, curRange];
+    let playsRead = true;
 
     for (const m of monthsToFetch) {
         console.log(`Fetching plays for ${m.target} (${m.start} to ${m.end})...`);
@@ -138,6 +140,7 @@ async function run() {
             const playsXml = await fetchXmlWithRetry(playsUrl, `Plays for ${m.target} (page ${page})`);
             if (!playsXml) {
                 console.warn(`Could not fetch plays for ${m.target} (page ${page}). Skipping this month update to preserve data.`);
+                playsRead = false;
                 break;
             }
 
@@ -173,6 +176,7 @@ async function run() {
         await sleep(5000);
     }
 
+    if (playsRead) writeFileAtomic(CHECKED_FILE, JSON.stringify({ checked: new Date().toISOString() }, null, 2) + '\n');
     console.log('BGG data fetch completed.');
 }
 

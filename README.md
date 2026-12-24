@@ -36,6 +36,7 @@ pipeline/                the fetchers and store checkers (Node, CommonJS), their
   validate-raw.js        refuses a fetch that lost most of its data
 raw/                     what the fetchers write
   collection.xml         BGG collection
+  collection-checked.json  when BGG was last read, changed or not
   plays/YYYY-MM.xml      BGG plays
   best-at.json, designers.json, game-overrides.json, recommendations.json
   availability.json      our own store checks for Want to Buy (+ BGG Market listings)
@@ -85,7 +86,7 @@ Every filter is in the URL, so any view can be bookmarked.
 |---|---|---|
 | Collection | every 3 hours | BGG collection and plays, covers for new games |
 | Stock | 4× a day | Want to Buy at every store, then a re-check of only what failed |
-| Market | daily | traders (and buyers) and MeepleTracker as two separate jobs |
+| Market | traders daily, MeepleTracker 4× a day | traders (and buyers) and MeepleTracker as two separate jobs |
 | Buyers' lists | 4× a day, between Collection runs | each buyer's lists for their page: 30 minutes a run, BGG's XML API allows only ~30 collections a day, so each person is read monthly, those who want the most of your listings first |
 | Metadata | weekly | recommendations, designers, best-at |
 | Deploy | after each of the above, and on push | tests, site data, the Feed, the in-stock email, health alerts, publish to GitHub Pages |

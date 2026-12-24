@@ -34,7 +34,7 @@ jobs:
 
       - name: Commit
         run: |
-          .github/scripts/commit-and-push.sh "chore: update collection & plays ($(date -u +%F))" raw/collection.xml raw/plays public/covers
+          .github/scripts/commit-and-push.sh "chore: update collection & plays ($(date -u +%F))" raw/collection.xml raw/collection-checked.json raw/plays public/covers
 
       - name: Email the failure
         if: failure()
