@@ -131,6 +131,12 @@
   "previousPrice": null,
   "changedAt": null
  },
+ "store|Boardgames.ca|412963": {
+  "firstSeen": "2026-12-24T21:37:38.298Z",
+  "price": 109.95,
+  "previousPrice": null,
+  "changedAt": null
+ },
  "store|Zatu Games|419291": {
   "firstSeen": null,
   "price": 81.49,
@@ -170,6 +176,12 @@
  "store|Philibert|428280": {
   "firstSeen": null,
   "price": 59.23,
+  "previousPrice": null,
+  "changedAt": null
+ },
+ "store|As des Jeux|440146": {
+  "firstSeen": "2026-12-24T21:37:38.298Z",
+  "price": 99.99,
   "previousPrice": null,
   "changedAt": null
  },
@@ -218,6 +230,12 @@
  "listing|https://boardgamegeek.com/market/product/3913160": {
   "firstSeen": "2026-08-19T19:54:52.603Z",
   "price": 55,
+  "previousPrice": null,
+  "changedAt": null
+ },
+ "listing|https://boardgamegeek.com/market/product/3674056": {
+  "firstSeen": "2026-12-24T21:33:41.929Z",
+  "price": 32,
   "previousPrice": null,
   "changedAt": null
  },
