@@ -43,7 +43,7 @@ export function PersonPage({ data, name }: { data: SiteData; name: string }) {
     const user = encodeURIComponent(name);
     return (
         <main class="page">
-            <a class="link small" href="#" onClick={e => { e.preventDefault(); history.length > 1 ? history.back() : (location.hash = href('market/buyers')); }}>← Back</a>
+            <a class="link small" href="#" onClick={e => { e.preventDefault(); history.length > 1 ? history.back() : (location.hash = href('sell/listings')); }}>← Back</a>
             <div class="person-head">
                 <div>
                     <h1>{name}</h1>

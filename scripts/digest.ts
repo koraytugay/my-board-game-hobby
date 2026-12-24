@@ -54,7 +54,7 @@ function newBuyers(): Line[] {
         const fresh = (now.games[l.gameId]?.people ?? []).filter(p => !had.has(p.username) && !ignored.has(p.username.toLowerCase()));
         if (!fresh.length) return [];
         const who = fresh.map(p => `${p.username}${p.city ? ` (${p.city})` : ''}, ${p.lists.includes('buy') ? 'Want to Buy' : 'Want in Trade'}`);
-        return [{ href: siteUrl ? `${siteUrl}#/market/buyers` : '', text: `${l.name}: ${who.join('; ')}` }];
+        return [{ href: siteUrl ? `${siteUrl}#/sell/listings` : '', text: `${l.name}: ${who.join('; ')}` }];
     });
 }
 const buyerLines = newBuyers();

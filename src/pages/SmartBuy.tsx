@@ -1,9 +1,10 @@
-// Smart Buy: the in-stock games of Want to Buy and Like to Have, grouped by store, so one order can
+// Buy, By store: the in-stock games of Want to Buy and Like to Have, grouped by store, so one order can
 // cover several games. Want in Trade is left out: those games are only worth a second-hand price.
 // Tick the games to buy at each store and see the total.
 import { useMemo, useState } from 'preact/hooks';
 import type { Game, ListKey, SiteData } from '../types.ts';
 import { Badge, Country, ResultLine, plural, Cover, Empty, GameLink, PlayerFilter, Search, TimeFilter, Toggle } from '../components.tsx';
+import { SectionHead } from '../sections.tsx';
 import { getList, setQuery, type Route } from '../lib/router.ts';
 import { countLabel, dropPercent, matchesPlayers, matchesSearch, matchesTime, money, playersLabel, playerModes } from '../lib/games.ts';
 import { BuyPlan } from './BuyPlan.tsx';
@@ -60,10 +61,7 @@ export function SmartBuy({ data, route }: { data: SiteData; route: Route }) {
 
     return (
         <main class="page">
-            <div class="page-head">
-                <div class="page-head__title"><h1>Smart Buy</h1></div>
-                <Search route={route} placeholder="Search games" />
-            </div>
+            <SectionHead route={route}><Search route={route} placeholder="Search games" /></SectionHead>
 
             <section class="panel toolbar" aria-label="Filters">
                 <div class="filter"><Toggle route={route} name="ca">Canada only</Toggle></div>

@@ -1,6 +1,8 @@
+// Buy, By list: the games on each of my lists, with their offers.
 import { useMemo } from 'preact/hooks';
 import type { Game, ListKey, Offer, SiteData } from '../types.ts';
 import { Chip, Country, ResultLine, plural, Cover, GalleryItem, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
+import { SectionHead } from '../sections.tsx';
 import { href, setQuery, type Route } from '../lib/router.ts';
 import { personHref, wantingMyListings } from '../lib/people.ts';
 import { ListingLine } from './Market.tsx';
@@ -29,7 +31,7 @@ function price(r: HuntRow): number {
 }
 
 export function Hunt({ data, route, since }: { data: SiteData; route: Route; since: string }) {
-    const tab = TABS.find(t => t.key === route.path[1]) ?? TABS[0];
+    const tab = TABS.find(t => t.key === route.path[2]) ?? TABS[0];
     const sort = route.query.get('sort') ?? 'name';
     const q = route.query;
 
@@ -72,13 +74,8 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
 
     return (
         <main class="page">
-            <div class="page-head">
-                <div class="page-head__title">
-                    <h1>Hunt</h1>
-                    <Tabs current={tab.key} tabs={TABS.map(t => ({ key: t.key, label: LIST_LABELS[t.list], count: listGames(t.list).length, to: href(`hunt/${t.key}`, q) }))} />
-                </div>
-                <Search route={route} placeholder="Search name or designer" />
-            </div>
+            <SectionHead route={route}><Search route={route} placeholder="Search name or designer" /></SectionHead>
+            <div><Tabs current={tab.key} tabs={TABS.map(t => ({ key: t.key, label: LIST_LABELS[t.list], count: listGames(t.list).length, to: href(`buy/wanted/${t.key}`, q) }))} /></div>
 
             <section class="panel toolbar" aria-label="Filters">
                 <div class="filter">
@@ -100,9 +97,7 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
                 </div>
             </section>
 
-            <ResultLine lead={plural(rows.length, 'game')} note={`${withOffers} with offers · CAD, without shipping · MT = via MeepleTracker`}>
-                <a class="link" href={href('smartbuy')}>Smart Buy by store →</a>
-            </ResultLine>
+            <ResultLine lead={plural(rows.length, 'game')} note={`${withOffers} with offers · CAD, without shipping · MT = via MeepleTracker`} />
 
             {rows.length === 0 && <Empty>No games match these filters.</Empty>}
             <div class="gallery gallery--captions">{rows.map(r => <HuntCard row={r} traders={showTraders} sellers={showSellers} wanting={wanting} />)}</div>

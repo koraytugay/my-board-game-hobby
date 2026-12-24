@@ -68,13 +68,11 @@ MeepleTracker only, and our own store check wins over MeepleTracker for the same
 | Page | What it's for |
 |---|---|
 | Shelf (home) | Owned / Want to Play / For Sale (my BGG Marketplace listings); filters, "Pick for me"; sorted by name by default |
-| Actions | What to do now: every wanted game that can be bought, new or used, easiest to get first; then who to sell to: people around Toronto who want my listings, and others who have a game I want. Hidden items come back when the deal changes |
+| Buy | **Best deals**: every wanted game that can be bought, new or used, easiest to get first; hidden ones come back when the deal changes. **By store**: "Best way to buy", the cheapest whole order for the games you pick, with shipping (rules in `src/stores.json`, looked up by hand), then in-stock Want to Buy and Like to Have games by store, with a basket total. **By list**: Want to Buy / Want in Trade / Like to Have / Thinking About as cards; Want in Trade shows used prices only. **Used**: BGG Market listings from anyone in Canada. **For trade**: Canadian traders |
+| Sell | **People**: who to message about my listings, around Toronto first, then others who have a game I want. **My listings**: each one with everyone in Canada who wants it |
 | Feed | Every data run, newest first: in stock, out of stock, price changes, listings, traders. Filters, a "your last visit" marker, and "Load more" for older pages. Beside it: this month's plays, a game to play next, data health |
 | Tier List | Owned games I rated, S (10) to F (1–2), by my BGG rating |
 | Plays | Calendar tab: month calendar with covers, most played, first plays, last 12 months. History tab: when I last played each game (this month, earlier this year, last year) |
-| Hunt | Want to Buy / Want in Trade / Like to Have / Thinking About, each its own tab, as cards; Want in Trade shows used prices only |
-| Smart Buy | "Best way to buy": the cheapest whole order for the games you pick, with shipping (rules in `src/stores.json`, looked up by hand). Below it, in-stock Want to Buy and Like to Have games by store, basket total (no Want in Trade: used price only) |
-| Market | BGG Market listings, from anyone in Canada, of games on Want to Buy and Want in Trade; Canadian traders; buyers for your listings |
 | Person | A buyer, trader or seller (click any name): what you could offer them, and what of theirs you want |
 | Discover | Recommendations based on the games I rate highest |
 | Game | Everything about one game: facts, every offer by source, traders, plays |
@@ -87,7 +85,6 @@ Every filter is in the URL, so any view can be bookmarked.
 |---|---|---|
 | Collection | every 3 hours | BGG collection and plays, covers for new games |
 | Stock | 4× a day | Want to Buy at every store, then a re-check of only what failed |
-| Market | traders daily, MeepleTracker 4× a day | traders (and buyers) and MeepleTracker as two separate jobs |
 | Buyers' lists | 4× a day, between Collection runs | each buyer's lists for their page: 30 minutes a run, BGG's XML API allows only ~30 collections a day, so each person is read monthly, those who want the most of your listings first |
 | Metadata | weekly | recommendations, designers, best-at |
 | Deploy | after each of the above, and on push | tests, site data, the Feed, the in-stock email, health alerts, publish to GitHub Pages |

@@ -1,6 +1,7 @@
 // Hash routing (#/shelf?p=2), so the static site works on GitHub Pages without server rewrites.
 // Filters live in the query string: every view can be bookmarked and Back works.
 import { useEffect, useState } from 'preact/hooks';
+import { currentPath } from './addresses.ts';
 
 export interface Route {
     path: string[];
@@ -10,7 +11,7 @@ export interface Route {
 function parse(): Route {
     const hash = location.hash.replace(/^#\/?/, '');
     const [path, query = ''] = hash.split('?');
-    return { path: path.split('/').filter(Boolean), query: new URLSearchParams(query) };
+    return { path: currentPath(path.split('/').filter(Boolean)), query: new URLSearchParams(query) };
 }
 
 export function useRoute(): Route {

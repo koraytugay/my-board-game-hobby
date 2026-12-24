@@ -1,12 +1,13 @@
 import { useMemo } from 'preact/hooks';
 import type { BuyerGame, Offer, SiteData } from '../types.ts';
-import { Badge, Chip, GalleryItem, ResultLine, plural, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
+import { Badge, Chip, GalleryItem, ResultLine, plural, Empty, GameLink, PlayerFilter, Search, Toggle } from '../components.tsx';
+import { SectionHead } from '../sections.tsx';
 import { href, setQuery, type Route } from '../lib/router.ts';
 import { personHref } from '../lib/people.ts';
 import { nearToronto } from '../lib/places.ts';
 import { matchesPlayers, matchesSearch, money, shortDate, playerModes } from '../lib/games.ts';
 
-/** A game's listings on the Sellers tab, cheapest first. */
+/** A game's listings on the Used tab, cheapest first. */
 interface ListedGame { gameId: string; listings: Offer[]; lowest: number; newest: string }
 
 const SORTS: Record<string, [string, (a: ListedGame, b: ListedGame) => number]> = {
@@ -16,29 +17,18 @@ const SORTS: Record<string, [string, (a: ListedGame, b: ListedGame) => number]> 
     dear: ['Price: high to low', (a, b) => b.lowest - a.lowest],
 };
 
-export function Market({ data, route }: { data: SiteData; route: Route }) {
-    const tab = route.path[1] === 'traders' || route.path[1] === 'buyers' ? route.path[1] : 'sellers';
+/** Buy's Used and For trade tabs, and Sell's My listings. */
+export function Market({ data, route, tab }: { data: SiteData; route: Route; tab: 'sellers' | 'traders' | 'buyers' }) {
     // "Toronto area" applies to every tab, and to the lists of people to pick from.
     const local = isLocal(route);
     const near = (p: { city: string }) => !local || nearToronto(p.city);
     const sellerOffers = data.offers.filter(o => (o.source === 'seller' || o.source === 'bggMarket') && near(o));
     const traderOffers = data.offers.filter(o => o.source === 'trader' && near(o));
     const buyers = (data.buyers ?? []).map(b => ({ ...b, buyers: b.buyers.filter(near) })).filter(b => !local || b.buyers.length);
-    const to = (key: string) => href(`market/${key}`) + (local ? '?local=1' : '');
 
     return (
         <main class="page">
-            <div class="page-head">
-                <div class="page-head__title">
-                    <h1>Market</h1>
-                    <Tabs current={tab} tabs={[
-                        { key: 'sellers', label: 'Sellers', count: new Set(sellerOffers.map(o => o.gameId)).size, to: to('sellers') },
-                        { key: 'traders', label: 'Traders', count: new Set(traderOffers.map(o => o.gameId)).size, to: to('traders') },
-                        { key: 'buyers', label: 'Buyers', count: buyers.length, to: to('buyers') },
-                    ]} />
-                </div>
-                <Search route={route} placeholder="Search games" />
-            </div>
+            <SectionHead route={route}><Search route={route} placeholder="Search games" /></SectionHead>
             {tab === 'sellers' && <Sellers data={data} route={route} offers={sellerOffers} />}
             {tab === 'traders' && <Traders data={data} route={route} offers={traderOffers} />}
             {tab === 'buyers' && <Buyers data={data} route={route} all={buyers} />}

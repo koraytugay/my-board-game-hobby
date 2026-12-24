@@ -4,7 +4,8 @@ import './styles.css';
 import type { SiteData } from './types.ts';
 import { useRoute, href } from './lib/router.ts';
 import { ago } from './lib/games.ts';
-import { Actions } from './pages/Actions.tsx';
+import { Deals } from './pages/Deals.tsx';
+import { SellTo } from './pages/SellTo.tsx';
 import { Feed } from './pages/Feed.tsx';
 import { Shelf } from './pages/Shelf.tsx';
 import { Plays } from './pages/Plays.tsx';
@@ -18,13 +19,11 @@ import { Tiers } from './pages/Tiers.tsx';
 
 const NAV = [
     ['shelf', 'Shelf'],
-    ['actions', 'Actions'],
+    ['buy', 'Buy'],
+    ['sell', 'Sell'],
     ['feed', 'Feed'],
     ['tiers', 'Tier List'],
     ['plays', 'Plays'],
-    ['hunt', 'Hunt'],
-    ['smartbuy', 'Smart Buy'],
-    ['market', 'Market'],
     ['discover', 'Discover'],
 ] as const;
 
@@ -59,7 +58,7 @@ function App() {
 
     useEffect(() => scrollTo(0, 0), [route.path.join('/')]);
 
-    const section = route.path[0] ?? 'shelf';
+    const [section = 'shelf', tab] = route.path;
     const failing = data?.health.filter(h => !h.ok) ?? [];
     // Newest stock check; the build time says nothing about how fresh the data is.
     const checked = data?.health.filter(h => h.name !== 'BGG collection & plays').map(h => h.checked ?? '').sort().pop() || null;
@@ -67,17 +66,18 @@ function App() {
     let page;
     if (error) page = <div class="page"><div class="panel panel__body">Could not load the data: {error}. Run <code>npm run data</code>.</div></div>;
     else if (!data) page = <div class="loading">Loading…</div>;
-    else if (section === 'actions') page = <Actions data={data} since={since} />;
+    else if (section === 'buy') {
+        if (tab === 'stores') page = <SmartBuy data={data} route={route} />;
+        else if (tab === 'wanted') page = <Hunt data={data} route={route} since={since} />;
+        else if (tab === 'used' || tab === 'traders') page = <Market key={tab} data={data} route={route} tab={tab === 'used' ? 'sellers' : 'traders'} />;
+        else page = <Deals data={data} route={route} since={since} />;
+    } else if (section === 'sell') page = tab === 'listings' ? <Market data={data} route={route} tab="buyers" /> : <SellTo data={data} route={route} />;
     else if (section === 'tiers') page = <Tiers data={data} />;
     else if (section === 'plays') page = <Plays data={data} route={route} />;
-    else if (section === 'hunt') page = <Hunt data={data} route={route} since={since} />;
-    else if (section === 'smartbuy') page = <SmartBuy data={data} route={route} />;
-    else if (section === 'market') page = <Market data={data} route={route} />;
     else if (section === 'discover') page = <Discover route={route} />;
     else if (section === 'game') page = <GamePage data={data} id={route.path[1]} />;
     else if (section === 'user') page = <PersonPage key={route.path[1]} data={data} name={decodeURIComponent(route.path[1] ?? '')} />;
-    // 'today' is the feed's old address.
-    else if (section === 'feed' || section === 'today') page = <Feed data={data} since={since} route={route} />;
+    else if (section === 'feed') page = <Feed data={data} since={since} route={route} />;
     else page = <Shelf data={data} route={route} />;
 
     return (
@@ -93,7 +93,7 @@ function App() {
                     </a>
                     <nav class="nav" aria-label="Main">
                         {NAV.map(([key, label]) => (
-                            <a href={href(key)} aria-current={section === key || (key === 'feed' && section === 'today') ? 'page' : undefined}>{label}</a>
+                            <a href={href(key)} aria-current={section === key ? 'page' : undefined}>{label}</a>
                         ))}
                     </nav>
                     {data && (
