@@ -157,19 +157,19 @@
   },
   "MeepleTracker": {
     "fails": 0,
-    "lastChecked": "2026-12-25T11:32:58.836Z",
+    "lastChecked": "2026-12-25T17:14:56.447Z",
     "alerted": false,
     "note": ""
   },
   "Traders in Canada": {
     "fails": 0,
-    "lastChecked": "2026-12-24T17:24:02.816Z",
+    "lastChecked": "2026-12-25T17:23:35.411Z",
     "alerted": false,
     "note": ""
   },
   "Buyers in Canada": {
     "fails": 0,
-    "lastChecked": "2026-12-24T17:37:53.730Z",
+    "lastChecked": "2026-12-25T17:37:26.541Z",
     "alerted": false,
     "note": ""
   }

@@ -803,6 +803,18 @@
   "previousPrice": null,
   "changedAt": null
  },
+ "trader|Flash001|245487": {
+  "firstSeen": "2026-12-25T17:38:02.042Z",
+  "price": null,
+  "previousPrice": null,
+  "changedAt": null
+ },
+ "trader|JBreidfjord|245487": {
+  "firstSeen": "2026-12-25T17:38:02.042Z",
+  "price": null,
+  "previousPrice": null,
+  "changedAt": null
+ },
  "trader|str4d|265736": {
   "firstSeen": null,
   "price": null,
@@ -1351,6 +1363,12 @@
  },
  "trader|Eli29000|352418": {
   "firstSeen": null,
+  "price": null,
+  "previousPrice": null,
+  "changedAt": null
+ },
+ "trader|Double-Clic|354934": {
+  "firstSeen": "2026-12-25T17:38:02.042Z",
   "price": null,
   "previousPrice": null,
   "changedAt": null
