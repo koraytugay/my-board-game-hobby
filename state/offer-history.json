@@ -59,6 +59,12 @@
   "previousPrice": null,
   "changedAt": null
  },
+ "store|BoardGameBliss|334011": {
+  "firstSeen": "2026-12-25T11:56:31.579Z",
+  "price": 25.95,
+  "previousPrice": null,
+  "changedAt": null
+ },
  "store|401 Games|334011": {
   "firstSeen": null,
   "price": 20.95,
