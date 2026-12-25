@@ -141,7 +141,7 @@
     "fails": 3,
     "lastChecked": "2026-12-23T03:00:11.524Z",
     "alerted": true,
-    "note": "no successful check in 1 day, every check failed"
+    "note": "no successful check in 2 days, every check failed"
   },
   "Philibert": {
     "fails": 0,
