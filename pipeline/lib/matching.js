@@ -12,6 +12,11 @@ function stripDescriptors(str) {
         .replace(/^the\s+/i, '');   // stores often drop a leading "The"
 }
 
+// "Forage: A 9 card game" -> "Forage: 9 card game": stores often drop the article that opens a title or subtitle.
+function dropArticles(str) {
+    return str.replace(/(^|:\s*|\s-\s*)(the|an?)\s+/gi, '$1');
+}
+
 function normalizeTitle(str) {
     return (str || '')
         .normalize('NFD')
@@ -43,11 +48,13 @@ function isMatch(bggName, shopifyProduct) {
         }
     }
 
-    const nBggClean = normalizeTitle(stripDescriptors(cleanBgg));
-    const nShopifyClean = normalizeTitle(stripDescriptors(shopifyTitle));
+    const strippedBgg = stripDescriptors(cleanBgg);
+    const strippedShopify = stripDescriptors(shopifyTitle);
 
-    // 3. Exact match after stripping store descriptors
-    if (nBggClean === nShopifyClean) {
+    // 3. Exact match after stripping store descriptors, with or without opening articles
+    // (both, because titles made from URL slugs have no ":" or "-" to find a subtitle's article by)
+    if (normalizeTitle(strippedBgg) === normalizeTitle(strippedShopify) ||
+        normalizeTitle(dropArticles(strippedBgg)) === normalizeTitle(dropArticles(strippedShopify))) {
         return true;
     }
 

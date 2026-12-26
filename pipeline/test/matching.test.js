@@ -32,7 +32,14 @@ const SHOULD_MATCH = [
     ['The Search for Planet X', 'Search for Planet X'],
     ['Joan of Arc: Orléans Draw & Write', 'Joan of Arc Orleans Draw and Write'],
     ['Joan of Arc: Orléans Draw & Write', 'Joan Of Arc Orleans Draw Write'],   // J&J Cards URL slug
-    ['Queen of Spies', 'The Queen of Spies']
+    ['Queen of Spies', 'The Queen of Spies'],
+    // dropped or added article at the start of a title or subtitle
+    ['Forage: A 9 card solitaire game', 'Forage: 9 card solitaire game'],
+    ['Forage: A 9 card solitaire game', 'Forage 9 Card Solitaire Game'],     // URL slug
+    ['Forage: A 9 card solitaire game', 'Forage A 9 Card Solitaire Game'],   // URL slug
+    ['Grove: 9 card solitaire game', 'Grove: A 9 Card Solitaire Game'],
+    ['A Gentle Rain', 'Gentle Rain'],
+    ['Lairs - The Deep', 'Lairs The Deep']   // URL slug
 ];
 
 const SHOULD_NOT_MATCH = [
@@ -58,6 +65,10 @@ const SHOULD_NOT_MATCH = [
     // different games that share a word
     ['Batman: The Animated Series Dice Game', 'Batman: Gotham City Strategy Game'],
     ['Rome: Fate of an Empire', 'Rome In A Day'],
+    ['Forage: A 9 card solitaire game', 'Grove: 9 card solitaire game'],
+    ['A Gentle Rain', 'A Gentle Rain: Bloom Edition'],
+    // an article elsewhere in the title still counts
+    ['Rome In A Day', 'Rome In Day'],
     // accessories, by title or by product type
     ['Coffee Roaster', 'Coffee Roaster Card Sleeves'],
     ['Coffee Roaster', 'Coffee Roaster Insert'],
