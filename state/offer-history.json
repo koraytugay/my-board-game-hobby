@@ -5,12 +5,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "store|Zatu Games|196526": {
-  "firstSeen": null,
-  "price": 56.98,
-  "previousPrice": 46.36,
-  "changedAt": "2026-12-21T17:14:38.228Z"
- },
  "store|Philibert|196526": {
   "firstSeen": null,
   "price": 64.27,
@@ -77,12 +71,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "store|Zatu Games|334011": {
-  "firstSeen": null,
-  "price": 41.78,
-  "previousPrice": 37.6,
-  "changedAt": "2026-12-22T03:38:46.632Z"
- },
  "store|401 Games|370210": {
   "firstSeen": null,
   "price": 59.95,
@@ -92,12 +80,6 @@
  "store|Boardgames.ca|370210": {
   "firstSeen": null,
   "price": 69.95,
-  "previousPrice": null,
-  "changedAt": null
- },
- "store|Zatu Games|370210": {
-  "firstSeen": null,
-  "price": 76.17,
   "previousPrice": null,
   "changedAt": null
  },
@@ -140,18 +122,6 @@
  "store|Boardgames.ca|412963": {
   "firstSeen": "2026-12-24T21:37:38.298Z",
   "price": 109.95,
-  "previousPrice": null,
-  "changedAt": null
- },
- "store|Zatu Games|419291": {
-  "firstSeen": null,
-  "price": 81.49,
-  "previousPrice": 89.28,
-  "changedAt": "2026-12-22T12:09:14.482Z"
- },
- "store|Zatu Games|425532": {
-  "firstSeen": null,
-  "price": 28.5,
   "previousPrice": null,
   "changedAt": null
  },
