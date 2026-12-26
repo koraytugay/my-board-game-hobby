@@ -1,4 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="47" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="48" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<play id="122568319" date="2026-12-25" quantity="1" length="150" incomplete="0" nowinstats="0" location="">
+			<item name="Destinies" objecttype="thing" objectid="285192">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
 <play id="122507262" date="2026-12-24" quantity="1" length="90" incomplete="0" nowinstats="0" location="">
 			<item name="Destinies" objecttype="thing" objectid="285192">
 				<subtypes>
