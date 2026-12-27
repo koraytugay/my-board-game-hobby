@@ -1,7 +1,7 @@
 {
   "user": "koraytugay",
   "country": "CA",
-  "updated": "2026-12-26T16:43:29.536Z",
+  "updated": "2026-12-27T17:21:00.737Z",
   "listings": [
     {
       "gameId": "440022",
@@ -705,7 +705,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:40:19.614Z"
+      "checked": "2026-12-27T17:17:51.241Z"
     },
     "17053": {
       "total": {
@@ -796,7 +796,7 @@
           "comment": "for kids"
         }
       ],
-      "checked": "2026-12-26T16:40:39.802Z"
+      "checked": "2026-12-27T17:18:08.978Z"
     },
     "103649": {
       "total": {
@@ -888,7 +888,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:41:37.816Z"
+      "checked": "2026-12-27T17:19:06.329Z"
     },
     "125921": {
       "total": {
@@ -968,7 +968,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:31:00.603Z"
+      "checked": "2026-12-27T17:08:11.948Z"
     },
     "191925": {
       "total": {
@@ -1078,7 +1078,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:30:30.750Z"
+      "checked": "2026-12-27T17:07:43.550Z"
     },
     "195314": {
       "total": {
@@ -1413,7 +1413,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:34:10.510Z"
+      "checked": "2026-12-27T17:11:29.254Z"
     },
     "219430": {
       "total": {
@@ -1455,7 +1455,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:35:21.719Z"
+      "checked": "2026-12-27T17:12:42.557Z"
     },
     "226605": {
       "total": {
@@ -1727,7 +1727,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:33:10.344Z"
+      "checked": "2026-12-27T17:10:28.647Z"
     },
     "251412": {
       "total": {
@@ -2069,11 +2069,11 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:36:36.993Z"
+      "checked": "2026-12-27T17:14:05.437Z"
     },
     "260180": {
       "total": {
-        "buy": 961,
+        "buy": 960,
         "trade": 334
       },
       "complete": true,
@@ -2677,7 +2677,7 @@
           "comment": "Age 8-8\nSolo\nSimple enough that all family members could likely play (with M benefiting from one or two house rules). Have 3 actions each turn: take a level 1 piece, upgrade a piece by 1 level, trade a piece for another of the same level, take a shape card to fill, or play a piece on a shape card you own. Benefit from completing cards with new pieces and points, so some satisfying engine building"
         }
       ],
-      "checked": "2026-12-26T16:38:49.589Z"
+      "checked": "2026-12-27T17:16:17.304Z"
     },
     "299571": {
       "total": {
@@ -2748,7 +2748,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:29:55.244Z"
+      "checked": "2026-12-27T17:07:06.907Z"
     },
     "302463": {
       "total": {
@@ -2768,7 +2768,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:41:19.464Z"
+      "checked": "2026-12-27T17:18:48.864Z"
     },
     "309113": {
       "total": {
@@ -2849,7 +2849,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:41:56.181Z"
+      "checked": "2026-12-27T17:19:25.003Z"
     },
     "365084": {
       "total": {
@@ -2869,7 +2869,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:31:09.629Z"
+      "checked": "2026-12-27T17:08:20.308Z"
     },
     "365258": {
       "total": {
@@ -3455,15 +3455,25 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:43:29.536Z"
+      "checked": "2026-12-27T17:21:00.737Z"
     },
     "396749": {
       "total": {
-        "buy": 113,
+        "buy": 114,
         "trade": 56
       },
       "complete": true,
       "people": [
+        {
+          "username": "CegVanDyke",
+          "city": "Tiohtià:ke",
+          "state": "Québec",
+          "lists": [
+            "buy"
+          ],
+          "updated": "2026-12-26 15:59:56",
+          "comment": ""
+        },
         {
           "username": "CobaltCrayon",
           "city": "Victoria",
@@ -3545,12 +3555,12 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:35:09.062Z"
+      "checked": "2026-12-27T17:12:26.877Z"
     },
     "400498": {
       "total": {
-        "buy": 237,
-        "trade": 128
+        "buy": 236,
+        "trade": 127
       },
       "complete": true,
       "people": [
@@ -3679,11 +3689,11 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:34:46.122Z"
+      "checked": "2026-12-27T17:12:05.100Z"
     },
     "401636": {
       "total": {
-        "buy": 240,
+        "buy": 239,
         "trade": 53
       },
       "complete": true,
@@ -3850,7 +3860,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:41:11.047Z"
+      "checked": "2026-12-27T17:18:40.381Z"
     },
     "413252": {
       "total": {
@@ -3950,7 +3960,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:35:43.930Z"
+      "checked": "2026-12-27T17:13:11.258Z"
     },
     "414864": {
       "total": {
@@ -3959,7 +3969,7 @@
       },
       "complete": true,
       "people": [],
-      "checked": "2026-12-26T16:36:45.399Z"
+      "checked": "2026-12-27T17:14:14.129Z"
     },
     "440022": {
       "total": {
@@ -3968,12 +3978,12 @@
       },
       "complete": true,
       "people": [],
-      "checked": "2026-12-26T16:29:42.106Z"
+      "checked": "2026-12-27T17:06:53.132Z"
     },
     "447243": {
       "total": {
         "buy": 532,
-        "trade": 162
+        "trade": 161
       },
       "complete": true,
       "people": [
@@ -4189,7 +4199,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-26T16:32:17.212Z"
+      "checked": "2026-12-27T17:09:31.640Z"
     }
   }
 }
