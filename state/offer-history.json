@@ -199,9 +199,9 @@
  },
  "listing|https://boardgamegeek.com/market/product/3674056": {
   "firstSeen": "2026-12-24T21:33:41.929Z",
-  "price": 32,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 27,
+  "previousPrice": 32,
+  "changedAt": "2026-12-27T11:35:26.373Z"
  },
  "listing|https://boardgamegeek.com/market/product/3760507": {
   "firstSeen": "2026-12-05T00:00:10.872Z",
