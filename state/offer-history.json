@@ -1606,5 +1606,11 @@
   "price": 38.99,
   "previousPrice": null,
   "changedAt": null
+ },
+ "meepletracker|GameKnight Games|465735": {
+  "firstSeen": "2026-12-27T17:21:37.383Z",
+  "price": 38.99,
+  "previousPrice": null,
+  "changedAt": null
  }
 }
