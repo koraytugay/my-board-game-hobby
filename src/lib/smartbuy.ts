@@ -53,6 +53,15 @@ export function groupByStore(games: Game[], offers: Offer[]): StoreGroup[] {
         Number(a.country !== 'CA') - Number(b.country !== 'CA') || b.rows.length - a.rows.length || a.name.localeCompare(b.name));
 }
 
+/** Offers from stores we can't name (BoardGamePrices): never one order, so not a group. Canada first, then by game. */
+export function unknownStoreOffers(games: Game[], offers: Offer[]): { game: Game; offer: Offer }[] {
+    const byId = new Map(games.map(g => [g.id, g]));
+    return offers.filter(o => o.source === 'boardgameprices' && o.price !== null && byId.has(o.gameId))
+        .map(offer => ({ game: byId.get(offer.gameId)!, offer }))
+        .sort((a, b) => Number(a.offer.country !== 'CA') - Number(b.offer.country !== 'CA')
+            || a.game.name.localeCompare(b.game.name) || a.offer.price! - b.offer.price!);
+}
+
 /** Each game once, at the store where it is cheapest. */
 export function cheapestPlan(groups: StoreGroup[]): { group: StoreGroup; rows: Row[]; total: number }[] {
     const picked = new Map<string, { group: StoreGroup; row: Row }>();

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { Game, Offer } from '../src/types.ts';
-import { groupByStore, cheapestPlan } from '../src/lib/smartbuy.ts';
+import { groupByStore, cheapestPlan, unknownStoreOffers } from '../src/lib/smartbuy.ts';
 
 const game = (id: string): Game => ({
     id, name: `Game ${id}`, year: 2020, expansion: false, cover: '', image: '', minPlayers: 1, maxPlayers: 4, time: 30,
@@ -49,4 +49,11 @@ test('MeepleTracker stores we do not check get their own group', () => {
     const groups = groupByStore(games, [offer('1', 'Noble Knight', 50, { source: 'meepletracker', storeKey: null, country: 'US' })]);
     assert.equal(groups[0].key, 'mt:Noble Knight');
     assert.equal(groups[0].viaMeepleTracker, true);
+});
+
+test('offers without a store name are listed on their own, Canada first, never as a store', () => {
+    const bgp = (gameId: string, country: string) => offer(gameId, `Store in ${country}`, 30, { source: 'boardgameprices', storeKey: null, country });
+    const offers = [bgp('1', 'GB'), bgp('2', 'CA'), bgp('9', 'CA'), offer('1', 'A', 20)];
+    assert.deepEqual(unknownStoreOffers(games, offers).map(r => `${r.game.id} ${r.offer.country}`), ['2 CA', '1 GB']);
+    assert.deepEqual(groupByStore(games, offers).map(g => g.name), ['A']);
 });

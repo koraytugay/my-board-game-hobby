@@ -6,9 +6,9 @@ import type { Game, ListKey, SiteData } from '../types.ts';
 import { Badge, Country, ResultLine, plural, Cover, Empty, GameLink, PlayerFilter, Search, TimeFilter, Toggle } from '../components.tsx';
 import { SectionHead } from '../sections.tsx';
 import { getList, setQuery, type Route } from '../lib/router.ts';
-import { countLabel, dropPercent, matchesPlayers, matchesSearch, matchesTime, money, playersLabel, playerModes } from '../lib/games.ts';
+import { FRENCH, countLabel, dropPercent, matchesPlayers, matchesSearch, matchesTime, money, playersLabel, playerModes } from '../lib/games.ts';
 import { BuyPlan } from './BuyPlan.tsx';
-import { groupByStore, sum, diffPercent, type Row, type StoreGroup } from '../lib/smartbuy.ts';
+import { groupByStore, unknownStoreOffers, sum, diffPercent, type Row, type StoreGroup } from '../lib/smartbuy.ts';
 
 /** Lists worth paying a store price for. */
 const STORE_LISTS: ListKey[] = ['wantToBuy', 'likeToHave'];
@@ -37,7 +37,10 @@ export function SmartBuy({ data, route }: { data: SiteData; route: Route }) {
             && matchesSearch(g, q.get('q') ?? ''));
     }, [data, q.toString()]);
 
-    const every = useMemo(() => groupByStore(games, q.get('ca') === '1' ? data.offers.filter(o => o.country === 'CA') : data.offers), [games, q.toString()]);
+    const offers = q.get('ca') === '1' ? data.offers.filter(o => o.country === 'CA') : data.offers;
+    const every = useMemo(() => groupByStore(games, offers), [games, q.toString()]);
+    // Not a store with this many games: it's many stores.
+    const unknown = useMemo(() => Number(q.get('min') ?? 1) > 1 ? [] : unknownStoreOffers(games, offers), [games, q.toString()]);
     const groups = every.filter(g => g.rows.length >= Number(q.get('min') ?? 1));
 
     function save(next: Set<string>) {
@@ -77,11 +80,11 @@ export function SmartBuy({ data, route }: { data: SiteData; route: Route }) {
 
             <ResultLine lead={plural(new Set(groups.flatMap(g => g.rows.map(r => r.game.id))).size, 'game')}
                 note={`in stock at ${plural(groups.length, 'store')} · Want to Buy and Like to Have · CAD, without shipping`} />
-            {groups.length === 0 && <Empty>No store has these games in stock right now.</Empty>}
+            {groups.length === 0 && unknown.length === 0 && <Empty>No store has these games in stock right now.</Empty>}
 
             <BuyPlan groups={every} />
 
-            {groups.length > 1 && (
+            {groups.length + (unknown.length ? 1 : 0) > 1 && (
                 <div class="result-line">
                     <span><strong>{plural(groups.length, 'store')}</strong> · Canada first, then the most games</span>
                     <span>
@@ -93,12 +96,15 @@ export function SmartBuy({ data, route }: { data: SiteData; route: Route }) {
                         }}>
                             <option value="">Jump to a store…</option>
                             {groups.map(g => <option value={g.key}>{g.country} · {g.name} ({g.rows.length})</option>)}
+                            {unknown.length > 0 && <option value="unknown">Unknown store ({unknown.length})</option>}
                         </select>
                     </span>
                 </div>
             )}
 
             {groups.map(g => <StoreTable group={g} unticked={unticked} toggle={toggle} setAll={setAll} />)}
+
+            {unknown.length > 0 && <UnknownStore rows={unknown} />}
 
             {ticked.length > 0 && (
                 <div class="basket" role="status">
@@ -107,6 +113,43 @@ export function SmartBuy({ data, route }: { data: SiteData; route: Route }) {
                 </div>
             )}
         </main>
+    );
+}
+
+function UnknownStore({ rows }: { rows: ReturnType<typeof unknownStoreOffers> }) {
+    return (
+        <section class="panel" id="store-unknown" aria-labelledby="h-unknown" style="scroll-margin-top:90px">
+            <div class="panel__head">
+                <h2 id="h-unknown" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+                    Unknown store <Badge tone="outline">via BoardGamePrices</Badge>
+                    <span class="small muted" style="font-weight:400">These can be different shops. Open the link to see which one.</span>
+                </h2>
+            </div>
+            <div class="table-wrap">
+                <table class="t smart">
+                    <thead><tr>
+                        <th scope="col">Game</th>
+                        <th scope="col" style="width:150px">Where</th>
+                        <th scope="col" class="num" style="width:104px">Price</th>
+                        <th scope="col" class="num" style="width:110px">Shipping</th>
+                        <th scope="col" class="num" style="width:92px">Link</th>
+                    </tr></thead>
+                    <tbody>
+                        {rows.map(({ game, offer }) => (
+                            <tr>
+                                <th scope="row" style="text-align:left">
+                                    <GameLink id={game.id} class="smart__game"><Cover game={game} size="xs" /><span>{game.name}</span></GameLink>
+                                </th>
+                                <td><Country code={offer.country} /> {offer.where.replace('Store in ', '').replace(/^the /, '')}{offer.condition === FRENCH && <div class="small muted">French edition</div>}</td>
+                                <td class="num"><strong>{money(offer.price)}</strong></td>
+                                <td class="num">{offer.shipping != null ? money(offer.shipping) : <span class="muted">unknown</span>}</td>
+                                <td class="num"><a class="btn btn--sm" href={offer.url} target="_blank" rel="noopener">Store ↗</a></td>
+                            </tr>
+                        ))}
+                    </tbody>
+                </table>
+            </div>
+        </section>
     );
 }
 
