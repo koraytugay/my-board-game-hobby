@@ -30,15 +30,4 @@ function writeFileAtomic(filePath, data) {
     fs.renameSync(tempPath, filePath);
 }
 
-// Games whose cached entry is older than maxAgeDays (or has no date), oldest first, at most
-// `limit` of them, so a refresh is spread over several runs instead of refetching everything at once.
-function staleGames(games, cache, maxAgeDays, limit, now = Date.now()) {
-    const cutoff = now - maxAgeDays * 24 * 60 * 60 * 1000;
-    const updatedAt = game => Date.parse(cache[game.objectId]?.lastUpdated) || 0;
-    return games
-        .filter(game => cache[game.objectId] && updatedAt(game) < cutoff)
-        .sort((a, b) => updatedAt(a) - updatedAt(b))
-        .slice(0, limit);
-}
-
-module.exports = { sleep, decodeEntities, cleanName, extractNumericPrice, writeFileAtomic, staleGames };
+module.exports = { sleep, decodeEntities, cleanName, extractNumericPrice, writeFileAtomic };

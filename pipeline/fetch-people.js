@@ -3,8 +3,8 @@
 // profile, their BGG Marketplace listings, and their Want to Buy, Want in Trade and For Trade lists.
 // Output: people.json.
 //
-// The profile and listings are public. The lists come from the XML collection API, which needs the BGG
-// login (BGG_PASSWORD, the bggpassword cookie; see lib/bgg-auth.js); without it they're left as they were
+// The profile and listings are public. The lists come from the XML collection API, which needs
+// BGG_API_TOKEN or the BGG login (see lib/bgg-auth.js); without either they're left as they were
 // and the page says they haven't been read. Lists change slowly, so a person is refreshed at most every
 // REFRESH_DAYS days, and a run stops after BUDGET_MINUTES (stalest first); people no longer on the Buyers
 // tab are dropped.
@@ -13,14 +13,14 @@
 const fs = require('fs');
 const { data } = require('./lib/paths');
 const { parseItems } = require('./lib/bgg-xml');
-const { bggCookie } = require('./lib/bgg-auth');
+const { canReadXml } = require('./lib/bgg-auth');
 const { sleep, decodeEntities, writeFileAtomic } = require('./lib/util');
 const { get, getJson } = require('./lib/bgg-http');
 const { ignoredUsers } = require('./lib/ignored-users');
 
 const BUYERS_FILE = data('buyers.json');
 const OUTPUT_FILE = data('people.json');
-const REFRESH_DAYS = 30;           // BGG serves ~30 collections a day; lists change slowly
+const REFRESH_DAYS = 7;            // lists change slowly
 const BUDGET_MINUTES = Number(process.env.PEOPLE_MINUTES) || 30;   // the rest wait for the next run, stalest first
 const DELAY_MS = 3000;
 const BATCH = 10;                  // people whose collections are asked for together
@@ -47,7 +47,7 @@ const sleepUntil = (ms, deadline) => sleep(Math.max(0, Math.min(ms, deadline - D
 /** One request to the XML collection API: 200 with the list, 202 while BGG prepares it (ask again later),
  *  429 when asked too often, 401/403 without a valid login. */
 async function requestCollection(username) {
-    const res = await get(`https://boardgamegeek.com/xmlapi2/collection?username=${encodeURIComponent(username)}`, { cookie: true, accept: 'application/xml' });
+    const res = await get(`https://boardgamegeek.com/xmlapi2/collection?username=${encodeURIComponent(username)}`, { auth: true, accept: 'application/xml' });
     if (res.status === 200 && !res.body.includes('<items')) return { status: res.body.includes('Invalid username') ? 404 : 0 };
     return { status: res.status, xml: res.status === 200 ? res.body : null, retryAfter: res.headers && res.headers['retry-after'] };
 }
@@ -66,7 +66,7 @@ async function fetchCollections(names, { deadline, log }) {
         codes[status] = (codes[status] || 0) + 1;
         let wait = pace.gap;
         if (xml) { done.set(name, xml); pace.ok(); }
-        else if (status === 401 || status === 403) throw Object.assign(new Error(`HTTP ${status} (needs the BGG login)`), { login: true });
+        else if (status === 401 || status === 403) throw Object.assign(new Error(`HTTP ${status} (needs the BGG API token or login)`), { login: true });
         else if (status !== 404) {
             tries.set(name, (tries.get(name) || 0) + 1);
             if (tries.get(name) < MAX_TRIES) queue.push(name);
@@ -156,7 +156,7 @@ async function main() {
     for (const name of wanted) if (previous[name]) result.users[name] = previous[name];
 
     const stale = p => !p || !p.listsChecked || Date.now() - Date.parse(p.listsChecked) > REFRESH_DAYS * 86400000;
-    // BGG serves about one collection a minute, so read the most useful people first: never read before,
+    // A run may not reach everyone, so read the most useful people first: never read before,
     // then those who want the most of your listings (Want to Buy counting double), then the stalest.
     const score = new Map();
     for (const g of Object.values(buyers.games || {})) {
@@ -167,7 +167,7 @@ async function main() {
             || (score.get(b) || 0) - (score.get(a) || 0)
             || (previous[a]?.listsChecked || '').localeCompare(previous[b]?.listsChecked || ''));
     const deadline = Date.now() + BUDGET_MINUTES * 60000 - STOP_EARLY_MS;
-    console.log(`People: ${wanted.length} on the Buyers tab, ${todo.length} to refresh${bggCookie() ? '' : ' (no BGG login: listings only)'}`);
+    console.log(`People: ${wanted.length} on the Buyers tab, ${todo.length} to refresh${canReadXml() ? '' : ' (no BGG token or login: listings only)'}`);
 
     let failed = 0, noLogin = 0, done = 0, reached = 0;
     const save = () => { result.updated = new Date().toISOString(); writeFileAtomic(OUTPUT_FILE, JSON.stringify(result, null, 2) + '\n'); };
@@ -199,7 +199,7 @@ async function main() {
         }
         // Then their lists, from one collection request each.
         let collections = new Map();
-        if (bggCookie() && entries.size) {
+        if (canReadXml() && entries.size) {
             try {
                 collections = await fetchCollections([...entries.keys()], { deadline, log: m => console.log(m) });
             } catch (error) {
@@ -219,7 +219,7 @@ async function main() {
             }
             result.users[name] = entry;
             done++;
-            console.log(`[${todo.indexOf(name) + 1}/${todo.length}] ${name}: ${entry.listings.length} for sale${xml ? `, wants ${entry.wants.length}, ${entry.forTrade.length} for trade` : bggCookie() ? ', lists not ready (next run)' : ''}`);
+            console.log(`[${todo.indexOf(name) + 1}/${todo.length}] ${name}: ${entry.listings.length} for sale${xml ? `, wants ${entry.wants.length}, ${entry.forTrade.length} for trade` : canReadXml() ? ', lists not ready (next run)' : ''}`);
         }
         save();
     }

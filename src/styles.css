@@ -56,6 +56,9 @@ h2 { font-size: 16px; }
 .empty { padding: 40px 20px; text-align: center; color: var(--muted); }
 .loading { padding: 80px; text-align: center; color: var(--muted); }
 
+.footer { max-width: 1240px; margin: 0 auto; padding: 0 24px 32px; display: flex; justify-content: center; }
+.footer img { display: block; }
+
 /* ---------- controls ---------- */
 .toolbar { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; padding: 14px 18px; }
 .filter { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }

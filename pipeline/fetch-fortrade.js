@@ -8,7 +8,7 @@
 // BGG only serves the first 50 listers (newest first) without a login: page 2+ answers HTTP 401. So it
 // asks boardgamegeek.com (where the login cookie belongs, as the website does) with BGG_PASSWORD, the
 // bggpassword login cookie (see lib/bgg-auth.js). If page 2 is still refused, the game is saved as
-// incomplete ("50+"). An expired login is reported by Collection, not here.
+// incomplete ("50+") and the job emails that the login expired.
 //
 // Usage:  node fetch-fortrade.js [--country=CA] [--ids=448740,228452]
 const fs = require('fs');
@@ -19,6 +19,7 @@ const OUTPUT_FILE = data('fortrade.json');
 const { parseItems } = require('./lib/bgg-xml');
 const { sleep, writeFileAtomic } = require('./lib/util');
 const { getJson } = require('./lib/bgg-http');
+const { bggRefused } = require('./lib/bgg-auth');
 const { ignoredUsers } = require('./lib/ignored-users');
 
 const PAGE_SIZE = 50;
@@ -64,7 +65,7 @@ async function fetchPage(id, page, status = 'fortrade') {
     const url = `https://boardgamegeek.com/api/collections?ajax=1&objectid=${id}&objecttype=thing&status=${status}&pageid=${page}&showcount=${PAGE_SIZE}`;
     for (let attempt = 0; ; attempt++) {
         try {
-            const data = await getJson(url, { cookie: true });
+            const data = await getJson(url, { auth: true });
             return { items: Array.isArray(data.items) ? data.items : [], total: data.config && data.config.numitems };
         } catch (error) {
             const permanent = error.status === 401 || error.status === 403;   // retrying will not help
@@ -86,6 +87,7 @@ async function fetchGameListings(id, { status = 'fortrade', maxPages = MAX_PAGES
             batch = await fetchPage(id, page, status);
         } catch (error) {
             if (page === 1) throw error;
+            if (error.status === 401) bggRefused('the traders and buyers after the first 50', { login: true });
             console.log(`    page ${page} refused (${error.message}): keeping the first ${items.length}`);
             return { items, total, complete: false };
         }

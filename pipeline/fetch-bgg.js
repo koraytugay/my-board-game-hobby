@@ -15,7 +15,7 @@ function fetchXmlWithRetry(url, name, maxRetries = 15, delayMs = 20000) {
 
         for (let attempt = 1; attempt <= maxRetries; attempt++) {
             try {
-                const result = await get(url, { cookie: true, accept: 'application/xml' });
+                const result = await get(url, { auth: true, accept: 'application/xml' });
 
                 if (result.status === 200) {
                     if (result.body.includes('<items') || result.body.includes('<plays')) {

@@ -1,8 +1,8 @@
 name: Buyers' lists
 
 # Each buyer's Marketplace listings and their Want to Buy, Want in Trade and For Trade lists, for their
-# page on the site. BGG serves about one collection a minute from its XML API, so this reads for 30
-# minutes four times a day, most useful people first (see pipeline/fetch-people.js), and commits what
+# page on the site. Each person is read weekly: up to 30 minutes, four times
+# a day, most useful people first (see pipeline/fetch-people.js), and commits what
 # it read. Times sit between the Collection runs (every 3 hours at :20), which use the same API.
 on:
   schedule:
@@ -26,6 +26,7 @@ jobs:
         env:
           BGG_USER: koraytugay
           BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+          BGG_API_TOKEN: ${{ secrets.BGG_API_TOKEN }}
           PEOPLE_MINUTES: 30
         run: node pipeline/fetch-people.js
       - name: Commit

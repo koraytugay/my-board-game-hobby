@@ -49,4 +49,23 @@ function parsePlays(xml) {
     });
 }
 
-module.exports = { parseItems, parsePlays };
+/** "Best with 1, 4–5 players" → [{ min: '1', max: '1' }, { min: '4', max: '5' }]; "8+" counts as 8. */
+const parseRanges = summary => [...String(summary ?? '').matchAll(/(\d+)\+?(?:\s*[–-]\s*(\d+))?/g)]
+    .map(([, min, max]) => ({ min, max: max ?? min }));
+
+/** The games of a /thing answer: who designed them and the player-count poll's verdict, as ranges. */
+function parseThings(xml) {
+    return (parser.parse(xml).items?.item ?? []).map(i => {
+        const summary = [i['poll-summary'] ?? []].flat().find(p => p.name === 'suggested_numplayers');
+        // "recommmendedwith" is how BGG spells it.
+        const verdict = key => parseRanges([summary?.result ?? []].flat().find(r => key.test(r.name))?.value);
+        return {
+            id: String(i.id),
+            designers: [i.link ?? []].flat().filter(l => l.type === 'boardgamedesigner').map(l => l.value.trim()).filter(Boolean),
+            best: verdict(/^best/),
+            recommended: verdict(/^recomm/),
+        };
+    });
+}
+
+module.exports = { parseItems, parsePlays, parseThings };

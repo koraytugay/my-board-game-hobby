@@ -2,8 +2,7 @@
 // For every BGG user in the data (sellers, traders, buyers), saves when BGG last saw them, then removes
 // those not seen for 3 months (lib/ignored-users.js). Output: last-seen.json.
 //
-// The date is <lastlogin> in the XML user API, which answers 401 to the login cookie (BGG_PASSWORD) and
-// probably needs an XML API token. Until we have one the jobs don't run this (see activity.yml).
+// The date is <lastlogin> in the XML user API, which needs BGG_API_TOKEN (the login cookie gets a 401).
 // The jobs that fetch users run this before committing, new users first; each user is
 // asked again after RECHECK_DAYS, so someone who comes back reappears with the next fetch.
 // A user whose date couldn't be read is kept.
@@ -11,7 +10,7 @@
 // Usage:  node fetch-last-seen.js
 const fs = require('fs');
 const { data } = require('./lib/paths');
-const { bggCookie } = require('./lib/bgg-auth');
+const { BGG_API_TOKEN } = require('./lib/bgg-auth');
 const { get } = require('./lib/bgg-http');
 const { sleep, writeFileAtomic } = require('./lib/util');
 const { skippedUsers, isInactive } = require('./lib/ignored-users');
@@ -20,7 +19,7 @@ const purgeIgnored = require('./purge-ignored');
 const OUTPUT_FILE = data('last-seen.json');
 const RECHECK_DAYS = 7;
 const BUDGET_MINUTES = Number(process.env.LAST_SEEN_MINUTES) || 60;   // the rest wait for the next run
-const DELAY_MS = 5000;
+const DELAY_MS = 1000;
 const RETRY_DELAYS_MS = [30000, 60000, 120000];
 
 const read = (name, fallback) => { try { return JSON.parse(fs.readFileSync(data(name), 'utf8')); } catch { return fallback; } };
@@ -41,7 +40,7 @@ const parseLastSeen = xml => (xml.match(/<lastlogin value="(\d{4}-\d{2}-\d{2})"/
 async function lastSeen(username) {
     const url = `https://boardgamegeek.com/xmlapi2/user?name=${encodeURIComponent(username)}`;
     for (let attempt = 0; ; attempt++) {
-        const { status, body } = await get(url, { cookie: true, accept: 'application/xml' });
+        const { status, body } = await get(url, { auth: true, accept: 'application/xml' });
         if (status === 200 && body.includes('<user')) return parseLastSeen(body);
         if (status === 401 || status === 403) throw Object.assign(new Error(`HTTP ${status}`), { login: true });
         if (attempt >= RETRY_DELAYS_MS.length) throw new Error(`HTTP ${status}`);
@@ -50,7 +49,7 @@ async function lastSeen(username) {
 }
 
 async function main() {
-    if (!bggCookie()) throw new Error('BGG_PASSWORD is not set: BGG only tells "Last Seen" to a logged-in user');
+    if (!BGG_API_TOKEN) throw new Error('BGG_API_TOKEN is not set: the user API needs it');
     const users = read('last-seen.json', {}).users || {};
     const known = new Map(Object.keys(users).map(n => [n.toLowerCase(), n]));
     const skipped = skippedUsers();
@@ -73,7 +72,7 @@ async function main() {
             console.log(`[${done + failed}/${todo.length}] ${name}: ${seen || 'unknown'}${isInactive(seen) ? ' (inactive)' : ''}`);
             writeFileAtomic(OUTPUT_FILE, JSON.stringify({ users }, null, 2) + '\n');
         } catch (error) {
-            if (error.login) throw new Error(`BGG refused the user API (${error.message}). It doesn't take the login cookie; it probably needs an XML API token.`);
+            if (error.login) throw new Error(`BGG refused the user API (${error.message}). Check BGG_API_TOKEN.`);
             failed++;
             console.log(`  ${name}: FAILED (${error.message})`);
         }

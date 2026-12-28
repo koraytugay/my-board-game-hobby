@@ -16,16 +16,17 @@ npm test && npm run test:pipeline
 
 Needs Node 24 or newer, which runs the TypeScript scripts directly.
 
-Fetch fresh data by hand (they write to `raw/` and `public/covers/`):
+Fetch fresh data by hand (they write to `raw/` and `public/covers/`). `BGG_API_TOKEN` and `BGG_PASSWORD`
+can go in a `.env` file at the root of the repo, which git ignores:
 
 ```sh
-npm run fetch:collection     # BGG collection and plays, covers (BGG_USER, BGG_PASSWORD)
+npm run fetch:collection     # BGG collection and plays, covers (BGG_API_TOKEN)
 npm run fetch:want-to-buy    # our own store checks: Want to Buy (+ BGG Market listings for Want in Trade)
-npm run fetch:traders        # Canadian traders (BGG_USER, BGG_PASSWORD)
+npm run fetch:traders        # Canadian traders (BGG_PASSWORD)
 npm run fetch:meepletracker
-npm run fetch:metadata       # recommendations, designers, best-at
-node pipeline/fetch-last-seen.js  # drops users BGG hasn't seen for 3 months (BGG_PASSWORD)
-npm run fetch:buyers         # Canadians who want the games you list, and their lists (BGG_USER, BGG_PASSWORD)
+npm run fetch:metadata       # recommendations, designers, best-at (BGG_API_TOKEN)
+node pipeline/fetch-last-seen.js  # drops users BGG hasn't seen for 3 months (BGG_API_TOKEN)
+npm run fetch:buyers         # Canadians who want the games you list, and their lists (BGG_API_TOKEN, BGG_PASSWORD)
 ```
 
 ## How it fits together
@@ -85,7 +86,7 @@ Every filter is in the URL, so any view can be bookmarked.
 |---|---|---|
 | Collection | every 3 hours | BGG collection and plays, covers for new games |
 | Stock | 4× a day | Want to Buy at every store, then a re-check of only what failed |
-| Buyers' lists | 4× a day, between Collection runs | each buyer's lists for their page: 30 minutes a run, BGG's XML API allows only ~30 collections a day, so each person is read monthly, those who want the most of your listings first |
+| Buyers' lists | 4× a day, between Collection runs | each buyer's lists for their page: up to 30 minutes a run, each person is read weekly, those who want the most of your listings first |
 | Metadata | weekly | recommendations, designers, best-at |
 | Deploy | after each of the above, and on push | tests, site data, the Feed, the in-stock email, health alerts, publish to GitHub Pages |
 | Digest | daily, 8 AM Toronto | price drops, new traders, new buyers, and yesterday's plays |
@@ -107,12 +108,16 @@ broken 3 checks in a row or without a successful check for too long (and when it
 1. Push this folder to a new GitHub repo, branch `main`. The first commit must not start with `chore:`,
    so the Feed takes it as the starting point, not as a run.
 2. Settings → Pages → Source: **GitHub Actions**.
-3. Settings → Secrets and variables → Actions: `BGG_PASSWORD`, `ICLOUD_EMAIL`, `ICLOUD_APP_PASSWORD`,
+3. Settings → Secrets and variables → Actions: `BGG_API_TOKEN`, `BGG_PASSWORD`, `ICLOUD_EMAIL`, `ICLOUD_APP_PASSWORD`,
    `NOTIFICATION_EMAIL` (the same as the old repo).
 
+   `BGG_API_TOKEN` is the XML API token, from [your BGG application](https://boardgamegeek.com/applications).
+   The collection, plays, buyers' lists, last seen and game details use it. BGG's terms ask public sites
+   that use the API to show the "Powered by BGG" logo, linked to BGG: it's in the footer, keep it there.
+
    `BGG_PASSWORD` is **not** the BGG password: it is the value of the `bggpassword` cookie BGG sets when
-   you log in (browser developer tools → Application → Cookies → boardgamegeek.com). BGG refuses the
-   collection API without it. When it expires, Collection emails "BGG login expired, update
-   BGG_PASSWORD" with these steps.
+   you log in (browser developer tools → Application → Cookies → boardgamegeek.com). Only page 2 onwards of
+   a game's traders and buyers needs it; when it expires, those lists stop at the first 50 people
+   and Traders emails "BGG login expired, update BGG_PASSWORD" with these steps.
 4. Actions → Deploy → Run workflow, for the first publish.
 5. Turn off the old repo's workflows, so the stores aren't checked twice.

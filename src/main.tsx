@@ -105,6 +105,12 @@ function App() {
                 </div>
             </header>
             {page}
+            {/* Required by BGG's XML API terms on every public page: the logo, legible, linking to BGG. */}
+            <footer class="footer">
+                <a href="https://boardgamegeek.com" target="_blank" rel="noopener">
+                    <img src="powered-by-bgg.svg" width="180" height="40" alt="Powered by BGG" />
+                </a>
+            </footer>
         </>
     );
 }

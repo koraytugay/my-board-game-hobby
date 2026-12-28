@@ -24,10 +24,10 @@ jobs:
 
       - name: Recommendations
         run: node pipeline/generate-recommendations.js
-      - name: Designers
-        run: node pipeline/fetch-designers.js
-      - name: Best at
-        run: node pipeline/fetch-best-at.js
+      - name: Designers and best at
+        env:
+          BGG_API_TOKEN: ${{ secrets.BGG_API_TOKEN }}
+        run: node pipeline/fetch-game-details.js
       - name: Covers
         run: node pipeline/make-covers.js
 

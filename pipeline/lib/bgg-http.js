@@ -1,16 +1,15 @@
 // Plain GET requests for BGG and its APIs, shared by the fetchers. (The store checks use lib/http.js,
 // which also follows redirects and backs off.)
 const https = require('https');
-const { bggCookie } = require('./bgg-auth');
+const { authHeaders } = require('./bgg-auth');
 
 const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36';
 
 /** { status, body, headers }, never rejects: status 0 with an error for a timeout or a network failure.
- *  cookie: send the BGG login. */
-function get(url, { cookie = false, accept = 'application/json', userAgent = USER_AGENT, timeout = 30000 } = {}) {
+ *  auth: identify us to BGG, with the API token or the login (lib/bgg-auth.js). */
+function get(url, { auth = false, accept = 'application/json', userAgent = USER_AGENT, timeout = 30000 } = {}) {
     return new Promise(resolve => {
-        const headers = { 'User-Agent': userAgent, 'Accept': accept };
-        if (cookie && bggCookie()) headers['Cookie'] = bggCookie();
+        const headers = { 'User-Agent': userAgent, 'Accept': accept, ...(auth ? authHeaders(url) : {}) };
         const req = https.get(url, { headers, timeout }, res => {
             let body = '';
             res.setEncoding('utf8');

@@ -7,3 +7,5 @@ export interface BggItem {
 export interface BggPlay { id: string; date: string; quantity?: string; length?: string; gameId: string; name: string }
 export function parseItems(xml: string): BggItem[];
 export function parsePlays(xml: string): BggPlay[];
+export interface BggThing { id: string; designers: string[]; best: { min: string; max: string }[]; recommended: { min: string; max: string }[] }
+export function parseThings(xml: string): BggThing[];

@@ -37,6 +37,7 @@ jobs:
         env:
           BGG_USER: koraytugay
           BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+          BGG_API_TOKEN: ${{ secrets.BGG_API_TOKEN }}
         run: node pipeline/fetch-fortrade.js
       # The other way round: Canadians who want the games you have listed for sale on BGG.
       - name: Find buyers for your listings
@@ -44,6 +45,7 @@ jobs:
         env:
           BGG_USER: koraytugay
           BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+          BGG_API_TOKEN: ${{ secrets.BGG_API_TOKEN }}
         run: node pipeline/fetch-buyers.js
       # Before committing: whoever BGG hasn't seen for 3 months is left out. A failure here doesn't hold back the data.
       - name: Drop inactive users
@@ -52,6 +54,7 @@ jobs:
         env:
           BGG_USER: koraytugay
           BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+          BGG_API_TOKEN: ${{ secrets.BGG_API_TOKEN }}
           LAST_SEEN_MINUTES: 10
         run: node pipeline/fetch-last-seen.js
       - name: Commit
@@ -65,6 +68,14 @@ jobs:
           ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
           NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
         run: node pipeline/alert.js "Traders" --failed
+      # The job succeeds without the login, on the first 50 people per game: say so.
+      - name: Email an expired BGG login
+        if: success()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: node pipeline/alert.js "Traders"
 
   meepletracker:
     if: ${{ !inputs.only || inputs.only == 'all' || inputs.only == 'meepletracker' }}

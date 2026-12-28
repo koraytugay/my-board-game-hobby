@@ -13,7 +13,7 @@
     "data": "node scripts/build-data.ts",
     "feed": "node scripts/build-feed.ts",
     "fetch:collection": "node pipeline/fetch-bgg.js && node pipeline/make-covers.js",
-    "fetch:metadata": "node pipeline/generate-recommendations.js && node pipeline/fetch-designers.js && node pipeline/fetch-best-at.js && node pipeline/make-covers.js",
+    "fetch:metadata": "node pipeline/generate-recommendations.js && node pipeline/fetch-game-details.js && node pipeline/make-covers.js",
     "fetch:want-to-buy": "node pipeline/check-availability.js && node pipeline/check-availability.js",
     "fetch:traders": "node pipeline/fetch-fortrade.js",
     "fetch:meepletracker": "node pipeline/fetch-meepletracker.js",

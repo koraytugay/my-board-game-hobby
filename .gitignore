@@ -4,3 +4,4 @@ dist/
 pipeline/runlogs/
 public/data/
 .cache/
+.env

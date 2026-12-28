@@ -28,6 +28,7 @@ jobs:
         env:
           BGG_USER: koraytugay
           BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+          BGG_API_TOKEN: ${{ secrets.BGG_API_TOKEN }}
         run: node pipeline/fetch-last-seen.js
       # Only the dates: the site hides inactive users when it's built, and each fetch job cleans its own files.
       # Committing those here could put old data over a job that ran meanwhile (Stock overlaps this one).
