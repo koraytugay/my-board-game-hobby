@@ -83,3 +83,9 @@ test('BoardGamePrices: the cheapest per country with shipping, also at a price w
     assert.deepEqual(found.map(x => [x.where, x.price, x.shipping, x.condition]), [['Store in Canada', 50, 5, ''], ['Store in the UK', 40, 20, '']]);
     assert.equal(offers(files, games({ 1: ['wantInTrade'] })).length, 0);
 });
+
+test('Mission: Fun & Games is Boardgames.ca, which it runs: shown once', () => {
+    const mt = { games: { 1: { offers: [{ store: 'Mission: Fun & Games', country: 'CA', price: 50, url: 'm' }] } } };
+    assert.deepEqual(offers({ 'availability.json': { 1: { boardgamesCa: inStock('$50') } }, 'meepletracker.json': mt }).map(o => `${o.source} ${o.where}`), ['store Boardgames.ca']);
+    assert.deepEqual(offers({ 'meepletracker.json': mt }).map(o => o.where), ['Boardgames.ca']);
+});

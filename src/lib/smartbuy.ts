@@ -11,6 +11,8 @@ export interface Row {
     lowestAt: string;
     /** How many stores shown have it. */
     stores: number;
+    /** Not ticked until you tick it. */
+    startsOff?: boolean;
 }
 
 export interface StoreGroup {
@@ -53,13 +55,21 @@ export function groupByStore(games: Game[], offers: Offer[]): StoreGroup[] {
         Number(a.country !== 'CA') - Number(b.country !== 'CA') || b.rows.length - a.rows.length || a.name.localeCompare(b.name));
 }
 
-/** Offers from stores we can't name (BoardGamePrices): never one order, so not a group. Canada first, then by game. */
-export function unknownStoreOffers(games: Game[], offers: Offer[]): { game: Game; offer: Offer }[] {
+/**
+ * Offers from stores we can't name (BoardGamePrices), as one table. Kept apart from the real groups: it's never one
+ * order. A game can be in it several times, so its rows start unticked. null when there are none.
+ */
+export function unknownStore(games: Game[], offers: Offer[], groups: StoreGroup[]): StoreGroup | null {
     const byId = new Map(games.map(g => [g.id, g]));
-    return offers.filter(o => o.source === 'boardgameprices' && o.price !== null && byId.has(o.gameId))
-        .map(offer => ({ game: byId.get(offer.gameId)!, offer }))
-        .sort((a, b) => Number(a.offer.country !== 'CA') - Number(b.offer.country !== 'CA')
-            || a.game.name.localeCompare(b.game.name) || a.offer.price! - b.offer.price!);
+    const mine = offers.filter(o => o.source === 'boardgameprices' && o.price !== null && byId.has(o.gameId));
+    if (!mine.length) return null;
+    const all = [...groups.flatMap(g => g.rows.map(r => r.offer)), ...mine];
+    const rows = mine.map((offer): Row => {
+        const same = all.filter(o => o.gameId === offer.gameId);
+        const best = same.reduce((a, b) => b.price! < a.price! ? b : a);
+        return { key: `${offer.gameId}|${offer.url}`, game: byId.get(offer.gameId)!, offer, lowest: best.price!, lowestAt: best.where, stores: same.length, startsOff: true };
+    });
+    return { key: 'unknown', name: 'Unknown store', country: '', url: null, viaMeepleTracker: false, rows };
 }
 
 /** Each game once, at the store where it is cheapest. */
