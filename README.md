@@ -25,7 +25,7 @@ npm run fetch:want-to-buy    # our own store checks: Want to Buy (+ BGG Market l
 npm run fetch:traders        # Canadian traders (BGG_PASSWORD)
 npm run fetch:meepletracker
 npm run fetch:metadata       # recommendations, designers, best-at (BGG_API_TOKEN)
-node pipeline/fetch-last-seen.js  # drops users BGG hasn't seen for 3 months (BGG_API_TOKEN)
+node pipeline/fetch-last-seen.js  # drops users BGG hasn't seen for a month (BGG_API_TOKEN)
 npm run fetch:buyers         # Canadians who want the games you list, and their lists (BGG_API_TOKEN, BGG_PASSWORD)
 ```
 
@@ -45,7 +45,7 @@ raw/                     what the fetchers write
   fortrade.json          Canadian BGG users with my wanted games for trade
   buyers.json            my BGG listings and the Canadians who want those games
   people.json            those people's profiles, listings and lists
-  last-seen.json         when BGG last saw each user; 3 months away and they're left out until they return
+  last-seen.json         when BGG last saw each user; a month away and they're left out until they return
   skipped-sellers.json   BGG users to ignore everywhere: their listings, trades, wants and pages (add a name by hand, then run `node pipeline/purge-ignored.js`)
 src/stores.json          the stores, ignored stores and exchange rates
 scripts/build-data.ts    every rule about what to show; writes site.json, recommendations.json and people.json

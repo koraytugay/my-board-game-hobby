@@ -1,6 +1,6 @@
 // fetch-last-seen.js
 // For every BGG user in the data (sellers, traders, buyers), saves when BGG last saw them, then removes
-// those not seen for 3 months (lib/ignored-users.js). Output: last-seen.json.
+// those not seen for a month (lib/ignored-users.js). Output: last-seen.json.
 //
 // The date is <lastlogin> in the XML user API, which needs BGG_API_TOKEN (the login cookie gets a 401).
 // The jobs that fetch users run this before committing, new users first; each user is

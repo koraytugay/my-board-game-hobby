@@ -4,7 +4,7 @@
 const fs = require('fs');
 const { data } = require('./paths');
 
-const INACTIVE_MONTHS = 3;
+const INACTIVE_MONTHS = 1;
 
 function readList(name, fallback) {
     try {

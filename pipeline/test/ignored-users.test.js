@@ -21,10 +21,10 @@ test('purge keeps a store that shares a name with an ignored user', () => {
     assert.deepStrictEqual(purge('feed-archive.json', runs, ignored)[0].events, [{ source: 'store', where: 'Sam' }]);
 });
 
-test('inactive means not seen for more than 3 months; unknown is not inactive', () => {
+test('inactive means not seen for more than a month; unknown is not inactive', () => {
     const now = Date.parse('2026-12-22T12:00:00Z');
-    assert.strictEqual(isInactive('2026-09-21', now), true);
-    assert.strictEqual(isInactive('2026-09-22', now), false);
+    assert.strictEqual(isInactive('2026-11-21', now), true);
+    assert.strictEqual(isInactive('2026-11-22', now), false);
     assert.strictEqual(isInactive(undefined, now), false);
 });
 

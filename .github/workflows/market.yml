@@ -47,9 +47,9 @@ jobs:
           BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
           BGG_API_TOKEN: ${{ secrets.BGG_API_TOKEN }}
         run: node pipeline/fetch-buyers.js
-      # Before committing: whoever BGG hasn't seen for 3 months is left out. A failure here doesn't hold back the data.
+      # Before committing: whoever BGG hasn't seen for a month is left out. A failure here doesn't hold back the data.
       - name: Drop inactive users
-        if: false   # was: success() || failure(). Off until we have a BGG XML API token (see activity.yml)
+        if: success() || failure()
         continue-on-error: true
         env:
           BGG_USER: koraytugay
