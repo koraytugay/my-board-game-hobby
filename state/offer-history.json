@@ -1445,6 +1445,12 @@
   "previousPrice": null,
   "changedAt": null
  },
+ "boardgameprices|Store in France|196526": {
+  "firstSeen": "2026-12-28T20:06:35.818Z",
+  "price": 59.73,
+  "previousPrice": null,
+  "changedAt": null
+ },
  "boardgameprices|Store in the UK|196526": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
   "price": 54.76,
@@ -1466,6 +1472,12 @@
  "boardgameprices|Store in France|216600": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
   "price": 67.46,
+  "previousPrice": null,
+  "changedAt": null
+ },
+ "boardgameprices|Store in Canada|244995": {
+  "firstSeen": "2026-12-28T20:06:35.818Z",
+  "price": 22.99,
   "previousPrice": null,
   "changedAt": null
  },
@@ -1511,6 +1523,18 @@
   "previousPrice": null,
   "changedAt": null
  },
+ "boardgameprices|Store in Canada|370210": {
+  "firstSeen": "2026-12-28T20:06:35.818Z",
+  "price": 65.99,
+  "previousPrice": null,
+  "changedAt": null
+ },
+ "boardgameprices|Store in France|370210": {
+  "firstSeen": "2026-12-28T20:06:35.818Z",
+  "price": 90.4,
+  "previousPrice": null,
+  "changedAt": null
+ },
  "boardgameprices|Store in Canada|373577": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
   "price": 32.99,
@@ -1525,9 +1549,9 @@
  },
  "boardgameprices|Store in Canada|396895": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 59.99,
-  "previousPrice": 61.99,
-  "changedAt": "2026-12-28T19:07:36.625Z"
+  "price": 61.99,
+  "previousPrice": 59.99,
+  "changedAt": "2026-12-28T20:06:35.818Z"
  },
  "boardgameprices|Store in the UK|396895": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
@@ -1541,9 +1565,21 @@
   "previousPrice": null,
   "changedAt": null
  },
+ "boardgameprices|Store in France|396895": {
+  "firstSeen": "2026-12-28T20:06:35.818Z",
+  "price": 78.13,
+  "previousPrice": null,
+  "changedAt": null
+ },
  "boardgameprices|Store in Belgium|448740": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
   "price": 38.32,
+  "previousPrice": null,
+  "changedAt": null
+ },
+ "boardgameprices|Store in Canada|465735": {
+  "firstSeen": "2026-12-28T20:06:35.818Z",
+  "price": 38.99,
   "previousPrice": null,
   "changedAt": null
  },
