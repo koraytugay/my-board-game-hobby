@@ -27,7 +27,7 @@ const CACHE = join(ROOT, '.cache', 'feed.json');
 const PAGE_SIZE = 20;
 
 // availability-liketohave.json: only in the old repo's history (Like to Have is MeepleTracker-only now).
-const FILES = ['availability.json', 'availability-liketohave.json', 'meepletracker.json', 'fortrade.json', 'skipped-sellers.json', 'buyers.json'];
+const FILES = ['availability.json', 'availability-liketohave.json', 'meepletracker.json', 'boardgameprices.json', 'fortrade.json', 'skipped-sellers.json', 'buyers.json'];
 /** Buyers (people who want a game you're selling) are news from here on: the runs before only found them. */
 const BUYERS_SINCE = '2026-12-22T22:00:00Z';
 /** The files each offer source is built from: a source with a file seen for the first time has nothing to compare with. */
@@ -37,6 +37,7 @@ const SOURCE_FILES: Record<Offer['source'], string[]> = {
     seller: [],     // only in the archive: sellers whose every listing used to be fetched
     trader: ['fortrade.json'],
     meepletracker: ['meepletracker.json'],
+    boardgameprices: ['boardgameprices.json'],
 };
 /** Lists a game has to be on for a used listing of it to be news. */
 const LISTING_LISTS: ListKey[] = ['wantToBuy', 'wantInTrade', 'likeToHave', 'thinkingAbout', 'wantToPlay'];
@@ -151,7 +152,7 @@ const filterNews = (runs: FeedRun[]) => runs.map(r => ({ ...r, events: r.events.
 /** Without the users ignored today: old commits are replayed with the ignore list they had then. */
 function withoutIgnored(runs: FeedRun[]): FeedRun[] {
     const ignored = ignoredUsers();
-    const theirs = (e: FeedEvent) => e.source !== 'store' && e.source !== 'meepletracker' && ignored.has(e.where.toLowerCase());
+    const theirs = (e: FeedEvent) => e.source !== 'store' && e.source !== 'meepletracker' && e.source !== 'boardgameprices' && ignored.has(e.where.toLowerCase());
     return runs.map(r => ({ ...r, events: r.events.filter(e => !theirs(e)) }));
 }
 

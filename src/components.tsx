@@ -3,7 +3,7 @@ import type { ComponentChildren } from 'preact';
 import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { Game, Offer } from './types.ts';
 import { href, setQuery, getList, toggleInList, type Route } from './lib/router.ts';
-import { TIME_BUCKETS, money, dropPercent, SOURCE_LABELS, isBggListing, playerModes, type PlayerMode } from './lib/games.ts';
+import { PRICE_LABELS, TIME_BUCKETS, money, dropPercent, priceVerdict, SOURCE_LABELS, isBggListing, playerModes, type PlayerMode } from './lib/games.ts';
 
 export function Cover({ game, size = 'md' }: { game: Pick<Game, 'cover' | 'image' | 'name'>; size?: 'xs' | 'sm' | 'md' | 'lg' }) {
     return (
@@ -22,6 +22,14 @@ export type Tone = 'neutral' | 'green' | 'red' | 'orange' | 'blue' | 'purple' | 
 
 export function Badge({ tone = 'neutral', children, title }: { tone?: Tone; children: ComponentChildren; title?: string }) {
     return <span class={`badge badge--${tone}`} title={title}>{children}</span>;
+}
+
+/** "Good price" or "High price" next to an offer, against what BGG sellers ask for the game. */
+export function PriceBadge({ offer, game }: { offer: Pick<Offer, 'price' | 'country' | 'condition'>; game: Game | undefined }) {
+    const verdict = priceVerdict(offer, game);
+    if (!verdict) return null;
+    const { typical, listings } = game!.asking!;
+    return <Badge tone={verdict === 'good' ? 'green' : 'red'} title={`BGG sellers usually ask about $${typical} (${listings} listings in the last 2 years, worldwide, without shipping)`}>{PRICE_LABELS[verdict]}</Badge>;
 }
 
 export function Chip({ pressed, onClick, children, title }: { pressed?: boolean; onClick: () => void; children: ComponentChildren; title?: string }) {
@@ -108,7 +116,7 @@ export function Toggle({ route, name, children, title }: { route: Route; name: s
 }
 
 /** Country as a short code; flags are emoji and render inconsistently. */
-const COUNTRY_NAMES: Record<string, string> = { CA: 'Canada', US: 'United States', GB: 'United Kingdom', FR: 'France', ES: 'Spain', DE: 'Germany' };
+const COUNTRY_NAMES: Record<string, string> = { CA: 'Canada', US: 'United States', GB: 'United Kingdom', FR: 'France', ES: 'Spain', DE: 'Germany', BE: 'Belgium', IT: 'Italy', GR: 'Greece', SE: 'Sweden' };
 
 /** The country's flag (an emoji built from its two letters), with its name on hover. */
 export function Country({ code }: { code: string }) {
@@ -116,6 +124,13 @@ export function Country({ code }: { code: string }) {
     const flag = String.fromCodePoint(...[...code].map(c => 0x1F1E6 + c.charCodeAt(0) - 65));
     const name = COUNTRY_NAMES[code] ?? code;
     return <span class="country" title={name} role="img" aria-label={name}>{flag}</span>;
+}
+
+/** A small mark on offers another site found. */
+export function Via({ source }: { source: string }) {
+    if (source === 'meepletracker') return <span class="offer-chip__mt" title="Via MeepleTracker, not our own check">MT</span>;
+    if (source === 'boardgameprices') return <span class="offer-chip__mt" title="Via BoardGamePrices, which doesn't name the store">BGP</span>;
+    return null;
 }
 
 export function OfferChip({ offer }: { offer: Offer }) {
@@ -127,7 +142,7 @@ export function OfferChip({ offer }: { offer: Offer }) {
             onClick={e => e.stopPropagation()}>
             <Country code={offer.country} />
             <span class="offer-chip__where">{label}</span>
-            {offer.source === 'meepletracker' && <span class="offer-chip__mt" title="Via MeepleTracker, not our own check">MT</span>}
+            <Via source={offer.source} />
             <strong>{offer.price === null ? 'trade' : money(offer.price)}</strong>
             {drop && <span class="offer-chip__drop">−{drop}%</span>}
         </a>

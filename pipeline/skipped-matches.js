@@ -11,7 +11,9 @@
 //   ['401 Games', "Ark Nova"]
 
 const SKIPPED_MATCHES = [
-    ['La Pioche', "Hadrian's Wall"]
+    ['La Pioche', "Hadrian's Wall"],
+    // Its copy is the first edition (SKU AGSEN_TWM01).
+    ['Boardgamesnmore', 'This War of Mine: The Board Game – Second Edition']
 ];
 
 if (typeof module !== 'undefined' && module.exports) {

@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { Game, ListKey } from '../src/types.ts';
-import { buildOffers, markForSale, setRawReader, toCad } from '../scripts/build-data.ts';
+import { askingPrice, buildOffers, markForSale, setRawReader, toCad } from '../scripts/build-data.ts';
 
 const NOW = Date.parse('2026-12-22T12:00:00Z');
 const FRESH = '2026-12-22T00:00:00Z';
@@ -64,4 +64,22 @@ test('For Sale is what is listed on the Marketplace', () => {
     const g = games({ 1: ['owned'] });
     markForSale(g, [{ gameId: '1', name: 'A' }, { gameId: '2', name: 'B' }]);
     assert.deepEqual([g['1'].lists, g['2'].lists, g['2'].name], [['owned', 'forSale'], ['forSale'], 'B']);
+});
+
+test('the asking price is the middle one of recent listings, in CAD', () => {
+    const l = (price: number, currency = 'CAD', listed = '2026-06-01') => ({ price, currency, listed });
+    assert.deepEqual(askingPrice([l(10), l(20), l(100, 'USD'), l(40), l(50)], NOW), { low: 20, typical: 40, high: 50, listings: 5 });
+    assert.equal(askingPrice([l(10), l(20), l(30), l(40), l(50, 'CAD', '2023-06-01')], NOW), null, 'old listings do not count');
+    assert.equal(askingPrice([l(10), l(20), l(30), l(40), l(50, 'XYZ')], NOW), null, 'nor do unknown currencies');
+});
+
+test('BoardGamePrices: the cheapest per country with shipping, without stores we already show', () => {
+    const o = (country: string, price: number, shipping: number | null, over = {}) => ({ country, price, shipping, url: `${country}${price}`, ...over });
+    const files = {
+        'availability.json': { 1: { boardGameBliss: inStock('$50') } },
+        'boardgameprices.json': { games: { 1: { checked: FRESH, offers: [o('CA', 50, 5), o('CA', 48, 5, { french: true }), o('CA', 55, null), o('GB', 30, 40), o('GB', 40, 20), o('DE', 4, 10)] } } },
+    };
+    const found = offers(files).filter(x => x.source === 'boardgameprices');
+    assert.deepEqual(found.map(x => [x.where, x.price, x.shipping, x.condition]), [['Store in Canada', 55, null, ''], ['Store in the UK', 40, 20, '']]);
+    assert.equal(offers(files, games({ 1: ['wantInTrade'] })).length, 0);
 });

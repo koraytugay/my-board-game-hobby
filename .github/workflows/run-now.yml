@@ -15,6 +15,7 @@ on:
           - people
           - activity
           - meepletracker
+          - boardgameprices
           - metadata
           - digest
 
@@ -31,7 +32,7 @@ jobs:
     uses: ./.github/workflows/stock.yml
     secrets: inherit
   market:
-    if: inputs.job == 'traders' || inputs.job == 'meepletracker'
+    if: inputs.job == 'traders' || inputs.job == 'meepletracker' || inputs.job == 'boardgameprices'
     uses: ./.github/workflows/market.yml
     with:
       only: ${{ inputs.job }}

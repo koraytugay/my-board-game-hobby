@@ -58,3 +58,9 @@ test('people: the most to sell first, and trades apart from buys', () => {
     assert.deepEqual(found.map(p => [p.name, worth(p.buys), worth(p.trades)]), [['two', 65, 0], ['one', 25, 0], ['trader', 0, 155]]);
     assert.deepEqual(found[0].buys.map(l => l.gameId), ['2', '1']);
 });
+
+test('buy: shipping the source gives counts, with the import fee from abroad', () => {
+    const bgp = (country: string, shipping: number | null) => offer('1', { source: 'boardgameprices', where: country, country, price: 40, shipping });
+    const extra = (o: Offer) => buyActions(games({ 1: ['wantToBuy'] }), [o])[0].deal!.extra;
+    assert.deepEqual([extra(bgp('CA', 5)), extra(bgp('GB', 24)), extra(bgp('GB', null))], [5, 34, null]);
+});

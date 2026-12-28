@@ -1,6 +1,6 @@
 import { useMemo } from 'preact/hooks';
-import type { BuyerGame, Offer, SiteData } from '../types.ts';
-import { Badge, Chip, GalleryItem, ResultLine, plural, Empty, GameLink, PlayerFilter, Search, Toggle } from '../components.tsx';
+import type { BuyerGame, Game, Offer, SiteData } from '../types.ts';
+import { Badge, Chip, GalleryItem, ResultLine, plural, Empty, GameLink, PlayerFilter, PriceBadge, Search, Toggle } from '../components.tsx';
 import { SectionHead } from '../sections.tsx';
 import { href, setQuery, type Route } from '../lib/router.ts';
 import { personHref } from '../lib/people.ts';
@@ -111,7 +111,7 @@ function Sellers({ data, route, offers }: { data: SiteData; route: Route; offers
                         <GalleryItem cover={g} to={href(`game/${g.id}`)}>
                             <GameLink id={g.id} class="card__name">{g.name}</GameLink>
                             <div class="offer-lines">
-                                {listings.map(o => <ListingLine offer={o} />)}
+                                {listings.map(o => <ListingLine offer={o} game={g} />)}
                             </div>
                         </GalleryItem>
                     );
@@ -122,12 +122,13 @@ function Sellers({ data, route, offers }: { data: SiteData; route: Route; offers
 }
 
 /** A used listing: the name opens the person, the price the listing on BGG. */
-export function ListingLine({ offer: o, label = o.where }: { offer: Offer; label?: string }) {
+export function ListingLine({ offer: o, label = o.where, game }: { offer: Offer; label?: string; game?: Game }) {
     const person = personHref(o);
     const listing = { href: o.url, target: '_blank', rel: 'noopener', title: `Open the listing on BGG${o.condition ? ` (${o.condition})` : ''}${o.firstSeen ? ` · listed ${shortDate(o.firstSeen)}` : ''}` };
     return (
         <div class="offer-line is-bgg">
             <a class="offer-lines__where" {...(person ? { href: person } : listing)}>{label}</a>
+            <PriceBadge offer={o} game={game} />
             <a {...listing}><strong>{money(o.price)}</strong> ↗</a>
         </div>
     );

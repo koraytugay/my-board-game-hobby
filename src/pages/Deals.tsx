@@ -1,7 +1,7 @@
 // Buy, Best deals: every wanted game that can be bought, new or used, easiest to get first. The rules are in lib/actions.ts.
 import { useMemo } from 'preact/hooks';
 import type { SiteData } from '../types.ts';
-import { Badge, Country, Cover, Empty, GameLink, ResultLine, plural } from '../components.tsx';
+import { Badge, Country, Via, Cover, Empty, GameLink, PriceBadge, ResultLine, plural } from '../components.tsx';
 import { SectionHead } from '../sections.tsx';
 import { buyActions, type BuyAction } from '../lib/actions.ts';
 import { FRENCH, dropPercent, money } from '../lib/games.ts';
@@ -35,7 +35,7 @@ export function Deals({ data, route, since }: { data: SiteData; route: Route; si
 function BuyRow({ action: { game, deal, used, usedNear, stores }, since, off, children }: { action: BuyAction; since: string; off: boolean; children: preact.ComponentChildren }) {
     const drop = deal && dropPercent(deal.offer);
     const pickup = deal?.store?.shipping?.pickup;
-    const guess = deal?.store && (deal.store.shipping?.est || deal.store.country !== 'CA') ? '~' : '';
+    const guess = deal?.store?.shipping?.est || deal?.offer.country !== 'CA' ? '~' : '';
     const fresh = [deal?.offer, used].some(o => o?.firstSeen && o.firstSeen > since);
     const seller = used && personHref(used);
     return (
@@ -53,14 +53,16 @@ function BuyRow({ action: { game, deal, used, usedNear, stores }, since, off, ch
                 </div>
                 {deal && (
                     <div class="action__line">
-                        <a href={deal.offer.url} target="_blank" rel="noopener"><Country code={deal.offer.country} /> {deal.offer.where} <strong>{money(deal.offer.price)}</strong> ↗</a>
+                        <a href={deal.offer.url} target="_blank" rel="noopener"><Country code={deal.offer.country} /> {deal.offer.where} <Via source={deal.offer.source} /> <strong>{money(deal.offer.price)}</strong> ↗</a>
+                        <PriceBadge offer={deal.offer} game={game} />
                         <span class="muted">{pickup ? 'pickup' : deal.extra === null ? '+ shipping, unknown' : deal.extra === 0 ? 'free shipping'
-                            : `${guess}${money(deal.offer.price! + deal.extra)} with ${deal.store!.country === 'CA' ? 'shipping' : 'shipping and import fee'}`}</span>
+                            : `${guess}${money(deal.offer.price! + deal.extra)} with ${deal.offer.country === 'CA' ? 'shipping' : 'shipping and import fee'}`}</span>
                     </div>
                 )}
                 {used && (
                     <div class="action__line">
                         <a href={used.url} target="_blank" rel="noopener">BGG Market{used.condition ? ` (${used.condition})` : ''} <strong>{money(used.price)}</strong> ↗</a>
+                        <PriceBadge offer={used} game={game} />
                         <span class="muted">{seller ? <a href={seller}>{used.where}</a> : used.where}{used.city ? `, ${used.city}` : ''}</span>
                     </div>
                 )}

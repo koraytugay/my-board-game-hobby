@@ -4,7 +4,7 @@ import { CAD_RATES, IMPORT_HANDLING, STORES, type Store } from '../stores.ts';
 import type { Row, StoreGroup } from './smartbuy.ts';
 
 /** Goods up to this many CAD come in from abroad without taxes, so without a clearing fee. */
-const IMPORT_FREE_UNDER = 20;
+export const IMPORT_FREE_UNDER = 20;
 /** Up to this many games every split is tried; more are improved step by step from several starts. */
 const EXACT_GAMES = 12;
 

@@ -84,6 +84,7 @@ export function jobName(subject: string): string | null {
     if (s.includes('like to have availability')) return 'Like to Have check';
     if (s.includes('game availability')) return 'Stock check';
     if (s.includes('meepletracker')) return 'MeepleTracker';
+    if (s.includes('boardgameprices')) return 'BoardGamePrices';
     if (s.includes('seller listings')) return 'Sellers';
     if (s.includes('for trade')) return 'Traders';
     if (s.includes('full pipeline')) return 'Full run';

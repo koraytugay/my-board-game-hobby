@@ -68,4 +68,11 @@ function parseThings(xml) {
     });
 }
 
-module.exports = { parseItems, parsePlays, parseThings };
+/** What people ask for each game on the BGG Marketplace (/thing with marketplace=1): id → listings. */
+function parseMarketplace(xml) {
+    return Object.fromEntries((parser.parse(xml).items?.item ?? []).map(i => [String(i.id), [i.marketplacelistings?.listing ?? []].flat().map(l => ({
+        price: Number(l.price?.value), currency: l.price?.currency ?? '', listed: new Date(l.listdate?.value).toISOString().slice(0, 10),
+    })).filter(l => l.price > 0)]));
+}
+
+module.exports = { parseItems, parsePlays, parseThings, parseMarketplace };

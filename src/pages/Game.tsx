@@ -1,12 +1,13 @@
 import type { BuyerGame, Offer, SiteData } from '../types.ts';
-import { Badge, Country, Cover, Empty } from '../components.tsx';
+import { Badge, Country, Cover, Empty, PriceBadge } from '../components.tsx';
 import { href } from '../lib/router.ts';
 import { personHref, wantingMyListings } from '../lib/people.ts';
-import { LIST_LABELS, countLabel, dropPercent, isBggListing, money, playersLabel, shortDate, sortOffers, ago } from '../lib/games.ts';
+import { LIST_LABELS, countLabel, dropPercent, isBggListing, isNew, money, playersLabel, shortDate, sortOffers, ago } from '../lib/games.ts';
 
 const GROUPS: { title: string; note: string; test: (o: Offer) => boolean }[] = [
     { title: 'Stores we check', note: 'Our own checkers', test: o => o.source === 'store' },
     { title: 'More stores', note: 'From MeepleTracker; not checked by us', test: o => o.source === 'meepletracker' },
+    { title: 'Other stores', note: 'From BoardGamePrices, unnamed', test: o => o.source === 'boardgameprices' },
     { title: 'Used on BGG Market', note: 'Sellers in Canada', test: o => o.source === 'seller' || o.source === 'bggMarket' },
 ];
 
@@ -67,7 +68,7 @@ export function GamePage({ data, id }: { data: SiteData; id: string }) {
 
             {(offers.length > 0 || !game.lists.includes('owned')) && (
                 <section class="panel" aria-labelledby="where">
-                    <div class="panel__head"><h2 id="where">Where to get it</h2><span class="small muted">CAD, without shipping</span></div>
+                    <div class="panel__head"><h2 id="where">Where to get it</h2><span class="small muted">{game.asking && `BGG sellers ask about $${game.asking.typical} (${game.asking.listings} listings) · `}CAD, without shipping</span></div>
                     {offers.length === 0 && <Empty>No store, seller or trader has it right now.</Empty>}
                     {GROUPS.map(group => {
                         const list = offers.filter(group.test);
@@ -89,11 +90,13 @@ export function GamePage({ data, id }: { data: SiteData; id: string }) {
                                                         {!isBggListing(o) && <Country code={o.country} />}{o.where}{o.city && <span class="small muted" style="font-weight:400">{o.city}</span>}
                                                     </a>
                                                 </th>
-                                                <td>{o.condition || (o.source === 'store' || o.source === 'meepletracker' ? 'New' : '')}</td>
+                                                <td>{o.condition || (isNew(o) ? 'New' : '')}</td>
                                                 <td class="muted">{o.firstSeen && o.source !== 'store' ? `listed ${shortDate(o.firstSeen)}` : `checked ${ago(o.checked)}`}</td>
                                                 <td class="num">
                                                     <a href={o.url} target="_blank" rel="noopener" title={isBggListing(o) ? 'Open the listing on BGG' : 'Open at the store'}><strong>{money(o.price)}</strong> ↗</a>
+                                                    <div><PriceBadge offer={o} game={game} /></div>
                                                     {dropPercent(o) && <div class="price-was">{money(o.previousPrice)}</div>}
+                                                    {o.shipping != null && <div class="small muted">+ {money(o.shipping)} shipping</div>}
                                                     {o.original && !o.original.includes(o.price!.toFixed(2)) && <div class="small muted">{o.original}</div>}
                                                 </td>
                                             </tr>

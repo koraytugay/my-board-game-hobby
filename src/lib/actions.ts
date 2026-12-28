@@ -1,7 +1,8 @@
 // What's worth doing now: games to buy, and people to sell to. Pure functions, tested in test/actions.test.ts.
 import type { BuyerGame, Game, ListKey, Offer, People } from '../types.ts';
-import { STORES, type Store } from '../stores.ts';
-import { delivery } from './buyplan.ts';
+import { IMPORT_HANDLING, STORES, type Store } from '../stores.ts';
+import { IMPORT_FREE_UNDER, delivery } from './buyplan.ts';
+import { isNew } from './games.ts';
 import { fromOffers } from './people.ts';
 import { nearToronto } from './places.ts';
 
@@ -28,7 +29,9 @@ const byPrice = (a: Offer, b: Offer) => a.price! - b.price!;
 export function buyActions(games: Record<string, Game>, offers: Offer[]): BuyAction[] {
     const actions = Object.values(games).filter(g => !g.lists.includes('owned') && BUY_LISTS.some(l => g.lists.includes(l))).flatMap((game): BuyAction[] => {
         const mine = offers.filter(o => o.gameId === game.id && o.price !== null);
-        const deals = mine.filter(o => o.source === 'store' || o.source === 'meepletracker').map((offer): StoreDeal => {
+        const deals = mine.filter(isNew).map((offer): StoreDeal => {
+            // The source says what shipping costs: no store rules needed.
+            if (offer.shipping != null) return { offer, store: null, extra: offer.shipping + (offer.country !== 'CA' && offer.price! > IMPORT_FREE_UNDER ? IMPORT_HANDLING : 0) };
             const store = STORES.find(s => s.key === offer.storeKey) ?? null;
             if (!store?.shipping) return { offer, store, extra: null };
             const { shipping, handling } = delivery(store, offer.price!);

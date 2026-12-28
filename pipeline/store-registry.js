@@ -8,6 +8,7 @@
 //   platform   - "shopify" stores are checked generically via /search/suggest.json using `country`
 //                (and `shopifyUrl` if it differs from `url`); "custom" stores need a checker in
 //                getCustomStoreConfigs() in lib/store-configs.js
+//   stopped    - why the store is no longer checked; check-availability.js skips it
 //   aliases    - extra names accepted in skipped-matches.js (lowercase, letters/digits only)
 const { stores: STORE_REGISTRY } = require('../src/stores.json');
 

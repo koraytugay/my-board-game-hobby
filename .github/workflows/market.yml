@@ -3,6 +3,7 @@ name: Market
 # Trades and buyers once a day, extra stores 4 times a day, as independent jobs: one failing doesn't stop the others.
 #   Traders: Canadian BGG users with your Want in Trade games up for trade, and buyers for your listings
 #   MeepleTracker: in-stock offers from stores we don't check ourselves
+#   BoardGamePrices: the same, mostly from Europe, once a day
 on:
   schedule:
     - cron: "15 10 * * *"        # 5:15 AM Toronto: everything
@@ -12,7 +13,7 @@ on:
       only:
         description: Run one source, or all
         type: choice
-        options: [all, traders, meepletracker]
+        options: [all, traders, meepletracker, boardgameprices]
         default: all
   workflow_call:
     inputs:
@@ -47,6 +48,13 @@ jobs:
           BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
           BGG_API_TOKEN: ${{ secrets.BGG_API_TOKEN }}
         run: node pipeline/fetch-buyers.js
+      # What BGG sellers ask for the games you want, for the "Good price" labels. A failure keeps the old prices.
+      - name: Asking prices
+        if: success() || failure()
+        continue-on-error: true
+        env:
+          BGG_API_TOKEN: ${{ secrets.BGG_API_TOKEN }}
+        run: node pipeline/fetch-asking-prices.js
       # Before committing: whoever BGG hasn't seen for a month is left out. A failure here doesn't hold back the data.
       - name: Drop inactive users
         if: success() || failure()
@@ -60,7 +68,7 @@ jobs:
       - name: Commit
         if: success() || failure()
         run: |
-          .github/scripts/commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" raw/fortrade.json raw/buyers.json raw/last-seen.json
+          .github/scripts/commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" raw/fortrade.json raw/buyers.json raw/last-seen.json raw/asking-prices.json
       - name: Email a failure
         if: failure()
         env:
@@ -98,3 +106,26 @@ jobs:
           NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
         run: |
           node pipeline/alert.js "MeepleTracker" --failed
+
+  boardgameprices:
+    # Once a day: their prices change once a night.
+    if: ${{ (!inputs.only || inputs.only == 'all' || inputs.only == 'boardgameprices') && (!github.event.schedule || github.event.schedule == '15 10 * * *') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    concurrency: { group: market-boardgameprices, cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/setup
+      - name: Fetch the prices
+        run: node pipeline/fetch-boardgameprices.js
+      - name: Commit
+        run: |
+          .github/scripts/commit-and-push.sh "chore: update boardgameprices prices ($(date -u +%F))" raw/boardgameprices.json
+      - name: Email the failure
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: |
+          node pipeline/alert.js "BoardGamePrices" --failed

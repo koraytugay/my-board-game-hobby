@@ -15,7 +15,9 @@
     "fetch:collection": "node pipeline/fetch-bgg.js && node pipeline/make-covers.js",
     "fetch:metadata": "node pipeline/generate-recommendations.js && node pipeline/fetch-game-details.js && node pipeline/make-covers.js",
     "fetch:want-to-buy": "node pipeline/check-availability.js && node pipeline/check-availability.js",
+    "fetch:asking-prices": "node pipeline/fetch-asking-prices.js",
     "fetch:traders": "node pipeline/fetch-fortrade.js",
+    "fetch:boardgameprices": "node pipeline/fetch-boardgameprices.js",
     "fetch:meepletracker": "node pipeline/fetch-meepletracker.js",
     "fetch:buyers": "node pipeline/fetch-buyers.js && node pipeline/fetch-people.js"
   },

@@ -22,8 +22,10 @@ can go in a `.env` file at the root of the repo, which git ignores:
 ```sh
 npm run fetch:collection     # BGG collection and plays, covers (BGG_API_TOKEN)
 npm run fetch:want-to-buy    # our own store checks: Want to Buy (+ BGG Market listings for Want in Trade)
+npm run fetch:asking-prices  # what BGG sellers ask for the games you want (BGG_API_TOKEN)
 npm run fetch:traders        # Canadian traders (BGG_PASSWORD)
 npm run fetch:meepletracker
+npm run fetch:boardgameprices  # stores that ship to Canada, mostly in Europe
 npm run fetch:metadata       # recommendations, designers, best-at (BGG_API_TOKEN)
 node pipeline/fetch-last-seen.js  # drops users BGG hasn't seen for a month (BGG_API_TOKEN)
 npm run fetch:buyers         # Canadians who want the games you list, and their lists (BGG_API_TOKEN, BGG_PASSWORD)
@@ -41,9 +43,11 @@ raw/                     what the fetchers write
   plays/YYYY-MM.xml      BGG plays
   best-at.json, designers.json, game-overrides.json, recommendations.json
   availability.json      our own store checks for Want to Buy (+ BGG Market listings)
-  meepletracker.json     extra stores; the only store prices for Like to Have and Thinking About
+  meepletracker.json     extra stores, also for Like to Have and Thinking About
+  boardgameprices.json   in-stock offers from BoardGamePrices, with shipping to Canada but without store names
   fortrade.json          Canadian BGG users with my wanted games for trade
   buyers.json            my BGG listings and the Canadians who want those games
+  asking-prices.json     what BGG Marketplace sellers ask for the games on my lists, for the "Good price" labels
   people.json            those people's profiles, listings and lists
   last-seen.json         when BGG last saw each user; a month away and they're left out until they return
   skipped-sellers.json   BGG users to ignore everywhere: their listings, trades, wants and pages (add a name by hand, then run `node pipeline/purge-ignored.js`)
@@ -62,7 +66,12 @@ The site loads `public/data/site.json` up front, and `recommendations.json`, `pe
 pages when they're opened. The data build converts prices to CAD and applies all the
 rules: offers of $5 or less are wrong matches, skipped sellers and ignored stores are dropped, games only
 on Want in Trade get no new-in-box offers, Like to Have and Thinking About get store prices from
-MeepleTracker only, and our own store check wins over MeepleTracker for the same store.
+MeepleTracker and BoardGamePrices only, and our own store check wins over MeepleTracker for the same store.
+BoardGamePrices gives one offer per game and country, the cheapest with shipping, unless we already show that
+price. It must be linked to where its data is shown: the footer and the offers do that.
+Offers are compared with what BGG sellers asked in the last 2 years. "Good price" is in the cheapest quarter and
+20% or more under the middle one (Canadian offers only); "High price" is in the dearest quarter and 25% or more
+over it. Games with fewer than 5 such listings get no label.
 
 ## Pages
 

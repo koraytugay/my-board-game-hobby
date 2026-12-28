@@ -30,6 +30,9 @@ export interface Game {
     lastPlayed: string | null;
     designers: string[];
     /** Player counts as numbers, 1 = solo. Overrides from game-overrides.json are merged in. */
+    /** What BGG Marketplace sellers ask for it, when enough of them do: the middle price, and the prices a
+     *  quarter of them are under (low) and over (high). In CAD, without shipping. */
+    asking?: { low: number; typical: number; high: number; listings: number };
     bestAt: number[];
     recommendedAt: number[];
     lists: ListKey[];
@@ -39,7 +42,7 @@ export interface Game {
 
 /** Where an offer comes from. 'store' = our own store checkers. */
 /** 'seller' is only in old Feed events: sellers whose every listing used to be fetched. */
-export type OfferSource = 'store' | 'bggMarket' | 'seller' | 'trader' | 'meepletracker';
+export type OfferSource = 'store' | 'bggMarket' | 'seller' | 'trader' | 'meepletracker' | 'boardgameprices';
 
 export interface Offer {
     gameId: string;
@@ -51,6 +54,8 @@ export interface Offer {
     city: string;
     /** In CAD, rounded to cents. null for traders. */
     price: number | null;
+    /** Shipping to Canada in CAD, when the source says so; null when it doesn't know. Missing: see the store's rules. */
+    shipping?: number | null;
     /** The price as the source gave it, e.g. "£40.09". */
     original: string;
     condition: string;

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { FeedEntry, FeedEvent, FeedIndex, FeedKind, FeedQuiet, FeedRun, Play, SiteData } from '../types.ts';
-import { Badge, Chip, Country, Cover, GameLink, Empty, type Tone } from '../components.tsx';
+import { Badge, Chip, Country, Cover, GameLink, Empty, Via, type Tone } from '../components.tsx';
 import { getList, href, setQuery, toggleInList, type Route } from '../lib/router.ts';
 import { personHref } from '../lib/people.ts';
 import { money, ago, isBggListing, shortDate, metaLine, bestAtLabel, monthKey } from '../lib/games.ts';
@@ -160,7 +160,7 @@ function EventRow({ group, data }: { group: FeedEvent[]; data: SiteData }) {
                 <span class="feed-event__where">
                     {group.length === 1 && !isBggListing(e) && <Country code={e.country} />}
                     <span class="feed-event__names">{group.map((x, i) => <>{i > 0 && ', '}<a {...(personHref(x) ? { href: personHref(x)! } : { href: x.url, target: '_blank', rel: 'noopener' })}>{x.where}</a></>)}</span>
-                    {group.length === 1 && e.source === 'meepletracker' && <span class="offer-chip__mt" title="Via MeepleTracker, not our own check">MT</span>}
+                    {group.length === 1 && <Via source={e.source} />}
                     {group.length === 1 && e.condition && e.source !== 'meepletracker' && <span class="muted">· {e.condition}</span>}
                 </span>
             </div>
@@ -300,7 +300,7 @@ export function Feed({ data, since, route }: { data: SiteData; since: string; ro
                                 <div class="row__main"><strong>{next.name}</strong><span class="small" style="color:#C9CBD1">{[metaLine(next), bestAtLabel(next)].filter(Boolean).join(' · ')}</span></div>
                             </GameLink>
                             <div style="display:flex;gap:8px">
-                                <a class="btn" style="flex:1;color:var(--ink)" href={href('shelf', { plays: '0' })}>All unplayed</a>
+                                <a class="btn" style="flex:1;color:var(--ink)" href={href('shelf', { unplayed: '1' })}>All unplayed</a>
                                 <button class="btn" style="flex:1;background:transparent;color:#fff;border-color:#4A4D55" onClick={() => setPick(pick + 1)}>Pick another</button>
                             </div>
                         </div>
@@ -317,7 +317,7 @@ export function Feed({ data, since, route }: { data: SiteData; since: string; ro
                         {data.health.filter(h => !h.ok).map(h => (
                             <div style="display:flex;justify-content:space-between;gap:12px"><span>{h.name}</span><span style="color:var(--red);font-weight:600;text-align:right">{h.note || 'failing'}</span></div>
                         ))}
-                        {['BGG collection & plays', 'MeepleTracker', 'Traders in Canada'].map(name => {
+                        {['BGG collection & plays', 'MeepleTracker', 'BoardGamePrices', 'Traders in Canada'].map(name => {
                             const h = data.health.find(x => x.name === name);
                             return h && <div style="display:flex;justify-content:space-between;gap:12px"><span>{name}</span><span class="muted">{ago(h.checked)}</span></div>;
                         })}

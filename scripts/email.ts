@@ -4,6 +4,7 @@
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { PRICE_LABELS, priceVerdict } from '../src/lib/games.ts';
 import type { FeedEntry, FeedEvent, FeedIndex, FeedRun, SiteData } from '../src/types.ts';
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -33,9 +34,15 @@ export function runsSince(since: string | null): FeedRun[] {
     return runs;
 }
 
+/** ", good price", against what BGG sellers ask for the game. */
+function priceNote(e: FeedEvent): string {
+    const verdict = priceVerdict(e, site.games[e.gameId]);
+    return verdict ? `, ${PRICE_LABELS[verdict].toLowerCase()}` : '';
+}
+
 /** Where and how much: "401 Games $20.95", "Zatu Games (GB) $56.98 (was $46.36)". */
 export const offerText = (e: FeedEvent) =>
-    `${e.where}${e.country && e.country !== 'CA' ? ` (${e.country})` : ''} ${money(e.price)}${e.was !== null ? ` (was ${money(e.was)})` : ''}`;
+    `${e.where}${e.country && e.country !== 'CA' ? ` (${e.country})` : ''} ${money(e.price)}${e.was !== null ? ` (was ${money(e.was)})` : ''}${priceNote(e)}`;
 
 /** Canada first, then the cheapest. */
 export const byCanadaThenPrice = (a: FeedEvent, b: FeedEvent) =>

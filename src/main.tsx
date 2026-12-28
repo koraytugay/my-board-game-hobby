@@ -110,6 +110,7 @@ function App() {
                 <a href="https://boardgamegeek.com" target="_blank" rel="noopener">
                     <img src="powered-by-bgg.svg" width="180" height="40" alt="Powered by BGG" />
                 </a>
+                <a class="small muted" href="https://boardgameprices.co.uk" target="_blank" rel="noopener">Some store prices from BoardGamePrices.co.uk</a>
             </footer>
         </>
     );

@@ -13,6 +13,7 @@ const { fetchJson, fetchHtml } = require('./lib/http');
 const { isMatchSkipped } = require('./lib/skip-rules');
 const { isPriceUnderThreshold, computeDealInfo } = require('./lib/deals');
 const { fetchShopifyStore } = require('./lib/stores/shopify');
+const { STORE_REGISTRY } = require('./store-registry');
 const { getStoreConfigs } = require('./lib/store-configs');
 
 const COLLECTION_FILE = data('collection.xml');
@@ -101,7 +102,7 @@ async function checkAvailability() {
     }
 
     const storeConfigs = getStoreConfigs(skippedSellers);
-    const storeKeys = Object.keys(storeConfigs);
+    const storeKeys = Object.keys(storeConfigs).filter(key => !STORE_REGISTRY.find(s => s.key === key)?.stopped);
 
     for (let i = 0; i < wantedGames.length; i++) {
         const game = wantedGames[i];

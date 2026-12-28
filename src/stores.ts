@@ -12,6 +12,8 @@ export interface Store {
     city?: string;
     /** Lowercase letters/digits; extra names MeepleTracker uses for this store. */
     aliases: string[];
+    /** Why we no longer check it ourselves. MeepleTracker's prices for it still count. */
+    stopped?: string;
     /** What an order costs to get to Toronto. Missing = we don't know. */
     shipping?: Shipping;
 }

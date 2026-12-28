@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { Game, Offer } from '../src/types.ts';
-import { matchesPlayers, matchesTime, bestAtLabel, cheapest, isNew, isUsed, dropPercent, isHunted, sortOffers, monthKey } from '../src/lib/games.ts';
+import { matchesPlayers, matchesTime, bestAtLabel, cheapest, isNew, isUsed, dropPercent, isHunted, sortOffers, monthKey, priceVerdict, FRENCH } from '../src/lib/games.ts';
 
 function game(over: Partial<Game> = {}): Game {
     return {
@@ -73,4 +73,14 @@ test('price drop percent', () => {
 
 test('month key uses the local date', () => {
     assert.equal(monthKey(new Date(2026, 11, 31, 23, 30)), '2026-12');
+});
+
+test('a price is good or high against what BGG sellers ask', () => {
+    const g = game({ asking: { low: 38, typical: 50, high: 65, listings: 8 } });
+    const verdict = (price: number, over: Partial<Offer> = {}) => priceVerdict(offer({ price, ...over }), g);
+    assert.deepEqual([verdict(38), verdict(39), verdict(64), verdict(65)], ['good', null, null, 'high']);
+    assert.equal(verdict(20, { country: 'US' }), null, 'shipping from abroad eats the difference');
+    assert.equal(verdict(90, { country: 'US' }), 'high');
+    assert.equal(verdict(20, { condition: FRENCH }), null);
+    assert.equal(priceVerdict(offer({ price: 1 }), game()), null, 'too few listings to tell');
 });

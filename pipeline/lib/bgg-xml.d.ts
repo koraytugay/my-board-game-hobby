@@ -8,4 +8,6 @@ export interface BggPlay { id: string; date: string; quantity?: string; length?:
 export function parseItems(xml: string): BggItem[];
 export function parsePlays(xml: string): BggPlay[];
 export interface BggThing { id: string; designers: string[]; best: { min: string; max: string }[]; recommended: { min: string; max: string }[] }
+export interface AskingPrice { price: number; currency: string; listed: string }
+export function parseMarketplace(xml: string): Record<string, AskingPrice[]>;
 export function parseThings(xml: string): BggThing[];

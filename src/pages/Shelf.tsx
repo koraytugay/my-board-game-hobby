@@ -1,6 +1,6 @@
 import { useMemo } from 'preact/hooks';
 import type { Game, SiteData } from '../types.ts';
-import { GalleryItem, ResultLine, plural, Empty, PlayerFilter, Search, Tabs, TimeFilter } from '../components.tsx';
+import { GalleryItem, ResultLine, plural, Empty, PlayerFilter, Search, Tabs, TimeFilter, Toggle } from '../components.tsx';
 import { href, navigate, setQuery, getList, type Route } from '../lib/router.ts';
 import { matchesPlayers, matchesSearch, matchesTime, playerModes } from '../lib/games.ts';
 
@@ -11,7 +11,7 @@ const TABS = [
 ];
 
 /** Query keys that are filters (sort is not). */
-const FILTER_KEYS = ['p', 'pm', 't', 'q'];
+const FILTER_KEYS = ['p', 'pm', 't', 'q', 'unplayed'];
 
 /** The sort menu of the old collection page: same options, labels and order. Ties go by name. */
 const lastPlayed = (g: Game) => g.lastPlayed ?? '';
@@ -38,6 +38,7 @@ export function filterShelf(games: Game[], query: URLSearchParams): Game[] {
     return games.filter(g =>
         (!p || matchesPlayers(g, Number(p), mode))
         && matchesTime(g, t)
+        && (query.get('unplayed') !== '1' || g.plays === 0)
         && matchesSearch(g, search));
 }
 
@@ -70,6 +71,7 @@ export function Shelf({ data, route }: { data: SiteData; route: Route }) {
             <section class="panel toolbar" aria-label="Filters">
                 <PlayerFilter route={route} />
                 <TimeFilter route={route} />
+                <Toggle route={route} name="unplayed">Unplayed</Toggle>
                 <div class="filter">
                     <label class="filter__label" for="sort">Sort by</label>
                     <select id="sort" style="max-width:none" value={sort} onChange={e => setQuery(route, { sort: (e.currentTarget as HTMLSelectElement).value })}>

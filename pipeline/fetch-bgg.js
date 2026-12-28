@@ -45,14 +45,30 @@ function fetchXmlWithRetry(url, name, maxRetries = 15, delayMs = 20000) {
     });
 }
 
-function getMonthRange(year, month) {
-    const y = year;
-    const m = String(month).padStart(2, '0');
-    const start = `${y}-${m}-01`;
-    const lastDay = new Date(year, month, 0).getDate();
-    const end = `${y}-${m}-${String(lastDay).padStart(2, '0')}`;
-    const target = `${y}-${m}`;
-    return { target, start, end };
+/** <play> elements → { '2026-12': [play, …] }, in BGG's order. The same play twice (a page moved while reading) counts once. */
+function playsByMonth(plays) {
+    const months = {};
+    const seen = new Set();
+    for (const play of plays) {
+        const [, id] = play.match(/<play\b[^>]*\bid="(\d+)"/) || [];
+        const [, month] = play.match(/<play\b[^>]*\bdate="(\d{4}-\d{2})/) || [];
+        if (!month || seen.has(id)) continue;
+        seen.add(id);
+        (months[month] ??= []).push(play);
+    }
+    return months;
+}
+
+/** One file per month. A saved month that has no plays any more is left empty. */
+function savePlays(plays) {
+    const months = playsByMonth(plays);
+    const saved = fs.readdirSync(PLAYS_DIR).filter(f => /^\d{4}-\d{2}\.xml$/.test(f)).map(f => f.slice(0, 7));
+    for (const month of new Set([...saved, ...Object.keys(months)])) {
+        const list = months[month] ?? [];
+        const xml = `<?xml version="1.0" encoding="utf-8"?><plays username="${BGG_USER}" total="${list.length}">\n${list.join('\n')}\n</plays>`;
+        writeFileAtomic(path.join(PLAYS_DIR, `${month}.xml`), xml);
+    }
+    console.log(`Saved ${plays.length} plays in ${Object.keys(months).length} months.`);
 }
 
 async function run() {
@@ -110,77 +126,32 @@ async function run() {
         throw new Error(`Zero collection items retrieved. Preserving existing ${COLLECTION_FILE}.`);
     }
 
-    // 2. Fetch Plays for Previous Month and Current Month (with full pagination)
-    const now = new Date();
-    const curYear = now.getUTCFullYear();
-    const curMonth = now.getUTCMonth() + 1; // 1-12
-
-    let prevYear = curYear;
-    let prevMonth = curMonth - 1;
-    if (prevMonth === 0) {
-        prevMonth = 12;
-        prevYear -= 1;
+    // 2. Every play, 100 to a page, saved by month. All of them each time: a play can be added to, moved from
+    // or corrected in any past month, and it's only a handful of requests.
+    const plays = [];
+    let playsRead = false;
+    for (let page = 1, total = null; ; page++) {
+        const xml = await fetchXmlWithRetry(`https://boardgamegeek.com/xmlapi2/plays?username=${encodeURIComponent(BGG_USER)}&page=${page}`, `Plays (page ${page})`);
+        if (!xml) break;
+        total ??= Number((xml.match(/<plays\b[^>]*\btotal="(\d+)"/) || [])[1]);
+        const found = xml.match(/<play\b[\s\S]*?<\/play>/g) || [];
+        plays.push(...found);
+        if (!found.length) break;       // none at all, or fewer than BGG said: don't replace what's saved
+        if (plays.length >= total) { playsRead = true; break; }
+        await sleep(2000);
     }
-
-    const prevRange = getMonthRange(prevYear, prevMonth);
-    const curRange = getMonthRange(curYear, curMonth);
-
-    const monthsToFetch = [prevRange, curRange];
-    let playsRead = true;
-
-    for (const m of monthsToFetch) {
-        console.log(`Fetching plays for ${m.target} (${m.start} to ${m.end})...`);
-        let page = 1;
-        let totalPlays = null;
-        const allPlayMatches = [];
-        let rootAttributes = '';
-
-        while (true) {
-            const playsUrl = `https://boardgamegeek.com/xmlapi2/plays?username=${encodeURIComponent(BGG_USER)}&mindate=${m.start}&maxdate=${m.end}&page=${page}`;
-            const playsXml = await fetchXmlWithRetry(playsUrl, `Plays for ${m.target} (page ${page})`);
-            if (!playsXml) {
-                console.warn(`Could not fetch plays for ${m.target} (page ${page}). Skipping this month update to preserve data.`);
-                playsRead = false;
-                break;
-            }
-
-            if (totalPlays === null) {
-                const totalMatch = playsXml.match(/<plays\b([^>]*\btotal="(\d+)"[^>]*)>/);
-                if (totalMatch) {
-                    rootAttributes = totalMatch[1];
-                    totalPlays = parseInt(totalMatch[2], 10) || 0;
-                }
-            }
-
-            const playMatches = playsXml.match(/<play\b[\s\S]*?<\/play>/g) || [];
-            allPlayMatches.push(...playMatches);
-
-            // BGG paginates at 100 plays per page
-            if (totalPlays !== null && allPlayMatches.length < totalPlays && playMatches.length > 0) {
-                page++;
-                await sleep(4000);
-            } else {
-                break;
-            }
-        }
-
-        if (allPlayMatches.length > 0) {
-            const targetFile = path.join(PLAYS_DIR, `${m.target}.xml`);
-            const cleanedAttrs = (rootAttributes || `username="${BGG_USER}"`)
-                .replace(/\bpage="\d+"/, 'page="1"')
-                .replace(/\btotal="\d+"/, `total="${allPlayMatches.length}"`);
-            const mergedXml = `<?xml version="1.0" encoding="utf-8"?><plays ${cleanedAttrs}>\n${allPlayMatches.join('\n')}\n</plays>`;
-            writeFileAtomic(targetFile, mergedXml);
-            console.log(`Saved ${allPlayMatches.length} plays to ${targetFile}`);
-        }
-        await sleep(5000);
-    }
+    if (playsRead) savePlays(plays);
+    else console.warn('Could not read every play: keeping the saved ones.');
 
     if (playsRead) writeFileAtomic(CHECKED_FILE, JSON.stringify({ checked: new Date().toISOString() }, null, 2) + '\n');
     console.log('BGG data fetch completed.');
 }
 
-run().catch((err) => {
-    console.error('Fatal error in BGG fetcher:', err);
-    process.exit(1);
-});
+module.exports = { playsByMonth };
+
+if (require.main === module) {
+    run().catch((err) => {
+        console.error('Fatal error in BGG fetcher:', err);
+        process.exit(1);
+    });
+}

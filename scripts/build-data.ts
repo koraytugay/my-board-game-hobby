@@ -15,11 +15,11 @@ import { spawnSync } from 'node:child_process';
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parseItems, parsePlays } from '../pipeline/lib/bgg-xml.js';
+import { parseItems, parsePlays, type AskingPrice } from '../pipeline/lib/bgg-xml.js';
 import type { BuyerGame, Game, Person, PersonGame, ListKey, Offer, Play, Recommendation, SiteData, SourceHealth } from '../src/types.ts';
 import { STORES, IGNORED_STORES, CAD_RATES, findStore, normalizeStoreName } from '../src/stores.ts';
 import { MAX_AGE_HOURS, newest, source, tooManyFailed } from '../src/lib/health.ts';
-import { FRENCH, isBggListing } from '../src/lib/games.ts';
+import { FRENCH, isBggListing, isNew } from '../src/lib/games.ts';
 import { isInactive } from '../pipeline/lib/ignored-users.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -140,8 +140,24 @@ export function buildGames(): Record<string, Game> {
             wishlistComment: status('wishlistcomment') || item.wishlistComment,
         };
     }
+    for (const [id, listings] of Object.entries(readJson<{ games?: Record<string, AskingPrice[]> }>('asking-prices.json', {}).games ?? {})) {
+        const asking = askingPrice(listings);
+        if (games[id] && asking) games[id].asking = asking;
+    }
     markForSale(games, readJson<{ listings?: Listing[] }>('buyers.json', {}).listings ?? []);
     return games;
+}
+
+const MIN_LISTINGS = 5;
+const LISTING_YEARS = 2;
+
+/** The low, middle and high asking price of recent BGG Marketplace listings (pipeline/fetch-asking-prices.js), in CAD, or null with too few. */
+export function askingPrice(listings: AskingPrice[], now = Date.parse(NOW)): Game['asking'] | null {
+    const since = new Date(now - LISTING_YEARS * 365 * 86_400_000).toISOString().slice(0, 10);
+    const prices = listings.filter(l => l.listed >= since && CAD_RATES[l.currency]).map(l => l.price * CAD_RATES[l.currency]).sort((a, b) => a - b);
+    if (prices.length < MIN_LISTINGS) return null;
+    const at = (share: number) => Math.round(prices[Math.round((prices.length - 1) * share)]);
+    return { low: at(0.25), typical: at(0.5), high: at(0.75), listings: prices.length };
 }
 
 interface Listing { gameId: string; name: string; image?: string }
@@ -224,7 +240,7 @@ export function buildOffers(games: Record<string, Game>, now = Date.now()): Offe
     // Our own store checks.
     for (const [gameId, stores] of Object.entries(availability)) {
         if (onlyTradeWanted(games[gameId])) continue;
-        for (const store of STORES) {
+        for (const store of STORES.filter(s => !s.stopped)) {
             const entry = stores[store.key];
             if (!entry?.available || !entry.url) continue;
             if (!entry.lastChecked || now - Date.parse(entry.lastChecked) > STALE_DAYS * 86_400_000) continue;
@@ -291,8 +307,34 @@ export function buildOffers(games: Record<string, Game>, now = Date.now()): Offe
         }
     }
 
+    // BoardGamePrices: stores we don't know the names of, mostly in Europe. One per game and country, the cheapest
+    // with shipping, so an offer stays the same offer from one day to the next.
+    const bgp = readJson<{ games: Record<string, { checked?: string; offers: { country: string; price: number; shipping: number | null; french?: boolean; url: string }[] }> }>('boardgameprices.json', { games: {} });
+    for (const [gameId, data] of Object.entries(bgp.games)) {
+        if (onlyTradeWanted(games[gameId])) continue;
+        const known = offers.filter(o => o.gameId === gameId && isNew(o));
+        // The same country and about the same price is a store we already show. Abroad their exchange rate differs from ours.
+        const isKnown = (o: { country: string; price: number }) => known.some(k => k.country === o.country && Math.abs(k.price! - o.price) <= (o.country === 'CA' ? 0.01 : o.price * 0.1));
+        const best = new Map<string, (typeof data.offers)[number]>();
+        const cost = (o: { price: number; shipping: number | null; french?: boolean }) => o.price + (o.shipping ?? 0) + (o.french ? 1000 : 0);   // an English edition first
+        for (const o of data.offers) {
+            if (o.price <= MIN_PRICE || isKnown(o)) continue;
+            const current = best.get(o.country);
+            if (!current || cost(o) < cost(current)) best.set(o.country, o);
+        }
+        for (const o of best.values()) {
+            offers.push({
+                ...blank, gameId, source: 'boardgameprices', where: `Store in ${countryName(o.country)}`, storeKey: null, country: o.country,
+                price: round(o.price), shipping: o.shipping, original: '', url: o.url, condition: o.french ? FRENCH : '', checked: data.checked ?? null,
+            });
+        }
+    }
+
     return offers;
 }
+
+const REGIONS = new Intl.DisplayNames('en', { type: 'region' });
+const countryName = (code: string) => code === 'GB' ? 'the UK' : REGIONS.of(code) ?? code;
 
 export interface HistoryEntry { firstSeen: string | null; price: number | null; previousPrice: number | null; changedAt: string | null }
 
@@ -370,7 +412,7 @@ function buildHealth(): SourceHealth[] {
             if (entry.lastCheckSuccess === false) m.failed++; else m.ok++;
         }
     }
-    for (const store of [...STORES, { key: 'bggMarket', name: 'BGG Market' }]) {
+    for (const store of [...STORES.filter(s => !s.stopped), { key: 'bggMarket', name: 'BGG Market' }]) {
         const m = merged[store.key];
         if (!m) continue;
         const note = m.failed === 0 ? '' : m.ok === 0 ? 'every check failed' : `${m.failed} of ${m.ok + m.failed} checks failed`;
@@ -384,6 +426,8 @@ function buildHealth(): SourceHealth[] {
     const trade = readJson<{ games?: Record<string, Checked> }>('fortrade.json', {});
     const latest = (entries: Record<string, Checked> | undefined) => newest(Object.values(entries ?? {}).map(e => e.checked));
     health.push(source('MeepleTracker', mt.checked ?? null, MAX_AGE_HOURS.daily, at));
+    const bgp = readJson<{ games?: Record<string, Checked> }>('boardgameprices.json', {});
+    if (bgp.games) health.push(source('BoardGamePrices', latest(bgp.games), MAX_AGE_HOURS.daily, at));
     health.push(source('Traders in Canada', latest(trade.games), MAX_AGE_HOURS.daily, at));
     const buyers = readJson<{ games?: Record<string, Checked> }>('buyers.json', {});
     if (buyers.games) health.push(source('Buyers in Canada', latest(buyers.games), MAX_AGE_HOURS.daily, at));

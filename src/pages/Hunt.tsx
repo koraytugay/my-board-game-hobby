@@ -1,7 +1,7 @@
 // Buy, By list: the games on each of my lists, with their offers.
 import { useMemo } from 'preact/hooks';
 import type { Game, ListKey, Offer, SiteData } from '../types.ts';
-import { Chip, Country, ResultLine, plural, Cover, GalleryItem, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle } from '../components.tsx';
+import { Chip, Country, ResultLine, plural, Cover, GalleryItem, Empty, GameLink, PlayerFilter, Search, Tabs, Toggle, Via } from '../components.tsx';
 import { SectionHead } from '../sections.tsx';
 import { href, setQuery, type Route } from '../lib/router.ts';
 import { personHref, wantingMyListings } from '../lib/people.ts';
@@ -97,7 +97,7 @@ export function Hunt({ data, route, since }: { data: SiteData; route: Route; sin
                 </div>
             </section>
 
-            <ResultLine lead={plural(rows.length, 'game')} note={`${withOffers} with offers · CAD, without shipping · MT = via MeepleTracker`} />
+            <ResultLine lead={plural(rows.length, 'game')} note={`${withOffers} with offers · CAD, without shipping · MT = via MeepleTracker, BGP = via BoardGamePrices`} />
 
             {rows.length === 0 && <Empty>No games match these filters.</Empty>}
             <div class="gallery gallery--captions">{rows.map(r => <HuntCard row={r} traders={showTraders} sellers={showSellers} wanting={wanting} />)}</div>
@@ -123,7 +123,7 @@ function HuntCard({ row, traders, sellers, wanting }: { row: HuntRow; traders: b
                             <a href={o.url} target="_blank" rel="noopener" title={`${o.where}${o.condition ? ` (${o.condition})` : ''}`}>
                                 <Country code={o.country} />
                                 <span class="offer-lines__where">{o.where}</span>
-                                {o.source === 'meepletracker' && <span class="offer-chip__mt" title="Via MeepleTracker, not our own check">MT</span>}
+                                <Via source={o.source} />
                                 <strong>{money(o.price)}</strong>
                                 {drop && <span class="offer-chip__drop">−{drop}%</span>}
                             </a>

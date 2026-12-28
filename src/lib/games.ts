@@ -104,7 +104,7 @@ export function groupOffers(offers: Offer[]): Map<string, Offer[]> {
     return map;
 }
 
-export const isNew = (o: Offer) => o.source === 'store' || o.source === 'meepletracker';
+export const isNew = (o: Pick<Offer, 'source'>) => o.source === 'store' || o.source === 'meepletracker' || o.source === 'boardgameprices';
 export const isUsed = (o: Offer) => o.source === 'seller' || o.source === 'bggMarket';
 
 /** Cheapest first; with canadaFirst, Canadian offers before others. */
@@ -128,6 +128,23 @@ export function dropPercent(o: Offer): number | null {
     return Math.round((1 - o.price / o.previousPrice) * 100) || null;   // under half a percent is no drop
 }
 
+/** This much under or over the middle asking price is worth a label, if it's also among the cheapest or dearest quarter. */
+const GOOD_PRICE = 0.8;
+const HIGH_PRICE = 1.25;
+
+/**
+ * How a price compares with what BGG Marketplace sellers ask for the game. null when it's about the same,
+ * or we can't tell. An offer from abroad is never "good": shipping and the import fee eat the difference.
+ */
+export function priceVerdict(o: Pick<Offer, 'price' | 'country' | 'condition'>, game: Pick<Game, 'asking'> | undefined): 'good' | 'high' | null {
+    if (!game?.asking || o.price === null || o.condition === FRENCH) return null;
+    const { low, typical, high } = game.asking;
+    if (o.price >= typical * HIGH_PRICE && o.price >= high) return 'high';
+    return o.price <= typical * GOOD_PRICE && o.price <= low && o.country === 'CA' ? 'good' : null;
+}
+
+export const PRICE_LABELS = { good: 'Good price', high: 'High price' } as const;
+
 export function money(n: number | null): string {
     return n === null ? '' : `$${n.toFixed(2)}`;
 }
@@ -138,6 +155,7 @@ export const isBggListing = (o: { source: Offer['source'] | 'buyer' }) => o.sour
 export const SOURCE_LABELS: Record<Offer['source'], string> = {
     store: 'Store',
     meepletracker: 'MeepleTracker',
+    boardgameprices: 'BoardGamePrices',
     bggMarket: 'BGG Market',
     seller: 'BGG Market',
     trader: 'Trade',

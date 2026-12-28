@@ -8,6 +8,7 @@ const { fetchKbHobbies } = require('./stores/kb-hobbies');
 const { getJJCardsProductUrl, parseJJCardsProduct } = require('./stores/jj-cards');
 const { parseBoardgamesCa } = require('./stores/boardgames-ca');
 const { parseBggMarket } = require('./stores/bgg-market');
+const { checkBoardgamesNMore } = require('./stores/boardgames-n-more');
 const { getElevatedBoardGamesProductUrl, parseElevatedBoardGames } = require('./stores/elevated-board-games');
 
 // Checkers for stores whose registry platform is 'custom' (everything except generic Shopify).
@@ -70,6 +71,10 @@ function getCustomStoreConfigs(skippedSellers = []) {
             checker: async (game, existingStoreData) => {
                 return await checkPhilibertStock(game.name);
             }
+        },
+        boardgamesNMore: {
+            type: 'custom',
+            checker: async (game) => await checkBoardgamesNMore(game.name)
         },
         bggMarket: {
             type: 'json',

@@ -24,6 +24,7 @@ const COUNTS = {
     'availability.json': json(d => sum(d, stores => sum(stores, s => (s.available ? 1 : 0)))),
     'fortrade.json': json(d => sum(d.games, g => g.listers.length)),
     'meepletracker.json': json(d => sum(d.games, g => g.offers.length)),
+    'boardgameprices.json': json(d => sum(d.games, g => g.offers.length)),
     'buyers.json': json(d => sum(d.games, g => g.people.length)),
     'people.json': json(d => Object.keys(d.users).length),
     'recommendations.json': json(d => d.recommendations.length),
