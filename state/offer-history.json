@@ -1,4 +1,16 @@
 {
+ "store|J&J Cards|66088": {
+  "firstSeen": "2026-12-28T02:32:07.497Z",
+  "price": 34.99,
+  "previousPrice": null,
+  "changedAt": null
+ },
+ "store|La Ribouldingue|66088": {
+  "firstSeen": "2026-12-28T02:32:07.497Z",
+  "price": 42.99,
+  "previousPrice": null,
+  "changedAt": null
+ },
  "store|Elevated Board Games|196526": {
   "firstSeen": null,
   "price": 55.99,
@@ -154,12 +166,6 @@
   "price": 46.95,
   "previousPrice": null,
   "changedAt": null
- },
- "listing|https://boardgamegeek.com/market/product/3422142": {
-  "firstSeen": "2024-03-30T18:50:54+00:00",
-  "price": 34,
-  "previousPrice": 42,
-  "changedAt": "2026-12-27T02:02:09.953Z"
  },
  "listing|https://boardgamegeek.com/market/product/3926273": {
   "firstSeen": "2026-11-28T22:32:45.291Z",
@@ -1508,12 +1514,6 @@
  "trader|milkweed|449484": {
   "firstSeen": null,
   "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "meepletracker|J&J Cards|66088": {
-  "firstSeen": "2026-12-28T02:11:06.853Z",
-  "price": 34.99,
   "previousPrice": null,
   "changedAt": null
  },
