@@ -83,6 +83,12 @@
   "previousPrice": null,
   "changedAt": null
  },
+ "store|Boardgamesnmore|370210": {
+  "firstSeen": "2026-12-28T19:07:36.625Z",
+  "price": 65.99,
+  "previousPrice": null,
+  "changedAt": null
+ },
  "store|Philibert|370210": {
   "firstSeen": null,
   "price": 97.27,
@@ -110,6 +116,12 @@
  "store|Elevated Board Games|396895": {
   "firstSeen": null,
   "price": 49,
+  "previousPrice": null,
+  "changedAt": null
+ },
+ "store|Boardgamesnmore|396895": {
+  "firstSeen": "2026-12-28T19:07:36.625Z",
+  "price": 61.99,
   "previousPrice": null,
   "changedAt": null
  },
@@ -146,6 +158,12 @@
  "store|Game Shack|428280": {
   "firstSeen": null,
   "price": 52.99,
+  "previousPrice": null,
+  "changedAt": null
+ },
+ "store|Boardgamesnmore|428280": {
+  "firstSeen": "2026-12-28T19:07:36.625Z",
+  "price": 63.99,
   "previousPrice": null,
   "changedAt": null
  },
@@ -1493,12 +1511,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "boardgameprices|Store in Canada|370210": {
-  "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 65.99,
-  "previousPrice": null,
-  "changedAt": null
- },
  "boardgameprices|Store in Canada|373577": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
   "price": 32.99,
@@ -1513,9 +1525,9 @@
  },
  "boardgameprices|Store in Canada|396895": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 61.99,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 59.99,
+  "previousPrice": 61.99,
+  "changedAt": "2026-12-28T19:07:36.625Z"
  },
  "boardgameprices|Store in the UK|396895": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
