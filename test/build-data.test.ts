@@ -73,13 +73,13 @@ test('the asking price is the middle one of recent listings, in CAD', () => {
     assert.equal(askingPrice([l(10), l(20), l(30), l(40), l(50, 'XYZ')], NOW), null, 'nor do unknown currencies');
 });
 
-test('BoardGamePrices: the cheapest per country with shipping, without stores we already show', () => {
+test('BoardGamePrices: the cheapest per country with shipping, also at a price we already show', () => {
     const o = (country: string, price: number, shipping: number | null, over = {}) => ({ country, price, shipping, url: `${country}${price}`, ...over });
     const files = {
         'availability.json': { 1: { boardGameBliss: inStock('$50') } },
         'boardgameprices.json': { games: { 1: { checked: FRESH, offers: [o('CA', 50, 5), o('CA', 48, 5, { french: true }), o('CA', 55, null), o('GB', 30, 40), o('GB', 40, 20), o('DE', 4, 10)] } } },
     };
     const found = offers(files).filter(x => x.source === 'boardgameprices');
-    assert.deepEqual(found.map(x => [x.where, x.price, x.shipping, x.condition]), [['Store in Canada', 55, null, ''], ['Store in the UK', 40, 20, '']]);
+    assert.deepEqual(found.map(x => [x.where, x.price, x.shipping, x.condition]), [['Store in Canada', 50, 5, ''], ['Store in the UK', 40, 20, '']]);
     assert.equal(offers(files, games({ 1: ['wantInTrade'] })).length, 0);
 });

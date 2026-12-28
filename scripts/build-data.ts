@@ -19,7 +19,7 @@ import { parseItems, parsePlays, type AskingPrice } from '../pipeline/lib/bgg-xm
 import type { BuyerGame, Game, Person, PersonGame, ListKey, Offer, Play, Recommendation, SiteData, SourceHealth } from '../src/types.ts';
 import { STORES, IGNORED_STORES, CAD_RATES, findStore, normalizeStoreName } from '../src/stores.ts';
 import { MAX_AGE_HOURS, newest, source, tooManyFailed } from '../src/lib/health.ts';
-import { FRENCH, isBggListing, isNew } from '../src/lib/games.ts';
+import { FRENCH, isBggListing } from '../src/lib/games.ts';
 import { isInactive } from '../pipeline/lib/ignored-users.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -312,13 +312,12 @@ export function buildOffers(games: Record<string, Game>, now = Date.now()): Offe
     const bgp = readJson<{ games: Record<string, { checked?: string; offers: { country: string; price: number; shipping: number | null; french?: boolean; url: string }[] }> }>('boardgameprices.json', { games: {} });
     for (const [gameId, data] of Object.entries(bgp.games)) {
         if (onlyTradeWanted(games[gameId])) continue;
-        const known = offers.filter(o => o.gameId === gameId && isNew(o));
-        // The same country and about the same price is a store we already show. Abroad their exchange rate differs from ours.
-        const isKnown = (o: { country: string; price: number }) => known.some(k => k.country === o.country && Math.abs(k.price! - o.price) <= (o.country === 'CA' ? 0.01 : o.price * 0.1));
+        // Never left out for having the price of an offer we already show: that can be another store (Ludoliminal and
+        // Boardgamesnmore both had Diatoms at $65.99).
         const best = new Map<string, (typeof data.offers)[number]>();
         const cost = (o: { price: number; shipping: number | null; french?: boolean }) => o.price + (o.shipping ?? 0) + (o.french ? 1000 : 0);   // an English edition first
         for (const o of data.offers) {
-            if (o.price <= MIN_PRICE || isKnown(o)) continue;
+            if (o.price <= MIN_PRICE) continue;
             const current = best.get(o.country);
             if (!current || cost(o) < cost(current)) best.set(o.country, o);
         }

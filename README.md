@@ -67,8 +67,8 @@ pages when they're opened. The data build converts prices to CAD and applies all
 rules: offers of $5 or less are wrong matches, skipped sellers and ignored stores are dropped, games only
 on Want in Trade get no new-in-box offers, Like to Have and Thinking About get store prices from
 MeepleTracker and BoardGamePrices only, and our own store check wins over MeepleTracker for the same store.
-BoardGamePrices gives one offer per game and country, the cheapest with shipping, unless we already show that
-price. It must be linked to where its data is shown: the footer and the offers do that.
+BoardGamePrices gives one offer per game and country, the cheapest with shipping. It can
+be a store we also check ourselves: they don't name theirs. It must be linked to where its data is shown: the footer and the offers do that.
 Offers are compared with what BGG sellers asked in the last 2 years. "Good price" is in the cheapest quarter and
 20% or more under the middle one (Canadian offers only); "High price" is in the dearest quarter and 25% or more
 over it. Games with fewer than 5 such listings get no label.
