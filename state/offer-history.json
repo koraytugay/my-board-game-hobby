@@ -215,12 +215,6 @@
   "previousPrice": 32,
   "changedAt": "2026-12-27T11:35:26.373Z"
  },
- "listing|https://boardgamegeek.com/market/product/3760507": {
-  "firstSeen": "2026-12-05T00:00:10.872Z",
-  "price": 25,
-  "previousPrice": null,
-  "changedAt": null
- },
  "listing|https://boardgamegeek.com/market/product/3234428": {
   "firstSeen": "2026-12-05T00:00:10.872Z",
   "price": 30,
@@ -239,29 +233,11 @@
   "previousPrice": null,
   "changedAt": null
  },
- "listing|https://boardgamegeek.com/market/product/3642249": {
-  "firstSeen": "2026-12-03T00:34:29.005Z",
-  "price": 35,
-  "previousPrice": null,
-  "changedAt": null
- },
- "listing|https://boardgamegeek.com/market/product/3944808": {
-  "firstSeen": "2026-08-22T20:28:55.486Z",
-  "price": 35,
-  "previousPrice": null,
-  "changedAt": null
- },
  "listing|https://boardgamegeek.com/market/product/3691920": {
   "firstSeen": "2025-03-10T22:42:01+00:00",
   "price": 27,
   "previousPrice": 32,
   "changedAt": "2026-12-27T02:02:09.953Z"
- },
- "listing|https://boardgamegeek.com/market/product/3304038": {
-  "firstSeen": "2026-12-09T02:01:29.411Z",
-  "price": 42,
-  "previousPrice": null,
-  "changedAt": null
  },
  "listing|https://boardgamegeek.com/market/product/3717254": {
   "firstSeen": "2026-12-09T01:55:32.862Z",
@@ -272,12 +248,6 @@
  "listing|https://boardgamegeek.com/market/product/3924479": {
   "firstSeen": "2026-01-01T23:27:52+00:00",
   "price": 60,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|solidearth|145501": {
-  "firstSeen": null,
-  "price": null,
   "previousPrice": null,
   "changedAt": null
  },
@@ -324,12 +294,6 @@
   "changedAt": null
  },
  "trader|Flexfulton|148729": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|Re4isnumber1|148729": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
   "previousPrice": null,
@@ -413,12 +377,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|Epidilius|191189": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|coroner|191189": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
@@ -443,67 +401,13 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|theGODofROCKvr2|191189": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|Zanzabarr|191189": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|erostal|191189": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
   "previousPrice": null,
   "changedAt": null
  },
- "trader|jgb7|191189": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|edame|191189": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|Roblivion|191189": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|Littleolme|191189": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|fortheloveofdice|191189": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|Slxe|191189": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|Davedude77|191189": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|Jacquemort|191189": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
   "previousPrice": null,
@@ -557,24 +461,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|Make_Walkbig|191300": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|TDJMZ|191300": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|MrTremblay|191300": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|dekedagger|196526": {
   "firstSeen": null,
   "price": null,
@@ -593,37 +479,13 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|RUSH_Rocks|196526": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|Markus11|196526": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
   "previousPrice": null,
   "changedAt": null
  },
- "trader|FlyingGoatGames|196526": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|gumibumi|196526": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|Todd Kauk|196526": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|fortheloveofdice|196526": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
   "previousPrice": null,
@@ -696,12 +558,6 @@
   "changedAt": null
  },
  "trader|vinbomb|231218": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|Vive_le_Quebec_libre|231218": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
   "previousPrice": null,
@@ -791,12 +647,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|Anewluk|265736": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|CoachJC|265736": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
@@ -815,12 +665,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|RUSH_Rocks|265736": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|jourdo|265736": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
@@ -833,12 +677,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|DougInTheMachine|265736": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|Linzar|265736": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
@@ -846,18 +684,6 @@
   "changedAt": null
  },
  "trader|Gongjin|265736": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|Willspireite|265736": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|Titecaro550|265736": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
   "previousPrice": null,
@@ -887,12 +713,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|RickyZhao|265736": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|Dogtorted|265736": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
@@ -911,19 +731,7 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|Gen_Hospital|265736": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|bazoukalex|265736": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|captainfold2|265736": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
   "previousPrice": null,
@@ -972,18 +780,6 @@
   "changedAt": null
  },
  "trader|qasic|275089": {
-  "firstSeen": null,
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|Applin_Sauce|275089": {
-  "firstSeen": null,
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|curtisvorley|275089": {
   "firstSeen": null,
   "price": null,
   "previousPrice": null,
@@ -1063,12 +859,6 @@
  },
  "trader|Kaizen Zanshin|279537": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|heehehe|295577": {
-  "firstSeen": null,
   "price": null,
   "previousPrice": null,
   "changedAt": null
@@ -1193,12 +983,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|Make_Walkbig|334011": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|barren_sky|334011": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
@@ -1295,12 +1079,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|Re4isnumber1|346703": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|Thonyjjj|352179": {
   "firstSeen": null,
   "price": null,
@@ -1362,12 +1140,6 @@
   "changedAt": null
  },
  "trader|Hyann|354934": {
-  "firstSeen": "2026-12-22T17:54:13.998Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|RUSH_Rocks|354934": {
   "firstSeen": "2026-12-22T17:54:13.998Z",
   "price": null,
   "previousPrice": null,
