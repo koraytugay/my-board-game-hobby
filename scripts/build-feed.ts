@@ -129,7 +129,10 @@ function historyRuns(repo: string, dir: string, cache: Cache | null = null): { r
                     for (const [key, entry] of Object.entries(stores)) if (entry.lastCheckSuccess === false) failed.add(`stock|${key}|${id}`);
                 }
             }
-            const events = diffOffers(before, after, (key, o) => failed.has(key) || SOURCE_FILES[o.source].some(f => fresh.has(f)));
+            // A BoardGamePrices offer hides behind the same store's offer from our own check, and comes back without it.
+            // Neither is news: only what a BoardGamePrices run itself changed.
+            const reshuffled = (o: Offer) => o.source === 'boardgameprices' && !c.files.includes('boardgameprices.json');
+            const events = diffOffers(before, after, (key, o) => failed.has(key) || reshuffled(o) || SOURCE_FILES[o.source].some(f => fresh.has(f)));
             if (c.files.includes('buyers.json') && !fresh.has('buyers.json') && c.at >= BUYERS_SINCE) {
                 events.push(...diffBuyers(buyersBefore, buyerEvents(snapshot.get('buyers.json'), ignored)));
             }
