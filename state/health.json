@@ -172,5 +172,11 @@
     "lastChecked": "2026-12-27T17:21:00.737Z",
     "alerted": false,
     "note": ""
+  },
+  "BoardGamePrices": {
+    "fails": 0,
+    "lastChecked": "2026-12-28T18:39:45.331Z",
+    "alerted": false,
+    "note": ""
   }
 }
