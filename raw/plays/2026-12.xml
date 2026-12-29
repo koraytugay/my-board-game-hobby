@@ -1,4 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="54">
+<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="55">
+<play id="122817290" date="2026-12-29" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Calico" objecttype="thing" objectid="283155">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
 <play id="122769584" date="2026-12-28" quantity="5" length="30" incomplete="0" nowinstats="0" location="">
 			<item name="Onitama" objecttype="thing" objectid="160477">
 				<subtypes>
