@@ -1,4 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="53">
+<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="54">
+<play id="122769584" date="2026-12-28" quantity="5" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Onitama" objecttype="thing" objectid="160477">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
 <play id="122710148" date="2026-12-27" quantity="1" length="120" incomplete="0" nowinstats="0" location="">
 			<item name="Destinies" objecttype="thing" objectid="285192">
 				<subtypes>
