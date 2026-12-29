@@ -77,12 +77,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "store|Boardgames.ca|370210": {
-  "firstSeen": null,
-  "price": 69.95,
-  "previousPrice": null,
-  "changedAt": null
- },
  "store|Boardgamesnmore|370210": {
   "firstSeen": "2026-12-28T19:07:36.625Z",
   "price": 65.99,
@@ -1414,6 +1408,12 @@
   "price": 136.46,
   "previousPrice": 136.62,
   "changedAt": "2026-12-25T11:33:42.941Z"
+ },
+ "meepletracker|Boardgames.ca|370210": {
+  "firstSeen": "2026-12-29T00:59:25.833Z",
+  "price": 69.95,
+  "previousPrice": null,
+  "changedAt": null
  },
  "meepletracker|Boardgames.ca|396895": {
   "firstSeen": "2026-12-28T20:22:16.197Z",
