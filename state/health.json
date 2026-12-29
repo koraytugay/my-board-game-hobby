@@ -157,25 +157,25 @@
   },
   "MeepleTracker": {
     "fails": 0,
-    "lastChecked": "2026-12-29T12:35:06.737Z",
+    "lastChecked": "2026-12-29T17:57:56.872Z",
     "alerted": false,
     "note": ""
   },
   "Traders in Canada": {
     "fails": 0,
-    "lastChecked": "2026-12-28T20:57:11.804Z",
+    "lastChecked": "2026-12-29T18:06:15.068Z",
     "alerted": false,
     "note": ""
   },
   "Buyers in Canada": {
     "fails": 0,
-    "lastChecked": "2026-12-28T21:11:24.533Z",
+    "lastChecked": "2026-12-29T18:20:09.723Z",
     "alerted": false,
     "note": ""
   },
   "BoardGamePrices": {
     "fails": 0,
-    "lastChecked": "2026-12-28T20:48:22.417Z",
+    "lastChecked": "2026-12-29T17:57:22.575Z",
     "alerted": false,
     "note": ""
   },

@@ -251,30 +251,6 @@
   "previousPrice": null,
   "changedAt": null
  },
- "trader|jjsecord|66088": {
-  "firstSeen": "2026-12-28T21:12:35.611Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|chrisjamesgonzales|66088": {
-  "firstSeen": "2026-12-28T21:12:35.611Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|copperdogma|66088": {
-  "firstSeen": "2026-12-28T21:12:35.611Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
- "trader|GenKael|66088": {
-  "firstSeen": "2026-12-28T21:12:35.611Z",
-  "price": null,
-  "previousPrice": null,
-  "changedAt": null
- },
  "trader|metabulis|148729": {
   "firstSeen": null,
   "price": null,
@@ -1211,6 +1187,12 @@
   "previousPrice": null,
   "changedAt": null
  },
+ "trader|shamanofluthur|396895": {
+  "firstSeen": "2026-12-29T18:20:56.268Z",
+  "price": null,
+  "previousPrice": null,
+  "changedAt": null
+ },
  "trader|xdndxz|396895": {
   "firstSeen": null,
   "price": null,
@@ -1409,41 +1391,35 @@
   "previousPrice": null,
   "changedAt": null
  },
- "boardgameprices|Store in the UK|66088": {
-  "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 45.56,
-  "previousPrice": null,
-  "changedAt": null
- },
  "boardgameprices|Store in France|196526": {
   "firstSeen": "2026-12-28T20:06:35.818Z",
-  "price": 59.73,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 59.7,
+  "previousPrice": 59.73,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in the UK|196526": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 54.76,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 54.96,
+  "previousPrice": 54.76,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in Belgium|196526": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 53.65,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 53.63,
+  "previousPrice": 53.65,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in Germany|196526": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 49.36,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 49.34,
+  "previousPrice": 49.36,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in France|216600": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 67.46,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 67.43,
+  "previousPrice": 67.46,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in Canada|244995": {
   "firstSeen": "2026-12-28T20:06:35.818Z",
@@ -1459,9 +1435,9 @@
  },
  "boardgameprices|Store in France|319035": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 41.39,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 41.37,
+  "previousPrice": 41.39,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in Canada|320242": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
@@ -1471,21 +1447,21 @@
  },
  "boardgameprices|Store in France|320242": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 24.53,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 24.52,
+  "previousPrice": 24.53,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in the UK|334011": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 36.49,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 36.63,
+  "previousPrice": 36.49,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in France|352418": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 48.99,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 48.97,
+  "previousPrice": 48.99,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in Canada|354934": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
@@ -1501,9 +1477,9 @@
  },
  "boardgameprices|Store in France|370210": {
   "firstSeen": "2026-12-28T20:06:35.818Z",
-  "price": 90.4,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 90.36,
+  "previousPrice": 90.4,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in Canada|373577": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
@@ -1513,9 +1489,9 @@
  },
  "boardgameprices|Store in the UK|373577": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 45.63,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 45.8,
+  "previousPrice": 45.63,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in Canada|396895": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
@@ -1525,27 +1501,27 @@
  },
  "boardgameprices|Store in the UK|396895": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 58.22,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 58.44,
+  "previousPrice": 58.22,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in Greece|396895": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 75,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 74.97,
+  "previousPrice": 75,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in France|396895": {
   "firstSeen": "2026-12-28T20:06:35.818Z",
-  "price": 78.13,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 78.09,
+  "previousPrice": 78.13,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in Belgium|448740": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 38.32,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 38.3,
+  "previousPrice": 38.32,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  },
  "boardgameprices|Store in Canada|465735": {
   "firstSeen": "2026-12-28T20:06:35.818Z",
@@ -1555,8 +1531,8 @@
  },
  "boardgameprices|Store in the UK|465735": {
   "firstSeen": "2026-12-28T18:45:14.330Z",
-  "price": 29.12,
-  "previousPrice": null,
-  "changedAt": null
+  "price": 29.23,
+  "previousPrice": 29.12,
+  "changedAt": "2026-12-29T18:20:56.268Z"
  }
 }
