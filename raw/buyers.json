@@ -1,7 +1,7 @@
 {
   "user": "koraytugay",
   "country": "CA",
-  "updated": "2026-12-28T21:11:24.534Z",
+  "updated": "2026-12-29T18:20:09.723Z",
   "listings": [
     {
       "gameId": "440022",
@@ -206,7 +206,7 @@
     "372": {
       "total": {
         "buy": 651,
-        "trade": 288
+        "trade": 287
       },
       "complete": true,
       "people": [
@@ -319,17 +319,6 @@
             "buy"
           ],
           "updated": "2023-12-04 11:47:23",
-          "comment": ""
-        },
-        {
-          "username": "chaosensues",
-          "city": "Markham",
-          "state": "Ontario",
-          "lists": [
-            "buy",
-            "trade"
-          ],
-          "updated": "2022-08-01 22:51:31",
           "comment": ""
         },
         {
@@ -484,7 +473,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:08:08.845Z"
+      "checked": "2026-12-29T18:16:59.884Z"
     },
     "17053": {
       "total": {
@@ -565,7 +554,7 @@
           "comment": "for kids"
         }
       ],
-      "checked": "2026-12-28T21:08:28.953Z"
+      "checked": "2026-12-29T18:17:18.021Z"
     },
     "103649": {
       "total": {
@@ -646,7 +635,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:09:27.803Z"
+      "checked": "2026-12-29T18:18:17.508Z"
     },
     "125921": {
       "total": {
@@ -676,7 +665,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T20:58:41.447Z"
+      "checked": "2026-12-29T18:07:43.843Z"
     },
     "191925": {
       "total": {
@@ -746,7 +735,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T20:58:14.826Z"
+      "checked": "2026-12-29T18:07:17.589Z"
     },
     "195314": {
       "total": {
@@ -869,16 +858,6 @@
           "comment": ""
         },
         {
-          "username": "chaosensues",
-          "city": "Markham",
-          "state": "Ontario",
-          "lists": [
-            "buy"
-          ],
-          "updated": "2017-03-12 23:07:29",
-          "comment": ""
-        },
-        {
           "username": "mancora",
           "city": "Chilliwack",
           "state": "British Columbia",
@@ -929,7 +908,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:01:52.332Z"
+      "checked": "2026-12-29T18:10:51.332Z"
     },
     "219430": {
       "total": {
@@ -960,12 +939,12 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:03:02.251Z"
+      "checked": "2026-12-29T18:12:02.809Z"
     },
     "226605": {
       "total": {
-        "buy": 497,
-        "trade": 87
+        "buy": 496,
+        "trade": 86
       },
       "complete": true,
       "people": [
@@ -1121,7 +1100,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:00:53.339Z"
+      "checked": "2026-12-29T18:09:53.671Z"
     },
     "251412": {
       "total": {
@@ -1341,11 +1320,11 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:04:19.975Z"
+      "checked": "2026-12-29T18:13:18.472Z"
     },
     "260180": {
       "total": {
-        "buy": 959,
+        "buy": 960,
         "trade": 334
       },
       "complete": true,
@@ -1625,16 +1604,6 @@
           "comment": ""
         },
         {
-          "username": "ontguy",
-          "city": "Mississauga",
-          "state": "Ontario",
-          "lists": [
-            "trade"
-          ],
-          "updated": "2022-01-11 23:06:50",
-          "comment": ""
-        },
-        {
           "username": "Farks4",
           "city": "Windsor",
           "state": "Ontario",
@@ -1665,7 +1634,7 @@
           "comment": "Age 8-8\nSolo\nSimple enough that all family members could likely play (with M benefiting from one or two house rules). Have 3 actions each turn: take a level 1 piece, upgrade a piece by 1 level, trade a piece for another of the same level, take a shape card to fill, or play a piece on a shape card you own. Benefit from completing cards with new pieces and points, so some satisfying engine building"
         }
       ],
-      "checked": "2026-12-28T21:06:35.801Z"
+      "checked": "2026-12-29T18:15:28.972Z"
     },
     "299571": {
       "total": {
@@ -1716,7 +1685,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T20:57:38.769Z"
+      "checked": "2026-12-29T18:06:42.117Z"
     },
     "302463": {
       "total": {
@@ -1736,7 +1705,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:09:09.633Z"
+      "checked": "2026-12-29T18:17:58.885Z"
     },
     "309113": {
       "total": {
@@ -1797,7 +1766,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:09:46.036Z"
+      "checked": "2026-12-29T18:18:34.789Z"
     },
     "365084": {
       "total": {
@@ -1817,12 +1786,12 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T20:58:50.042Z"
+      "checked": "2026-12-29T18:07:52.875Z"
     },
     "365258": {
       "total": {
         "buy": 655,
-        "trade": 327
+        "trade": 326
       },
       "complete": true,
       "people": [
@@ -2003,16 +1972,6 @@
           "comment": ""
         },
         {
-          "username": "siuwaicheng",
-          "city": "Calgary",
-          "state": "AB",
-          "lists": [
-            "buy"
-          ],
-          "updated": "2023-08-21 14:26:41",
-          "comment": ""
-        },
-        {
           "username": "Princessbooksie",
           "city": "Edmonton",
           "state": "Alberta",
@@ -2110,16 +2069,6 @@
             "trade"
           ],
           "updated": "2025-04-12 08:01:04",
-          "comment": ""
-        },
-        {
-          "username": "bennytoo",
-          "city": "Markham",
-          "state": "Ontario",
-          "lists": [
-            "trade"
-          ],
-          "updated": "2025-04-02 03:23:14",
           "comment": ""
         },
         {
@@ -2283,7 +2232,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:11:24.533Z"
+      "checked": "2026-12-29T18:20:09.723Z"
     },
     "396749": {
       "total": {
@@ -2363,7 +2312,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:02:49.212Z"
+      "checked": "2026-12-29T18:11:49.816Z"
     },
     "400498": {
       "total": {
@@ -2477,11 +2426,11 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:02:27.749Z"
+      "checked": "2026-12-29T18:11:28.118Z"
     },
     "401636": {
       "total": {
-        "buy": 240,
+        "buy": 238,
         "trade": 53
       },
       "complete": true,
@@ -2618,7 +2567,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:09:01.054Z"
+      "checked": "2026-12-29T18:17:50.226Z"
     },
     "413252": {
       "total": {
@@ -2718,7 +2667,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T21:03:25.363Z"
+      "checked": "2026-12-29T18:12:25.359Z"
     },
     "414864": {
       "total": {
@@ -2727,7 +2676,7 @@
       },
       "complete": true,
       "people": [],
-      "checked": "2026-12-28T21:04:28.453Z"
+      "checked": "2026-12-29T18:13:26.941Z"
     },
     "440022": {
       "total": {
@@ -2736,11 +2685,11 @@
       },
       "complete": true,
       "people": [],
-      "checked": "2026-12-28T20:57:24.821Z"
+      "checked": "2026-12-29T18:06:28.696Z"
     },
     "447243": {
       "total": {
-        "buy": 533,
+        "buy": 536,
         "trade": 162
       },
       "complete": true,
@@ -2907,7 +2856,7 @@
           "comment": ""
         }
       ],
-      "checked": "2026-12-28T20:59:59.096Z"
+      "checked": "2026-12-29T18:09:00.080Z"
     }
   }
 }

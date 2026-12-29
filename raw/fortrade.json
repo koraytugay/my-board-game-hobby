@@ -1,51 +1,7 @@
 {
   "country": "CA",
-  "updated": "2026-12-28T20:57:11.804Z",
+  "updated": "2026-12-29T18:06:15.068Z",
   "games": {
-    "66088": {
-      "total": 36,
-      "noCountry": 7,
-      "complete": true,
-      "listers": [
-        {
-          "username": "jjsecord",
-          "city": "Calgary",
-          "state": "Alberta",
-          "country": "Canada",
-          "condition": "",
-          "comment": "",
-          "updated": "2026-07-29 19:20:53"
-        },
-        {
-          "username": "chrisjamesgonzales",
-          "city": "Toronto",
-          "state": "Ontario",
-          "country": "Canada",
-          "condition": "",
-          "comment": "",
-          "updated": "2025-05-25 16:18:22"
-        },
-        {
-          "username": "copperdogma",
-          "city": "",
-          "state": "",
-          "country": "Canada",
-          "condition": "",
-          "comment": "",
-          "updated": "2025-01-18 17:14:38"
-        },
-        {
-          "username": "GenKael",
-          "city": "Walkerton",
-          "state": "Ontario",
-          "country": "Canada",
-          "condition": "",
-          "comment": "",
-          "updated": "2015-06-06 21:37:53"
-        }
-      ],
-      "checked": "2026-12-28T20:57:03.255Z"
-    },
     "148729": {
       "total": 127,
       "noCountry": 20,
@@ -133,7 +89,7 @@
           "updated": "2018-05-11 18:08:42"
         }
       ],
-      "checked": "2026-12-28T20:52:34.958Z"
+      "checked": "2026-12-29T18:01:40.790Z"
     },
     "158882": {
       "total": 13,
@@ -159,10 +115,10 @@
           "updated": "2021-01-07 01:46:31"
         }
       ],
-      "checked": "2026-12-28T20:51:16.706Z"
+      "checked": "2026-12-29T18:00:20.766Z"
     },
     "191189": {
-      "total": 444,
+      "total": 443,
       "noCountry": 103,
       "complete": true,
       "listers": [
@@ -311,7 +267,7 @@
           "updated": "2019-07-10 02:31:59"
         }
       ],
-      "checked": "2026-12-28T20:49:17.898Z"
+      "checked": "2026-12-29T17:58:23.631Z"
     },
     "191300": {
       "total": 149,
@@ -391,7 +347,7 @@
           "updated": "2020-05-01 15:18:32"
         }
       ],
-      "checked": "2026-12-28T20:49:40.085Z"
+      "checked": "2026-12-29T17:58:45.127Z"
     },
     "196526": {
       "total": 166,
@@ -444,7 +400,7 @@
           "updated": "2020-10-09 11:07:32"
         }
       ],
-      "checked": "2026-12-28T20:55:57.304Z"
+      "checked": "2026-12-29T18:05:04.469Z"
     },
     "204175": {
       "total": 11,
@@ -461,17 +417,17 @@
           "updated": "2017-07-13 12:38:31"
         }
       ],
-      "checked": "2026-12-28T20:49:57.732Z"
+      "checked": "2026-12-29T17:59:02.600Z"
     },
     "228452": {
       "total": 1,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:48:37.459Z"
+      "checked": "2026-12-29T17:57:42.003Z"
     },
     "231218": {
-      "total": 153,
+      "total": 152,
       "noCountry": 24,
       "complete": true,
       "listers": [
@@ -575,10 +531,10 @@
           "updated": "2021-12-30 06:29:34"
         }
       ],
-      "checked": "2026-12-28T20:50:15.103Z"
+      "checked": "2026-12-29T17:59:19.866Z"
     },
     "234621": {
-      "total": 107,
+      "total": 108,
       "noCountry": 9,
       "complete": true,
       "listers": [
@@ -610,11 +566,11 @@
           "updated": "2019-08-12 21:47:39"
         }
       ],
-      "checked": "2026-12-28T20:55:03.726Z"
+      "checked": "2026-12-29T18:04:11.805Z"
     },
     "244995": {
-      "total": 155,
-      "noCountry": 20,
+      "total": 154,
+      "noCountry": 19,
       "complete": true,
       "listers": [
         {
@@ -681,10 +637,10 @@
           "updated": "2021-12-08 13:12:38"
         }
       ],
-      "checked": "2026-12-28T20:56:27.924Z"
+      "checked": "2026-12-29T18:05:35.383Z"
     },
     "245487": {
-      "total": 103,
+      "total": 102,
       "noCountry": 8,
       "complete": true,
       "listers": [
@@ -707,11 +663,11 @@
           "updated": "2020-11-21 11:41:49"
         }
       ],
-      "checked": "2026-12-28T20:56:58.536Z"
+      "checked": "2026-12-29T18:06:06.097Z"
     },
     "265736": {
-      "total": 707,
-      "noCountry": 98,
+      "total": 708,
+      "noCountry": 97,
       "complete": false,
       "listers": [
         {
@@ -913,7 +869,7 @@
           "updated": "2023-02-25 13:14:58"
         }
       ],
-      "checked": "2026-12-28T20:54:41.839Z"
+      "checked": "2026-12-29T18:03:50.117Z"
     },
     "267979": {
       "total": 67,
@@ -930,7 +886,7 @@
           "updated": "2026-08-09 19:15:17"
         }
       ],
-      "checked": "2026-12-28T20:54:50.882Z"
+      "checked": "2026-12-29T18:03:58.797Z"
     },
     "275089": {
       "total": 51,
@@ -956,7 +912,7 @@
           "updated": "2024-01-23 00:16:17"
         }
       ],
-      "checked": "2026-12-28T20:52:43.814Z"
+      "checked": "2026-12-29T18:01:52.327Z"
     },
     "279537": {
       "total": 327,
@@ -1081,7 +1037,7 @@
           "updated": "2021-11-05 23:24:19"
         }
       ],
-      "checked": "2026-12-28T20:53:40.299Z"
+      "checked": "2026-12-29T18:02:48.580Z"
     },
     "295577": {
       "total": 44,
@@ -1098,7 +1054,7 @@
           "updated": "2024-02-22 09:20:35"
         }
       ],
-      "checked": "2026-12-28T20:51:12.479Z"
+      "checked": "2026-12-29T18:00:16.532Z"
     },
     "303837": {
       "total": 98,
@@ -1142,10 +1098,10 @@
           "updated": "2025-09-19 16:54:35"
         }
       ],
-      "checked": "2026-12-28T20:50:54.914Z"
+      "checked": "2026-12-29T17:59:58.809Z"
     },
     "304783": {
-      "total": 247,
+      "total": 246,
       "noCountry": 41,
       "complete": true,
       "listers": [
@@ -1249,7 +1205,7 @@
           "updated": "2022-01-27 15:36:35"
         }
       ],
-      "checked": "2026-12-28T20:52:12.716Z"
+      "checked": "2026-12-29T18:01:17.674Z"
     },
     "329873": {
       "total": 63,
@@ -1266,10 +1222,10 @@
           "updated": "2026-04-25 13:16:46"
         }
       ],
-      "checked": "2026-12-28T20:51:50.762Z"
+      "checked": "2026-12-29T18:00:55.932Z"
     },
     "334011": {
-      "total": 74,
+      "total": 73,
       "noCountry": 7,
       "complete": true,
       "listers": [
@@ -1319,7 +1275,7 @@
           "updated": "2022-10-18 14:53:52"
         }
       ],
-      "checked": "2026-12-28T20:51:33.752Z"
+      "checked": "2026-12-29T18:00:38.647Z"
     },
     "334065": {
       "total": 240,
@@ -1399,7 +1355,7 @@
           "updated": "2024-02-10 01:24:47"
         }
       ],
-      "checked": "2026-12-28T20:55:26.279Z"
+      "checked": "2026-12-29T18:04:34.414Z"
     },
     "337833": {
       "total": 7,
@@ -1416,14 +1372,14 @@
           "updated": "2024-09-24 22:03:17"
         }
       ],
-      "checked": "2026-12-28T20:49:53.485Z"
+      "checked": "2026-12-29T17:58:58.327Z"
     },
     "344189": {
       "total": 2,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:53:48.752Z"
+      "checked": "2026-12-29T18:02:56.964Z"
     },
     "346703": {
       "total": 204,
@@ -1476,10 +1432,10 @@
           "updated": "2022-01-27 15:41:19"
         }
       ],
-      "checked": "2026-12-28T20:48:33.234Z"
+      "checked": "2026-12-29T17:57:37.505Z"
     },
     "352179": {
-      "total": 80,
+      "total": 79,
       "noCountry": 16,
       "complete": true,
       "listers": [
@@ -1511,7 +1467,7 @@
           "updated": "2025-09-24 15:09:39"
         }
       ],
-      "checked": "2026-12-28T20:49:49.276Z"
+      "checked": "2026-12-29T17:58:53.911Z"
     },
     "352418": {
       "total": 75,
@@ -1537,7 +1493,7 @@
           "updated": "2026-06-01 07:54:43"
         }
       ],
-      "checked": "2026-12-28T20:56:10.480Z"
+      "checked": "2026-12-29T18:05:17.416Z"
     },
     "354934": {
       "total": 161,
@@ -1617,7 +1573,7 @@
           "updated": "2025-03-23 12:21:22"
         }
       ],
-      "checked": "2026-12-28T20:56:45.597Z"
+      "checked": "2026-12-29T18:05:53.189Z"
     },
     "368113": {
       "total": 9,
@@ -1634,14 +1590,14 @@
           "updated": "2025-04-25 15:10:37"
         }
       ],
-      "checked": "2026-12-28T20:50:19.354Z"
+      "checked": "2026-12-29T17:59:24.078Z"
     },
     "370210": {
       "total": 16,
       "noCountry": 4,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:51:03.938Z"
+      "checked": "2026-12-29T18:00:07.540Z"
     },
     "370597": {
       "total": 27,
@@ -1667,7 +1623,7 @@
           "updated": "2026-07-28 15:37:50"
         }
       ],
-      "checked": "2026-12-28T20:51:25.296Z"
+      "checked": "2026-12-29T18:00:29.421Z"
     },
     "373553": {
       "total": 25,
@@ -1684,7 +1640,7 @@
           "updated": "2026-03-21 23:03:54"
         }
       ],
-      "checked": "2026-12-28T20:50:59.255Z"
+      "checked": "2026-12-29T18:00:03.040Z"
     },
     "373577": {
       "total": 29,
@@ -1701,20 +1657,29 @@
           "updated": "2024-10-07 02:24:31"
         }
       ],
-      "checked": "2026-12-28T20:51:20.976Z"
+      "checked": "2026-12-29T18:00:25.101Z"
     },
     "389593": {
       "total": 6,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:50:45.854Z"
+      "checked": "2026-12-29T17:59:49.971Z"
     },
     "396895": {
-      "total": 70,
+      "total": 71,
       "noCountry": 11,
       "complete": true,
       "listers": [
+        {
+          "username": "shamanofluthur",
+          "city": "St John's",
+          "state": "Newfoundland and Labrador",
+          "country": "Canada",
+          "condition": "",
+          "comment": "LOCAL TRADE ONLY: St. John's, NL area, meet in person. No shipping. Very good condition (played twice). It's the kickstarted 1st VERSION with all 72 maps (fauna, flora, insecta, vameter, fog, maldonado, kickstarter extras).",
+          "updated": "2026-12-29 09:27:48"
+        },
         {
           "username": "xdndxz",
           "city": "",
@@ -1761,14 +1726,14 @@
           "updated": "2026-03-23 18:58:23"
         }
       ],
-      "checked": "2026-12-28T20:50:41.617Z"
+      "checked": "2026-12-29T17:59:45.719Z"
     },
     "398996": {
       "total": 11,
       "noCountry": 3,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:52:52.476Z"
+      "checked": "2026-12-29T18:02:01.102Z"
     },
     "402024": {
       "total": 92,
@@ -1812,10 +1777,10 @@
           "updated": "2025-10-23 20:04:22"
         }
       ],
-      "checked": "2026-12-28T20:50:32.793Z"
+      "checked": "2026-12-29T17:59:37.142Z"
     },
     "408637": {
-      "total": 40,
+      "total": 41,
       "noCountry": 8,
       "complete": true,
       "listers": [
@@ -1865,21 +1830,21 @@
           "updated": "2025-07-09 23:19:22"
         }
       ],
-      "checked": "2026-12-28T20:49:22.205Z"
+      "checked": "2026-12-29T17:58:27.948Z"
     },
     "408836": {
       "total": 13,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:49:26.743Z"
+      "checked": "2026-12-29T17:58:32.136Z"
     },
     "412963": {
       "total": 14,
       "noCountry": 4,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:53:05.588Z"
+      "checked": "2026-12-29T18:02:13.782Z"
     },
     "418542": {
       "total": 34,
@@ -1896,14 +1861,14 @@
           "updated": "2026-07-29 14:11:02"
         }
       ],
-      "checked": "2026-12-28T20:53:09.860Z"
+      "checked": "2026-12-29T18:02:18.036Z"
     },
     "419291": {
       "total": 7,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:55:30.543Z"
+      "checked": "2026-12-29T18:04:38.716Z"
     },
     "420539": {
       "total": 6,
@@ -1920,84 +1885,84 @@
           "updated": "2026-10-02 12:47:43"
         }
       ],
-      "checked": "2026-12-28T20:52:21.326Z"
+      "checked": "2026-12-29T18:01:27.095Z"
     },
     "421232": {
       "total": 4,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:50:23.564Z"
+      "checked": "2026-12-29T17:59:28.287Z"
     },
     "425532": {
       "total": 12,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:52:48.222Z"
+      "checked": "2026-12-29T18:01:56.762Z"
     },
     "428280": {
       "total": 3,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:56:01.764Z"
+      "checked": "2026-12-29T18:05:08.762Z"
     },
     "438732": {
       "total": 0,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:52:56.895Z"
+      "checked": "2026-12-29T18:02:05.264Z"
     },
     "440146": {
       "total": 7,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:57:11.804Z"
+      "checked": "2026-12-29T18:06:15.068Z"
     },
     "440926": {
       "total": 1,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:51:42.209Z"
+      "checked": "2026-12-29T18:00:47.418Z"
     },
     "444226": {
       "total": 11,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:51:08.160Z"
+      "checked": "2026-12-29T18:00:12.004Z"
     },
     "445874": {
       "total": 1,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:55:39.131Z"
+      "checked": "2026-12-29T18:04:47.206Z"
     },
     "446496": {
       "total": 0,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:52:17.104Z"
+      "checked": "2026-12-29T18:01:21.929Z"
     },
     "447952": {
-      "total": 5,
+      "total": 4,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:53:44.539Z"
+      "checked": "2026-12-29T18:02:52.772Z"
     },
     "448740": {
       "total": 11,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:48:11.216Z"
+      "checked": "2026-12-29T17:57:14.883Z"
     },
     "449484": {
       "total": 4,
@@ -2014,35 +1979,35 @@
           "updated": "2025-11-30 13:17:52"
         }
       ],
-      "checked": "2026-12-28T20:57:07.608Z"
+      "checked": "2026-12-29T18:06:10.663Z"
     },
     "450539": {
       "total": 3,
       "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:51:38.008Z"
+      "checked": "2026-12-29T18:00:42.872Z"
     },
     "453620": {
       "total": 1,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:53:01.120Z"
+      "checked": "2026-12-29T18:02:09.441Z"
     },
     "465027": {
-      "total": 4,
-      "noCountry": 0,
+      "total": 6,
+      "noCountry": 1,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:55:34.765Z"
+      "checked": "2026-12-29T18:04:42.963Z"
     },
     "470544": {
       "total": 0,
       "noCountry": 0,
       "complete": true,
       "listers": [],
-      "checked": "2026-12-28T20:53:52.977Z"
+      "checked": "2026-12-29T18:03:01.346Z"
     }
   }
 }
