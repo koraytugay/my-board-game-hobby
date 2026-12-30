@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:47:23.042Z",
+  "updated": "2026-12-30T20:29:15.572Z",
   "users": {
     "Blisscraft": {
       "userid": 2804348,
@@ -127566,7 +127566,7 @@
       "country": "CA",
       "since": "2023-01-03",
       "listings": [],
-      "checked": "2026-12-23T19:43:21.383Z",
+      "checked": "2026-12-30T20:27:35.733Z",
       "wants": [
         {
           "gameId": "202976",
@@ -127990,7 +127990,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-23T19:45:29.319Z"
+      "listsChecked": "2026-12-30T20:29:15.248Z"
     },
     "pagostinho": {
       "userid": 2239702,
@@ -137939,7 +137939,7 @@
       "country": "CA",
       "since": "2023-03-18",
       "listings": [],
-      "checked": "2026-12-23T19:43:24.437Z",
+      "checked": "2026-12-30T20:27:38.880Z",
       "wants": [
         {
           "gameId": "302260",
@@ -139731,7 +139731,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-23T19:45:29.380Z"
+      "listsChecked": "2026-12-30T20:29:15.322Z"
     },
     "Osama308": {
       "userid": 2727619,
@@ -141779,7 +141779,7 @@
           "url": "https://boardgamegeek.com/market/product/337099"
         }
       ],
-      "checked": "2026-12-23T19:43:30.547Z",
+      "checked": "2026-12-30T20:27:42.354Z",
       "wants": [
         {
           "gameId": "63706",
@@ -153227,7 +153227,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-23T19:45:29.492Z"
+      "listsChecked": "2026-12-30T20:29:15.445Z"
     },
     "jhsloan": {
       "userid": 564248,
@@ -153503,7 +153503,7 @@
       "country": "CA",
       "since": "2009-10-09",
       "listings": [],
-      "checked": "2026-12-23T19:43:48.887Z",
+      "checked": "2026-12-30T20:27:55.192Z",
       "wants": [
         {
           "gameId": "128996",
@@ -160492,33 +160492,6 @@
       ],
       "forTrade": [
         {
-          "gameId": "156858",
-          "name": "Black Orchestra",
-          "year": "2018",
-          "image": "https://cf.geekdo-images.com/mvE22ut60-N5qzhE9guINw__small/img/Z2A_CL-vc5wS4_hUN2RhtGzMiC4=/fit-in/200x150/filters:strip_icc()/pic6973676.png",
-          "updated": "2025-11-13 12:18:20",
-          "comment": "",
-          "condition": ""
-        },
-        {
-          "gameId": "256249",
-          "name": "Black Orchestra: Conspirator Pack #1",
-          "year": "2019",
-          "image": "https://cf.geekdo-images.com/V0cNR2WIJ4RBFif2gobh4g__small/img/ZuIjo9cZAt9iHy_mN_Vfqp4cm0o=/fit-in/200x150/filters:strip_icc()/pic6446155.png",
-          "updated": "2025-11-13 12:18:23",
-          "comment": "",
-          "condition": ""
-        },
-        {
-          "gameId": "256251",
-          "name": "Black Orchestra: Conspirator Pack #2",
-          "year": "2019",
-          "image": "https://cf.geekdo-images.com/XGuDVepV1gNq3wnEoQEmCA__small/img/YLbMJdV-K41dKHonjXHG1CDdTYQ=/fit-in/200x150/filters:strip_icc()/pic6446156.png",
-          "updated": "2025-11-13 12:18:26",
-          "comment": "",
-          "condition": ""
-        },
-        {
           "gameId": "214319",
           "name": "Black Orchestra: Resistance Broadcast Promo Card",
           "year": "2017",
@@ -160543,15 +160516,6 @@
           "image": "https://cf.geekdo-images.com/ryPiCH15spkrdtvUI-utuA__small/img/2MMQHuG-dSRngk0E2EKeqyE8e9o=/fit-in/200x150/filters:strip_icc()/pic6966125.jpg",
           "updated": "2026-07-22 11:43:51",
           "comment": "Getting better, but my five-year-old can beat this on his own (almost). I was hoping for a little more challenge for my 5 & 7-year-old.",
-          "condition": ""
-        },
-        {
-          "gameId": "397931",
-          "name": "Deep Regrets",
-          "year": "2025",
-          "image": "https://cf.geekdo-images.com/WUvpRzsNSZgq1gyvjiQcWw__small/img/XJyLMXaTHUGyAv7n-G0DpR1W1SU=/fit-in/200x150/filters:strip_icc()/pic8156363.jpg",
-          "updated": "2026-06-30 18:04:12",
-          "comment": "",
           "condition": ""
         },
         {
@@ -160663,15 +160627,6 @@
           "condition": ""
         },
         {
-          "gameId": "428635",
-          "name": "Ruins",
-          "year": "2025",
-          "image": "https://cf.geekdo-images.com/oBvx0LBSv-_cACGZOK_J9Q__small/img/tbpZRMmh0JlRqyywGFflBCKfgBM=/fit-in/200x150/filters:strip_icc()/pic8426382.jpg",
-          "updated": "2026-06-30 18:06:37",
-          "comment": "",
-          "condition": ""
-        },
-        {
           "gameId": "139443",
           "name": "Superfight",
           "year": "2013",
@@ -160708,7 +160663,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-23T19:45:29.613Z"
+      "listsChecked": "2026-12-30T20:29:15.572Z"
     },
     "stratysphere": {
       "userid": 1040220,
@@ -174002,7 +173957,7 @@
       "country": "CA",
       "since": "2023-09-21",
       "listings": [],
-      "checked": "2026-12-23T19:43:33.595Z",
+      "checked": "2026-12-30T20:27:45.548Z",
       "wants": [
         {
           "gameId": "373167",
@@ -175746,7 +175701,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-23T19:45:29.497Z"
+      "listsChecked": "2026-12-30T20:29:15.450Z"
     },
     "DakkonBlack": {
       "userid": 2560436,
@@ -177496,7 +177451,7 @@
       "country": "CA",
       "since": "2006-04-04",
       "listings": [],
-      "checked": "2026-12-23T19:43:36.644Z",
+      "checked": "2026-12-30T20:27:48.782Z",
       "wants": [
         {
           "gameId": "226605",
@@ -177560,7 +177515,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-23T19:45:29.499Z"
+      "listsChecked": "2026-12-30T20:29:15.451Z"
     },
     "Grantos": {
       "userid": 406769,
@@ -237850,7 +237805,7 @@
           "url": "https://boardgamegeek.com/market/product/3663845"
         }
       ],
-      "checked": "2026-12-23T19:43:42.779Z",
+      "checked": "2026-12-30T20:27:52.040Z",
       "wants": [
         {
           "gameId": "268504",
@@ -241574,7 +241529,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-23T19:45:29.569Z"
+      "listsChecked": "2026-12-30T20:29:15.522Z"
     },
     "kyrastormfury": {
       "userid": 160306,
