@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><items totalitems="482"><item objecttype="thing" objectid="423517" subtype="boardgame" collid="148161790">
+<?xml version="1.0" encoding="utf-8"?><items totalitems="484"><item objecttype="thing" objectid="423517" subtype="boardgame" collid="148161790">
 	<name sortindex="1">3 Chapters</name>
 		<yearpublished>2024</yearpublished>			<image>https://cf.geekdo-images.com/es3F2drfUOIVnqsTds3BDQ__original/img/aagzL4ORPemw2xi3FL4575gKYhA=/0x0/filters:format(png)/pic8940639.png</image>
 		<thumbnail>https://cf.geekdo-images.com/es3F2drfUOIVnqsTds3BDQ__small/img/bCpN5Ool_-QFKQbPlAfmIfFUdRI=/fit-in/200x150/filters:strip_icc()/pic8940639.png</thumbnail>
@@ -5291,6 +5291,18 @@ Overall: a mediocre experience for me. Nice theme and artwork, but too long, too
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-01-04 19:31:07" />
 	<numplays>7</numplays>							</item>
+<item objecttype="thing" objectid="468291" subtype="boardgame" collid="153305090">
+	<name sortindex="1">Monopoly: Panini Prizm – FIFA World Cup</name>
+		<yearpublished>2026</yearpublished>			<image>https://cf.geekdo-images.com/NdLOlPnH_C7_Z9ZQyhT8SQ__original/img/rHaTN5M6JT36Kebt2ZSMPhvhsao=/0x0/filters:format(jpeg)/pic9510164.jpg</image>
+		<thumbnail>https://cf.geekdo-images.com/NdLOlPnH_C7_Z9ZQyhT8SQ__small/img/UmyddU0kvaqjMlwE_mRdDZ7VQ80=/fit-in/200x150/filters:strip_icc()/pic9510164.jpg</thumbnail>
+		<stats minplayers="2"																	maxplayers="4"																																																																				numowned="33" >
+				<rating value="N/A">			<usersrated value="9" />			<average value="5.72222" />
+			<bayesaverage value="0" />			<stddev value="2.59391" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="Not Ranked" />
+											</ranks>		</rating>
+			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-12-29 20:52:39" />
+	<numplays>1</numplays>							</item>
 <item objecttype="thing" objectid="63975" subtype="boardgame" collid="137662433">
 	<name sortindex="1">Mountain Goats</name>
 		<yearpublished>2010</yearpublished>			<image>https://cf.geekdo-images.com/p4DD5TGFNFQy_ayFtT-x_A__original/img/o8zVhEu7BaQo1sE9jH-yu2YBE_4=/0x0/filters:format(jpeg)/pic5313595.jpg</image>
@@ -5598,6 +5610,19 @@ I can&#039;t comment on the multiplayer experience, but as a solo game, I found 
 								<rank type="family" id="4666" name="abstracts" friendlyname="Abstract Game Rank" value="551" bayesaverage="5.71904" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-12-28 21:52:52" />
+	<numplays>1</numplays>							</item>
+<item objecttype="thing" objectid="139026" subtype="boardgame" collid="153304237">
+	<name sortindex="1">Q•bitz Extreme</name>
+		<yearpublished>2012</yearpublished>			<image>https://cf.geekdo-images.com/NtWVs4AZXLYA0HYGlr76kQ__original/img/3isNRyw4YsZwheJQJ4Ugp45hqY4=/0x0/filters:format(jpeg)/pic1585696.jpg</image>
+		<thumbnail>https://cf.geekdo-images.com/NtWVs4AZXLYA0HYGlr76kQ__small/img/pS4EHVOIMEtiVom6cqlUpURmVnw=/fit-in/200x150/filters:strip_icc()/pic1585696.jpg</thumbnail>
+		<stats minplayers="2"																	maxplayers="4"																	minplaytime="15"																	maxplaytime="30"																	playingtime="30"																	numowned="244" >
+				<rating value="N/A">			<usersrated value="50" />			<average value="6.174" />
+			<bayesaverage value="5.5145" />			<stddev value="1.26536" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="22136" bayesaverage="5.5145" />
+																<rank type="family" id="4666" name="abstracts" friendlyname="Abstract Game Rank" value="1023" bayesaverage="5.55116" />
+											</ranks>		</rating>
+			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="1" wishlist="0"  preordered="0" lastmodified="2026-12-29 20:22:16" />
 	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="470190" subtype="boardgame" collid="150856806">
 	<name sortindex="1">Questline</name>

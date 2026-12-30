@@ -1,6 +1,22 @@
-<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="55">
+<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="57">
 <play id="122817290" date="2026-12-29" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
 			<item name="Calico" objecttype="thing" objectid="283155">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+<play id="122830959" date="2026-12-29" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Monopoly: Panini Prizm – FIFA World Cup" objecttype="thing" objectid="468291">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+<play id="122828476" date="2026-12-29" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Q•bitz" objecttype="thing" objectid="66088">
 				<subtypes>
 										<subtype value="boardgame" />
 										<subtype value="boardgameintegration" />
