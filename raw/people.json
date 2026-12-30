@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:59:13.386Z",
+  "updated": "2026-12-30T08:47:23.042Z",
   "users": {
     "Blisscraft": {
       "userid": 2804348,
@@ -3746,7 +3746,7 @@
       "country": "CA",
       "since": "2016-01-19",
       "listings": [],
-      "checked": "2026-12-22T20:34:25.897Z",
+      "checked": "2026-12-30T08:45:52.507Z",
       "wants": [
         {
           "gameId": "140865",
@@ -4722,7 +4722,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-22T21:02:47.389Z"
+      "listsChecked": "2026-12-30T08:47:22.941Z"
     },
     "Taylorgg12": {
       "userid": 1730338,
@@ -4732,7 +4732,7 @@
       "country": "CA",
       "since": "2017-12-17",
       "listings": [],
-      "checked": "2026-12-22T20:34:38.197Z",
+      "checked": "2026-12-30T08:42:25.884Z",
       "wants": [
         {
           "gameId": "194789",
@@ -12260,7 +12260,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-22T21:02:47.459Z"
+      "listsChecked": "2026-12-30T08:45:48.680Z"
     },
     "FortDave": {
       "userid": 4233248,
@@ -12270,7 +12270,7 @@
       "country": "CA",
       "since": "2025-04-21",
       "listings": [],
-      "checked": "2026-12-22T20:34:44.371Z",
+      "checked": "2026-12-30T08:42:44.940Z",
       "wants": [
         {
           "gameId": "358669",
@@ -15753,6 +15753,18 @@
           ]
         },
         {
+          "gameId": "452187",
+          "name": "Pop Art",
+          "year": "2026",
+          "image": "https://cf.geekdo-images.com/JadgBiVOipJDWXl9n9DY8A__small/img/Ab8I-yPV0J4SzOoyKQisYF6Rou4=/fit-in/200x150/filters:strip_icc()/pic9300810.jpg",
+          "priority": null,
+          "updated": "2026-12-26 02:51:26",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
           "gameId": "2651",
           "name": "Power Grid",
           "year": "2004",
@@ -15926,7 +15938,7 @@
           "year": "2017",
           "image": "https://cf.geekdo-images.com/hR5sxxqNY3gjvLwifaqRww__small/img/dPZ7zqlIVCt4xiWfISkpujiwKwk=/fit-in/200x150/filters:strip_icc()/pic3646165.jpg",
           "priority": null,
-          "updated": "2025-08-12 04:05:20",
+          "updated": "2026-12-25 14:29:44",
           "comment": "",
           "lists": [
             "buy"
@@ -17674,7 +17686,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-22T21:02:47.506Z"
+      "listsChecked": "2026-12-30T08:45:48.918Z"
     },
     "Z3nko_Kitsune": {
       "userid": 4032339,
@@ -17684,7 +17696,7 @@
       "country": "CA",
       "since": "2024-10-19",
       "listings": [],
-      "checked": "2026-12-22T20:34:50.517Z",
+      "checked": "2026-12-30T08:45:55.641Z",
       "wants": [
         {
           "gameId": "368609",
@@ -19574,7 +19586,7 @@
           "gameId": "220",
           "name": "High Society",
           "year": "1995",
-          "image": "https://cf.geekdo-images.com/lNRG273h6gkd3szSY3EswQ__small/img/NZ-oIqqX02QUBX2GhB3hSRwpNcg=/fit-in/200x150/filters:strip_icc()/pic9202764.png",
+          "image": "https://cf.geekdo-images.com/_3wm5Ikl8NtF6oTQ5KT-1g__small/img/m5NSJT2r-BoSXYt9d1wQGT4dbUA=/fit-in/200x150/filters:strip_icc()/pic3894197.jpg",
           "priority": null,
           "updated": "2025-02-21 08:56:30",
           "comment": "",
@@ -22380,7 +22392,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-22T21:02:47.554Z"
+      "listsChecked": "2026-12-30T08:47:22.981Z"
     },
     "refusetoshine": {
       "userid": 941569,
@@ -22390,7 +22402,7 @@
       "country": "CA",
       "since": "2014-09-01",
       "listings": [],
-      "checked": "2026-12-22T20:34:56.678Z",
+      "checked": "2026-12-30T08:45:58.771Z",
       "wants": [
         {
           "gameId": "68448",
@@ -22790,7 +22802,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-22T21:02:47.568Z"
+      "listsChecked": "2026-12-30T08:47:22.991Z"
     },
     "ifiwasadog": {
       "userid": 22191,
@@ -22800,7 +22812,7 @@
       "country": "CA",
       "since": "2004-02-24",
       "listings": [],
-      "checked": "2026-12-22T20:35:02.820Z",
+      "checked": "2026-12-30T08:46:01.869Z",
       "wants": [
         {
           "gameId": "251247",
@@ -22912,7 +22924,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-22T21:02:47.582Z"
+      "listsChecked": "2026-12-30T08:47:23.000Z"
     },
     "Fielro": {
       "userid": 3203258,
@@ -22922,7 +22934,7 @@
       "country": "CA",
       "since": "2022-04-05",
       "listings": [],
-      "checked": "2026-12-22T20:35:08.973Z",
+      "checked": "2026-12-30T08:46:04.960Z",
       "wants": [
         {
           "gameId": "266507",
@@ -23032,7 +23044,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-22T21:02:47.589Z"
+      "listsChecked": "2026-12-30T08:47:23.007Z"
     },
     "halohogg": {
       "userid": 2892114,
@@ -23042,7 +23054,7 @@
       "country": "CA",
       "since": "2021-03-25",
       "listings": [],
-      "checked": "2026-12-22T20:35:21.266Z",
+      "checked": "2026-12-30T08:46:08.052Z",
       "wants": [
         {
           "gameId": "38387",
@@ -24052,7 +24064,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-22T21:02:47.646Z"
+      "listsChecked": "2026-12-30T08:47:23.042Z"
     },
     "NightwalkerMTL": {
       "userid": 392009,
@@ -24316,7 +24328,7 @@
       "country": "CA",
       "since": "2012-01-04",
       "listings": [],
-      "checked": "2026-12-23T07:54:49.916Z",
+      "checked": "2026-12-30T08:42:48.079Z",
       "wants": [
         {
           "gameId": "192458",
@@ -26553,7 +26565,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-23T07:59:27.074Z"
+      "listsChecked": "2026-12-30T08:45:48.932Z"
     },
     "Hdadrah234": {
       "userid": 3100147,
@@ -30573,440 +30585,6 @@
         }
       ],
       "listsChecked": "2026-12-24T07:56:56.803Z"
-    },
-    "ElyseJeux": {
-      "userid": 1486773,
-      "username": "ElyseJeux",
-      "city": "Quebec",
-      "state": "Quebec",
-      "country": "CA",
-      "since": "2017-01-27",
-      "listings": [],
-      "checked": "2026-12-24T07:55:09.404Z",
-      "wants": [
-        {
-          "gameId": "68448",
-          "name": "7 Wonders",
-          "year": "2010",
-          "image": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__small/img/BUOso8b0M1aUOkU80FWlhE8uuxc=/fit-in/200x150/filters:strip_icc()/pic7149798.jpg",
-          "priority": 1,
-          "updated": "2017-02-22 00:37:59",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "177736",
-          "name": "À la gloire d'Odin",
-          "year": "2016",
-          "image": "https://cf.geekdo-images.com/lAjtiPe1fF-OiDelNjc_Rw__small/img/WfQLmZSNhlmWkY-DcS5I87R1u44=/fit-in/200x150/filters:strip_icc()/pic3275886.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:24:32",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "43868",
-          "name": "The Adventurers: le Temple de Chac",
-          "year": "2013",
-          "image": "https://cf.geekdo-images.com/nD_WRzaqmJh3MbitVfBc9A__small/img/BgMyAhUoBR4kjPgN9xtZa7v9zw8=/fit-in/200x150/filters:strip_icc()/pic3191277.png",
-          "priority": 3,
-          "updated": "2017-03-06 20:21:17",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "34635",
-          "name": "Âge de pierre",
-          "year": "2008",
-          "image": "https://cf.geekdo-images.com/O0LUqcMLSxTmgaykTqJhHQ__small/img/dh0zT6lkw8ummJc4gbWN8TzOVtM=/fit-in/200x150/filters:strip_icc()/pic480533.jpg",
-          "priority": 1,
-          "updated": "2017-03-02 21:05:35",
-          "comment": "https://youtu.be/qkQD3E_oV_A",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "166384",
-          "name": "Agent Trouble",
-          "year": "2015",
-          "image": "https://cf.geekdo-images.com/3WyLSC7spcHfOGNnq0XFLQ__small/img/u9r66nr3Co_Utcab5-7UZerQ0xI=/fit-in/200x150/filters:strip_icc()/pic2367113.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:28:20",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "119890",
-          "name": "Agricola: All Creatures Big and Small",
-          "year": "2012",
-          "image": "https://cf.geekdo-images.com/iaxdcb_l3F8McwzyoiiCig__small/img/UWsWeuOQpGv5asAoyrKgwL3pVj0=/fit-in/200x150/filters:strip_icc()/pic1514252.jpg",
-          "priority": 3,
-          "updated": "2017-02-22 00:38:20",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "205418",
-          "name": "Agricola: Family Edition",
-          "year": "2016",
-          "image": "https://cf.geekdo-images.com/X1xSEWTxwMuCVYBC6SpgWg__small/img/xRshQ8XgLaLL_n6_xLDCGeNTSgg=/fit-in/200x150/filters:strip_icc()/pic3136438.jpg",
-          "priority": 3,
-          "updated": "2017-02-22 00:38:29",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "30933",
-          "name": "BANG! The Bullet!",
-          "year": "2007",
-          "image": "https://cf.geekdo-images.com/omqNXDxHuFcizPoSm79ADA__small/img/mYgLup5AKzWaZCoMULuxXX3iBLk=/fit-in/200x150/filters:strip_icc()/pic3835714.jpg",
-          "priority": 1,
-          "updated": "2017-03-21 23:29:37",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "192947",
-          "name": "Camel Up Cards",
-          "year": "2016",
-          "image": "https://cf.geekdo-images.com/8OA8L-EvrHSTIdLcZrZTJw__small/img/S0RNcItSGHd-qS_0qiRkWKnRG5s=/fit-in/200x150/filters:strip_icc()/pic3152346.jpg",
-          "priority": null,
-          "updated": "2017-05-08 23:48:18",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "143404",
-          "name": "Castellion",
-          "year": "2015",
-          "image": "https://cf.geekdo-images.com/300FIU_2m6TaTq0S9m9ZWA__small/img/inpmfT9O9fxQUcURJVW2STCuwF0=/fit-in/200x150/filters:strip_icc()/pic6863739.jpg",
-          "priority": null,
-          "updated": "2017-05-08 23:48:25",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "105593",
-          "name": "Cheating Moth",
-          "year": "2013",
-          "image": "https://cf.geekdo-images.com/7w7ht4bmAnu0j-_qgcYPiQ__small/img/KgN5mpV6DK97ixi5jey_4vqvAss=/fit-in/200x150/filters:strip_icc()/pic2220182.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:27:47",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "147151",
-          "name": "Concept",
-          "year": "2013",
-          "image": "https://cf.geekdo-images.com/WomPP-YQnpnsKO439hSCxA__small/img/6IpLQ7o79ICFqlRjEkz3ndG_KTM=/fit-in/200x150/filters:strip_icc()/pic1761597.jpg",
-          "priority": 1,
-          "updated": "2017-03-31 22:33:45",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "39856",
-          "name": "Dixit",
-          "year": "2014",
-          "image": "https://cf.geekdo-images.com/f60nEzrZy5XHK0Ks2SN6SA__small/img/IiH23t6ASrvl5UXiWx0ztdUmqUs=/fit-in/200x150/filters:strip_icc()/pic2382080.png",
-          "priority": 1,
-          "updated": "2017-03-02 21:03:56",
-          "comment": "https://youtu.be/9WMj4k86cGk",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "158435",
-          "name": "Dogs of War",
-          "year": "2014",
-          "image": "https://cf.geekdo-images.com/nbTxJOdbHitV0N4o5z8EEw__small/img/BElKUcntJk_b-ITV6aMwDGXFaL8=/fit-in/200x150/filters:strip_icc()/pic9697848.png",
-          "priority": null,
-          "updated": "2017-05-08 23:49:43",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "36218",
-          "name": "Dominion",
-          "year": "2008",
-          "image": "https://cf.geekdo-images.com/j6iQpZ4XkemZP07HNCODBA__small/img/B2u2ghwlmI_qsUtCwuvcbnBcIqU=/fit-in/200x150/filters:strip_icc()/pic394356.jpg",
-          "priority": null,
-          "updated": "2017-05-08 23:49:48",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "157354",
-          "name": "Five Tribes: The Djinns of Naqala",
-          "year": "2014",
-          "image": "https://cf.geekdo-images.com/dmo-WD6HZHVUPrbVHunaTw__small/img/I6KVJlQgS1GfWDPSWAFNqce4Cgc=/fit-in/200x150/filters:strip_icc()/pic2055255.jpg",
-          "priority": 1,
-          "updated": "2017-05-22 13:24:56",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "171273",
-          "name": "FUSE",
-          "year": "2015",
-          "image": "https://cf.geekdo-images.com/e0gGDOnCd80fv_bp_P1Rnw__small/img/f75LCXDR0AXLyom-weF48Yj0OHs=/fit-in/200x150/filters:strip_icc()/pic2884287.jpg",
-          "priority": 1,
-          "updated": "2017-05-22 13:25:05",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "143515",
-          "name": "Gueules Noires",
-          "year": "2013",
-          "image": "https://cf.geekdo-images.com/MoqqYh_zc_iXXI0HiNeAQw__small/img/3NElNNngplT3dmls8DmcybH3DuI=/fit-in/200x150/filters:strip_icc()/pic1742327.jpg",
-          "priority": 3,
-          "updated": "2017-02-22 00:39:05",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "2651",
-          "name": "Haute Tension",
-          "year": "2015",
-          "image": "https://cf.geekdo-images.com/rwRtwijFV287p1SCIbtDsQ__small/img/kAEzpt4ytcLsvfj8o--HTTk2J2M=/fit-in/200x150/filters:strip_icc()/pic2626843.jpg",
-          "priority": 3,
-          "updated": "2017-05-22 13:25:59",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "176494",
-          "name": "Isle of Skye: De Laird à Roi",
-          "year": "2016",
-          "image": "https://cf.geekdo-images.com/Vjgq4ZG-veDJfk-IFoG76Q__small/img/WyXFigIcGid60_d7RIg28Hcd-tg=/fit-in/200x150/filters:strip_icc()/pic3029989.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:25:20",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "148949",
-          "name": "Istanbul",
-          "year": "2014",
-          "image": "https://cf.geekdo-images.com/-c_45IP08xA211F22K7iAw__small/img/RR30vizDNiwYT-Rxi3Ir_-k70uE=/fit-in/200x150/filters:strip_icc()/pic1977063.jpg",
-          "priority": 1,
-          "updated": "2017-05-22 13:27:25",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "40808",
-          "name": "J'te Gage Que... 2",
-          "year": "2009",
-          "image": "https://cf.geekdo-images.com/wFjrVrlPsWAi3S1UJzWMSA__small/img/88w3h3SKhGGtYjpEsOBXK5Ev6X0=/fit-in/200x150/filters:strip_icc()/pic445572.jpg",
-          "priority": null,
-          "updated": "2017-05-08 23:50:28",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "136991",
-          "name": "Loony Quest",
-          "year": "2015",
-          "image": "https://cf.geekdo-images.com/9i8vQqEEkwIyHZ6jkcViUQ__small/img/yWVrztjod8Om1zvwdEJVqi2bAW0=/fit-in/200x150/filters:strip_icc()/pic2074469.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:25:33",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "154443",
-          "name": "Madame Ching",
-          "year": "2014",
-          "image": "https://cf.geekdo-images.com/WWYmgMWE9B-Fwy36_VEcmA__small/img/Tuk3Ye7cL2VHJ4sMnRWHKK9puVg=/fit-in/200x150/filters:strip_icc()/pic2006592.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:25:44",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "172386",
-          "name": "Mombasa",
-          "year": "2016",
-          "image": "https://cf.geekdo-images.com/SRDKlPxsIj3MDJLHHzNrDw__small/img/TSgcZiNq_4YZbWxxfAqAOK6cGwk=/fit-in/200x150/filters:strip_icc()/pic2852569.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:27:56",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "2338",
-          "name": "Objectif Catane",
-          "year": "2003",
-          "image": "https://cf.geekdo-images.com/Uoj67VZVA2MwSpsiWMJ2MA__small/img/dPu8TjMsbnz4O7UX5U8f0CMru2s=/fit-in/200x150/filters:strip_icc()/pic53920.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:28:44",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "71836",
-          "name": "Onirim",
-          "year": "2011",
-          "image": "https://cf.geekdo-images.com/sZinwISbZgoOr-UZUdMU7w__small/img/CzNNv7YqOx9FtUtXyRzcWujuxxQ=/fit-in/200x150/filters:strip_icc()/pic1017688.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:25:52",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "56692",
-          "name": "Parade",
-          "year": "2014",
-          "image": "https://cf.geekdo-images.com/69cfVssKtnX-nSxHc5YTcw__small/img/lb4nB_ZbewOU52cR7eGz6ZrKiVs=/fit-in/200x150/filters:strip_icc()/pic2658137.png",
-          "priority": 1,
-          "updated": "2017-04-02 22:06:20",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "624",
-          "name": "Quoridor",
-          "year": "2014",
-          "image": "https://cf.geekdo-images.com/I1YNAhee09mryaqfEo8MwA__small/img/9TJaxgoMUkiMhAGSYM8-0o1ICpg=/fit-in/200x150/filters:strip_icc()/pic3488232.jpg",
-          "priority": 3,
-          "updated": "2017-02-26 22:35:41",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "143147",
-          "name": "Saboteur+",
-          "year": "2014",
-          "image": "https://cf.geekdo-images.com/ntPwXnyIiso19nppfua8mg__small/img/MQUvYWOtaKAvhf5aiZmoR-0VQ_M=/fit-in/200x150/filters:strip_icc()/pic2784619.jpg",
-          "priority": 1,
-          "updated": "2017-02-22 00:36:28",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "372",
-          "name": "Schotten Totten",
-          "year": "2016",
-          "image": "https://cf.geekdo-images.com/rP0B_sLGG2-fFP4y6yAsxw__small/img/oScy2wt-P1XxiTiqJOVU5KM-6_s=/fit-in/200x150/filters:strip_icc()/pic3052577.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:26:24",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "157969",
-          "name": "Sheriff of Nottingham",
-          "year": "2016",
-          "image": "https://cf.geekdo-images.com/BbcRktlkuvSvoLi9xNiMcg__small/img/N0QAmPnEcVD_mf8SR7Lvqexmm1c=/fit-in/200x150/filters:strip_icc()/pic2830765.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:23:25",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "130837",
-          "name": "SpidMonsters",
-          "year": "2011",
-          "image": "https://cf.geekdo-images.com/M_754gdiU2_NrJQN_sNS1A__small/img/sg6nYCNkj2MzU8I69PhAS3nRqZw=/fit-in/200x150/filters:strip_icc()/pic1436410.jpg",
-          "priority": null,
-          "updated": "2017-05-08 23:53:39",
-          "comment": "https://youtu.be/WvjqyluISyw",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "142334",
-          "name": "Sushi Dice",
-          "year": "2014",
-          "image": "https://cf.geekdo-images.com/ktWeKMzBBlhXNuJ-e8y4ng__small/img/YC5YEF4OLBn0h4BN4JJmD0Mr4YE=/fit-in/200x150/filters:strip_icc()/pic2070165.jpg",
-          "priority": null,
-          "updated": "2017-05-22 13:28:49",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "24508",
-          "name": "Taluva",
-          "year": "2013",
-          "image": "https://cf.geekdo-images.com/PC01tlKF5hf3et7F3mtHtw__small/img/e2-h91qjH6nNLby7xn-T_ohmVaA=/fit-in/200x150/filters:strip_icc()/pic1948254.png",
-          "priority": 1,
-          "updated": "2017-05-22 13:26:45",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        }
-      ],
-      "forTrade": [],
-      "listsChecked": "2026-12-24T07:56:56.827Z"
     },
     "sizzling_roller": {
       "userid": 5297,
@@ -42139,7 +41717,7 @@
           "url": "https://boardgamegeek.com/market/product/3428943"
         }
       ],
-      "checked": "2026-12-23T07:54:43.821Z",
+      "checked": "2026-12-30T08:42:41.744Z",
       "wants": [
         {
           "gameId": "95105",
@@ -48927,7 +48505,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-23T07:59:27.029Z"
+      "listsChecked": "2026-12-30T08:45:48.891Z"
     },
     "FraPas13": {
       "userid": 1121641,
@@ -49504,7 +49082,7 @@
           "url": "https://boardgamegeek.com/market/product/3942635"
         }
       ],
-      "checked": "2026-12-22T21:05:39.634Z",
+      "checked": "2026-12-30T08:42:32.139Z",
       "wants": [
         {
           "gameId": "379552",
@@ -59707,7 +59285,7 @@
         {
           "gameId": "346800",
           "name": "Forsaken",
-          "year": "2026",
+          "year": "2027",
           "image": "https://cf.geekdo-images.com/B9axK1i_7GlUY4esqPe-Ow__small/img/2ZbC9o5PlVkNAgtJqhbhOro2B8E=/fit-in/200x150/filters:strip_icc()/pic6387888.png",
           "priority": null,
           "updated": "2022-09-07 22:09:17",
@@ -61445,6 +61023,18 @@
           ]
         },
         {
+          "gameId": "428284",
+          "name": "Here Lies",
+          "year": "2025",
+          "image": "https://cf.geekdo-images.com/e8r0jpgZn-KyA6pes7MdLw__small/img/0JJOY9pOsdtG8Y6wyUs9OQxb5Vk=/fit-in/200x150/filters:strip_icc()/pic8406504.png",
+          "priority": null,
+          "updated": "2026-12-27 07:34:34",
+          "comment": "",
+          "lists": [
+            "trade"
+          ]
+        },
+        {
           "gameId": "422218",
           "name": "Heritage Farms",
           "year": "2025",
@@ -61568,7 +61158,7 @@
           "gameId": "220",
           "name": "High Society",
           "year": "1995",
-          "image": "https://cf.geekdo-images.com/lNRG273h6gkd3szSY3EswQ__small/img/NZ-oIqqX02QUBX2GhB3hSRwpNcg=/fit-in/200x150/filters:strip_icc()/pic9202764.png",
+          "image": "https://cf.geekdo-images.com/_3wm5Ikl8NtF6oTQ5KT-1g__small/img/m5NSJT2r-BoSXYt9d1wQGT4dbUA=/fit-in/200x150/filters:strip_icc()/pic3894197.jpg",
           "priority": null,
           "updated": "2024-04-28 10:25:06",
           "comment": "",
@@ -63473,6 +63063,18 @@
           ]
         },
         {
+          "gameId": "468508",
+          "name": "Lairs (Kickstarter Edition)",
+          "year": "2026",
+          "image": "https://cf.geekdo-images.com/pQcj5gCY-N-K7TecNEahwg__small/img/3-0m-azfJuYG4v_89uC5LxtZz0A=/fit-in/200x150/filters:strip_icc()/pic9544809.jpg",
+          "priority": null,
+          "updated": "2026-12-22 16:22:36",
+          "comment": "",
+          "lists": [
+            "trade"
+          ]
+        },
+        {
           "gameId": "463577",
           "name": "Lairs: Adventurer's Pack",
           "year": "2026",
@@ -63857,10 +63459,22 @@
           ]
         },
         {
+          "gameId": "476852",
+          "name": "Light Speed Arena: League 56",
+          "year": "2026",
+          "image": "https://cf.geekdo-images.com/gSNPhPkbcVRKJLGA4YWDdw__small/img/b9LDnSi-v_gkZ--W4LwPVijfb0o=/fit-in/200x150/filters:strip_icc()/pic9744457.jpg",
+          "priority": null,
+          "updated": "2026-12-27 07:44:43",
+          "comment": "",
+          "lists": [
+            "trade"
+          ]
+        },
+        {
           "gameId": "310896",
           "name": "Lightning & Bolt",
           "year": "2027",
-          "image": "https://cf.geekdo-images.com/vipEEiDw3WeiX73VLHemrw__small/img/qjfGp7y0oVuc-0evTn-0KxOGMLE=/fit-in/200x150/filters:strip_icc()/pic8793528.jpg",
+          "image": "https://cf.geekdo-images.com/3kQYPKLKVCxt7bsbfFs4Ow__small/img/kQfxvIuqkcPAJONDLqPZ3Khl53Q=/fit-in/200x150/filters:strip_icc()/pic9997875.jpg",
           "priority": null,
           "updated": "2026-01-02 14:42:45",
           "comment": "",
@@ -71106,6 +70720,18 @@
           ]
         },
         {
+          "gameId": "457019",
+          "name": "Size Wise",
+          "year": "2026",
+          "image": "https://cf.geekdo-images.com/HzpcSdPkYdYvujz137VspA__small/img/jJdPrhnhI_mQru2iRSuFPGdVAk0=/fit-in/200x150/filters:strip_icc()/pic9496662.jpg",
+          "priority": null,
+          "updated": "2026-12-24 20:15:52",
+          "comment": "",
+          "lists": [
+            "trade"
+          ]
+        },
+        {
           "gameId": "408843",
           "name": "Skulls of Sedlec: Expansion Collection III",
           "year": "2024",
@@ -71185,6 +70811,18 @@
           "image": "https://cf.geekdo-images.com/G8bC0Xolsmd8QfY923pbwA__small/img/4e9AyU0fcTTh9e5rI6KknQbZ7x0=/fit-in/200x150/filters:strip_icc()/pic904899.jpg",
           "priority": null,
           "updated": "2022-07-04 16:39:50",
+          "comment": "",
+          "lists": [
+            "trade"
+          ]
+        },
+        {
+          "gameId": "446466",
+          "name": "The Slasher",
+          "year": "2025",
+          "image": "https://cf.geekdo-images.com/wVr6eIfGddj0tmGs2TtF3Q__small/img/j9ToG7yN4nxjlC8Px75sQ75s1Ko=/fit-in/200x150/filters:strip_icc()/pic9061432.png",
+          "priority": null,
+          "updated": "2026-12-27 07:45:15",
           "comment": "",
           "lists": [
             "trade"
@@ -73966,6 +73604,18 @@
           ]
         },
         {
+          "gameId": "465286",
+          "name": "Trash Poker",
+          "year": "2026",
+          "image": "https://cf.geekdo-images.com/ZQBBDjGY43KFR9Uf2iYgew__small/img/SjpueH8mCSpIaTITjkUM_k2ss2g=/fit-in/200x150/filters:strip_icc()/pic9428553.png",
+          "priority": null,
+          "updated": "2026-12-27 07:45:38",
+          "comment": "",
+          "lists": [
+            "trade"
+          ]
+        },
+        {
           "gameId": "468593",
           "name": "Traveluencer",
           "year": "2026",
@@ -75382,18 +75032,6 @@
           ]
         },
         {
-          "gameId": "75165",
-          "name": "De Vulgari Eloquentia",
-          "year": "2010",
-          "image": "https://cf.geekdo-images.com/mAyx-NXFYvTj6Dz-YKormQ__small/img/k56Pz_BhVJ2ojAzx9Z5BeZth3pQ=/fit-in/200x150/filters:strip_icc()/pic778029.jpg",
-          "priority": null,
-          "updated": "2024-03-07 13:54:06",
-          "comment": "",
-          "lists": [
-            "trade"
-          ]
-        },
-        {
           "gameId": "275010",
           "name": "De Vulgari Eloquentia: Deluxe Edition",
           "year": "2019",
@@ -75506,8 +75144,8 @@
           "name": "War Story: Occupied France",
           "year": "2024",
           "image": "https://cf.geekdo-images.com/kedUDUJuL-2GxKrLYexcBg__small/img/1hJfjTzhQAK8qbOKetcYkzRGFHY=/fit-in/200x150/filters:strip_icc()/pic7951468.jpg",
-          "priority": null,
-          "updated": "2024-01-06 07:36:16",
+          "priority": 3,
+          "updated": "2026-12-23 16:10:12",
           "comment": "",
           "lists": [
             "trade"
@@ -77394,21 +77032,21 @@
           "condition": ""
         },
         {
+          "gameId": "156943",
+          "name": "Saint Petersburg (Second Edition)",
+          "year": "2014",
+          "image": "https://cf.geekdo-images.com/1fEewarXkwjdLINUsUym3Q__small/img/N5CrTUi0Bq9rsHTztbMwB3NfWMo=/fit-in/200x150/filters:strip_icc()/pic2298046.png",
+          "updated": "2026-12-22 16:55:13",
+          "comment": "",
+          "condition": ""
+        },
+        {
           "gameId": "291453",
           "name": "SCOUT",
           "year": "2019",
           "image": "https://cf.geekdo-images.com/cf0xxkevbwTGF3VUZymKjg__small/img/NUcMdmZ3_eA1YfIwL8iRgkZKaHw=/fit-in/200x150/filters:strip_icc()/pic6398727.png",
           "updated": "2024-10-08 17:07:58",
           "comment": "Incredible game\nLayers of interesting choices to make, an individual satisfying puzzle for each player to untangle, all within a simple rule set that can be taught to anyone.",
-          "condition": ""
-        },
-        {
-          "gameId": "333539",
-          "name": "The Siege of Runedar",
-          "year": "2021",
-          "image": "https://cf.geekdo-images.com/dMP3JPqWVhHS-iWfENB1TQ__small/img/YYAATMCEulYjMBudRoa3M_RzwbA=/fit-in/200x150/filters:strip_icc()/pic6082249.jpg",
-          "updated": "2026-02-01 23:23:35",
-          "comment": "",
           "condition": ""
         },
         {
@@ -77435,6 +77073,15 @@
           "year": "2022",
           "image": "https://cf.geekdo-images.com/V1PyFDPNFY4bJFgreLPxmQ__small/img/E0OuG2X4HsbOdCh1uLyZZcMiapQ=/fit-in/200x150/filters:strip_icc()/pic6929347.jpg",
           "updated": "2024-12-07 11:52:49",
+          "comment": "",
+          "condition": ""
+        },
+        {
+          "gameId": "335609",
+          "name": "TEN",
+          "year": "2021",
+          "image": "https://cf.geekdo-images.com/74OIxWD8fvpVGILu7s5I0g__small/img/pDsxBxqBHtML4GYSskmpGJ4qp3o=/fit-in/200x150/filters:strip_icc()/pic6109559.png",
+          "updated": "2026-12-22 17:05:27",
           "comment": "",
           "condition": ""
         },
@@ -77475,7 +77122,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-22T21:34:33.816Z"
+      "listsChecked": "2026-12-30T08:45:48.805Z"
     },
     "Overexposed": {
       "userid": 392680,
@@ -83004,7 +82651,7 @@
           "url": "https://boardgamegeek.com/market/product/2164339"
         }
       ],
-      "checked": "2026-12-23T07:55:05.731Z",
+      "checked": "2026-12-30T08:42:51.297Z",
       "wants": [
         {
           "gameId": "7865",
@@ -90065,7 +89712,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-23T07:59:27.194Z"
+      "listsChecked": "2026-12-30T08:45:48.963Z"
     },
     "RobertaTaylor": {
       "userid": 175897,
@@ -91603,7 +91250,7 @@
       "country": "CA",
       "since": "2024-02-20",
       "listings": [],
-      "checked": "2026-12-22T21:05:46.253Z",
+      "checked": "2026-12-30T08:42:35.286Z",
       "wants": [
         {
           "gameId": "271270",
@@ -93181,7 +92828,7 @@
           "gameId": "220",
           "name": "High Society",
           "year": "1995",
-          "image": "https://cf.geekdo-images.com/lNRG273h6gkd3szSY3EswQ__small/img/NZ-oIqqX02QUBX2GhB3hSRwpNcg=/fit-in/200x150/filters:strip_icc()/pic9202764.png",
+          "image": "https://cf.geekdo-images.com/_3wm5Ikl8NtF6oTQ5KT-1g__small/img/m5NSJT2r-BoSXYt9d1wQGT4dbUA=/fit-in/200x150/filters:strip_icc()/pic3894197.jpg",
           "priority": null,
           "updated": "2024-07-05 16:30:14",
           "comment": "",
@@ -94895,7 +94542,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-22T21:34:33.835Z"
+      "listsChecked": "2026-12-30T08:45:48.820Z"
     },
     "Fourbits": {
       "userid": 357924,
@@ -95028,7 +94675,7 @@
       "country": "CA",
       "since": "2010-08-01",
       "listings": [],
-      "checked": "2026-12-23T07:55:11.995Z",
+      "checked": "2026-12-30T08:42:54.412Z",
       "wants": [
         {
           "gameId": "207830",
@@ -95487,6 +95134,18 @@
           ]
         },
         {
+          "gameId": "366800",
+          "name": "Spark Riders 3000",
+          "year": "2024",
+          "image": "https://cf.geekdo-images.com/R-vqWm7aJX5sUfOzB6q4hw__small/img/9Ki4U2SGVtPJBmag-GT2p-yzV7Y=/fit-in/200x150/filters:strip_icc()/pic9266169.png",
+          "priority": null,
+          "updated": "2026-12-26 17:53:30",
+          "comment": "Expansions owned: Galactic Modules, Prosperity Box",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
           "gameId": "362541",
           "name": "Ticket to Ride: San Francisco",
           "year": "2022",
@@ -95580,18 +95239,6 @@
           "comment": "",
           "lists": [
             "buy"
-          ]
-        },
-        {
-          "gameId": "446699",
-          "name": "Ants",
-          "year": "2025",
-          "image": "https://cf.geekdo-images.com/lyKT3v-P7CmjfbULo6TRzg__small/img/_7qi1Hv4UZWsCmG7ZgsygQjEOjE=/fit-in/200x150/filters:strip_icc()/pic9497677.jpg",
-          "priority": 4,
-          "updated": "2026-08-18 18:45:00",
-          "comment": "",
-          "lists": [
-            "trade"
           ]
         },
         {
@@ -95697,18 +95344,6 @@
           "image": "https://cf.geekdo-images.com/bQKqrr_k9mbi2v80hwkyPw__small/img/UPWcKZxUygrEv24yrBK9STCjObA=/fit-in/200x150/filters:strip_icc()/pic7282971.png",
           "priority": 4,
           "updated": "2025-03-24 17:58:03",
-          "comment": "",
-          "lists": [
-            "trade"
-          ]
-        },
-        {
-          "gameId": "404431",
-          "name": "Men-Nefer",
-          "year": "2024",
-          "image": "https://cf.geekdo-images.com/hMkpLfORIUsMe4dHuuHPyg__small/img/jlC58ndBNtI6kTO61AwdUhBMgHQ=/fit-in/200x150/filters:strip_icc()/pic7984201.jpg",
-          "priority": null,
-          "updated": "2026-11-02 08:37:43",
           "comment": "",
           "lists": [
             "trade"
@@ -95933,6 +95568,15 @@
           "condition": ""
         },
         {
+          "gameId": "347703",
+          "name": "First Rat",
+          "year": "2022",
+          "image": "https://cf.geekdo-images.com/TAmP5w8gDSXe7APvp8tMVw__small/img/Mqb7UZI42-Xyz9yMFu1b-enn0F0=/fit-in/200x150/filters:strip_icc()/pic6502612.jpg",
+          "updated": "2026-12-26 22:54:48",
+          "comment": "",
+          "condition": ""
+        },
+        {
           "gameId": "57925",
           "name": "La Habana",
           "year": "2009",
@@ -96147,9 +95791,18 @@
           "updated": "2026-10-15 23:06:56",
           "comment": "",
           "condition": ""
+        },
+        {
+          "gameId": "355093",
+          "name": "Woodcraft",
+          "year": "2022",
+          "image": "https://cf.geekdo-images.com/S1_USNVBwzwidSpxAoKhuw__small/img/26QtSRyUNOySkhtk6tnkzVqPx5A=/fit-in/200x150/filters:strip_icc()/pic6940296.jpg",
+          "updated": "2026-12-26 23:02:19",
+          "comment": "",
+          "condition": ""
         }
       ],
-      "listsChecked": "2026-12-23T07:59:27.255Z"
+      "listsChecked": "2026-12-30T08:45:49.003Z"
     },
     "Logandee": {
       "userid": 754980,
@@ -111191,7 +110844,7 @@
       "country": "CA",
       "since": "2008-01-07",
       "listings": [],
-      "checked": "2026-12-23T07:55:15.045Z",
+      "checked": "2026-12-30T08:45:49.345Z",
       "wants": [
         {
           "gameId": "7865",
@@ -122712,7 +122365,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-23T07:59:27.331Z"
+      "listsChecked": "2026-12-30T08:47:22.879Z"
     },
     "thunderDan9": {
       "userid": 852876,
@@ -169843,7 +169496,7 @@
       "country": "CA",
       "since": "2025-10-14",
       "listings": [],
-      "checked": "2026-12-22T21:05:36.599Z",
+      "checked": "2026-12-30T08:42:29.027Z",
       "wants": [
         {
           "gameId": "155987",
@@ -170542,8 +170195,8 @@
           "name": "Lands of Galzyr",
           "year": "2022",
           "image": "https://cf.geekdo-images.com/vLUJt2QS-PPMG_Mx00m9zw__small/img/HSzwFfLBBUlvP5LxEToeHgOvv24=/fit-in/200x150/filters:strip_icc()/pic7225132.jpg",
-          "priority": null,
-          "updated": "2026-10-14 18:52:57",
+          "priority": 1,
+          "updated": "2026-12-25 15:45:09",
           "comment": "",
           "lists": [
             "buy"
@@ -171330,7 +170983,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-22T21:34:33.686Z"
+      "listsChecked": "2026-12-30T08:45:48.699Z"
     },
     "B00Jay": {
       "userid": 3374091,
@@ -229823,7 +229476,7 @@
       "country": "CA",
       "since": "2013-12-06",
       "listings": [],
-      "checked": "2026-12-22T21:05:55.746Z",
+      "checked": "2026-12-30T08:42:38.524Z",
       "wants": [
         {
           "gameId": "202976",
@@ -233368,7 +233021,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-22T21:34:33.903Z"
+      "listsChecked": "2026-12-30T08:45:48.849Z"
     },
     "Bernardjr": {
       "userid": 3392381,
