@@ -7,33 +7,33 @@
   },
   "BoardGameBliss": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:34.730Z",
+    "lastChecked": "2026-12-30T03:24:15.176Z",
     "alerted": false,
     "note": ""
   },
   "401 Games": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:35.336Z",
+    "lastChecked": "2026-12-30T03:24:15.654Z",
     "alerted": false,
     "note": ""
   },
   "LVLUP Games": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:35.941Z",
+    "lastChecked": "2026-12-30T03:24:16.116Z",
     "alerted": false,
     "note": ""
   },
   "As des Jeux": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:36.582Z",
+    "lastChecked": "2026-12-30T03:24:16.600Z",
     "alerted": false,
     "note": ""
   },
   "Great Boardgames": {
-    "fails": 0,
-    "lastChecked": "2026-12-30T03:09:34.846Z",
+    "fails": 1,
+    "lastChecked": "2026-12-29T22:33:20.098Z",
     "alerted": false,
-    "note": ""
+    "note": "every check failed"
   },
   "Meeplemart": {
     "fails": 0,
@@ -43,43 +43,43 @@
   },
   "KB Hobbies": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:36.704Z",
+    "lastChecked": "2026-12-30T03:24:15.801Z",
     "alerted": false,
     "note": ""
   },
   "Cardhaus Games": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:35.232Z",
+    "lastChecked": "2026-12-30T03:24:15.649Z",
     "alerted": false,
     "note": ""
   },
   "Elevated Board Games": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:34.457Z",
+    "lastChecked": "2026-12-30T03:24:15.049Z",
     "alerted": false,
     "note": ""
   },
   "Wood for Sheep": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:37.213Z",
+    "lastChecked": "2026-12-30T03:24:17.109Z",
     "alerted": false,
     "note": ""
   },
   "J&J Cards": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:35.487Z",
+    "lastChecked": "2026-12-30T03:24:15.084Z",
     "alerted": false,
     "note": ""
   },
   "Boardgames.ca": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:35.558Z",
+    "lastChecked": "2026-12-30T03:24:15.984Z",
     "alerted": false,
     "note": ""
   },
   "Screen Free Games": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:37.783Z",
+    "lastChecked": "2026-12-30T03:24:17.595Z",
     "alerted": false,
     "note": ""
   },
@@ -91,13 +91,13 @@
   },
   "Tabletop Cafe": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:38.435Z",
+    "lastChecked": "2026-12-30T03:24:18.153Z",
     "alerted": false,
     "note": ""
   },
   "La Pioche": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:10:16.774Z",
+    "lastChecked": "2026-12-30T03:27:35.349Z",
     "alerted": false,
     "note": ""
   },
@@ -115,25 +115,25 @@
   },
   "Board Game Bandit": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:39.680Z",
+    "lastChecked": "2026-12-30T03:24:19.168Z",
     "alerted": false,
     "note": ""
   },
   "Game Shack": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:40.265Z",
+    "lastChecked": "2026-12-30T03:24:19.669Z",
     "alerted": false,
     "note": ""
   },
   "Dragons Den Games": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:40.966Z",
+    "lastChecked": "2026-12-30T03:24:20.182Z",
     "alerted": false,
     "note": ""
   },
   "La Ribouldingue": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:41.573Z",
+    "lastChecked": "2026-12-30T03:24:20.712Z",
     "alerted": false,
     "note": ""
   },
@@ -145,13 +145,13 @@
   },
   "Philibert": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:36.062Z",
+    "lastChecked": "2026-12-30T03:24:16.179Z",
     "alerted": false,
     "note": ""
   },
   "BGG Market": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:09:34.675Z",
+    "lastChecked": "2026-12-30T03:24:15.096Z",
     "alerted": false,
     "note": ""
   },
@@ -181,7 +181,7 @@
   },
   "Boardgamesnmore": {
     "fails": 0,
-    "lastChecked": "2026-12-30T03:10:16.784Z",
+    "lastChecked": "2026-12-30T03:31:33.613Z",
     "alerted": false,
     "note": ""
   }
