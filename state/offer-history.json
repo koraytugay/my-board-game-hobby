@@ -1285,21 +1285,21 @@
  },
  "meepletracker|Noble Knight Games|196526": {
   "firstSeen": null,
-  "price": 395.55,
-  "previousPrice": 394.61,
-  "changedAt": "2026-12-30T11:55:07.966Z"
+  "price": 397.12,
+  "previousPrice": 395.55,
+  "changedAt": "2026-12-31T12:22:27.165Z"
  },
  "meepletracker|Noble Knight Games|244995": {
   "firstSeen": null,
-  "price": 71.92,
-  "previousPrice": 71.75,
-  "changedAt": "2026-12-30T11:55:07.966Z"
+  "price": 72.2,
+  "previousPrice": 71.92,
+  "changedAt": "2026-12-31T12:22:27.165Z"
  },
  "meepletracker|Noble Knight Games|245487": {
   "firstSeen": "2026-12-24T21:19:54.410Z",
-  "price": 107.88,
-  "previousPrice": 107.62,
-  "changedAt": "2026-12-30T11:55:07.966Z"
+  "price": 108.31,
+  "previousPrice": 107.88,
+  "changedAt": "2026-12-31T12:22:27.165Z"
  },
  "meepletracker|Across The Board Game Cafe|304783": {
   "firstSeen": null,
@@ -1327,21 +1327,21 @@
  },
  "meepletracker|Eureka Puzzles|334011": {
   "firstSeen": null,
-  "price": 35.95,
-  "previousPrice": 35.86,
-  "changedAt": "2026-12-30T11:55:07.966Z"
+  "price": 36.09,
+  "previousPrice": 35.95,
+  "changedAt": "2026-12-31T12:22:27.165Z"
  },
  "meepletracker|Noble Knight Games|352418": {
   "firstSeen": null,
-  "price": 100.69,
-  "previousPrice": 100.45,
-  "changedAt": "2026-12-30T11:55:07.966Z"
+  "price": 101.09,
+  "previousPrice": 100.69,
+  "changedAt": "2026-12-31T12:22:27.165Z"
  },
  "meepletracker|Noble Knight Games|354934": {
   "firstSeen": "2026-12-25T02:36:51.655Z",
-  "price": 69.04,
-  "previousPrice": 136.65,
-  "changedAt": "2026-12-30T22:07:34.863Z"
+  "price": 69.32,
+  "previousPrice": 69.04,
+  "changedAt": "2026-12-31T12:22:27.165Z"
  },
  "meepletracker|Boardgames.ca|396895": {
   "firstSeen": "2026-12-28T20:22:16.197Z",
@@ -1351,9 +1351,15 @@
  },
  "meepletracker|Cuarto de Juegos|454119": {
   "firstSeen": null,
-  "price": 48.31,
-  "previousPrice": 48.26,
-  "changedAt": "2026-12-30T11:55:07.966Z"
+  "price": 48.2,
+  "previousPrice": 48.31,
+  "changedAt": "2026-12-31T12:22:27.165Z"
+ },
+ "meepletracker|Screen Free Games|465735": {
+  "firstSeen": "2026-12-31T12:22:27.165Z",
+  "price": 31.94,
+  "previousPrice": null,
+  "changedAt": null
  },
  "meepletracker|401 Games|465735": {
   "firstSeen": null,
@@ -1364,12 +1370,6 @@
  "meepletracker|Boardgames.ca|465735": {
   "firstSeen": "2026-12-30T18:04:17.865Z",
   "price": 38.95,
-  "previousPrice": null,
-  "changedAt": null
- },
- "meepletracker|Black Knight Games|465735": {
-  "firstSeen": "2026-12-23T17:38:06.086Z",
-  "price": 38.99,
   "previousPrice": null,
   "changedAt": null
  },
