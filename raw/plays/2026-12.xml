@@ -1,4 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="60">
+<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="61">
+<play id="122943070" date="2026-12-31" quantity="2" length="15" incomplete="0" nowinstats="0" location="">
+			<item name="Biozero: Tokyo" objecttype="thing" objectid="483671">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
 <play id="122898136" date="2026-12-30" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
 			<item name="Bandido" objecttype="thing" objectid="191925">
 				<subtypes>
