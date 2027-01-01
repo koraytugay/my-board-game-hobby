@@ -1,8 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="61">
+<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="62">
 <play id="122943070" date="2026-12-31" quantity="2" length="15" incomplete="0" nowinstats="0" location="">
 			<item name="Biozero: Tokyo" objecttype="thing" objectid="483671">
 				<subtypes>
 										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+<play id="122981294" date="2026-12-31" quantity="1" length="15" incomplete="0" nowinstats="0" location="">
+			<item name="Deduckto" objecttype="thing" objectid="380887">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
 									</subtypes>
 			</item>
 								</play>
