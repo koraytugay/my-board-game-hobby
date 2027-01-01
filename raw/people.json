@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:47:58.349Z",
+  "updated": "2027-01-01T09:01:16.574Z",
   "users": {
     "Blisscraft": {
       "userid": 2804348,
@@ -141543,7 +141543,7 @@
       "country": "CA",
       "since": "2021-03-23",
       "listings": [],
-      "checked": "2026-12-24T23:48:10.666Z",
+      "checked": "2027-01-01T08:56:24.694Z",
       "wants": [
         {
           "gameId": "302260",
@@ -141715,7 +141715,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-24T23:51:23.662Z"
+      "listsChecked": "2027-01-01T09:00:59.441Z"
     },
     "pininforthefjords": {
       "userid": 314040,
@@ -153202,7 +153202,7 @@
       "country": "CA",
       "since": "2012-09-28",
       "listings": [],
-      "checked": "2026-12-24T23:48:29.575Z",
+      "checked": "2027-01-01T08:56:27.948Z",
       "wants": [
         {
           "gameId": "204516",
@@ -153458,7 +153458,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-24T23:51:23.749Z"
+      "listsChecked": "2027-01-01T09:00:59.451Z"
     },
     "mancora": {
       "userid": 285100,
@@ -168500,7 +168500,7 @@
       "country": "CA",
       "since": "2023-01-07",
       "listings": [],
-      "checked": "2026-12-24T23:51:36.801Z",
+      "checked": "2027-01-01T08:56:31.319Z",
       "wants": [
         {
           "gameId": "466594",
@@ -169380,7 +169380,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-25T00:13:37.871Z"
+      "listsChecked": "2027-01-01T09:00:59.470Z"
     },
     "Rapunz3lRage": {
       "userid": 4745029,
@@ -169390,7 +169390,7 @@
       "country": "CA",
       "since": "2026-09-20",
       "listings": [],
-      "checked": "2026-12-24T23:51:43.083Z",
+      "checked": "2027-01-01T08:56:34.417Z",
       "wants": [
         {
           "gameId": "226605",
@@ -169406,7 +169406,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-25T00:13:37.874Z"
+      "listsChecked": "2027-01-01T09:00:59.470Z"
     },
     "CobaltCrayon": {
       "userid": 4389158,
@@ -170913,7 +170913,7 @@
       "country": "CA",
       "since": "2022-11-16",
       "listings": [],
-      "checked": "2026-12-24T23:51:49.572Z",
+      "checked": "2027-01-01T08:56:37.717Z",
       "wants": [
         {
           "gameId": "11680",
@@ -171031,6 +171031,18 @@
           "image": "https://cf.geekdo-images.com/bovSlfxMG0Pgo31T72kEUg__small/img/GEew9gDGd9yvANZQwfNh_HiU944=/fit-in/200x150/filters:strip_icc()/pic2038742.jpg",
           "priority": 3,
           "updated": "2026-03-14 16:39:00",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "1082",
+          "name": "Invers",
+          "year": "1991",
+          "image": "https://cf.geekdo-images.com/ew-ev3JKMpkWwYvFMfIhLg__small/img/6JmrZIGBVA92kwUZ6ZDbIriidfI=/fit-in/200x150/filters:strip_icc()/pic299158.jpg",
+          "priority": 3,
+          "updated": "2026-12-24 22:03:05",
           "comment": "",
           "lists": [
             "buy"
@@ -171230,7 +171242,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-25T00:13:37.881Z"
+      "listsChecked": "2027-01-01T09:00:59.474Z"
     },
     "maagspoeler": {
       "userid": 4460475,
@@ -171240,7 +171252,7 @@
       "country": "CA",
       "since": "2025-12-23",
       "listings": [],
-      "checked": "2026-12-24T23:51:56.044Z",
+      "checked": "2027-01-01T08:56:40.839Z",
       "wants": [
         {
           "gameId": "68448",
@@ -172588,7 +172600,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-25T00:13:37.891Z"
+      "listsChecked": "2027-01-01T09:00:59.480Z"
     },
     "ZaxF": {
       "userid": 4427846,
@@ -172598,7 +172610,7 @@
       "country": "CA",
       "since": "2025-11-24",
       "listings": [],
-      "checked": "2026-12-24T23:52:08.890Z",
+      "checked": "2027-01-01T08:56:43.997Z",
       "wants": [
         {
           "gameId": "207830",
@@ -172759,7 +172771,7 @@
         {
           "gameId": "418539",
           "name": "Chicken Fried Dice",
-          "year": "2026",
+          "year": "2027",
           "image": "https://cf.geekdo-images.com/2bze4REuBp-kqLpWXJs4ag__small/img/AE-53klZHeWU1yqWKA-0yITfUeU=/fit-in/200x150/filters:strip_icc()/pic8653250.png",
           "priority": null,
           "updated": "2026-03-24 02:07:00",
@@ -173406,7 +173418,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-25T00:13:37.900Z"
+      "listsChecked": "2027-01-01T09:00:59.484Z"
     },
     "Purp_Boi1234": {
       "userid": 4278009,
@@ -173416,7 +173428,7 @@
       "country": "CA",
       "since": "2025-06-13",
       "listings": [],
-      "checked": "2026-12-24T23:52:15.201Z",
+      "checked": "2027-01-01T08:56:47.077Z",
       "wants": [
         {
           "gameId": "403683",
@@ -173912,7 +173924,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-25T00:13:37.901Z"
+      "listsChecked": "2027-01-01T09:00:59.486Z"
     },
     "RMstorm": {
       "userid": 3652366,
@@ -175676,7 +175688,7 @@
       "country": "CA",
       "since": "2020-04-30",
       "listings": [],
-      "checked": "2026-12-25T08:09:24.437Z",
+      "checked": "2027-01-01T08:56:50.219Z",
       "wants": [
         {
           "gameId": "447649",
@@ -176604,7 +176616,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-25T08:12:14.177Z"
+      "listsChecked": "2027-01-01T09:00:59.493Z"
     },
     "CaptnFranky": {
       "userid": 592712,
@@ -176614,7 +176626,7 @@
       "country": "CA",
       "since": "2012-11-26",
       "listings": [],
-      "checked": "2026-12-25T08:09:36.625Z",
+      "checked": "2027-01-01T08:56:53.377Z",
       "wants": [
         {
           "gameId": "27708",
@@ -177406,7 +177418,7 @@
           "condition": ""
         }
       ],
-      "listsChecked": "2026-12-25T08:12:14.217Z"
+      "listsChecked": "2027-01-01T09:00:59.512Z"
     },
     "MizuRyuu": {
       "userid": 90074,
@@ -200100,7 +200112,7 @@
       "country": "CA",
       "since": "2024-12-30",
       "listings": [],
-      "checked": "2026-12-25T08:12:30.562Z",
+      "checked": "2027-01-01T09:00:59.745Z",
       "wants": [
         {
           "gameId": "338957",
@@ -200176,7 +200188,7 @@
         }
       ],
       "forTrade": [],
-      "listsChecked": "2026-12-25T08:38:21.037Z"
+      "listsChecked": "2027-01-01T09:01:16.574Z"
     },
     "nmaycher": {
       "userid": 377132,
@@ -281951,6 +281963,260 @@
         }
       ],
       "listsChecked": "2026-12-26T23:07:16.854Z"
+    },
+    "ShelleyB": {
+      "userid": 4042339,
+      "username": "ShelleyB",
+      "city": "Kincardine",
+      "state": "Ontario",
+      "country": "CA",
+      "since": "2024-10-28",
+      "listings": [],
+      "checked": "2026-12-31T20:42:50.002Z",
+      "wants": [
+        {
+          "gameId": "357563",
+          "name": "Akropolis",
+          "year": "2022",
+          "image": "https://cf.geekdo-images.com/OTb0hIJHE-U3eD0FmpBrzA__small/img/ELFjkv8JJACHRQHQf6b9hzJziaw=/fit-in/200x150/filters:strip_icc()/pic6705097.jpg",
+          "priority": null,
+          "updated": "2026-12-31 01:40:28",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "475623",
+          "name": "Dice Arcana",
+          "year": "2026",
+          "image": "https://cf.geekdo-images.com/3L3cNSyT1u0ntQeE1BioYQ__small/img/b-s60BZxZOD7uZB_zLaQ1WYIai0=/fit-in/200x150/filters:strip_icc()/pic9745662.jpg",
+          "priority": null,
+          "updated": "2026-10-31 14:42:48",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "469383",
+          "name": "Greenwood",
+          "year": "2026",
+          "image": "https://cf.geekdo-images.com/oEOArg1-7vVbKQMZQsiiaw__small/img/xkNUsqg23QVzTda2qtogqB7fqjA=/fit-in/200x150/filters:strip_icc()/pic9564394.jpg",
+          "priority": null,
+          "updated": "2026-12-18 19:44:10",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "446453",
+          "name": "Kalypso",
+          "year": "2026",
+          "image": "https://cf.geekdo-images.com/nf3T_JBSqeIoOWWkmyFbSw__small/img/drg29a23Z518uuGXKEORXM59nFM=/fit-in/200x150/filters:strip_icc()/pic8896482.png",
+          "priority": null,
+          "updated": "2026-11-08 00:32:37",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "387515",
+          "name": "Kavango",
+          "year": "2024",
+          "image": "https://cf.geekdo-images.com/7kZHJ3WWKXNuq-r5QHDDqw__small/img/quzgGJwS_Wp7RLbdc-I9ejeTBeY=/fit-in/200x150/filters:strip_icc()/pic9055118.jpg",
+          "priority": null,
+          "updated": "2026-10-26 09:35:00",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "354934",
+          "name": "Legacy of Yu",
+          "year": "2023",
+          "image": "https://cf.geekdo-images.com/cVE1FZQR3gqdlAmehJpaBw__small/img/D52Pgq1xs7MNiDjkinf4VLGroxQ=/fit-in/200x150/filters:strip_icc()/pic6630422.png",
+          "priority": null,
+          "updated": "2026-09-15 05:49:54",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "216459",
+          "name": "The Lost Expedition",
+          "year": "2017",
+          "image": "https://cf.geekdo-images.com/W8yjFs_0LaFL7TMg-nxi_g__small/img/cKmWHBSmqx0MFFyO_6dZmedX0U4=/fit-in/200x150/filters:strip_icc()/pic3339655.jpg",
+          "priority": null,
+          "updated": "2026-12-04 10:49:40",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "312484",
+          "name": "Lost Ruins of Arnak",
+          "year": "2020",
+          "image": "https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__small/img/J8SVmGOJXZGxNjkT3xYNQU7Haxg=/fit-in/200x150/filters:strip_icc()/pic5674958.jpg",
+          "priority": null,
+          "updated": "2026-11-14 08:26:41",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "378476",
+          "name": "Mycelia",
+          "year": "2024",
+          "image": "https://cf.geekdo-images.com/0DDStf5eJUgtSpBzXyYhig__small/img/RsWfjhvdiz2DMYijRU6hOOZMPyQ=/fit-in/200x150/filters:strip_icc()/pic7431245.jpg",
+          "priority": null,
+          "updated": "2026-10-24 17:53:37",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "317582",
+          "name": "Mythwind",
+          "year": "2023",
+          "image": "https://cf.geekdo-images.com/pqu26JNQZB0jCcVDC18PKQ__small/img/R4WLcRpALnl-PJyq7Cvyh0dX2cc=/fit-in/200x150/filters:strip_icc()/pic6422235.png",
+          "priority": null,
+          "updated": "2026-12-20 08:27:08",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "455881",
+          "name": "Níjar",
+          "year": "2026",
+          "image": "https://cf.geekdo-images.com/4pLrKeNNGrKWdVzF2A-jUg__small/img/JZR-cr2Py9oXrbwmVjTXKIbVAfQ=/fit-in/200x150/filters:strip_icc()/pic9150899.png",
+          "priority": null,
+          "updated": "2026-12-31 11:12:15",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "378979",
+          "name": "Nusfjord: Big Box",
+          "year": "2024",
+          "image": "https://cf.geekdo-images.com/_asmaX0NMnJrdZd1TaACSA__small/img/o5LCXlZwizeKvEOjmJxPiUZNZf0=/fit-in/200x150/filters:strip_icc()/pic7978202.jpg",
+          "priority": null,
+          "updated": "2026-12-16 08:46:32",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "458651",
+          "name": "Parks Europe",
+          "year": "2026",
+          "image": "https://cf.geekdo-images.com/gxtWvji3Fz7Y3o7l7TrLHA__small/img/HrpptdbpCyRvc0jJIvIOE1-aoiY=/fit-in/200x150/filters:strip_icc()/pic9692699.jpg",
+          "priority": null,
+          "updated": "2026-12-16 12:41:33",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "444683",
+          "name": "Pilgrims: Curious Adventures",
+          "year": "2025",
+          "image": "https://cf.geekdo-images.com/EuwdtaYh-f9KhtzwCEypCg__small/img/DA2H2Lk6H3zjU9Gq9DUD_8tkr4g=/fit-in/200x150/filters:strip_icc()/pic9136603.jpg",
+          "priority": null,
+          "updated": "2026-10-31 10:57:22",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "435330",
+          "name": "Pondscape",
+          "year": "2025",
+          "image": "https://cf.geekdo-images.com/qDpRayhnFA-BbcMytyHkqg__small/img/mAeN6m_KO-Sb6nwYnUErtcnR2so=/fit-in/200x150/filters:strip_icc()/pic8746745.jpg",
+          "priority": null,
+          "updated": "2026-09-22 11:08:23",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "387276",
+          "name": "Reforest",
+          "year": "2024",
+          "image": "https://cf.geekdo-images.com/so4xa-rIyWBy0L_iKcOGyw__small/img/Y9Unw8RjSpi1kNWoBYNhfy8CKNY=/fit-in/200x150/filters:strip_icc()/pic8077548.png",
+          "priority": null,
+          "updated": "2026-09-17 10:25:30",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "407297",
+          "name": "River Valley Glassworks",
+          "year": "2024",
+          "image": "https://cf.geekdo-images.com/Rb2Hw7IDaF7evNMjrqMmXA__small/img/w1wJgVzu16nnp_zm4wbMNmNSVzA=/fit-in/200x150/filters:strip_icc()/pic7886346.jpg",
+          "priority": null,
+          "updated": "2026-11-05 22:16:34",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "468115",
+          "name": "Some Assembly Required",
+          "year": "2026",
+          "image": "https://cf.geekdo-images.com/TYzsYOzfqq-8wA7_w7YoZg__small/img/xUf-UZK3ImFRhmpVe2Ayv-pAjTM=/fit-in/200x150/filters:strip_icc()/pic9517853.jpg",
+          "priority": null,
+          "updated": "2026-12-30 15:40:58",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "265736",
+          "name": "Tiny Towns",
+          "year": "2019",
+          "image": "https://cf.geekdo-images.com/aE1EoOzr530gQin8bj8QDA__small/img/AI-Ro3wLJtpyZLmCMNywOlpz0S8=/fit-in/200x150/filters:strip_icc()/pic4460401.jpg",
+          "priority": null,
+          "updated": "2026-10-24 17:14:39",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        },
+        {
+          "gameId": "365258",
+          "name": "World Wonders",
+          "year": "2023",
+          "image": "https://cf.geekdo-images.com/GGi5aUL1dVQIrytxgXow4g__small/img/90wLgUROk-IetKyXz2Fa7zNBCVs=/fit-in/200x150/filters:strip_icc()/pic7604558.png",
+          "priority": null,
+          "updated": "2026-12-30 20:49:07",
+          "comment": "",
+          "lists": [
+            "buy"
+          ]
+        }
+      ],
+      "forTrade": [],
+      "listsChecked": "2026-12-31T20:47:25.932Z"
     },
     "dennisworld": {
       "userid": 2566879,
@@ -395330,260 +395596,6 @@
         }
       ],
       "listsChecked": "2026-12-28T23:53:17.114Z"
-    },
-    "ShelleyB": {
-      "userid": 4042339,
-      "username": "ShelleyB",
-      "city": "Kincardine",
-      "state": "Ontario",
-      "country": "CA",
-      "since": "2024-10-28",
-      "listings": [],
-      "checked": "2026-12-31T20:42:50.002Z",
-      "wants": [
-        {
-          "gameId": "357563",
-          "name": "Akropolis",
-          "year": "2022",
-          "image": "https://cf.geekdo-images.com/OTb0hIJHE-U3eD0FmpBrzA__small/img/ELFjkv8JJACHRQHQf6b9hzJziaw=/fit-in/200x150/filters:strip_icc()/pic6705097.jpg",
-          "priority": null,
-          "updated": "2026-12-31 01:40:28",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "475623",
-          "name": "Dice Arcana",
-          "year": "2026",
-          "image": "https://cf.geekdo-images.com/3L3cNSyT1u0ntQeE1BioYQ__small/img/b-s60BZxZOD7uZB_zLaQ1WYIai0=/fit-in/200x150/filters:strip_icc()/pic9745662.jpg",
-          "priority": null,
-          "updated": "2026-10-31 14:42:48",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "469383",
-          "name": "Greenwood",
-          "year": "2026",
-          "image": "https://cf.geekdo-images.com/oEOArg1-7vVbKQMZQsiiaw__small/img/xkNUsqg23QVzTda2qtogqB7fqjA=/fit-in/200x150/filters:strip_icc()/pic9564394.jpg",
-          "priority": null,
-          "updated": "2026-12-18 19:44:10",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "446453",
-          "name": "Kalypso",
-          "year": "2026",
-          "image": "https://cf.geekdo-images.com/nf3T_JBSqeIoOWWkmyFbSw__small/img/drg29a23Z518uuGXKEORXM59nFM=/fit-in/200x150/filters:strip_icc()/pic8896482.png",
-          "priority": null,
-          "updated": "2026-11-08 00:32:37",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "387515",
-          "name": "Kavango",
-          "year": "2024",
-          "image": "https://cf.geekdo-images.com/7kZHJ3WWKXNuq-r5QHDDqw__small/img/quzgGJwS_Wp7RLbdc-I9ejeTBeY=/fit-in/200x150/filters:strip_icc()/pic9055118.jpg",
-          "priority": null,
-          "updated": "2026-10-26 09:35:00",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "354934",
-          "name": "Legacy of Yu",
-          "year": "2023",
-          "image": "https://cf.geekdo-images.com/cVE1FZQR3gqdlAmehJpaBw__small/img/D52Pgq1xs7MNiDjkinf4VLGroxQ=/fit-in/200x150/filters:strip_icc()/pic6630422.png",
-          "priority": null,
-          "updated": "2026-09-15 05:49:54",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "216459",
-          "name": "The Lost Expedition",
-          "year": "2017",
-          "image": "https://cf.geekdo-images.com/W8yjFs_0LaFL7TMg-nxi_g__small/img/cKmWHBSmqx0MFFyO_6dZmedX0U4=/fit-in/200x150/filters:strip_icc()/pic3339655.jpg",
-          "priority": null,
-          "updated": "2026-12-04 10:49:40",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "312484",
-          "name": "Lost Ruins of Arnak",
-          "year": "2020",
-          "image": "https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__small/img/J8SVmGOJXZGxNjkT3xYNQU7Haxg=/fit-in/200x150/filters:strip_icc()/pic5674958.jpg",
-          "priority": null,
-          "updated": "2026-11-14 08:26:41",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "378476",
-          "name": "Mycelia",
-          "year": "2024",
-          "image": "https://cf.geekdo-images.com/0DDStf5eJUgtSpBzXyYhig__small/img/RsWfjhvdiz2DMYijRU6hOOZMPyQ=/fit-in/200x150/filters:strip_icc()/pic7431245.jpg",
-          "priority": null,
-          "updated": "2026-10-24 17:53:37",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "317582",
-          "name": "Mythwind",
-          "year": "2023",
-          "image": "https://cf.geekdo-images.com/pqu26JNQZB0jCcVDC18PKQ__small/img/R4WLcRpALnl-PJyq7Cvyh0dX2cc=/fit-in/200x150/filters:strip_icc()/pic6422235.png",
-          "priority": null,
-          "updated": "2026-12-20 08:27:08",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "455881",
-          "name": "Níjar",
-          "year": "2026",
-          "image": "https://cf.geekdo-images.com/4pLrKeNNGrKWdVzF2A-jUg__small/img/JZR-cr2Py9oXrbwmVjTXKIbVAfQ=/fit-in/200x150/filters:strip_icc()/pic9150899.png",
-          "priority": null,
-          "updated": "2026-12-31 11:12:15",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "378979",
-          "name": "Nusfjord: Big Box",
-          "year": "2024",
-          "image": "https://cf.geekdo-images.com/_asmaX0NMnJrdZd1TaACSA__small/img/o5LCXlZwizeKvEOjmJxPiUZNZf0=/fit-in/200x150/filters:strip_icc()/pic7978202.jpg",
-          "priority": null,
-          "updated": "2026-12-16 08:46:32",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "458651",
-          "name": "Parks Europe",
-          "year": "2026",
-          "image": "https://cf.geekdo-images.com/gxtWvji3Fz7Y3o7l7TrLHA__small/img/HrpptdbpCyRvc0jJIvIOE1-aoiY=/fit-in/200x150/filters:strip_icc()/pic9692699.jpg",
-          "priority": null,
-          "updated": "2026-12-16 12:41:33",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "444683",
-          "name": "Pilgrims: Curious Adventures",
-          "year": "2025",
-          "image": "https://cf.geekdo-images.com/EuwdtaYh-f9KhtzwCEypCg__small/img/DA2H2Lk6H3zjU9Gq9DUD_8tkr4g=/fit-in/200x150/filters:strip_icc()/pic9136603.jpg",
-          "priority": null,
-          "updated": "2026-10-31 10:57:22",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "435330",
-          "name": "Pondscape",
-          "year": "2025",
-          "image": "https://cf.geekdo-images.com/qDpRayhnFA-BbcMytyHkqg__small/img/mAeN6m_KO-Sb6nwYnUErtcnR2so=/fit-in/200x150/filters:strip_icc()/pic8746745.jpg",
-          "priority": null,
-          "updated": "2026-09-22 11:08:23",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "387276",
-          "name": "Reforest",
-          "year": "2024",
-          "image": "https://cf.geekdo-images.com/so4xa-rIyWBy0L_iKcOGyw__small/img/Y9Unw8RjSpi1kNWoBYNhfy8CKNY=/fit-in/200x150/filters:strip_icc()/pic8077548.png",
-          "priority": null,
-          "updated": "2026-09-17 10:25:30",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "407297",
-          "name": "River Valley Glassworks",
-          "year": "2024",
-          "image": "https://cf.geekdo-images.com/Rb2Hw7IDaF7evNMjrqMmXA__small/img/w1wJgVzu16nnp_zm4wbMNmNSVzA=/fit-in/200x150/filters:strip_icc()/pic7886346.jpg",
-          "priority": null,
-          "updated": "2026-11-05 22:16:34",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "468115",
-          "name": "Some Assembly Required",
-          "year": "2026",
-          "image": "https://cf.geekdo-images.com/TYzsYOzfqq-8wA7_w7YoZg__small/img/xUf-UZK3ImFRhmpVe2Ayv-pAjTM=/fit-in/200x150/filters:strip_icc()/pic9517853.jpg",
-          "priority": null,
-          "updated": "2026-12-30 15:40:58",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "265736",
-          "name": "Tiny Towns",
-          "year": "2019",
-          "image": "https://cf.geekdo-images.com/aE1EoOzr530gQin8bj8QDA__small/img/AI-Ro3wLJtpyZLmCMNywOlpz0S8=/fit-in/200x150/filters:strip_icc()/pic4460401.jpg",
-          "priority": null,
-          "updated": "2026-10-24 17:14:39",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        },
-        {
-          "gameId": "365258",
-          "name": "World Wonders",
-          "year": "2023",
-          "image": "https://cf.geekdo-images.com/GGi5aUL1dVQIrytxgXow4g__small/img/90wLgUROk-IetKyXz2Fa7zNBCVs=/fit-in/200x150/filters:strip_icc()/pic7604558.png",
-          "priority": null,
-          "updated": "2026-12-30 20:49:07",
-          "comment": "",
-          "lists": [
-            "buy"
-          ]
-        }
-      ],
-      "forTrade": [],
-      "listsChecked": "2026-12-31T20:47:25.932Z"
     }
   }
 }
