@@ -1,6 +1,20 @@
-<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="1">
+<?xml version="1.0" encoding="utf-8"?><plays username="koraytugay" total="3">
 <play id="123092636" date="2027-01-01" quantity="1" length="90" incomplete="0" nowinstats="0" location="">
 			<item name="Back to the Future: Back in Time" objecttype="thing" objectid="302388">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+<play id="123109721" date="2027-01-01" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Chess" objecttype="thing" objectid="171">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+<play id="123109259" date="2027-01-01" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="For Sale" objecttype="thing" objectid="172">
 				<subtypes>
 										<subtype value="boardgame" />
 									</subtypes>
