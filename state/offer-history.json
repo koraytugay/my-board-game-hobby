@@ -1345,9 +1345,9 @@
  },
  "meepletracker|Noble Knight Games|354934": {
   "firstSeen": "2026-12-25T02:36:51.655Z",
-  "price": 69.28,
-  "previousPrice": 69.32,
-  "changedAt": "2027-01-01T12:51:43.060Z"
+  "price": 72.17,
+  "previousPrice": 69.28,
+  "changedAt": "2027-01-02T11:31:15.792Z"
  },
  "meepletracker|Boardgames.ca|396895": {
   "firstSeen": "2026-12-28T20:22:16.197Z",
@@ -1369,6 +1369,12 @@
  },
  "meepletracker|401 Games|465735": {
   "firstSeen": null,
+  "price": 32.95,
+  "previousPrice": null,
+  "changedAt": null
+ },
+ "meepletracker|Pandora's Boox|465735": {
+  "firstSeen": "2027-01-02T11:31:15.792Z",
   "price": 32.95,
   "previousPrice": null,
   "changedAt": null
