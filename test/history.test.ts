@@ -13,7 +13,17 @@ test('each game lands in its most recent period, newest first', () => {
     ], new Date(2026, 11, 21));
     assert.deepEqual(h.month.map(i => i.gameId), ['a']);
     assert.deepEqual(h.year.map(i => i.gameId), ['c', 'b']);
-    assert.deepEqual(h.lastYear.map(i => i.gameId), ['d']);
+    assert.deepEqual(h.past.map(y => [y.year, y.items.map(i => i.gameId)]), [[2025, ['d']], [2024, ['e']]]);
+});
+
+test('past years stay after New Year', () => {
+    const h = playHistory([
+        play('a', '2027-01-01'), play('a', '2025-10-05'),
+        play('b', '2026-12-31'), play('c', '2025-11-02'), play('d', '2025-12-24'),
+    ], new Date(2027, 0, 1));
+    assert.deepEqual(h.month.map(i => i.gameId), ['a']);
+    assert.deepEqual(h.year, []);
+    assert.deepEqual(h.past.map(y => [y.year, y.items.map(i => i.gameId)]), [[2026, ['b']], [2025, ['d', 'c']]]);
 });
 
 test('tiers follow my rating', () => {

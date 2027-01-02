@@ -1,23 +1,34 @@
-// Play history: every game played this month, earlier this year, or last year, each in the most recent of
-// those periods only, newest play first.
+// Play history: every game ever played, under this month, earlier this year, or the past year it was last
+// played in: each game in the most recent of those periods only, newest play first.
 import type { Play } from '../types.ts';
 
-export type Period = 'month' | 'year' | 'lastYear';
 export interface HistoryItem { gameId: string; name: string; lastDate: string }
+export interface PlayHistory {
+    month: HistoryItem[];
+    /** This year, before this month. */
+    year: HistoryItem[];
+    /** Every earlier year that has games, newest first. */
+    past: { year: number; items: HistoryItem[] }[];
+}
 
-export function playHistory(plays: Play[], today: Date): Record<Period, HistoryItem[]> {
-    const y = today.getFullYear();
-    const month = `${y}-${String(today.getMonth() + 1).padStart(2, '0')}`;
-    const out: Record<Period, HistoryItem[]> = { month: [], year: [], lastYear: [] };
+export function playHistory(plays: Play[], today: Date): PlayHistory {
+    const thisYear = today.getFullYear();
+    const month = `${thisYear}-${String(today.getMonth() + 1).padStart(2, '0')}`;
+    const out: PlayHistory = { month: [], year: [], past: [] };
     const seen = new Set<string>();
     for (const p of [...plays].sort((a, b) => b.date.localeCompare(a.date))) {
         if (seen.has(p.gameId)) continue;
-        const period: Period | null = p.date.startsWith(month) ? 'month'
-            : p.date.startsWith(`${y}-`) ? 'year'
-            : p.date.startsWith(`${y - 1}-`) ? 'lastYear' : null;
-        if (!period) continue;
+        const year = Number(p.date.slice(0, 4));
+        let items: HistoryItem[];
+        if (p.date.startsWith(month)) items = out.month;
+        else if (year === thisYear) items = out.year;
+        else if (year > 0 && year < thisYear) {
+            // Newest play first, so a year's games come together.
+            if (out.past.at(-1)?.year !== year) out.past.push({ year, items: [] });
+            items = out.past.at(-1)!.items;
+        } else continue;
         seen.add(p.gameId);
-        out[period].push({ gameId: p.gameId, name: p.name, lastDate: p.date.slice(0, 10) });
+        items.push({ gameId: p.gameId, name: p.name, lastDate: p.date.slice(0, 10) });
     }
     return out;
 }

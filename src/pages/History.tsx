@@ -1,34 +1,33 @@
 import { useMemo } from 'preact/hooks';
 import type { SiteData } from '../types.ts';
 import { Cover, Empty, GameLink } from '../components.tsx';
-import { playHistory, type Period } from '../lib/history.ts';
-
-const PERIODS: { key: Period; title: (y: number) => string }[] = [
-    { key: 'month', title: () => 'This month' },
-    { key: 'year', title: y => `Earlier in ${y}` },
-    { key: 'lastYear', title: y => `${y - 1}` },
-];
+import { playHistory } from '../lib/history.ts';
 
 function niceDate(iso: string): string {
     const [y, m, d] = iso.split('-').map(Number);
     return new Date(y, m - 1, d).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
 }
 
-/** Every game I played lately, in the most recent period it was played: when did I last play what. */
+/** Every game I played, in the most recent period it was played: when did I last play what. */
 export function History({ data }: { data: SiteData }) {
     const today = new Date();
     const history = useMemo(() => playHistory(data.plays, today), [data]);
+    const sections = [
+        { key: 'month', title: 'This month', items: history.month },
+        ...(history.year.length ? [{ key: 'year', title: `Earlier in ${today.getFullYear()}`, items: history.year }] : []),
+        ...history.past.map(({ year, items }) => ({ key: String(year), title: String(year), items })),
+    ];
     return (
         <>
-            {PERIODS.map(({ key, title }) => (
-                <section class="panel" aria-labelledby={`h-${key}`} style="margin-bottom:24px">
+            {sections.map(({ key, title, items }) => (
+                <section key={key} class="panel" aria-labelledby={`h-${key}`} style="margin-bottom:24px">
                     <div class="panel__head">
-                        <h2 id={`h-${key}`}>{title(today.getFullYear())}</h2>
-                        <span class="small muted">{history[key].length} game{history[key].length === 1 ? '' : 's'}</span>
+                        <h2 id={`h-${key}`}>{title}</h2>
+                        <span class="small muted">{items.length} game{items.length === 1 ? '' : 's'}</span>
                     </div>
-                    {history[key].length === 0 && <Empty>No plays in this period.</Empty>}
+                    {items.length === 0 && <Empty>No plays in this period.</Empty>}
                     <div class="thumbs">
-                        {history[key].map(item => {
+                        {items.map(item => {
                             const game = data.games[item.gameId];
                             return (
                                 <GameLink id={item.gameId} class="thumb">

@@ -82,7 +82,7 @@ over it. Games with fewer than 5 such listings get no label.
 | Buy | **Best deals**: every wanted game that can be bought, new or used, easiest to get first; hidden ones come back when the deal changes. **By store**: "Best way to buy", the cheapest whole order for the games you pick, with shipping (rules in `src/stores.json`, looked up by hand), then in-stock Want to Buy and Like to Have games by store, with a basket total. **By list**: Want to Buy / Want in Trade / Like to Have / Thinking About as cards; Want in Trade shows used prices only. **Used**: BGG Market listings from anyone in Canada. **For trade**: Canadian traders |
 | Sell | **People**: who to message about my listings, around Toronto first, then others who have a game I want. **My listings**: each one with everyone in Canada who wants it |
 | Tier List | Owned games I rated, S (10) to F (1–2), by my BGG rating |
-| Plays | Calendar tab: month calendar with covers, most played, first plays, last 12 months. History tab: when I last played each game (this month, earlier this year, last year) |
+| Plays | Calendar tab: month calendar with covers, most played, first plays, last 12 months. History tab: when I last played each game (this month, earlier this year, then each past year) |
 | Person | A buyer, trader or seller (click any name): what you could offer them, and what of theirs you want |
 | Discover | Recommendations based on the games I rate highest |
 | Game | Everything about one game: facts, every offer by source, traders, plays |
